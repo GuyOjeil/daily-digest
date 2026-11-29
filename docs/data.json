@@ -1,15 +1,15 @@
 {
-  "generated": "2026-11-29T01:00:02.126093+00:00",
-  "window_hours": 24,
-  "window_start": "2026-11-28T01:00:02.126093+00:00",
+  "generated": "2026-11-29T11:07:02.115079+00:00",
+  "window_hours": 48,
+  "window_start": "2026-11-27T11:07:02.115079+00:00",
   "stats": {
-    "events": 14,
+    "events": 42,
     "high": 0,
-    "sources_reporting": 4,
-    "categories": 4,
-    "records_inserted": 0,
-    "fetched": 352,
-    "sources_failed": 7,
+    "sources_reporting": 9,
+    "categories": 5,
+    "records_inserted": 3,
+    "fetched": 360,
+    "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
@@ -31,6 +31,36 @@
       "coverage": []
     },
     {
+      "title": "The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant",
+      "url": "https://www.pv-magazine.com/2026/11/27/the-hydrogen-stream-bp-iberdrola-start-operations-at-spains-largest-green-hydrogen-plant",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-11-27T13:38:42+00:00",
+      "summary": "In other news, Australia and Germany are exploring hydrogen-based aviation, while Envision Energy and Greensteel Australia are considering a 400 MW green hydrogen system for low-carbon steelmaking. The post The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "ed6912422fbc",
+      "coverage": []
+    },
+    {
+      "title": "Q3 2026 was highest on record for Indian rooftop solar additions, says Mercom",
+      "url": "https://www.pv-tech.org/q3-2026-was-highest-on-record-for-indian-rooftop-solar-additions-says-mercom/",
+      "source": "PV Tech",
+      "category": "Renewable Energy",
+      "published": "2026-11-27T12:01:36+00:00",
+      "summary": "India added 4.7GW of new rooftop solar PV capacity in Q3 2026, more than double the figure added in the same period last year, according to figures from Mercom India.",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "4737d2a5e369",
+      "coverage": []
+    },
+    {
       "title": "New model optimizes perovskite-silicon tandem solar cells for satellites",
       "url": "https://www.pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites",
       "source": "pv magazine",
@@ -44,6 +74,53 @@
         "Research"
       ],
       "event_id": "5d849afe9b6e",
+      "coverage": []
+    },
+    {
+      "title": "Australia opens 5GW renewable energy tender under Capacity Investment Scheme",
+      "url": "https://www.pv-tech.org/australia-opens-5gw-renewable-energy-tender-under-capacity-investment-scheme/",
+      "source": "PV Tech",
+      "category": "Renewable Energy",
+      "published": "2026-11-27T12:24:37+00:00",
+      "summary": "Australia opens 5GW renewable energy tender with new developer assessment and First Nations participation requirements.",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "82c6b6292ee6",
+      "coverage": []
+    },
+    {
+      "title": "Elco launches propane air-to-water heat pumps for commercial applications",
+      "url": "https://www.pv-magazine.com/2026/11/27/elco-launches-propane-air-to-water-heat-pumps-for-commercial-applications",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-11-27T12:09:35+00:00",
+      "summary": "The new heat pump series is available in seven versions with heating capacities ranging from 40.1 kW to 84.4 kW and seasonal coefficients of performance of up to 4.70. The systems can deliver flow temperatures of up to 75 C and be cascaded to reach a combined capacity of 1.35 MW. The post Elco launches propane air-to-water heat pumps for commercial applications appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "6abc74f697a9",
+      "coverage": []
+    },
+    {
+      "title": "EU restrictions on inverters could cut European solar deployment by up to 6%, says Wood Mackenzie",
+      "url": "https://www.pv-magazine.com/2026/11/27/eu-restrictions-on-inverters-could-cut-european-solar-deployment-by-up-to-6-says-wood-mackenzie",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-11-27T11:18:46+00:00",
+      "summary": "Wood Mackenzie expects EU funding restrictions on projects using inverters from high-risk suppliers to reduce cumulative solar and energy storage installations across the bloc by 3% between 2027 and 2030. Limited local product availability, rising costs, and supply chain constraints are among the main challenges. The post EU restrictions on inverters could cut European solar deployment by up to 6%, says Wood Mackenzie appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage",
+        "Power Electronics"
+      ],
+      "event_id": "e363a3297476",
       "coverage": []
     },
     {
@@ -63,122 +140,97 @@
       "coverage": []
     },
     {
-      "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
-      "url": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-11-28T14:00:13+00:00",
-      "summary": "Between increasingly extreme weather , rising electricity demands, and the rapid expansion of data centers, energy independence is starting to look less like a talking point for doomsday preppers and more like sound planning. That shift in thinking is driving more homeowners than ever towards solar-plus-battery energy solutions like the industry-leading Tesla Powerwall – but Powerwall isn’t the only game in town, anymore. UPDATE 28NOV26 : added the new Briggs & Stratton 16 kWh SimpliPHI. more…",
-      "score": 7,
+      "title": "Co-locating solar and storage integral to minimise ‘disruptive’ impacts on Central and Eastern European grids",
+      "url": "https://www.pv-tech.org/co-locating-solar-storage-integral-minimise-disruptive-impacts-central-eastern-european-grids/",
+      "source": "PV Tech",
+      "category": "Renewable Energy",
+      "published": "2026-11-27T15:50:35+00:00",
+      "summary": "The co-location of solar PV and BESS was the key talking point at the 2026 SolarPlus Central Eastern Europe event.",
+      "score": 8,
       "priority": "Other developments",
       "interests": [
         "Power Systems",
         "Renewable Energy",
         "Energy Storage"
       ],
-      "event_id": "059cbcf534e9",
+      "event_id": "28e5d92500ef",
       "coverage": []
     },
     {
-      "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
-      "url": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa",
-      "source": "pv magazine",
+      "title": "Graph of the Day: The World Now Makes 7 Solar Panels for Every TV",
+      "url": "https://cleantechnica.com/2026/11/27/graph-of-the-day-the-world-now-makes-7-solar-panels-for-every-tv/",
+      "source": "CleanTechnica",
       "category": "Renewable Energy",
-      "published": "2026-11-28T10:58:00+00:00",
-      "summary": "Agrivoltaics offers a sustainable solution to competing land-use demands by integrating solar energy generation and agriculture, enhancing food security, water efficiency and rural livelihoods. Combined with battery energy storage, it can strengthen energy reliability, economic viability and climate resilience in rural West Africa, particularly in Nigeria and Ghana. The post Integrating agrivoltaics with batteries for rural energy and food security in West Africa appeared first on pv magazine Global .",
-      "score": 7,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "15128f528701",
-      "coverage": []
-    },
-    {
-      "title": "Chinese inverter maker bundles DC-coupled storage for commercial sites",
-      "url": "https://www.pv-magazine.com/2026/11/28/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-11-28T08:50:00+00:00",
-      "summary": "GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid inverter and static transfer switch in a DC-coupled system that gives commercial and industrial (C&I) sites just over 1 MWh of storage. The post Chinese inverter maker bundles DC-coupled storage for commercial sites appeared first on pv magazine Global .",
-      "score": 7,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage",
-        "Power Electronics"
-      ],
-      "event_id": "e8c5f38e11dd",
-      "coverage": []
-    },
-    {
-      "title": "Walking the walk is more important than the climate talk",
-      "url": "https://www.pv-magazine.com/2026/11/28/walking-the-walk-is-more-important-than-the-climate-talk",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-11-28T05:00:00+00:00",
-      "summary": "Nearly a quarter of countries have breached the Paris Agreement by not submitting new nationally determined contributions to the United Nations. This isn’t a one-off, or just exclusive to governments. Recent research found nearly 40% of companies missed or abandoned 2020 climate targets with no consequences. The post Walking the walk is more important than the climate talk appeared first on pv magazine Global .",
-      "score": 7,
+      "published": "2026-11-27T15:06:22+00:00",
+      "summary": "In 2015, the world made six solar panels a second. In 2026, it’s on track to make ten times as many. At an Australian clean-energy conference in 2015 hosted by Renew Economy Disruption and the Energy Industry conference, I posed a simple test for the solar boom. If the world   ... [continued] The post Graph of the Day: The World Now Makes 7 Solar Panels for Every TV appeared first on CleanTechnica .",
+      "score": 8,
       "priority": "Other developments",
       "interests": [
         "Renewable Energy"
       ],
-      "event_id": "6b0d1febd14f",
-      "coverage": []
-    },
-    {
-      "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
-      "url": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-11-28T12:58:18+00:00",
-      "summary": "Offering less than 35 miles of range and a 40 mph top speed from its 9.5 kW electric motor and 4.3 kWh lead-acid battery pack, the Volvo Elbil made was a far cry from the company’s cutting-edge EX60 – but when it made its debut in November 1976? The Elbil concept was the start of something much bigger than itself. more…",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Energy Storage"
-      ],
-      "event_id": "caedbe76ce5d",
-      "coverage": []
-    },
-    {
-      "title": "Peru hits 1.24 GW of installed solar capacity across 22 plants",
-      "url": "https://www.pv-magazine.com/2026/11/28/peru-hits-1-24-gw-of-installed-solar-capacity-across-22-plants",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-11-28T08:40:00+00:00",
-      "summary": "Peru has 1,241 MW of installed PV capacity across 22 operational installations, with three southern regions accounting for 97.3% of the total. The post Peru hits 1.24 GW of installed solar capacity across 22 plants appeared first on pv magazine Global .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "25b7acd329ee",
-      "coverage": []
-    },
-    {
-      "title": "Germany’s solar generation tops 100 TWh in 2026",
-      "url": "https://www.pv-magazine.com/2026/11/28/germanys-solar-generation-tops-100-twh-in-2026",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-11-28T08:00:00+00:00",
-      "summary": "PV systems in Germany have generated more than 100 TWh of electricity in 2026, nearly tripling output over the past decade, according to data from Fraunhofer ISE. The post Germany’s solar generation tops 100 TWh in 2026 appeared first on pv magazine Global .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "4f726fee9f27",
+      "event_id": "451e163a5b32",
       "coverage": []
     }
   ],
   "categories": [
     {
-      "name": "Power Systems",
-      "count": 2,
+      "name": "Lebanon and Middle East",
+      "count": 1,
       "high": 0,
       "top": [
+        {
+          "title": "PV Chart of the Week: Where are African solar cells and modules produced?",
+          "url": "https://www.pv-tech.org/african-solar-cells-modules-production-us-exports/",
+          "source": "PV Tech",
+          "category": "Lebanon and Middle East",
+          "published": "2026-11-27T11:43:53+00:00",
+          "summary": "This week's PV Chart of the Week looks at solar cell and module manufacturing in Africa and the Middle East and their export to the US.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "07d02887d891",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "PV Chart of the Week: Where are African solar cells and modules produced?",
+          "url": "https://www.pv-tech.org/african-solar-cells-modules-production-us-exports/",
+          "source": "PV Tech",
+          "category": "Lebanon and Middle East",
+          "published": "2026-11-27T11:43:53+00:00",
+          "summary": "This week's PV Chart of the Week looks at solar cell and module manufacturing in Africa and the Middle East and their export to the US.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "07d02887d891",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: PV Chart of the Week: Where are African solar cells and modules produced?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Power Systems",
+      "count": 4,
+      "high": 0,
+      "top": [
+        {
+          "title": "Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry",
+          "url": "https://www.powermag.com/babcock-wilcox-brillit-named-2026-best-places-to-work-in-the-power-industry/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-11-27T17:50:07+00:00",
+          "summary": "There is a stark difference between the histories of the two companies named 2026 Best Places to Work in the Power Industry. Babcock & Wilcox (B&W) was founded in 1867 by two friends who designed the The post Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "c8eb528a8998",
+          "coverage": []
+        },
         {
           "title": "The Blind Operator Trap: Solving Power Generation’s OT Decision Void",
           "url": "https://www.powermag.com/the-blind-operator-trap-solving-power-generations-ot-decision-void/",
@@ -208,6 +260,19 @@
       ],
       "items": [
         {
+          "title": "Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry",
+          "url": "https://www.powermag.com/babcock-wilcox-brillit-named-2026-best-places-to-work-in-the-power-industry/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-11-27T17:50:07+00:00",
+          "summary": "There is a stark difference between the histories of the two companies named 2026 Best Places to Work in the Power Industry. Babcock & Wilcox (B&W) was founded in 1867 by two friends who designed the The post Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "c8eb528a8998",
+          "coverage": []
+        },
+        {
           "title": "The Blind Operator Trap: Solving Power Generation’s OT Decision Void",
           "url": "https://www.powermag.com/the-blind-operator-trap-solving-power-generations-ot-decision-void/",
           "source": "POWER Magazine",
@@ -232,13 +297,26 @@
           "interests": [],
           "event_id": "22ac3b24bdad",
           "coverage": []
+        },
+        {
+          "title": "Italy Taking Steps to Revive Use of Nuclear Power",
+          "url": "https://www.powermag.com/italy-taking-steps-to-revive-use-of-nuclear-power/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-11-27T14:13:31+00:00",
+          "summary": "Lawmakers in Italy are paving the way to again have nuclear power as part of the country's energy mix. The post Italy Taking Steps to Revive Use of Nuclear Power appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "14df1ba6e242",
+          "coverage": []
         }
       ],
-      "narrative": "2 distinct power systems developments appeared in this time window. Highest-ranked topics: The Blind Operator Trap: Solving Power Generation’s OT Decision Void; Power Plant Valves and Operators: Critical Components That Have to Work When Needed. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct power systems developments appeared in this time window. Highest-ranked topics: Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry; The Blind Operator Trap: Solving Power Generation’s OT Decision Void; Power Plant Valves and Operators: Critical Components That Have to Work When Needed. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 9,
+      "count": 23,
       "high": 0,
       "top": [
         {
@@ -259,35 +337,33 @@
           "coverage": []
         },
         {
-          "title": "New model optimizes perovskite-silicon tandem solar cells for satellites",
-          "url": "https://www.pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites",
+          "title": "The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant",
+          "url": "https://www.pv-magazine.com/2026/11/27/the-hydrogen-stream-bp-iberdrola-start-operations-at-spains-largest-green-hydrogen-plant",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-11-28T09:33:00+00:00",
-          "summary": "South Korean-led researchers have identified optimal perovskite absorber thicknesses and bandgaps for tandem solar cells operating in different satellite orbits. Their simulations indicate that bromide-rich perovskites offer superior current matching, greater thickness tolerance, and projected efficiencies of up to 29%. The post New model optimizes perovskite-silicon tandem solar cells for satellites appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
+          "published": "2026-11-27T13:38:42+00:00",
+          "summary": "In other news, Australia and Germany are exploring hydrogen-based aviation, while Envision Energy and Greensteel Australia are considering a 400 MW green hydrogen system for low-carbon steelmaking. The post The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
           "interests": [
-            "Renewable Energy",
-            "Research"
+            "Renewable Energy"
           ],
-          "event_id": "5d849afe9b6e",
+          "event_id": "ed6912422fbc",
           "coverage": []
         },
         {
-          "title": "Romanian solar and storage: What gets financed and built?",
-          "url": "https://www.pv-magazine.com/2026/11/28/romanian-solar-and-storage-what-gets-financed-and-built",
-          "source": "pv magazine",
+          "title": "Q3 2026 was highest on record for Indian rooftop solar additions, says Mercom",
+          "url": "https://www.pv-tech.org/q3-2026-was-highest-on-record-for-indian-rooftop-solar-additions-says-mercom/",
+          "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-11-28T09:30:00+00:00",
-          "summary": "Romania’s growing solar and storage market offers significant investment opportunities, but ready-to-build status alone does not guarantee bankability. Investors must assess grid connection conditions, outstanding development obligations and revenue assumptions to determine which projects can secure financing and enter operation. The post Romanian solar and storage: What gets financed and built? appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
+          "published": "2026-11-27T12:01:36+00:00",
+          "summary": "India added 4.7GW of new rooftop solar PV capacity in Q3 2026, more than double the figure added in the same period last year, according to figures from Mercom India.",
+          "score": 10,
+          "priority": "Worth watching",
           "interests": [
-            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "e1eace766447",
+          "event_id": "4737d2a5e369",
           "coverage": []
         }
       ],
@@ -310,6 +386,36 @@
           "coverage": []
         },
         {
+          "title": "The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant",
+          "url": "https://www.pv-magazine.com/2026/11/27/the-hydrogen-stream-bp-iberdrola-start-operations-at-spains-largest-green-hydrogen-plant",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T13:38:42+00:00",
+          "summary": "In other news, Australia and Germany are exploring hydrogen-based aviation, while Envision Energy and Greensteel Australia are considering a 400 MW green hydrogen system for low-carbon steelmaking. The post The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "ed6912422fbc",
+          "coverage": []
+        },
+        {
+          "title": "Q3 2026 was highest on record for Indian rooftop solar additions, says Mercom",
+          "url": "https://www.pv-tech.org/q3-2026-was-highest-on-record-for-indian-rooftop-solar-additions-says-mercom/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T12:01:36+00:00",
+          "summary": "India added 4.7GW of new rooftop solar PV capacity in Q3 2026, more than double the figure added in the same period last year, according to figures from Mercom India.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "4737d2a5e369",
+          "coverage": []
+        },
+        {
           "title": "New model optimizes perovskite-silicon tandem solar cells for satellites",
           "url": "https://www.pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites",
           "source": "pv magazine",
@@ -326,6 +432,53 @@
           "coverage": []
         },
         {
+          "title": "Australia opens 5GW renewable energy tender under Capacity Investment Scheme",
+          "url": "https://www.pv-tech.org/australia-opens-5gw-renewable-energy-tender-under-capacity-investment-scheme/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T12:24:37+00:00",
+          "summary": "Australia opens 5GW renewable energy tender with new developer assessment and First Nations participation requirements.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "82c6b6292ee6",
+          "coverage": []
+        },
+        {
+          "title": "Elco launches propane air-to-water heat pumps for commercial applications",
+          "url": "https://www.pv-magazine.com/2026/11/27/elco-launches-propane-air-to-water-heat-pumps-for-commercial-applications",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T12:09:35+00:00",
+          "summary": "The new heat pump series is available in seven versions with heating capacities ranging from 40.1 kW to 84.4 kW and seasonal coefficients of performance of up to 4.70. The systems can deliver flow temperatures of up to 75 C and be cascaded to reach a combined capacity of 1.35 MW. The post Elco launches propane air-to-water heat pumps for commercial applications appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "6abc74f697a9",
+          "coverage": []
+        },
+        {
+          "title": "EU restrictions on inverters could cut European solar deployment by up to 6%, says Wood Mackenzie",
+          "url": "https://www.pv-magazine.com/2026/11/27/eu-restrictions-on-inverters-could-cut-european-solar-deployment-by-up-to-6-says-wood-mackenzie",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T11:18:46+00:00",
+          "summary": "Wood Mackenzie expects EU funding restrictions on projects using inverters from high-risk suppliers to reduce cumulative solar and energy storage installations across the bloc by 3% between 2027 and 2030. Limited local product availability, rising costs, and supply chain constraints are among the main challenges. The post EU restrictions on inverters could cut European solar deployment by up to 6%, says Wood Mackenzie appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage",
+            "Power Electronics"
+          ],
+          "event_id": "e363a3297476",
+          "coverage": []
+        },
+        {
           "title": "Romanian solar and storage: What gets financed and built?",
           "url": "https://www.pv-magazine.com/2026/11/28/romanian-solar-and-storage-what-gets-financed-and-built",
           "source": "pv magazine",
@@ -339,6 +492,86 @@
             "Renewable Energy"
           ],
           "event_id": "e1eace766447",
+          "coverage": []
+        },
+        {
+          "title": "Co-locating solar and storage integral to minimise ‘disruptive’ impacts on Central and Eastern European grids",
+          "url": "https://www.pv-tech.org/co-locating-solar-storage-integral-minimise-disruptive-impacts-central-eastern-european-grids/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T15:50:35+00:00",
+          "summary": "The co-location of solar PV and BESS was the key talking point at the 2026 SolarPlus Central Eastern Europe event.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "28e5d92500ef",
+          "coverage": []
+        },
+        {
+          "title": "Graph of the Day: The World Now Makes 7 Solar Panels for Every TV",
+          "url": "https://cleantechnica.com/2026/11/27/graph-of-the-day-the-world-now-makes-7-solar-panels-for-every-tv/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T15:06:22+00:00",
+          "summary": "In 2015, the world made six solar panels a second. In 2026, it’s on track to make ten times as many. At an Australian clean-energy conference in 2015 hosted by Renew Economy Disruption and the Energy Industry conference, I posed a simple test for the solar boom. If the world   ... [continued] The post Graph of the Day: The World Now Makes 7 Solar Panels for Every TV appeared first on CleanTechnica .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "451e163a5b32",
+          "coverage": []
+        },
+        {
+          "title": "Japan’s 30th solar auction allocates 27.7 MW of PV capacity",
+          "url": "https://www.pv-magazine.com/2026/11/27/japans-30th-solar-auction-allocates-27-7-mw-of-pv-capacity",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T14:24:01+00:00",
+          "summary": "Japan has selected seven PV projects ranging in size from 500 kW to 20 MW in its latest procurement exercise. The lowest bid came in at JPY 5.00 ($0.031)/kWh, while the weighted average final price reached JPY 9.13/kWh. The post Japan’s 30th solar auction allocates 27.7 MW of PV capacity appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "91aa4354bab3",
+          "coverage": []
+        },
+        {
+          "title": "Greenhushing, PV prices, battery prices and the shifting bottleneck",
+          "url": "https://www.pv-magazine.com/2026/11/27/greenhushing-pv-prices-battery-prices-and-the-shifting-bottleneck",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T13:45:00+00:00",
+          "summary": "Greenhushing reflects a shift towards prioritising environmental performance over public sustainability commitments, as declining solar PV and battery costs strengthen the economic case for corporate decarbonisation. The solar industry’s next phase of growth will depend less on equipment affordability and more on grid access, system flexibility, integration and long-term operational value. The post Greenhushing, PV prices, battery prices and the shifting bottleneck appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "ba48efb0130a",
+          "coverage": []
+        },
+        {
+          "title": "Japan battery financing adapts to inflation-linked capacity contracts",
+          "url": "https://www.pv-magazine.com/2026/11/27/japan-battery-financing-adapts-to-inflation-linked-capacity-contracts",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T11:15:00+00:00",
+          "summary": "A Japanese battery storage developer has drawn its first loans for two projects totaling 90 MW after addressing what it says were financing requirements without domestic precedent, tied to price adjustments in the country's long-term capacity auction contracts. The post Japan battery financing adapts to inflation-linked capacity contracts appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "3cd98164d3dd",
           "coverage": []
         },
         {
@@ -420,6 +653,66 @@
           "coverage": []
         },
         {
+          "title": "Why European Households Are Rushing to Buy Solar Panels Ahead of a Dark, Cold Winter",
+          "url": "https://cleantechnica.com/2026/11/27/why-european-households-are-rushing-to-buy-solar-panels-ahead-of-a-dark-cold-winter/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T22:35:21+00:00",
+          "summary": "Changes to solar incentives and long installation processes mean European homeowners could benefit from planning now. Winter is cold, dark, and grey. Yet for many Europeans, it’s a great time to switch to solar power. While many are focused on the holiday season, industry experts are urging homeowners considering a   ... [continued] The post Why European Households Are Rushing to Buy Solar Panels Ahead of a Dark, Cold Winter appeared first on CleanTechnica .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "b13869842854",
+          "coverage": []
+        },
+        {
+          "title": "The Proof Is In The Lettuce: Perovskite Makes Things Grow Better",
+          "url": "https://cleantechnica.com/2026/11/27/perovskite-solar-quantum-dots-lettuce-water-conservation-ubiqd/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T15:17:54+00:00",
+          "summary": "Greenhouse lettuce thrives under natural sunlight filtered through specialized glass from the perovskite solar startup UbiQD, while conserving water resources, too. The post The Proof Is In The Lettuce: Perovskite Makes Things Grow Better appeared first on CleanTechnica .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "b22164a2ccb2",
+          "coverage": []
+        },
+        {
+          "title": "France targeting termination of 3.5GW solar PV contracts",
+          "url": "https://www.pv-tech.org/france-terminate-3-5gw-solar-pv-contracts/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T14:00:43+00:00",
+          "summary": "The French government has proposed terminating 3.5GW of solar PV contracts next year, deeming them disproportionately costly.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "005f9df31d64",
+          "coverage": []
+        },
+        {
+          "title": "Bangladesh makes solar equipment recycling mandatory",
+          "url": "https://www.pv-magazine.com/2026/11/27/bangladesh-makes-solar-equipment-recycling-mandatory",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-11-27T12:31:25+00:00",
+          "summary": "Bangladesh’s new Special Solar Power Installation Act requires manufacturers, suppliers and service providers to implement take-back schemes for end-of-life solar equipment, marking a step toward sustainable PV waste management. The post Bangladesh makes solar equipment recycling mandatory appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "968014875397",
+          "coverage": []
+        },
+        {
           "title": "Leading the energy transition: stereotypes, AI and what stays human",
           "url": "https://www.pv-magazine.com/2026/11/28/leading-the-energy-transition-stereotypes-ai-and-what-stays-human",
           "source": "pv magazine",
@@ -435,13 +728,28 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: How cellular base stations may affect solar module performance; New model optimizes perovskite-silicon tandem solar cells for satellites; Romanian solar and storage: What gets financed and built?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "23 distinct renewable energy developments appeared in this time window. Highest-ranked topics: How cellular base stations may affect solar module performance; The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant; Q3 2026 was highest on record for Indian rooftop solar additions, says Mercom. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 2,
+      "count": 4,
       "high": 0,
       "top": [
+        {
+          "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
+          "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-11-27T14:48:15+00:00",
+          "summary": "Elon Musk says Tesla’s cars don’t need the next-generation AI5 chip, so it’s going to Optimus first. A new report from Taiwan’s chip supply chain gives a more practical reason: Tesla won’t have enough AI5 chips for its cars until 2028. According to Commercial Times , Tesla’s chip design partner Global Unichip (GUC) is giving its limited TSMC 3nm capacity for 2027 to Google and Microsoft data center chips first. That leaves Tesla with a relatively small AI5 allocation. more…",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "1418111e47b7",
+          "coverage": []
+        },
         {
           "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
           "url": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there",
@@ -477,6 +785,21 @@
       ],
       "items": [
         {
+          "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
+          "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-11-27T14:48:15+00:00",
+          "summary": "Elon Musk says Tesla’s cars don’t need the next-generation AI5 chip, so it’s going to Optimus first. A new report from Taiwan’s chip supply chain gives a more practical reason: Tesla won’t have enough AI5 chips for its cars until 2028. According to Commercial Times , Tesla’s chip design partner Global Unichip (GUC) is giving its limited TSMC 3nm capacity for 2027 to Google and Microsoft data center chips first. That leaves Tesla with a relatively small AI5 allocation. more…",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "1418111e47b7",
+          "coverage": []
+        },
+        {
           "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
           "url": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there",
           "source": "Electrek",
@@ -507,31 +830,181 @@
           ],
           "event_id": "caedbe76ce5d",
           "coverage": []
+        },
+        {
+          "title": "Continued operating losses for Narada Power as battery OEM falls to lowest Bankability rating",
+          "url": "https://www.energy-storage.news/continued-operating-losses-for-narada-power-as-battery-oem-falls-to-lowest-bankability-rating",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-11-27T11:20:23+00:00",
+          "summary": "The financial picture for China-based battery OEM Narada Power has continued to worsen, and this year saw it fall to the lowest rating in the Battery StorageTech Bankability Ratings Report.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "0449b514035c",
+          "coverage": []
         }
       ],
-      "narrative": "2 distinct energy storage developments appeared in this time window. Highest-ranked topics: Not sold on Tesla Powerwall? There are great battery alternatives out there [update]; Volvo celebrates a half century of electric cars as Elbil turns 50. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus; Not sold on Tesla Powerwall? There are great battery alternatives out there [update]; Volvo celebrates a half century of electric cars as Elbil turns 50. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 1,
+      "count": 10,
       "high": 0,
       "top": [
         {
-          "title": "GTA: Grand Three Assumptions",
-          "url": "https://www.eetimes.com/gta-grand-three-assumptions",
+          "title": "NuVolta Technical Sharing: PCB Grounding Design and Return Path",
+          "url": "https://www.eetimes.com/nuvolta-technical-sharing-pcb-grounding-design-and-return-path",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-11-28T02:00:00+00:00",
-          "summary": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times .",
-          "score": 5,
+          "published": "2026-11-27T14:00:00+00:00",
+          "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result can be […] The post NuVolta Technical Sharing: PCB Grounding Design and Return Path appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "49a82017012c",
+          "coverage": []
+        },
+        {
+          "title": "VinFast’s Net-Zero Strategy Targets Electrification and Energy Efficiency",
+          "url": "https://www.eenewseurope.com/en/vinfasts-net-zero-strategy/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-11-27T12:57:48+00:00",
+          "summary": "Reducing emissions in the automotive industry involves more than replacing combustion engines with electric drivetrains. Manufacturing processes, electricity consumption, and the materials used throughout the supply chain also contribute to a vehicle manufacturer’s environmental footprint. Vietnamese electric vehicle manufacturer VinFast has detailed how its net-zero strategy addresses these challenges through industrial electrification, smart energy monitoring, […] The post VinFast’s Net-Zero Strategy Targets Electrification and Energy Efficiency appeared first on eeNews Europe .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "4a3d45f2a3e7",
+          "event_id": "c7d90f7270f9",
+          "coverage": []
+        },
+        {
+          "title": "Quantum computer scaling advances",
+          "url": "https://www.eenewseurope.com/en/quantum-computer-scaling-advances/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-11-27T11:14:56+00:00",
+          "summary": "Several quantum computing firms are pushing hard to deliver large-scale systems over the next few years. In the last few weeks, IBM, Quantinuum, PsiQuantum and Universal Quantum have all shown technologies that will scale to thousands of qubits, while researchers are finding new technologies for interconnection and non-volatile memory. “Quantum computers are on the brink […] The post Quantum computer scaling advances appeared first on eeNews Europe .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Research"
+          ],
+          "event_id": "8fdfd227d448",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "NuVolta Technical Sharing: PCB Grounding Design and Return Path",
+          "url": "https://www.eetimes.com/nuvolta-technical-sharing-pcb-grounding-design-and-return-path",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-11-27T14:00:00+00:00",
+          "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result can be […] The post NuVolta Technical Sharing: PCB Grounding Design and Return Path appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "49a82017012c",
+          "coverage": []
+        },
+        {
+          "title": "VinFast’s Net-Zero Strategy Targets Electrification and Energy Efficiency",
+          "url": "https://www.eenewseurope.com/en/vinfasts-net-zero-strategy/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-11-27T12:57:48+00:00",
+          "summary": "Reducing emissions in the automotive industry involves more than replacing combustion engines with electric drivetrains. Manufacturing processes, electricity consumption, and the materials used throughout the supply chain also contribute to a vehicle manufacturer’s environmental footprint. Vietnamese electric vehicle manufacturer VinFast has detailed how its net-zero strategy addresses these challenges through industrial electrification, smart energy monitoring, […] The post VinFast’s Net-Zero Strategy Targets Electrification and Energy Efficiency appeared first on eeNews Europe .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "c7d90f7270f9",
+          "coverage": []
+        },
+        {
+          "title": "Quantum computer scaling advances",
+          "url": "https://www.eenewseurope.com/en/quantum-computer-scaling-advances/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-11-27T11:14:56+00:00",
+          "summary": "Several quantum computing firms are pushing hard to deliver large-scale systems over the next few years. In the last few weeks, IBM, Quantinuum, PsiQuantum and Universal Quantum have all shown technologies that will scale to thousands of qubits, while researchers are finding new technologies for interconnection and non-volatile memory. “Quantum computers are on the brink […] The post Quantum computer scaling advances appeared first on eeNews Europe .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Research"
+          ],
+          "event_id": "8fdfd227d448",
+          "coverage": []
+        },
+        {
+          "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
+          "url": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-11-27T14:22:45+00:00",
+          "summary": "The proposed MATCH Act exposes a strategic vulnerability extending beyond ASML to the technologies that determine manufacturing productivity and yield. The post Beyond Lithography: The Battle for Semiconductor Manufacturing Yield appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "cffd7ce3f515",
+          "coverage": []
+        },
+        {
+          "title": "Penguin Revives Retired DDR4 for AI Servers",
+          "url": "https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-11-27T19:17:00+00:00",
+          "summary": "Hyperscalers are already reclaiming older DRAM, but enterprises have been slower to reuse DDR4 to meet their memory expansion demands. The post Penguin Revives Retired DDR4 for AI Servers appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "07cedf78b665",
+          "coverage": []
+        },
+        {
+          "title": "Passive components deliver higher performance",
+          "url": "https://www.edn.com/passive-components-deliver-higher-performance",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-11-27T15:00:15+00:00",
+          "summary": "Passive component manufacturers prioritize performance upgrades for automotive and industrial applications, driving advances across capacitors, resistors, and inductors. The post Passive components deliver higher performance appeared first on EDN .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "0d6c1d646564",
+          "coverage": []
+        },
+        {
+          "title": "Lithium-ion fire traps",
+          "url": "https://www.edn.com/lithium-ion-fire-traps",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-11-27T13:00:48+00:00",
+          "summary": "This engineer won't take a seat in a battery-powered vehicle and fervently hopes that his loved ones won't do so, either. The post Lithium-ion fire traps appeared first on EDN .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "632f93b931b1",
+          "coverage": []
+        },
+        {
           "title": "GTA: Grand Three Assumptions",
           "url": "https://www.eetimes.com/gta-grand-three-assumptions",
           "source": "EE Times",
@@ -543,9 +1016,35 @@
           "interests": [],
           "event_id": "4a3d45f2a3e7",
           "coverage": []
+        },
+        {
+          "title": "IQM and QAI team up to bring quantum computing to Korean data centers",
+          "url": "https://www.eenewseurope.com/en/iqm-and-qai-team-up-to-bring-quantum-computing-to-korean-data-centers/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-11-27T12:47:20+00:00",
+          "summary": "Finnish quantum computing specialist IQM Quantum Computers has partnered with South Korean quantum-AI infrastructure provider QAI to deploy a 54-qubit quantum computer at its data center in Seoul. The IQM Radiance R3 system is expected to be installed by the end of 2027, marking IQM’s first deployment in a private data center in Asia. The […] The post IQM and QAI team up to bring quantum computing to Korean data centers appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "eb36eece386b",
+          "coverage": []
+        },
+        {
+          "title": "What the glow of plasma chamber is trying to tell your process automation",
+          "url": "https://www.edn.com/what-the-glow-of-plasma-chamber-is-trying-to-tell-your-process-automation",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-11-27T11:57:56+00:00",
+          "summary": "Read as data, the light inside an etch or deposition chamber can drive endpoint calls and contamination checks. The post What the glow of plasma chamber is trying to tell your process automation appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "9dda3cfffb5e",
+          "coverage": []
         }
       ],
-      "narrative": "1 distinct electronics developments appeared in this time window. Highest-ranked topics: GTA: Grand Three Assumptions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: NuVolta Technical Sharing: PCB Grounding Design and Return Path; VinFast’s Net-Zero Strategy Targets Electrification and Energy Efficiency; Quantum computer scaling advances. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -555,7 +1054,16 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:09.290650+00:00",
+      "last_success": "2026-11-29T11:07:06.585393+00:00",
+      "error": ""
+    },
+    {
+      "source": "Control",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-11-29T11:07:17.699799+00:00",
       "error": ""
     },
     {
@@ -564,7 +1072,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:05.017312+00:00",
+      "last_success": "2026-11-29T11:07:03.356784+00:00",
       "error": ""
     },
     {
@@ -573,7 +1081,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:05.834351+00:00",
+      "last_success": "2026-11-29T11:07:03.734247+00:00",
       "error": ""
     },
     {
@@ -582,7 +1090,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:05.552991+00:00",
+      "last_success": "2026-11-29T11:07:03.614714+00:00",
       "error": ""
     },
     {
@@ -591,7 +1099,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:04.752649+00:00",
+      "last_success": "2026-11-29T11:07:03.186866+00:00",
       "error": ""
     },
     {
@@ -600,7 +1108,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:04.456562+00:00",
+      "last_success": "2026-11-29T11:07:03.060374+00:00",
       "error": ""
     },
     {
@@ -609,7 +1117,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:08.992615+00:00",
+      "last_success": "2026-11-29T11:07:06.419785+00:00",
       "error": ""
     },
     {
@@ -618,7 +1126,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:02.660773+00:00",
+      "last_success": "2026-11-29T11:07:02.299225+00:00",
       "error": ""
     },
     {
@@ -627,7 +1135,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:08.613989+00:00",
+      "last_success": "2026-11-29T11:07:06.079803+00:00",
       "error": ""
     },
     {
@@ -636,7 +1144,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:08.078010+00:00",
+      "last_success": "2026-11-29T11:07:05.757041+00:00",
       "error": ""
     },
     {
@@ -645,7 +1153,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:10.377393+00:00",
+      "last_success": "2026-11-29T11:07:07.222886+00:00",
       "error": ""
     },
     {
@@ -654,7 +1162,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:10.235240+00:00",
+      "last_success": "2026-11-29T11:07:07.177433+00:00",
       "error": ""
     },
     {
@@ -663,7 +1171,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:05.346113+00:00",
+      "last_success": "2026-11-29T11:07:03.509512+00:00",
       "error": ""
     },
     {
@@ -672,7 +1180,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:33.305914+00:00",
+      "last_success": "2026-11-29T11:07:10.950927+00:00",
       "error": ""
     },
     {
@@ -681,7 +1189,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:02.910847+00:00",
+      "last_success": "2026-11-29T11:07:02.396212+00:00",
       "error": ""
     },
     {
@@ -690,7 +1198,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:17.733104+00:00",
+      "last_success": "2026-11-29T11:07:07.622396+00:00",
       "error": ""
     },
     {
@@ -699,7 +1207,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:08.992563+00:00",
+      "last_success": "2026-11-29T11:07:06.419736+00:00",
       "error": ""
     },
     {
@@ -708,7 +1216,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:07.499872+00:00",
+      "last_success": "2026-11-29T11:07:05.258350+00:00",
       "error": ""
     },
     {
@@ -717,7 +1225,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:03.670603+00:00",
+      "last_success": "2026-11-29T11:07:02.619829+00:00",
       "error": ""
     },
     {
@@ -726,7 +1234,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:51.772538+00:00",
+      "last_success": "2026-11-29T11:07:14.284617+00:00",
       "error": ""
     },
     {
@@ -735,7 +1243,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:06.815906+00:00",
+      "last_success": "2026-11-29T11:07:04.753820+00:00",
       "error": ""
     },
     {
@@ -744,7 +1252,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:04.111825+00:00",
+      "last_success": "2026-11-29T11:07:02.794731+00:00",
       "error": ""
     },
     {
@@ -753,7 +1261,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:09.904413+00:00",
+      "last_success": "2026-11-29T11:07:06.910411+00:00",
       "error": ""
     },
     {
@@ -762,7 +1270,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:02.771317+00:00",
+      "last_success": "2026-11-29T11:07:02.334852+00:00",
       "error": ""
     },
     {
@@ -771,7 +1279,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:03.879744+00:00",
+      "last_success": "2026-11-29T11:07:02.700422+00:00",
       "error": ""
     },
     {
@@ -780,7 +1288,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:07.188737+00:00",
+      "last_success": "2026-11-29T11:07:05.014214+00:00",
       "error": ""
     },
     {
@@ -789,7 +1297,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:09.706602+00:00",
+      "last_success": "2026-11-29T11:07:06.863497+00:00",
       "error": ""
     },
     {
@@ -798,7 +1306,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:08.991690+00:00",
+      "last_success": "2026-11-29T11:07:06.419084+00:00",
       "error": ""
     },
     {
@@ -807,7 +1315,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:03.542803+00:00",
+      "last_success": "2026-11-29T11:07:02.568636+00:00",
       "error": ""
     },
     {
@@ -816,7 +1324,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T01:00:07.792920+00:00",
+      "last_success": "2026-11-29T11:07:05.500897+00:00",
       "error": ""
     },
     {
@@ -824,7 +1332,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 8,
+      "failures": 9,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -833,7 +1341,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 8,
+      "failures": 9,
       "last_success": "2026-11-26T17:28:54.004441+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -845,15 +1353,6 @@
       "failures": 1,
       "last_success": null,
       "error": "405 Client Error: Not Allowed for url: https://agbi.com/feed/"
-    },
-    {
-      "source": "Control",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-11-28T22:00:28.307477+00:00",
-      "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=25)"
     },
     {
       "source": "L'Orient Today",
@@ -883,7 +1382,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (10). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-11-29",
     "stories": [
