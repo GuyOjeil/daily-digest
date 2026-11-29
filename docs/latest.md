@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-11-29T14:58:55.814639+00:00  
+**Generated:** 2026-11-29T21:59:51.583186+00:00  
 **Window: last 48 hours (UTC, rolling)**  
-**Distinct events:** 21 · **High-signal candidates:** 0 · **Sources reporting:** 7
+**Distinct events:** 18 · **High-signal candidates:** 0 · **Sources reporting:** 5
 
 ## Executive brief
 
-The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (8), Energy Storage (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (7), Energy Storage (2), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -28,17 +28,11 @@ South Korean-led researchers have identified optimal perovskite absorber thickne
 
 Romania’s growing solar and storage market offers significant investment opportunities, but ready-to-build status alone does not guarantee bankability. Investors must assess grid connection conditions, outstanding development obligations and revenue assumptions to determine which projects can secure
 
-### [Co-locating solar and storage integral to minimise ‘disruptive’ impacts on Central and Eastern European grids](https://www.pv-tech.org/co-locating-solar-storage-integral-minimise-disruptive-impacts-central-eastern-european-grids/)
+### [Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?](https://www.powermag.com/data-centers-should-pay-for-grid-upgrades-but-who-owns-the-benefit/)
 
-**Renewable Energy · Other developments · Score 8 · PV Tech**
+**Power Systems · Other developments · Score 7 · POWER Magazine**
 
-The co-location of solar PV and BESS was the key talking point at the 2026 SolarPlus Central Eastern Europe event.
-
-### [Graph of the Day: The World Now Makes 7 Solar Panels for Every TV](https://cleantechnica.com/2026/11/27/graph-of-the-day-the-world-now-makes-7-solar-panels-for-every-tv/)
-
-**Renewable Energy · Other developments · Score 8 · CleanTechnica**
-
-In 2015, the world made six solar panels a second. In 2026, it’s on track to make ten times as many. At an Australian clean-energy conference in 2015 hosted by Renew Economy Disruption and the Energy Industry conference, I posed a simple test for the solar boom. If the world   ... [continued] The po
+The principle that data centers should pay for the grid upgrades their projects cause is increasingly settled. But cost causation answers only who writes the first check. I The post Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit? appeared first on POWER Magazine .
 
 ### [Not sold on Tesla Powerwall? There are great battery alternatives out there \[update\]](https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there)
 
@@ -64,21 +58,33 @@ GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid i
 
 Nearly a quarter of countries have breached the Paris Agreement by not submitting new nationally determined contributions to the United Nations. This isn’t a one-off, or just exclusive to governments. Recent research found nearly 40% of companies missed or abandoned 2020 climate targets with no cons
 
+### [First Look: Can the Fanttik CAFEIN 11 Bring Real Espresso to Off-Grid Road Trips?](https://cleantechnica.com/2026/11/29/first-look-can-the-fanttik-cafein-11-bring-real-espresso-to-off-grid-road-trips/)
+
+**Renewable Energy · Other developments · Score 6 · CleanTechnica**
+
+When you spend as much time out on the road and off the grid as I do, you quickly realize that good coffee and other hot cocoa is non-negotiable. Whether we’re stopped at a highway charging station or boondocking miles away from the nearest town, firing up a full-size countertop   ... [continued] Th
+
 ### [Volvo celebrates a half century of electric cars as Elbil turns 50](https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50)
 
 **Energy Storage · Other developments · Score 6 · Electrek**
 
 Offering less than 35 miles of range and a 40 mph top speed from its 9.5 kW electric motor and 4.3 kWh lead-acid battery pack, the Volvo Elbil made was a far cry from the company’s cutting-edge EX60 – but when it made its debut in November 1976? The Elbil concept was the start of something much bigg
 
-## Power Systems — 3 distinct findings, 0 high-signal
+## Power Systems — 4 distinct findings, 0 high-signal
 
-3 distinct power systems developments appeared in this time window. Highest-ranked topics: Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry; The Blind Operator Trap: Solving Power Generation’s OT Decision Void; Power Plant Valves and Operators: Critical Components That Have to Work When Needed. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+4 distinct power systems developments appeared in this time window. Highest-ranked topics: Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?; Tax Equity and the New Nuclear Build-Out; The Blind Operator Trap: Solving Power Generation’s OT Decision Void. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry](https://www.powermag.com/babcock-wilcox-brillit-named-2026-best-places-to-work-in-the-power-industry/)
+### [Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?](https://www.powermag.com/data-centers-should-pay-for-grid-upgrades-but-who-owns-the-benefit/)
 
-**Power Systems · Other developments · Score 6 · POWER Magazine**
+**Power Systems · Other developments · Score 7 · POWER Magazine**
 
-There is a stark difference between the histories of the two companies named 2026 Best Places to Work in the Power Industry. Babcock & Wilcox (B&W) was founded in 1867 by two friends who designed the The post Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry appeared fir
+The principle that data centers should pay for the grid upgrades their projects cause is increasingly settled. But cost causation answers only who writes the first check. I The post Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit? appeared first on POWER Magazine .
+
+### [Tax Equity and the New Nuclear Build-Out](https://www.powermag.com/tax-equity-and-the-new-nuclear-build-out/)
+
+**Power Systems · Other developments · Score 5 · POWER Magazine**
+
+The next generation of U.S. nuclear plants will not be financed the way the last one was. Small modular reactors (SMRs) are being developed by growth-stage companies and utilities facing unprecedented load. The post Tax Equity and the New Nuclear Build-Out appeared first on POWER Magazine .
 
 ### [The Blind Operator Trap: Solving Power Generation’s OT Decision Void](https://www.powermag.com/the-blind-operator-trap-solving-power-generations-ot-decision-void/)
 
@@ -86,15 +92,9 @@ There is a stark difference between the histories of the two companies named 202
 
 A chief information security officer (CISO) may have visibility into authentication events, network traffic, endpoint behavior, alerts and control failures, yet still lack the evidence needed to understand what is happening inside the physical process. Plant operators and engineers monitor alarms, e
 
-### [Power Plant Valves and Operators: Critical Components That Have to Work When Needed](https://www.powermag.com/power-plant-valves-and-operators-critical-components-that-have-to-work-when-needed/)
+## Renewable Energy — 11 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 4 · POWER Magazine**
-
-Valves and the actuators that move them are routine, well-maintained plant equipment. What is changing is how much they can report about their own condition, and how closely owners weigh their energy use and The post Power Plant Valves and Operators: Critical Components That Have to Work When Needed
-
-## Renewable Energy — 13 distinct findings, 0 high-signal
-
-13 distinct renewable energy developments appeared in this time window. Highest-ranked topics: How cellular base stations may affect solar module performance; New model optimizes perovskite-silicon tandem solar cells for satellites; Romanian solar and storage: What gets financed and built?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct renewable energy developments appeared in this time window. Highest-ranked topics: How cellular base stations may affect solar module performance; New model optimizes perovskite-silicon tandem solar cells for satellites; Romanian solar and storage: What gets financed and built?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [How cellular base stations may affect solar module performance](https://www.pv-magazine.com/2026/11/28/how-cellular-base-stations-may-affect-solar-module-performance)
 
@@ -130,21 +130,9 @@ Between increasingly extreme weather , rising electricity demands, and the rapid
 
 Offering less than 35 miles of range and a 40 mph top speed from its 9.5 kW electric motor and 4.3 kWh lead-acid battery pack, the Volvo Elbil made was a far cry from the company’s cutting-edge EX60 – but when it made its debut in November 1976? The Elbil concept was the start of something much bigg
 
-## Electronics — 3 distinct findings, 0 high-signal
+## Electronics — 1 distinct findings, 0 high-signal
 
-3 distinct electronics developments appeared in this time window. Highest-ranked topics: Penguin Revives Retired DDR4 for AI Servers; Passive components deliver higher performance; GTA: Grand Three Assumptions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Penguin Revives Retired DDR4 for AI Servers](https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers)
-
-**Electronics · Other developments · Score 6 · EE Times**
-
-Hyperscalers are already reclaiming older DRAM, but enterprises have been slower to reuse DDR4 to meet their memory expansion demands. The post Penguin Revives Retired DDR4 for AI Servers appeared first on EE Times .
-
-### [Passive components deliver higher performance](https://www.edn.com/passive-components-deliver-higher-performance)
-
-**Electronics · Other developments · Score 6 · EDN**
-
-Passive component manufacturers prioritize performance upgrades for automotive and industrial applications, driving advances across capacitors, resistors, and inductors. The post Passive components deliver higher performance appeared first on EDN .
+1 distinct electronics developments appeared in this time window. Highest-ranked topics: GTA: Grand Three Assumptions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [GTA: Grand Three Assumptions](https://www.eetimes.com/gta-grand-three-assumptions)
 
