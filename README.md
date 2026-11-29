@@ -1,8 +1,8 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-11-28T22:00:08.106162+00:00  
+**Generated:** 2026-11-29T01:00:02.126093+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 15 · **High-signal candidates:** 0 · **Sources reporting:** 5
+**Distinct events:** 14 · **High-signal candidates:** 0 · **Sources reporting:** 4
 
 ## Executive brief
 
@@ -86,9 +86,9 @@ A chief information security officer (CISO) may have visibility into authenticat
 
 Valves and the actuators that move them are routine, well-maintained plant equipment. What is changing is how much they can report about their own condition, and how closely owners weigh their energy use and The post Power Plant Valves and Operators: Critical Components That Have to Work When Needed
 
-## Renewable Energy — 10 distinct findings, 0 high-signal
+## Renewable Energy — 9 distinct findings, 0 high-signal
 
-10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: How cellular base stations may affect solar module performance; New model optimizes perovskite-silicon tandem solar cells for satellites; Romanian solar and storage: What gets financed and built?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: How cellular base stations may affect solar module performance; New model optimizes perovskite-silicon tandem solar cells for satellites; Romanian solar and storage: What gets financed and built?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [How cellular base stations may affect solar module performance](https://www.pv-magazine.com/2026/11/28/how-cellular-base-stations-may-affect-solar-module-performance)
 
