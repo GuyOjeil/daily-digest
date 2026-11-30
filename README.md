@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-11-30T12:29:09.155162+00:00  
+**Generated:** 2026-11-30T18:16:20.933170+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 31 · **High-signal candidates:** 0 · **Sources reporting:** 10
+**Distinct events:** 54 · **High-signal candidates:** 0 · **Sources reporting:** 13
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Energy Storage (2), Lebanon and Middle East (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (4), Semiconductors (3), Energy Storage (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [Portugal auctions 300 MVA of grid capacity for renewables with co-located storage](https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Portugal has launched a competitive auction for up to 300 MVA of grid injection capacity for renewable energy projects paired with battery storage, requiring batteries with at least four hours of storage duration and power equal to at least 20% of the awarded capacity. The post Portugal auctions 300
 
 ### [EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt](https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt)
 
@@ -16,59 +22,53 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 The proposed Energy Valley project, developed by Norway's Scatec, will combine a 1.95 GW solar plant with 3.9 GWh of battery storage to deliver at least 100 MWac of round-the-clock power. The post EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt appeared first on pv magazine G
 
+### [Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control](https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control)
+
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+
+Researchers at Korea Institute of Machinery and Materials (KIMM), Hanyang University, Sungkyunkwan University et al. published “Thickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scale Atomic-Layer-Controlled WS2 for Reservoir Computing.” Abstract Excerpt “Neuromorphic optoelectronic hard
+
+### [Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)](https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm)
+
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+
+Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co
+
+### [US solar module inventories hit record as prices ease ahead of tariffs](https://www.pv-magazine.com/2026/11/30/us-solar-module-inventories-hit-record-as-prices-ease-ahead-of-tariffs)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+US solar module inventories reached 589 MW in the third quarter of 2026 as average transaction prices eased to $0.35/W, with buyers stocking up ahead of Dec. 4 minimum import prices, according to A1 SolarStore. The post US solar module inventories hit record as prices ease ahead of tariffs appeared 
+
+### [CIP reaches financial close on Mexico’s largest solar-plus-storage cluster](https://www.pv-tech.org/cip-reaches-financial-close-on-mexicos-largest-solar-plus-storage-cluster/)
+
+**Renewable Energy · Worth watching · Score 10 · PV Tech**
+
+CIP has reached financial close on Mexico’s 864MWdc La Alegría Solar project, featuring a 313MW/1,501MWh battery storage system.
+
 ### [Maharashtra approves tariffs for 2GW/4GWh BESS procurement](https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement)
 
 **Energy Storage · Worth watching · Score 10 · Energy Storage News**
 
 MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.
 
+### [Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)](https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google)
+
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+
+Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt “Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM sub
+
+### [Hoymiles launches 125 kW/522 kWh four-hour C&I storage system](https://www.pv-magazine.com/2026/11/30/hoymiles-launches-125-kw-522-kwh-four-hour-ci-storage-system)
+
+**Renewable Energy · Other developments · Score 9 · pv magazine**
+
+The HoyUltra 522A doubles the storage capacity of its predecessor as longer durations become more relevant for commercial and industrial (C&I) sites. The post Hoymiles launches 125 kW/522 kWh four-hour C&I storage system appeared first on pv magazine Global .
+
 ### [‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026](https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026)
 
 **Energy Storage · Other developments · Score 9 · Energy Storage News**
 
 Energy storage has become "the cheapest, fastest, and most reliable way of providing flexibility" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence.
-
-### [India installs 35.2 GW of solar in first nine months of 2026](https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-India installed 24.4 GW of utility-scale solar and 9.8 GW of rooftop PV capacity in the first nine months of 2026, according to JMK Research. The analysts expect the country to add another 19.5 GW over the next two quarters. The post India installs 35.2 GW of solar in first nine months of 2026 appea
-
-### [Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale](https://www.pv-magazine.com/2026/11/30/pacific-hydro-puts-2-3-gw-australian-renewables-portfolio-up-for-sale)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-Pacific Hydro, an Australian renewables company owned by China's State Power Investment Corp. (SPIC), has launched a sale process for a 2.3 GW portfolio of solar, wind and energy storage projects. The post Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale appeared first on pv mag
-
-### [Sinko launches R32 heat pump system for commercial buildings](https://www.pv-magazine.com/2026/11/30/sinko-launches-r32-heat-pump-system-for-commercial-buildings)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-The Japanese manufacturer has developed a heat pump system combining outdoor units with direct expansion air handling units. The new product reportedly reduces refrigerant charge by an average of 21% compared to conventional R410A-based systems. The post Sinko launches R32 heat pump system for comme
-
-### [Study shows ‘catastrophic structural failure’ of HDPE floats at Brazilian floating PV plants](https://www.pv-magazine.com/2026/11/30/study-shows-catastrophic-structural-failure-of-hdpe-floats-at-brazilian-floating-pv-plants)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-Brazilian researchers have analyzed HDPE floats from two floating solar plants after five years of operation, identifying significant differences in molecular architecture, oxidative stability, and mechanical performance. Their findings could help improve material selection and long-term reliability
-
-### [IPVF inaugurates Europe’s first 4T perovskite-silicon tandem module pilot line](https://www.pv-tech.org/pvf-europe-first-4t-perovskite-silicon-tandem-module-pilot-line/)
-
-**Renewable Energy · Other developments · Score 8 · PV Tech**
-
-French solar research and development (R&D) organisation the Photovoltaic Institute of Île-de-France (IPVF) and French module manufacturer Voltec Solar have opened Europe’s first four-terminal (4T) perovskite-silicon tandem PV module pilot line.
-
-### [Nextpower’s journey from tracker manufacturer to solar technologies company](https://www.solarpowerworldonline.com/2026/11/nextpowers-journey-from-tracker-manufacturer-to-solar-technologies-company)
-
-**Renewable Energy · Other developments · Score 8 · Solar Power World**
-
-The solar photovoltaic industry resides at an intersection of professional disciplines, such as electrical, roofing, civil work, construction and even software development. The people building solar projects have diversified skillsets, and the companies producing these technologies are following sui
-
-### [From pipeline to power: What will determine which data center projects get built?](https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432)
-
-**Power Systems · Other developments · Score 8 · Utility Dive**
-
-Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.
 
 ## Lebanon and Middle East — 1 distinct findings, 0 high-signal
 
@@ -80,9 +80,9 @@ Proposed capacity is only part of the picture. Understand which projects can sec
 
 The proposed Energy Valley project, developed by Norway's Scatec, will combine a 1.95 GW solar plant with 3.9 GWh of battery storage to deliver at least 100 MWac of round-the-clock power. The post EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt appeared first on pv magazine G
 
-## Power Systems — 5 distinct findings, 0 high-signal
+## Power Systems — 6 distinct findings, 0 high-signal
 
-5 distinct power systems developments appeared in this time window. Highest-ranked topics: From pipeline to power: What will determine which data center projects get built?; Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?; Why FERC Order 1920 demands a common language for transmission planning. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+6 distinct power systems developments appeared in this time window. Highest-ranked topics: From pipeline to power: What will determine which data center projects get built?; SPP expands with new Colorado member, $22.8B transmission plan; Kit Carson Electric Cooperative Turns to Hydrogen to Extend Its Solar Success. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [From pipeline to power: What will determine which data center projects get built?](https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432)
 
@@ -90,43 +90,43 @@ The proposed Energy Valley project, developed by Norway's Scatec, will combine a
 
 Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.
 
-### [Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?](https://www.powermag.com/data-centers-should-pay-for-grid-upgrades-but-who-owns-the-benefit/)
+### [SPP expands with new Colorado member, $22.8B transmission plan](https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853)
 
-**Power Systems · Other developments · Score 7 · POWER Magazine**
+**Power Systems · Other developments · Score 7 · Utility Dive**
 
-The principle that data centers should pay for the grid upgrades their projects cause is increasingly settled. But cost causation answers only who writes the first check. I The post Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit? appeared first on POWER Magazine .
+Peak electricity demand in the Southwest Power Pool’s territory could grow 90% by 2035, according to the grid operator’s 2026 Integrated Transmission Plan.
 
-### [Why FERC Order 1920 demands a common language for transmission planning](https://www.utilitydive.com/spons/why-ferc-order-1920-demands-a-common-language-for-transmission-planning/874842)
+### [Kit Carson Electric Cooperative Turns to Hydrogen to Extend Its Solar Success](https://www.powermag.com/kit-carson-electric-cooperative-turns-to-hydrogen-to-extend-its-solar-success/)
 
-**Power Systems · Other developments · Score 6 · Utility Dive**
+**Power Systems · Other developments · Score 6 · POWER Magazine**
 
-FERC Order 1920 has officially moved transmission planning from a technical exercise to a high-stakes regulatory requirement affecting transmission planning.
+Kit Carson Electric Cooperative (KCEC) reached its goal of 100% daytime solar in 2022, well ahead of most utilities. Now the New Mexico co-op is working on the harder half of the challenge: keeping the lights on after sundown. Part of its answer is a 25-MW hydrogen plant on a former Superfund mine s
 
-## Renewable Energy — 16 distinct findings, 0 high-signal
+## Renewable Energy — 24 distinct findings, 0 high-signal
 
-16 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India installs 35.2 GW of solar in first nine months of 2026; Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale; Sinko launches R32 heat pump system for commercial buildings. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Portugal auctions 300 MVA of grid capacity for renewables with co-located storage; US solar module inventories hit record as prices ease ahead of tariffs; CIP reaches financial close on Mexico’s largest solar-plus-storage cluster. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [India installs 35.2 GW of solar in first nine months of 2026](https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026)
+### [Portugal auctions 300 MVA of grid capacity for renewables with co-located storage](https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
 
-India installed 24.4 GW of utility-scale solar and 9.8 GW of rooftop PV capacity in the first nine months of 2026, according to JMK Research. The analysts expect the country to add another 19.5 GW over the next two quarters. The post India installs 35.2 GW of solar in first nine months of 2026 appea
+Portugal has launched a competitive auction for up to 300 MVA of grid injection capacity for renewable energy projects paired with battery storage, requiring batteries with at least four hours of storage duration and power equal to at least 20% of the awarded capacity. The post Portugal auctions 300
 
-### [Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale](https://www.pv-magazine.com/2026/11/30/pacific-hydro-puts-2-3-gw-australian-renewables-portfolio-up-for-sale)
+### [US solar module inventories hit record as prices ease ahead of tariffs](https://www.pv-magazine.com/2026/11/30/us-solar-module-inventories-hit-record-as-prices-ease-ahead-of-tariffs)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-Pacific Hydro, an Australian renewables company owned by China's State Power Investment Corp. (SPIC), has launched a sale process for a 2.3 GW portfolio of solar, wind and energy storage projects. The post Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale appeared first on pv mag
+US solar module inventories reached 589 MW in the third quarter of 2026 as average transaction prices eased to $0.35/W, with buyers stocking up ahead of Dec. 4 minimum import prices, according to A1 SolarStore. The post US solar module inventories hit record as prices ease ahead of tariffs appeared 
 
-### [Sinko launches R32 heat pump system for commercial buildings](https://www.pv-magazine.com/2026/11/30/sinko-launches-r32-heat-pump-system-for-commercial-buildings)
+### [CIP reaches financial close on Mexico’s largest solar-plus-storage cluster](https://www.pv-tech.org/cip-reaches-financial-close-on-mexicos-largest-solar-plus-storage-cluster/)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · PV Tech**
 
-The Japanese manufacturer has developed a heat pump system combining outdoor units with direct expansion air handling units. The new product reportedly reduces refrigerant charge by an average of 21% compared to conventional R410A-based systems. The post Sinko launches R32 heat pump system for comme
+CIP has reached financial close on Mexico’s 864MWdc La Alegría Solar project, featuring a 313MW/1,501MWh battery storage system.
 
-## Energy Storage — 4 distinct findings, 0 high-signal
+## Energy Storage — 6 distinct findings, 0 high-signal
 
-4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maharashtra approves tariffs for 2GW/4GWh BESS procurement; ‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026; 2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maharashtra approves tariffs for 2GW/4GWh BESS procurement; ‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026; Electrify America is gearing up for 800 kW EV charging. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Maharashtra approves tariffs for 2GW/4GWh BESS procurement](https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement)
 
@@ -140,15 +140,31 @@ MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of stan
 
 Energy storage has become "the cheapest, fastest, and most reliable way of providing flexibility" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence.
 
-### [2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia](https://www.energy-storage.news/2-5gwh-kerang-bess-leads-week-of-storage-backed-epbc-act-referrals-in-australia)
+### [Electrify America is gearing up for 800 kW EV charging](https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging)
 
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
+**Energy Storage · Other developments · Score 8 · Electrek**
 
-Seven renewable energy projects, each including BESS, entered Australia's EPBC Act process over the past week.
+Electrify America announced today that it plans to pilot DC fast chargers capable of delivering up to 800 kW in 2027, build larger charging stations, and continue adding Tesla-style NACS plugs to its existing chargers. more…
 
-## Electronics — 3 distinct findings, 0 high-signal
+## Power Electronics — 2 distinct findings, 0 high-signal
 
-3 distinct electronics developments appeared in this time window. Highest-ranked topics: Solar systems: Grounding truths in lightning and surge protection; CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI; LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct power electronics developments appeared in this time window. Highest-ranked topics: TI TPS563200 Synchronous Buck Converter, 200-mm Single-Crystal Diamond, Optimizing power delivery in AI data centers: Power Electronics Week Insights; How rotor position accuracy affects motor drive performance. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [TI TPS563200 Synchronous Buck Converter, 200-mm Single-Crystal Diamond, Optimizing power delivery in AI data centers: Power Electronics Week Insights](https://www.powerelectronicsnews.com/ti-tps563200-synchronous-buck-converter-200-mm-single-crystal-diamond-optimizing-power-delivery-in-ai-data-centers-power-electronics-week-insights)
+
+**Power Electronics · Other developments · Score 8 · Power Electronics News**
+
+Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on TI TPS563200 Synchronous Buck Converter, 200-mm Single-Crystal Diamond, Optimizing power delivery in AI data centers! The post TI TPS563200 Synchronous Buck Converter, 200-mm Single-Crystal Diamond, Opti
+
+### [How rotor position accuracy affects motor drive performance](https://www.powerelectronicsnews.com/how-rotor-position-accuracy-affects-motor-drive-performance)
+
+**Power Electronics · Other developments · Score 6 · Power Electronics News**
+
+Rotor position errors from misalignment, drift, and feedback latency reduce motor torque and increase torque ripple. The post How rotor position accuracy affects motor drive performance appeared first on Power Electronics News .
+
+## Electronics — 8 distinct findings, 0 high-signal
+
+8 distinct electronics developments appeared in this time window. Highest-ranked topics: Solar systems: Grounding truths in lightning and surge protection; UL-217 Smoke Detector Module with Nuisance Detection; Smart home and smart city design: connectivity, power, and security. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Solar systems: Grounding truths in lightning and surge protection](https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection)
 
@@ -156,33 +172,39 @@ Seven renewable energy projects, each including BESS, entered Australia's EPBC A
 
 Every PV project should integrate lightning and surge protection systems as standard practice, not optional add ons. The post Solar systems: Grounding truths in lightning and surge protection appeared first on EDN .
 
-### [CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI](https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai)
+### [UL-217 Smoke Detector Module with Nuisance Detection](https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection)
 
-**Electronics · Other developments · Score 6 · EE Times**
+**Electronics · Other developments · Score 7 · EE Times**
 
-Actions Technology set an industry benchmark as the first company to bring CIM technology to commercial deployment. The post CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI appeared first on EE Times .
+Modern smoke alarms must detect multiple fire types quickly while avoiding false alarms caused by everyday activities such as cooking. This paper explains a practical photoelectric reference design that uses dual-wavelength optical sensing and a tested detection algorithm to distinguish smoke and fi
 
-### [LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT](https://www.eetimes.com/lorawan-reaches-150-million-connected-devices-with-low-power-iot)
+### [Smart home and smart city design: connectivity, power, and security](https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security)
 
-**Electronics · Other developments · Score 5 · EE Times**
+**Electronics · Other developments · Score 6 · EDN**
 
-With 150 million connected devices, LoRaWAN is expanding across cities seeking low-cost IoT networks and greater data sovereignty. The post LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT appeared first on EE Times .
+Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .
 
-## Semiconductors — 2 distinct findings, 0 high-signal
+## Semiconductors — 7 distinct findings, 0 high-signal
 
-2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Balancing Customization And Standardization In RISC-V Designs; Strategic Challenges And Options For Nvidia. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control; Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM); Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Balancing Customization And Standardization In RISC-V Designs](https://semiengineering.com/balancing-customization-and-standardization-in-risc-v-designs)
+### [Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control](https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control)
 
-**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
 
-Unique instructions promise differentiation, but rigid kernels and fragmented toolchains can trap users. The post Balancing Customization And Standardization In RISC-V Designs appeared first on Semiconductor Engineering .
+Researchers at Korea Institute of Machinery and Materials (KIMM), Hanyang University, Sungkyunkwan University et al. published “Thickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scale Atomic-Layer-Controlled WS2 for Reservoir Computing.” Abstract Excerpt “Neuromorphic optoelectronic hard
 
-### [Strategic Challenges And Options For Nvidia](https://semiengineering.com/strategic-challenges-and-options-for-nvidia)
+### [Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)](https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm)
 
-**Semiconductors · Other developments · Score 6 · Semiconductor Engineering**
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
 
-Jensen is back. Now what? The post Strategic Challenges And Options For Nvidia appeared first on Semiconductor Engineering .
+Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co
+
+### [Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)](https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google)
+
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+
+Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt “Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM sub
 
 ---
 
