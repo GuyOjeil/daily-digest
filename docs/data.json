@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-29T21:59:51.583186+00:00",
+  "generated": "2026-11-30T01:46:28.262942+00:00",
   "window_hours": 48,
-  "window_start": "2026-11-27T21:59:51.583186+00:00",
+  "window_start": "2026-11-28T01:46:28.262942+00:00",
   "stats": {
-    "events": 18,
+    "events": 17,
     "high": 0,
     "sources_reporting": 5,
     "categories": 4,
-    "records_inserted": 8,
+    "records_inserted": 2,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -286,7 +286,7 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 11,
+      "count": 10,
       "high": 0,
       "top": [
         {
@@ -484,21 +484,6 @@
           "coverage": []
         },
         {
-          "title": "Why European Households Are Rushing to Buy Solar Panels Ahead of a Dark, Cold Winter",
-          "url": "https://cleantechnica.com/2026/11/27/why-european-households-are-rushing-to-buy-solar-panels-ahead-of-a-dark-cold-winter/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-11-27T22:35:21+00:00",
-          "summary": "Changes to solar incentives and long installation processes mean European homeowners could benefit from planning now. Winter is cold, dark, and grey. Yet for many Europeans, it’s a great time to switch to solar power. While many are focused on the holiday season, industry experts are urging homeowners considering a   ... [continued] The post Why European Households Are Rushing to Buy Solar Panels Ahead of a Dark, Cold Winter appeared first on CleanTechnica .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "b13869842854",
-          "coverage": []
-        },
-        {
           "title": "Leading the energy transition: stereotypes, AI and what stays human",
           "url": "https://www.pv-magazine.com/2026/11/28/leading-the-energy-transition-stereotypes-ai-and-what-stays-human",
           "source": "pv magazine",
@@ -514,7 +499,7 @@
           "coverage": []
         }
       ],
-      "narrative": "11 distinct renewable energy developments appeared in this time window. Highest-ranked topics: How cellular base stations may affect solar module performance; New model optimizes perovskite-silicon tandem solar cells for satellites; Romanian solar and storage: What gets financed and built?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: How cellular base stations may affect solar module performance; New model optimizes perovskite-silicon tandem solar cells for satellites; Romanian solar and storage: What gets financed and built?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -634,7 +619,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:57.433637+00:00",
+      "last_success": "2026-11-30T01:46:34.942512+00:00",
       "error": ""
     },
     {
@@ -643,7 +628,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-29T22:00:12.521469+00:00",
+      "last_success": "2026-11-30T01:46:46.926508+00:00",
       "error": ""
     },
     {
@@ -652,7 +637,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:53.802210+00:00",
+      "last_success": "2026-11-30T01:46:31.363865+00:00",
       "error": ""
     },
     {
@@ -661,7 +646,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:54.447478+00:00",
+      "last_success": "2026-11-30T01:46:31.926879+00:00",
       "error": ""
     },
     {
@@ -670,7 +655,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:54.179884+00:00",
+      "last_success": "2026-11-30T01:46:31.720486+00:00",
       "error": ""
     },
     {
@@ -679,7 +664,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:53.594285+00:00",
+      "last_success": "2026-11-30T01:46:31.087957+00:00",
       "error": ""
     },
     {
@@ -688,7 +673,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:53.455610+00:00",
+      "last_success": "2026-11-30T01:46:30.861593+00:00",
       "error": ""
     },
     {
@@ -697,7 +682,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:57.196241+00:00",
+      "last_success": "2026-11-30T01:46:34.713796+00:00",
       "error": ""
     },
     {
@@ -706,7 +691,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:52.572773+00:00",
+      "last_success": "2026-11-30T01:46:29.703980+00:00",
       "error": ""
     },
     {
@@ -715,7 +700,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:56.917398+00:00",
+      "last_success": "2026-11-30T01:46:34.431445+00:00",
       "error": ""
     },
     {
@@ -724,7 +709,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:56.524777+00:00",
+      "last_success": "2026-11-30T01:46:34.042893+00:00",
       "error": ""
     },
     {
@@ -733,7 +718,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:58.164650+00:00",
+      "last_success": "2026-11-30T01:46:36.062181+00:00",
       "error": ""
     },
     {
@@ -742,7 +727,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:58.112476+00:00",
+      "last_success": "2026-11-30T01:46:35.953121+00:00",
       "error": ""
     },
     {
@@ -751,7 +736,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:54.066458+00:00",
+      "last_success": "2026-11-30T01:46:31.548575+00:00",
       "error": ""
     },
     {
@@ -760,7 +745,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-29T22:00:01.921880+00:00",
+      "last_success": "2026-11-30T01:46:40.175198+00:00",
       "error": ""
     },
     {
@@ -769,7 +754,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:52.726393+00:00",
+      "last_success": "2026-11-30T01:46:29.906450+00:00",
       "error": ""
     },
     {
@@ -778,7 +763,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:58.539104+00:00",
+      "last_success": "2026-11-30T01:46:36.890902+00:00",
       "error": ""
     },
     {
@@ -787,7 +772,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:57.196167+00:00",
+      "last_success": "2026-11-30T01:46:34.713709+00:00",
       "error": ""
     },
     {
@@ -796,7 +781,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:56.036371+00:00",
+      "last_success": "2026-11-30T01:46:33.538262+00:00",
       "error": ""
     },
     {
@@ -805,7 +790,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:53.012573+00:00",
+      "last_success": "2026-11-30T01:46:30.328129+00:00",
       "error": ""
     },
     {
@@ -814,7 +799,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-29T22:00:05.248130+00:00",
+      "last_success": "2026-11-30T01:46:43.534894+00:00",
       "error": ""
     },
     {
@@ -823,7 +808,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:55.500082+00:00",
+      "last_success": "2026-11-30T01:46:32.978064+00:00",
       "error": ""
     },
     {
@@ -832,7 +817,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:53.265040+00:00",
+      "last_success": "2026-11-30T01:46:30.572011+00:00",
       "error": ""
     },
     {
@@ -841,7 +826,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:57.776411+00:00",
+      "last_success": "2026-11-30T01:46:35.517086+00:00",
       "error": ""
     },
     {
@@ -850,7 +835,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:52.661564+00:00",
+      "last_success": "2026-11-30T01:46:29.805495+00:00",
       "error": ""
     },
     {
@@ -859,7 +844,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:53.146577+00:00",
+      "last_success": "2026-11-30T01:46:30.472187+00:00",
       "error": ""
     },
     {
@@ -868,7 +853,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:55.745296+00:00",
+      "last_success": "2026-11-30T01:46:33.268396+00:00",
       "error": ""
     },
     {
@@ -877,7 +862,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:57.719755+00:00",
+      "last_success": "2026-11-30T01:46:35.450381+00:00",
       "error": ""
     },
     {
@@ -886,7 +871,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:57.195230+00:00",
+      "last_success": "2026-11-30T01:46:34.712858+00:00",
       "error": ""
     },
     {
@@ -895,7 +880,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:52.939029+00:00",
+      "last_success": "2026-11-30T01:46:30.207956+00:00",
       "error": ""
     },
     {
@@ -904,7 +889,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-29T21:59:56.238882+00:00",
+      "last_success": "2026-11-30T01:46:33.766155+00:00",
       "error": ""
     },
     {
@@ -912,7 +897,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 11,
+      "failures": 12,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -921,7 +906,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 11,
+      "failures": 12,
       "last_success": "2026-11-26T17:28:54.004441+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -964,42 +949,42 @@
   ],
   "executive": "The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (7), Energy Storage (2), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stories": [
       {
-        "title": "How cellular base stations may affect solar module performance",
-        "url": "https://www.pv-magazine.com/2026/11/28/how-cellular-base-stations-may-affect-solar-module-performance",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-11-28T08:30:00+00:00"
+        "title": "Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?",
+        "url": "https://www.powermag.com/data-centers-should-pay-for-grid-upgrades-but-who-owns-the-benefit/",
+        "source": "POWER Magazine",
+        "category": "Power Systems",
+        "published": "2026-11-29T15:09:37+00:00"
       },
       {
-        "title": "New model optimizes perovskite-silicon tandem solar cells for satellites",
-        "url": "https://www.pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites",
+        "title": "Chinese inverter maker bundles DC-coupled storage for commercial sites",
+        "url": "https://www.pv-magazine.com/2026/11/28/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-11-28T09:33:00+00:00"
+        "published": "2026-11-28T08:50:00+00:00"
       },
       {
-        "title": "Romanian solar and storage: What gets financed and built?",
-        "url": "https://www.pv-magazine.com/2026/11/28/romanian-solar-and-storage-what-gets-financed-and-built",
+        "title": "Walking the walk is more important than the climate talk",
+        "url": "https://www.pv-magazine.com/2026/11/28/walking-the-walk-is-more-important-than-the-climate-talk",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-11-28T09:30:00+00:00"
+        "published": "2026-11-28T05:00:00+00:00"
       },
       {
-        "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
-        "url": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there",
+        "title": "First Look: Can the Fanttik CAFEIN 11 Bring Real Espresso to Off-Grid Road Trips?",
+        "url": "https://cleantechnica.com/2026/11/29/first-look-can-the-fanttik-cafein-11-bring-real-espresso-to-off-grid-road-trips/",
+        "source": "CleanTechnica",
+        "category": "Renewable Energy",
+        "published": "2026-11-29T16:22:20+00:00"
+      },
+      {
+        "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
+        "url": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50",
         "source": "Electrek",
         "category": "Energy Storage",
-        "published": "2026-11-28T14:00:13+00:00"
-      },
-      {
-        "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
-        "url": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-11-28T10:58:00+00:00"
+        "published": "2026-11-28T12:58:18+00:00"
       }
     ]
   }

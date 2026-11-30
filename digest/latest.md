@@ -1,8 +1,8 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-11-29T21:59:51.583186+00:00  
+**Generated:** 2026-11-30T01:46:28.262942+00:00  
 **Window: last 48 hours (UTC, rolling)**  
-**Distinct events:** 18 · **High-signal candidates:** 0 · **Sources reporting:** 5
+**Distinct events:** 17 · **High-signal candidates:** 0 · **Sources reporting:** 5
 
 ## Executive brief
 
@@ -92,9 +92,9 @@ The next generation of U.S. nuclear plants will not be financed the way the last
 
 A chief information security officer (CISO) may have visibility into authentication events, network traffic, endpoint behavior, alerts and control failures, yet still lack the evidence needed to understand what is happening inside the physical process. Plant operators and engineers monitor alarms, e
 
-## Renewable Energy — 11 distinct findings, 0 high-signal
+## Renewable Energy — 10 distinct findings, 0 high-signal
 
-11 distinct renewable energy developments appeared in this time window. Highest-ranked topics: How cellular base stations may affect solar module performance; New model optimizes perovskite-silicon tandem solar cells for satellites; Romanian solar and storage: What gets financed and built?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: How cellular base stations may affect solar module performance; New model optimizes perovskite-silicon tandem solar cells for satellites; Romanian solar and storage: What gets financed and built?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [How cellular base stations may affect solar module performance](https://www.pv-magazine.com/2026/11/28/how-cellular-base-stations-may-affect-solar-module-performance)
 
