@@ -1,15 +1,15 @@
 {
-  "generated": "2026-11-30T18:16:20.933170+00:00",
+  "generated": "2026-12-01T05:27:12.157754+00:00",
   "window_hours": 24,
-  "window_start": "2026-11-29T18:16:20.933170+00:00",
+  "window_start": "2026-11-30T05:27:12.157754+00:00",
   "stats": {
-    "events": 54,
+    "events": 74,
     "high": 0,
-    "sources_reporting": 13,
+    "sources_reporting": 14,
     "categories": 7,
-    "records_inserted": 36,
-    "fetched": 350,
-    "sources_failed": 7,
+    "records_inserted": 46,
+    "fetched": 360,
+    "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
@@ -44,6 +44,22 @@
         "Energy Storage"
       ],
       "event_id": "88b5ff38af77",
+      "coverage": []
+    },
+    {
+      "title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
+      "url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-11-30T21:40:51+00:00",
+      "summary": "Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt “We investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and identify a promising BEUV mask to improve optical performance.” Find the technical paper here. 2026. Naoki... » read more The post Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography appeared first on Semiconductor Engineering .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "d0b794286238",
       "coverage": []
     },
     {
@@ -125,50 +141,34 @@
       "coverage": []
     },
     {
-      "title": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)",
-      "url": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-11-30T17:06:39+00:00",
-      "summary": "Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt “Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM substrate is to Rowhammer. However, the susceptibility of the latest DDR5 devices remains unknown because on-die... » read more The post Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google) appeared first on Semiconductor Engineering .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Semiconductors",
-        "Research"
-      ],
-      "event_id": "1bbf6cb9d0ec",
-      "coverage": []
-    },
-    {
-      "title": "Hoymiles launches 125 kW/522 kWh four-hour C&I storage system",
-      "url": "https://www.pv-magazine.com/2026/11/30/hoymiles-launches-125-kw-522-kwh-four-hour-ci-storage-system",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-11-30T14:53:13+00:00",
-      "summary": "The HoyUltra 522A doubles the storage capacity of its predecessor as longer durations become more relevant for commercial and industrial (C&I) sites. The post Hoymiles launches 125 kW/522 kWh four-hour C&I storage system appeared first on pv magazine Global .",
+      "title": "Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone",
+      "url": "https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-01T05:11:52+00:00",
+      "summary": "Fervo Energy’s Cape Station project in Utah began commercial operations on Sept. 30, 2026, marking a significant milestone for enhanced geothermal systems (EGS)—a technology whose development dates to the The post Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone appeared first on POWER Magazine .",
       "score": 9,
       "priority": "Other developments",
       "interests": [
         "Renewable Energy"
       ],
-      "event_id": "5adde0687c8a",
+      "event_id": "4715c82fcfb1",
       "coverage": []
     },
     {
-      "title": "‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026",
-      "url": "https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026",
+      "title": "Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects",
+      "url": "https://www.energy-storage.news/japan-orix-hexa-push-forward-ltda-capacity-market-contracted-bess-projects",
       "source": "Energy Storage News",
       "category": "Energy Storage",
-      "published": "2026-11-30T11:03:54+00:00",
-      "summary": "Energy storage has become \"the cheapest, fastest, and most reliable way of providing flexibility\" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence.",
+      "published": "2026-12-01T03:58:20+00:00",
+      "summary": "Grid-scale battery storage projects that won capacity market auctions for low-carbon resources in Japan are taking shape.",
       "score": 9,
       "priority": "Other developments",
       "interests": [
         "Power Systems",
         "Energy Storage"
       ],
-      "event_id": "dec8d82259e9",
+      "event_id": "21007f55aa66",
       "coverage": []
     }
   ],
@@ -217,9 +217,24 @@
     },
     {
       "name": "Power Systems",
-      "count": 6,
+      "count": 10,
       "high": 0,
       "top": [
+        {
+          "title": "Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone",
+          "url": "https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-01T05:11:52+00:00",
+          "summary": "Fervo Energy’s Cape Station project in Utah began commercial operations on Sept. 30, 2026, marking a significant milestone for enhanced geothermal systems (EGS)—a technology whose development dates to the The post Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "4715c82fcfb1",
+          "coverage": []
+        },
         {
           "title": "From pipeline to power: What will determine which data center projects get built?",
           "url": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432",
@@ -236,39 +251,39 @@
           "coverage": []
         },
         {
-          "title": "SPP expands with new Colorado member, $22.8B transmission plan",
-          "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853",
-          "source": "Utility Dive",
+          "title": "Three Genset PM Tips to Keep Mission-Critical Standby Power Available",
+          "url": "https://www.powermag.com/three-genset-pm-tips-to-keep-mission-critical-standby-power-available/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-11-30T13:38:18+00:00",
-          "summary": "Peak electricity demand in the Southwest Power Pool’s territory could grow 90% by 2035, according to the grid operator’s 2026 Integrated Transmission Plan.",
+          "published": "2026-11-30T18:54:56+00:00",
+          "summary": "Essential infrastructures, like hospitals or data centers, can’t afford to let severe weather, peak demand, or voltage fluctuations disrupt normal operations for even a moment. Unfortunately, increasing electricity demand and aging grids are making interruptions more likely—spurring facilities to invest in gensets to secure nonstop access to mission-critical standby power. The biggest challenge is ensuring […] The post Three Genset PM Tips to Keep Mission-Critical Standby Power Available appeared first on POWER Magazine .",
           "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
-          ],
-          "event_id": "c6e5c18f422b",
-          "coverage": []
-        },
-        {
-          "title": "Kit Carson Electric Cooperative Turns to Hydrogen to Extend Its Solar Success",
-          "url": "https://www.powermag.com/kit-carson-electric-cooperative-turns-to-hydrogen-to-extend-its-solar-success/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-11-30T17:39:14+00:00",
-          "summary": "Kit Carson Electric Cooperative (KCEC) reached its goal of 100% daytime solar in 2022, well ahead of most utilities. Now the New Mexico co-op is working on the harder half of the challenge: keeping the lights on after sundown. Part of its answer is a 25-MW hydrogen plant on a former Superfund mine site in […] The post Kit Carson Electric Cooperative Turns to Hydrogen to Extend Its Solar Success appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
             "Power Systems",
-            "Renewable Energy"
+            "Electronics"
           ],
-          "event_id": "694309132e5c",
+          "event_id": "6d0f46701b25",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone",
+          "url": "https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-01T05:11:52+00:00",
+          "summary": "Fervo Energy’s Cape Station project in Utah began commercial operations on Sept. 30, 2026, marking a significant milestone for enhanced geothermal systems (EGS)—a technology whose development dates to the The post Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "4715c82fcfb1",
+          "coverage": []
+        },
+        {
           "title": "From pipeline to power: What will determine which data center projects get built?",
           "url": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432",
           "source": "Utility Dive",
@@ -281,6 +296,22 @@
             "Power Systems"
           ],
           "event_id": "8faab57f84b0",
+          "coverage": []
+        },
+        {
+          "title": "Three Genset PM Tips to Keep Mission-Critical Standby Power Available",
+          "url": "https://www.powermag.com/three-genset-pm-tips-to-keep-mission-critical-standby-power-available/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-11-30T18:54:56+00:00",
+          "summary": "Essential infrastructures, like hospitals or data centers, can’t afford to let severe weather, peak demand, or voltage fluctuations disrupt normal operations for even a moment. Unfortunately, increasing electricity demand and aging grids are making interruptions more likely—spurring facilities to invest in gensets to secure nonstop access to mission-critical standby power. The biggest challenge is ensuring […] The post Three Genset PM Tips to Keep Mission-Critical Standby Power Available appeared first on POWER Magazine .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Electronics"
+          ],
+          "event_id": "6d0f46701b25",
           "coverage": []
         },
         {
@@ -330,6 +361,34 @@
           "coverage": []
         },
         {
+          "title": "Oil Leak Detection in Wind Turbines",
+          "url": "https://www.powermag.com/oil-leak-detection-in-wind-turbines/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-11-30T21:25:30+00:00",
+          "summary": "Wind energy operators face a unique maintenance challenge. Unlike many industrial assets, wind turbines are often located in remote or difficult-to-access areas, where routine inspections require significant time and expense. While major mechanical failures receive most of the attention, seemingly minor issues such as small oil leaks can gradually develop into costly problems if left […] The post Oil Leak Detection in Wind Turbines appeared first on POWER Magazine .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "b85c481f6a9c",
+          "coverage": []
+        },
+        {
+          "title": "Dominion and NextEra make final pitch on merger to Virginia regulators",
+          "url": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-11-30T16:37:21+00:00",
+          "summary": "Dominion CEO Bob Blue said the companies have agreed to 50 out of 57 of the conditions proposed by SCC staff, but reject a majority-independent board. That “overshoots the mark,” he said.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "74861d626f89",
+          "coverage": []
+        },
+        {
           "title": "Why most MRO RFPs miss the point",
           "url": "https://www.utilitydive.com/spons/why-most-mro-rfps-miss-the-point/874859",
           "source": "Utility Dive",
@@ -356,11 +415,11 @@
           "coverage": []
         }
       ],
-      "narrative": "6 distinct power systems developments appeared in this time window. Highest-ranked topics: From pipeline to power: What will determine which data center projects get built?; SPP expands with new Colorado member, $22.8B transmission plan; Kit Carson Electric Cooperative Turns to Hydrogen to Extend Its Solar Success. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct power systems developments appeared in this time window. Highest-ranked topics: Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone; From pipeline to power: What will determine which data center projects get built?; Three Genset PM Tips to Keep Mission-Critical Standby Power Available. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 24,
+      "count": 32,
       "high": 0,
       "top": [
         {
@@ -585,6 +644,36 @@
           "coverage": []
         },
         {
+          "title": "Solar Power World’s 2026 Rising Stars",
+          "url": "https://www.solarpowerworldonline.com/2026/11/solar-power-world-2026-rising-stars",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-11-30T20:10:52+00:00",
+          "summary": "This has been one of the toughest years for the U.S. solar industry in recent memory. The residential market has seen slow down after the One Big Beautiful Bill Act cut off its access to federal subsidies. The Trump administration has held up or rescinded substantial funding for large-scale solar projects. The cost of everything,… The post Solar Power World’s 2026 Rising Stars appeared first on Solar Power World .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "f5e7d699a945",
+          "coverage": []
+        },
+        {
+          "title": "November 2026 issue: Top Solar + Storage Products",
+          "url": "https://www.solarpowerworldonline.com/2026/11/november-2026-magazine",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-11-30T18:15:20+00:00",
+          "summary": "﻿﻿﻿﻿﻿ Until next time This is a significant issue of Solar Power World. This November 2026 issue will be the final regularly printed edition of the magazine. We’ll continue to have special reports and regular online news coverage, just fewer physical copies of Solar Power World’s award-winning writing and design. This is also the last… The post November 2026 issue: Top Solar + Storage Products appeared first on Solar Power World .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "290a62354195",
+          "coverage": []
+        },
+        {
           "title": "Amazon and Walmart Could Save $335 Million Switching Hydrogen Forklifts to Batteries",
           "url": "https://cleantechnica.com/2026/11/30/amazon-and-walmart-could-save-335-million-switching-hydrogen-forklifts-to-batteries/",
           "source": "CleanTechnica",
@@ -665,6 +754,51 @@
           "coverage": []
         },
         {
+          "title": "2026 Rising Star: Tian Tian, CBRE",
+          "url": "https://www.solarpowerworldonline.com/2026/11/rising-star-tian-tian-cbre",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-11-30T20:15:11+00:00",
+          "summary": "Solar Power World is proud to present the third annual SPW Rising Stars. These solar industry workers are improving the industry and inspiring others to join the clean energy workforce. Read all of our Rising Star profiles here. One of the barriers solar PV must cross if the industry hopes to reach mainstream use is… The post 2026 Rising Star: Tian Tian, CBRE appeared first on Solar Power World .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "fd2ac8a1af25",
+          "coverage": []
+        },
+        {
+          "title": "2026 Rising Star: Jan Scott, Tribal Energy Alternatives",
+          "url": "https://www.solarpowerworldonline.com/2026/11/rising-star-jan-scott-tribal-energy-alternatives",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-11-30T20:12:47+00:00",
+          "summary": "Solar Power World is proud to present the third annual SPW Rising Stars. These solar industry workers are improving the industry and inspiring others to join the clean energy workforce. Read all of our Rising Star profiles here. A single solar installation can drastically improve the quality of life for the people receiving its power.… The post 2026 Rising Star: Jan Scott, Tribal Energy Alternatives appeared first on Solar Power World .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "2d28e73ba22f",
+          "coverage": []
+        },
+        {
+          "title": "2026 Rising Star: Brett Henderson, CEO & Co-founder of SPR",
+          "url": "https://www.solarpowerworldonline.com/2026/11/rising-star-brett-henderson-spr",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-11-30T20:12:17+00:00",
+          "summary": "Solar Power World is proud to present the third annual SPW Rising Stars. These solar industry workers are improving the industry and inspiring others to join the clean energy workforce. Read all of our Rising Star profiles here. Solar photovoltaic technology’s clear advantage over fossil fuels is that the power it produces is non-extractive, clean… The post 2026 Rising Star: Brett Henderson, CEO & Co-founder of SPR appeared first on Solar Power World .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "a7950fb8648c",
+          "coverage": []
+        },
+        {
           "title": "BloombergNEF: Global solar market entered ‘unprecedented slump’ in 2026",
           "url": "https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/",
           "source": "PV Tech",
@@ -709,6 +843,36 @@
             "Renewable Energy"
           ],
           "event_id": "d8c4f9220499",
+          "coverage": []
+        },
+        {
+          "title": "Australia’s ASL opens 2.5GW NSW Roadmap Tender 10 for renewable energy generation",
+          "url": "https://www.pv-tech.org/australias-asl-opens-2-5gw-nsw-roadmap-tender-10-for-renewable-energy-generation/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-01T00:15:42+00:00",
+          "summary": "ASL has opened NSW Roadmap Tender 10, seeking an indicative 2.5GW of new generation capacity for New South Wales, Australia.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "1a3caebc97a9",
+          "coverage": []
+        },
+        {
+          "title": "Eco Wave Power to explore potential wave energy expansion in Africa",
+          "url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/eco-wave-power-to-explore-potential-wave-energy-expansion-in-africa",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-11-30T21:34:35+00:00",
+          "summary": "Eco Wave Power U.S. received a Letter of Intent from an African utility to explore up to 100 MW of wave energy capacity, advancing discussions on feasibility.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "d355600478b5",
           "coverage": []
         },
         {
@@ -785,13 +949,26 @@
           ],
           "event_id": "5fb00dea0573",
           "coverage": []
+        },
+        {
+          "title": "Minesto eyes shallow-water sites, high-speed tidal flows for new Dragon deployments",
+          "url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/minesto-eyes-shallow-water-sites-high-speed-tidal-flows-for-new-dragon-deployments",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-11-30T19:17:00+00:00",
+          "summary": "Minesto, an ocean energy developer, has announced an advancement of its Dragon tidal technology, arguing the devices are technically and economically feasible to utilize shallow-water sites and high-speed tidal flows.",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "ff776eb18b46",
+          "coverage": []
         }
       ],
-      "narrative": "24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Portugal auctions 300 MVA of grid capacity for renewables with co-located storage; US solar module inventories hit record as prices ease ahead of tariffs; CIP reaches financial close on Mexico’s largest solar-plus-storage cluster. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "32 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Portugal auctions 300 MVA of grid capacity for renewables with co-located storage; US solar module inventories hit record as prices ease ahead of tariffs; CIP reaches financial close on Mexico’s largest solar-plus-storage cluster. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 6,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -810,6 +987,22 @@
           "coverage": []
         },
         {
+          "title": "Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects",
+          "url": "https://www.energy-storage.news/japan-orix-hexa-push-forward-ltda-capacity-market-contracted-bess-projects",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-01T03:58:20+00:00",
+          "summary": "Grid-scale battery storage projects that won capacity market auctions for low-carbon resources in Japan are taking shape.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "21007f55aa66",
+          "coverage": []
+        },
+        {
           "title": "‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026",
           "url": "https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026",
           "source": "Energy Storage News",
@@ -823,21 +1016,6 @@
             "Energy Storage"
           ],
           "event_id": "dec8d82259e9",
-          "coverage": []
-        },
-        {
-          "title": "Electrify America is gearing up for 800 kW EV charging",
-          "url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-11-30T17:56:45+00:00",
-          "summary": "Electrify America announced today that it plans to pilot DC fast chargers capable of delivering up to 800 kW in 2027, build larger charging stations, and continue adding Tesla-style NACS plugs to its existing chargers. more…",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "e6873e57567c",
           "coverage": []
         }
       ],
@@ -858,6 +1036,22 @@
           "coverage": []
         },
         {
+          "title": "Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects",
+          "url": "https://www.energy-storage.news/japan-orix-hexa-push-forward-ltda-capacity-market-contracted-bess-projects",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-01T03:58:20+00:00",
+          "summary": "Grid-scale battery storage projects that won capacity market auctions for low-carbon resources in Japan are taking shape.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "21007f55aa66",
+          "coverage": []
+        },
+        {
           "title": "‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026",
           "url": "https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026",
           "source": "Energy Storage News",
@@ -871,6 +1065,22 @@
             "Energy Storage"
           ],
           "event_id": "dec8d82259e9",
+          "coverage": []
+        },
+        {
+          "title": "Fluence to retrofit 408MWh AC-coupled BESS at Victoria’s Glenrowan solar PV plant in Australia",
+          "url": "https://www.energy-storage.news/fluence-to-retrofit-408mwh-ac-coupled-bess-at-victorias-glenrowan-solar-pv-plant-in-australia",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-01T00:11:58+00:00",
+          "summary": "Fluence will supply a 408MWh battery energy storage system (BESS) to be retrofitted to an operating solar PV plant in Victoria, Australia.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "f51448ccdc42",
           "coverage": []
         },
         {
@@ -921,6 +1131,21 @@
           "coverage": []
         },
         {
+          "title": "Australian Energy Market Operator says 10.4GWh of battery energy storage would close Snowy 2.0 reliability gaps",
+          "url": "https://www.energy-storage.news/australian-energy-market-operator-says-10-4gwh-of-battery-energy-storage-would-close-snowy-2-0-reliability-gaps",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-01T02:48:31+00:00",
+          "summary": "AEMO has brought forward forecast reliability gaps in NSW and Victoria by a year, to winter 2029, after Snowy 2.0 has been delayed.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "b0693a3355b5",
+          "coverage": []
+        },
+        {
           "title": "‘Too much, too fast’ or a ‘landmark’ scheme?: UK BESS firms debate LDES cap-and-floor",
           "url": "https://www.energy-storage.news/too-much-too-fast-or-a-landmark-scheme-uk-bess-firms-debate-ldes-cap-and-floor",
           "source": "Energy Storage News",
@@ -936,7 +1161,7 @@
           "coverage": []
         }
       ],
-      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maharashtra approves tariffs for 2GW/4GWh BESS procurement; ‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026; Electrify America is gearing up for 800 kW EV charging. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maharashtra approves tariffs for 2GW/4GWh BESS procurement; Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects; ‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1010,9 +1235,24 @@
     },
     {
       "name": "Electronics",
-      "count": 8,
+      "count": 11,
       "high": 0,
       "top": [
+        {
+          "title": "Canada Tackles Lab-to-Fab Skills Gap",
+          "url": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-01T00:00:00+00:00",
+          "summary": "Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "030c27cf4336",
+          "coverage": []
+        },
         {
           "title": "Solar systems: Grounding truths in lightning and surge protection",
           "url": "https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection",
@@ -1040,22 +1280,24 @@
           "interests": [],
           "event_id": "747a6cee1a4b",
           "coverage": []
-        },
-        {
-          "title": "Smart home and smart city design: connectivity, power, and security",
-          "url": "https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-11-30T15:30:56+00:00",
-          "summary": "Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "206790a86f91",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Canada Tackles Lab-to-Fab Skills Gap",
+          "url": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-01T00:00:00+00:00",
+          "summary": "Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "030c27cf4336",
+          "coverage": []
+        },
         {
           "title": "Solar systems: Grounding truths in lightning and surge protection",
           "url": "https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection",
@@ -1141,6 +1383,34 @@
           "coverage": []
         },
         {
+          "title": "The power map of an AI package is no longer static",
+          "url": "https://www.edn.com/the-power-map-of-an-ai-package-is-no-longer-static",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-01T04:31:29+00:00",
+          "summary": "Here is why workload-dependent current distribution, transient voltage droop, and electrothermal coupling are changing power-integrity engineering. The post The power map of an AI package is no longer static appeared first on EDN .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "3ecaa625a426",
+          "coverage": []
+        },
+        {
+          "title": "Scaling Physical AI Requires More Memory Bandwidth",
+          "url": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-11-30T19:44:05+00:00",
+          "summary": "Physical AI is memory-bound: Why AVs and robots need LPDDR6 and 1–2 TB/s. The post Scaling Physical AI Requires More Memory Bandwidth appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "3e6b23d89783",
+          "coverage": []
+        },
+        {
           "title": "GE HealthCare Advances Medical Imaging with AI and Sensor Technology",
           "url": "https://www.eenewseurope.com/en/ge-healthcare-advances-medical-imaging-with-ai-and-sensor-technology/",
           "source": "eeNews Europe",
@@ -1169,13 +1439,29 @@
           "coverage": []
         }
       ],
-      "narrative": "8 distinct electronics developments appeared in this time window. Highest-ranked topics: Solar systems: Grounding truths in lightning and surge protection; UL-217 Smoke Detector Module with Nuisance Detection; Smart home and smart city design: connectivity, power, and security. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada Tackles Lab-to-Fab Skills Gap; Solar systems: Grounding truths in lightning and surge protection; UL-217 Smoke Detector Module with Nuisance Detection. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
-      "count": 7,
+      "count": 9,
       "high": 0,
       "top": [
+        {
+          "title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
+          "url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-11-30T21:40:51+00:00",
+          "summary": "Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt “We investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and identify a promising BEUV mask to improve optical performance.” Find the technical paper here. 2026. Naoki... » read more The post Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "d0b794286238",
+          "coverage": []
+        },
         {
           "title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
           "url": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control",
@@ -1206,27 +1492,27 @@
             "Research"
           ],
           "event_id": "b2926044114f",
-          "coverage": []
-        },
-        {
-          "title": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)",
-          "url": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-11-30T17:06:39+00:00",
-          "summary": "Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt “Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM substrate is to Rowhammer. However, the susceptibility of the latest DDR5 devices remains unknown because on-die... » read more The post Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google) appeared first on Semiconductor Engineering .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "1bbf6cb9d0ec",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
+          "url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-11-30T21:40:51+00:00",
+          "summary": "Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt “We investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and identify a promising BEUV mask to improve optical performance.” Find the technical paper here. 2026. Naoki... » read more The post Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "d0b794286238",
+          "coverage": []
+        },
+        {
           "title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
           "url": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control",
           "source": "Semiconductor Engineering",
@@ -1272,6 +1558,21 @@
             "Research"
           ],
           "event_id": "1bbf6cb9d0ec",
+          "coverage": []
+        },
+        {
+          "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+          "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-11-30T21:57:15+00:00",
+          "summary": "Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatch between GPU compute throughput and achievable memory bandwidth has made 2.5-D memory integration a critical bottleneck for future high-performance systems. In this work, we analyze dense TSV integration and... » read more The post Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix) appeared first on Semiconductor Engineering .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "9976aa24d5a5",
           "coverage": []
         },
         {
@@ -1335,7 +1636,7 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control; Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM); Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography; Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control; Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1345,7 +1646,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:27.823628+00:00",
+      "last_success": "2026-12-01T05:27:19.297259+00:00",
       "error": ""
     },
     {
@@ -1354,7 +1655,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:39.738613+00:00",
+      "last_success": "2026-12-01T05:27:32.131753+00:00",
       "error": ""
     },
     {
@@ -1363,7 +1664,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:23.230307+00:00",
+      "last_success": "2026-12-01T05:27:14.844339+00:00",
       "error": ""
     },
     {
@@ -1372,7 +1673,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:24.084071+00:00",
+      "last_success": "2026-12-01T05:27:15.891163+00:00",
       "error": ""
     },
     {
@@ -1381,7 +1682,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:23.874179+00:00",
+      "last_success": "2026-12-01T05:27:15.472583+00:00",
       "error": ""
     },
     {
@@ -1390,7 +1691,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:22.916848+00:00",
+      "last_success": "2026-12-01T05:27:14.441926+00:00",
       "error": ""
     },
     {
@@ -1399,7 +1700,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:22.610683+00:00",
+      "last_success": "2026-12-01T05:27:14.136290+00:00",
       "error": ""
     },
     {
@@ -1408,7 +1709,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:27.600505+00:00",
+      "last_success": "2026-12-01T05:27:18.915732+00:00",
       "error": ""
     },
     {
@@ -1417,7 +1718,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:21.354521+00:00",
+      "last_success": "2026-12-01T05:27:12.602801+00:00",
       "error": ""
     },
     {
@@ -1426,7 +1727,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:27.237258+00:00",
+      "last_success": "2026-12-01T05:27:18.564388+00:00",
       "error": ""
     },
     {
@@ -1435,7 +1736,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:26.764108+00:00",
+      "last_success": "2026-12-01T05:27:18.183475+00:00",
       "error": ""
     },
     {
@@ -1444,7 +1745,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:28.962115+00:00",
+      "last_success": "2026-12-01T05:27:20.553617+00:00",
       "error": ""
     },
     {
@@ -1453,7 +1754,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:28.854420+00:00",
+      "last_success": "2026-12-01T05:27:20.430533+00:00",
       "error": ""
     },
     {
@@ -1462,7 +1763,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:23.663783+00:00",
+      "last_success": "2026-12-01T05:27:15.154279+00:00",
       "error": ""
     },
     {
@@ -1471,7 +1772,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:32.895549+00:00",
+      "last_success": "2026-12-01T05:27:25.346088+00:00",
       "error": ""
     },
     {
@@ -1480,7 +1781,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:21.575648+00:00",
+      "last_success": "2026-12-01T05:27:12.848806+00:00",
       "error": ""
     },
     {
@@ -1489,7 +1790,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:29.462639+00:00",
+      "last_success": "2026-12-01T05:27:21.025152+00:00",
       "error": ""
     },
     {
@@ -1498,7 +1799,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:27.600432+00:00",
+      "last_success": "2026-12-01T05:27:18.915693+00:00",
       "error": ""
     },
     {
@@ -1507,7 +1808,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:25.996025+00:00",
+      "last_success": "2026-12-01T05:27:17.587160+00:00",
       "error": ""
     },
     {
@@ -1516,7 +1817,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:22.043349+00:00",
+      "last_success": "2026-12-01T05:27:13.210867+00:00",
       "error": ""
     },
     {
@@ -1525,7 +1826,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:36.320928+00:00",
+      "last_success": "2026-12-01T05:27:28.727043+00:00",
       "error": ""
     },
     {
@@ -1534,7 +1835,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:25.315609+00:00",
+      "last_success": "2026-12-01T05:27:16.905202+00:00",
       "error": ""
     },
     {
@@ -1543,7 +1844,16 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:22.396555+00:00",
+      "last_success": "2026-12-01T05:27:13.582039+00:00",
+      "error": ""
+    },
+    {
+      "source": "SolarQuarter Middle East",
+      "kind": "feed",
+      "status": "ok",
+      "count": 10,
+      "failures": 0,
+      "last_success": "2026-12-01T05:27:20.135692+00:00",
       "error": ""
     },
     {
@@ -1552,7 +1862,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:21.448038+00:00",
+      "last_success": "2026-12-01T05:27:12.729480+00:00",
       "error": ""
     },
     {
@@ -1561,7 +1871,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:22.207716+00:00",
+      "last_success": "2026-12-01T05:27:13.356485+00:00",
       "error": ""
     },
     {
@@ -1570,7 +1880,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:25.693110+00:00",
+      "last_success": "2026-12-01T05:27:17.277435+00:00",
       "error": ""
     },
     {
@@ -1579,7 +1889,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:28.310899+00:00",
+      "last_success": "2026-12-01T05:27:19.980368+00:00",
       "error": ""
     },
     {
@@ -1588,7 +1898,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:27.599534+00:00",
+      "last_success": "2026-12-01T05:27:18.915030+00:00",
       "error": ""
     },
     {
@@ -1597,7 +1907,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:21.916712+00:00",
+      "last_success": "2026-12-01T05:27:13.123162+00:00",
       "error": ""
     },
     {
@@ -1606,7 +1916,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-11-30T18:16:26.368710+00:00",
+      "last_success": "2026-12-01T05:27:17.885253+00:00",
       "error": ""
     },
     {
@@ -1614,7 +1924,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 14,
+      "failures": 15,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1623,7 +1933,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 14,
+      "failures": 15,
       "last_success": "2026-11-26T17:28:54.004441+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1655,15 +1965,6 @@
       "error": "404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed"
     },
     {
-      "source": "SolarQuarter Middle East",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-11-30T12:29:16.361780+00:00",
-      "error": "403 Client Error: Forbidden for url: https://solarquarter.com/tag/middle-east/feed/"
-    },
-    {
       "source": "T&D World",
       "kind": "feed",
       "status": "error",
@@ -1673,44 +1974,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (4), Semiconductors (3), Energy Storage (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (3), Semiconductors (3), Energy Storage (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "stories": [
       {
-        "title": "Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?",
-        "url": "https://www.powermag.com/data-centers-should-pay-for-grid-upgrades-but-who-owns-the-benefit/",
-        "source": "POWER Magazine",
-        "category": "Power Systems",
-        "published": "2026-11-29T15:09:37+00:00"
-      },
-      {
-        "title": "Chinese inverter maker bundles DC-coupled storage for commercial sites",
-        "url": "https://www.pv-magazine.com/2026/11/28/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites",
+        "title": "Portugal auctions 300 MVA of grid capacity for renewables with co-located storage",
+        "url": "https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-11-28T08:50:00+00:00"
+        "published": "2026-11-30T13:00:00+00:00"
       },
       {
-        "title": "Walking the walk is more important than the climate talk",
-        "url": "https://www.pv-magazine.com/2026/11/28/walking-the-walk-is-more-important-than-the-climate-talk",
+        "title": "EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt",
+        "url": "https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt",
         "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-11-28T05:00:00+00:00"
+        "category": "Lebanon and Middle East",
+        "published": "2026-11-30T12:03:11+00:00"
       },
       {
-        "title": "First Look: Can the Fanttik CAFEIN 11 Bring Real Espresso to Off-Grid Road Trips?",
-        "url": "https://cleantechnica.com/2026/11/29/first-look-can-the-fanttik-cafein-11-bring-real-espresso-to-off-grid-road-trips/",
-        "source": "CleanTechnica",
-        "category": "Renewable Energy",
-        "published": "2026-11-29T16:22:20+00:00"
+        "title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
+        "url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-11-30T21:40:51+00:00"
       },
       {
-        "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
-        "url": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50",
-        "source": "Electrek",
-        "category": "Energy Storage",
-        "published": "2026-11-28T12:58:18+00:00"
+        "title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
+        "url": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-11-30T18:03:47+00:00"
+      },
+      {
+        "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
+        "url": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-11-30T17:48:31+00:00"
       }
     ]
   }

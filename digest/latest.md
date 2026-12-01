@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-11-30T18:16:20.933170+00:00  
+**Generated:** 2026-12-01T05:27:12.157754+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 54 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 74 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (4), Semiconductors (3), Energy Storage (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (3), Semiconductors (3), Energy Storage (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -21,6 +21,12 @@ Portugal has launched a competitive auction for up to 300 MVA of grid injection 
 **Lebanon and Middle East · Worth watching · Score 11 · pv magazine**
 
 The proposed Energy Valley project, developed by Norway's Scatec, will combine a 1.95 GW solar plant with 3.9 GWh of battery storage to deliver at least 100 MWac of round-the-clock power. The post EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt appeared first on pv magazine G
+
+### [Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography](https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography)
+
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+
+Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt “We investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and id
 
 ### [Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control](https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control)
 
@@ -52,23 +58,17 @@ CIP has reached financial close on Mexico’s 864MWdc La Alegría Solar project,
 
 MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.
 
-### [Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)](https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google)
+### [Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone](https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/)
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+**Power Systems · Other developments · Score 9 · POWER Magazine**
 
-Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt “Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM sub
+Fervo Energy’s Cape Station project in Utah began commercial operations on Sept. 30, 2026, marking a significant milestone for enhanced geothermal systems (EGS)—a technology whose development dates to the The post Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal M
 
-### [Hoymiles launches 125 kW/522 kWh four-hour C&I storage system](https://www.pv-magazine.com/2026/11/30/hoymiles-launches-125-kw-522-kwh-four-hour-ci-storage-system)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-The HoyUltra 522A doubles the storage capacity of its predecessor as longer durations become more relevant for commercial and industrial (C&I) sites. The post Hoymiles launches 125 kW/522 kWh four-hour C&I storage system appeared first on pv magazine Global .
-
-### [‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026](https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026)
+### [Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects](https://www.energy-storage.news/japan-orix-hexa-push-forward-ltda-capacity-market-contracted-bess-projects)
 
 **Energy Storage · Other developments · Score 9 · Energy Storage News**
 
-Energy storage has become "the cheapest, fastest, and most reliable way of providing flexibility" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence.
+Grid-scale battery storage projects that won capacity market auctions for low-carbon resources in Japan are taking shape.
 
 ## Lebanon and Middle East — 1 distinct findings, 0 high-signal
 
@@ -80,9 +80,15 @@ Energy storage has become "the cheapest, fastest, and most reliable way of provi
 
 The proposed Energy Valley project, developed by Norway's Scatec, will combine a 1.95 GW solar plant with 3.9 GWh of battery storage to deliver at least 100 MWac of round-the-clock power. The post EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt appeared first on pv magazine G
 
-## Power Systems — 6 distinct findings, 0 high-signal
+## Power Systems — 10 distinct findings, 0 high-signal
 
-6 distinct power systems developments appeared in this time window. Highest-ranked topics: From pipeline to power: What will determine which data center projects get built?; SPP expands with new Colorado member, $22.8B transmission plan; Kit Carson Electric Cooperative Turns to Hydrogen to Extend Its Solar Success. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct power systems developments appeared in this time window. Highest-ranked topics: Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone; From pipeline to power: What will determine which data center projects get built?; Three Genset PM Tips to Keep Mission-Critical Standby Power Available. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone](https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/)
+
+**Power Systems · Other developments · Score 9 · POWER Magazine**
+
+Fervo Energy’s Cape Station project in Utah began commercial operations on Sept. 30, 2026, marking a significant milestone for enhanced geothermal systems (EGS)—a technology whose development dates to the The post Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal M
 
 ### [From pipeline to power: What will determine which data center projects get built?](https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432)
 
@@ -90,21 +96,15 @@ The proposed Energy Valley project, developed by Norway's Scatec, will combine a
 
 Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.
 
-### [SPP expands with new Colorado member, $22.8B transmission plan](https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853)
+### [Three Genset PM Tips to Keep Mission-Critical Standby Power Available](https://www.powermag.com/three-genset-pm-tips-to-keep-mission-critical-standby-power-available/)
 
-**Power Systems · Other developments · Score 7 · Utility Dive**
+**Power Systems · Other developments · Score 7 · POWER Magazine**
 
-Peak electricity demand in the Southwest Power Pool’s territory could grow 90% by 2035, according to the grid operator’s 2026 Integrated Transmission Plan.
+Essential infrastructures, like hospitals or data centers, can’t afford to let severe weather, peak demand, or voltage fluctuations disrupt normal operations for even a moment. Unfortunately, increasing electricity demand and aging grids are making interruptions more likely—spurring facilities to in
 
-### [Kit Carson Electric Cooperative Turns to Hydrogen to Extend Its Solar Success](https://www.powermag.com/kit-carson-electric-cooperative-turns-to-hydrogen-to-extend-its-solar-success/)
+## Renewable Energy — 32 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 6 · POWER Magazine**
-
-Kit Carson Electric Cooperative (KCEC) reached its goal of 100% daytime solar in 2022, well ahead of most utilities. Now the New Mexico co-op is working on the harder half of the challenge: keeping the lights on after sundown. Part of its answer is a 25-MW hydrogen plant on a former Superfund mine s
-
-## Renewable Energy — 24 distinct findings, 0 high-signal
-
-24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Portugal auctions 300 MVA of grid capacity for renewables with co-located storage; US solar module inventories hit record as prices ease ahead of tariffs; CIP reaches financial close on Mexico’s largest solar-plus-storage cluster. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+32 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Portugal auctions 300 MVA of grid capacity for renewables with co-located storage; US solar module inventories hit record as prices ease ahead of tariffs; CIP reaches financial close on Mexico’s largest solar-plus-storage cluster. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Portugal auctions 300 MVA of grid capacity for renewables with co-located storage](https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage)
 
@@ -124,9 +124,9 @@ US solar module inventories reached 589 MW in the third quarter of 2026 as avera
 
 CIP has reached financial close on Mexico’s 864MWdc La Alegría Solar project, featuring a 313MW/1,501MWh battery storage system.
 
-## Energy Storage — 6 distinct findings, 0 high-signal
+## Energy Storage — 9 distinct findings, 0 high-signal
 
-6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maharashtra approves tariffs for 2GW/4GWh BESS procurement; ‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026; Electrify America is gearing up for 800 kW EV charging. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maharashtra approves tariffs for 2GW/4GWh BESS procurement; Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects; ‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Maharashtra approves tariffs for 2GW/4GWh BESS procurement](https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement)
 
@@ -134,17 +134,17 @@ CIP has reached financial close on Mexico’s 864MWdc La Alegría Solar project,
 
 MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.
 
+### [Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects](https://www.energy-storage.news/japan-orix-hexa-push-forward-ltda-capacity-market-contracted-bess-projects)
+
+**Energy Storage · Other developments · Score 9 · Energy Storage News**
+
+Grid-scale battery storage projects that won capacity market auctions for low-carbon resources in Japan are taking shape.
+
 ### [‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026](https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026)
 
 **Energy Storage · Other developments · Score 9 · Energy Storage News**
 
 Energy storage has become "the cheapest, fastest, and most reliable way of providing flexibility" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence.
-
-### [Electrify America is gearing up for 800 kW EV charging](https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging)
-
-**Energy Storage · Other developments · Score 8 · Electrek**
-
-Electrify America announced today that it plans to pilot DC fast chargers capable of delivering up to 800 kW in 2027, build larger charging stations, and continue adding Tesla-style NACS plugs to its existing chargers. more…
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
@@ -162,9 +162,15 @@ Here’s a RoundUp of this week’s must-read articles – we’ll delve into th
 
 Rotor position errors from misalignment, drift, and feedback latency reduce motor torque and increase torque ripple. The post How rotor position accuracy affects motor drive performance appeared first on Power Electronics News .
 
-## Electronics — 8 distinct findings, 0 high-signal
+## Electronics — 11 distinct findings, 0 high-signal
 
-8 distinct electronics developments appeared in this time window. Highest-ranked topics: Solar systems: Grounding truths in lightning and surge protection; UL-217 Smoke Detector Module with Nuisance Detection; Smart home and smart city design: connectivity, power, and security. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada Tackles Lab-to-Fab Skills Gap; Solar systems: Grounding truths in lightning and surge protection; UL-217 Smoke Detector Module with Nuisance Detection. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Canada Tackles Lab-to-Fab Skills Gap](https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap)
+
+**Electronics · Other developments · Score 8 · EE Times**
+
+Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times .
 
 ### [Solar systems: Grounding truths in lightning and surge protection](https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection)
 
@@ -178,15 +184,15 @@ Every PV project should integrate lightning and surge protection systems as stan
 
 Modern smoke alarms must detect multiple fire types quickly while avoiding false alarms caused by everyday activities such as cooking. This paper explains a practical photoelectric reference design that uses dual-wavelength optical sensing and a tested detection algorithm to distinguish smoke and fi
 
-### [Smart home and smart city design: connectivity, power, and security](https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security)
+## Semiconductors — 9 distinct findings, 0 high-signal
 
-**Electronics · Other developments · Score 6 · EDN**
+9 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography; Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control; Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .
+### [Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography](https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography)
 
-## Semiconductors — 7 distinct findings, 0 high-signal
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
 
-7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control; Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM); Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt “We investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and id
 
 ### [Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control](https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control)
 
@@ -199,12 +205,6 @@ Researchers at Korea Institute of Machinery and Materials (KIMM), Hanyang Univer
 **Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
 
 Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co
-
-### [Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)](https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt “Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM sub
 
 ---
 
