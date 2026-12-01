@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-01T09:13:18.113123+00:00  
+**Generated:** 2026-12-01T20:00:28.199562+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 79 · **High-signal candidates:** 0 · **Sources reporting:** 17
+**Distinct events:** 68 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Semiconductors (3), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -22,23 +22,41 @@ Storage should grow with solar and sit wherever panels are installed, ideally in
 
 ZOE Energy Storage has unveiled an integrated EV charging system combining 218.88 kWh of LFP battery storage with 180 kW of DC fast charging capacity. Designed for grid-constrained locations, the system supports grid connections as low as 30 kVA and enables uninterrupted charging during power outage
 
+### [Germany sets out solar tariff and grid connection reforms](https://www.pv-magazine.com/2026/12/01/germany-sets-out-solar-tariff-and-grid-connection-reforms)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Germany’s governing coalition has agreed on changes to the Renewable Energy Sources Act (EEG) that would retain fixed feed-in tariffs for rooftop solar systems up to 20 kW for five years, while introducing new grid connection limits for renewable energy projects. The post Germany sets out solar tari
+
 ### [Samsung SDI announces breakthrough in extending sodium-ion battery lifespan](https://www.pv-magazine.com/2026/12/01/samsung-sdi-announces-breakthrough-in-extending-sodium-ion-battery-lifespan)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
 Samsung SDI has developed an anode-free sodium metal battery that retained 95.02% of its initial capacity after 500 cycles at 0.5 C. The 2.3 Ah cell achieved an initial coulombic efficiency of 93.1%, demonstrating the technology’s potential for scalable production, according to the manufacturer. The
 
-### [Portugal auctions 300 MVA of grid capacity for renewables with co-located storage](https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage)
+### [HSBC buys ib vogt’s Australian business with 4 GW pipeline](https://www.pv-magazine.com/2026/12/01/hsbc-buys-ib-vogts-australian-business-with-4-gw-pipeline)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-Portugal has launched a competitive auction for up to 300 MVA of grid injection capacity for renewable energy projects paired with battery storage, requiring batteries with at least four hours of storage duration and power equal to at least 20% of the awarded capacity. The post Portugal auctions 300
+HSBC Asset Management is acquiring German developer ib vogt’s Australian business, gaining a 4 GW pipeline of solar, battery energy storage system (BESS) and hybrid projects across New South Wales, Victoria and Tasmania. The post HSBC buys ib vogt’s Australian business with 4 GW pipeline appeared fi
 
-### [EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt](https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt)
+### [Australia Bets on Batteries to Advance Energy Transition](https://www.powermag.com/australia-bets-on-batteries-to-advance-energy-transition/)
 
-**Lebanon and Middle East · Worth watching · Score 11 · pv magazine**
+**Power Systems · Worth watching · Score 10 · POWER Magazine**
 
-The proposed Energy Valley project, developed by Norway's Scatec, will combine a 1.95 GW solar plant with 3.9 GWh of battery storage to deliver at least 100 MWac of round-the-clock power. The post EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt appeared first on pv magazine G
+An energy storage project, located at the site of a massive soon-to-be-closed coal-fired power plant, is an award-winning example of how one country is modernizing its power grid. Australia over the past 25 The post Australia Bets on Batteries to Advance Energy Transition appeared first on POWER Mag
+
+### [US imported PV module prices spiked before tariff deadline](https://www.pv-magazine.com/2026/12/01/us-imported-pv-module-prices-spiked-before-tariff-deadline)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+US imported solar module prices rose 43% in July, ahead of Dec. 4 Section 232 tariffs on polysilicon products, according to solar market data provider Anza. The post US imported PV module prices spiked before tariff deadline appeared first on pv magazine Global .
+
+### [EU Batteries Regulation’s Article 14 turns BESS health data into a contracting issue](https://www.energy-storage.news/eu-batteries-regulations-article-14-turns-bess-health-data-into-a-contracting-issue)
+
+**Energy Storage · Worth watching · Score 10 · Energy Storage News**
+
+The EU Batteries Regulation gives battery energy storage owners and anyone acting for them the right to read state-of-health data.
 
 ### [Worldlight launches composite solar module frames for offshore, desert PV](https://www.pv-magazine.com/2026/12/01/worldlight-launches-composite-solar-module-frames-for-offshore-desert-pv)
 
@@ -52,37 +70,21 @@ The glass-fiber-reinforced polyurethane frames reportedly withstand 9,000 hours 
 
 An international research team has developed a flexible perovskite-CIGS tandem solar cell based on a novel molecular interlayer that improves charge extraction and reduces recombination losses. The device achieved a certified efficiency of 27.58% and retained 94.2% of its initial efficiency after 5,
 
-### [Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography](https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography)
+## Power Systems — 14 distinct findings, 0 high-signal
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+14 distinct power systems developments appeared in this time window. Highest-ranked topics: Australia Bets on Batteries to Advance Energy Transition; Renewable Properties Signs PPAs For PG&E Solar Projects in California; Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt “We investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and id
+### [Australia Bets on Batteries to Advance Energy Transition](https://www.powermag.com/australia-bets-on-batteries-to-advance-energy-transition/)
 
-### [Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control](https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control)
+**Power Systems · Worth watching · Score 10 · POWER Magazine**
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+An energy storage project, located at the site of a massive soon-to-be-closed coal-fired power plant, is an award-winning example of how one country is modernizing its power grid. Australia over the past 25 The post Australia Bets on Batteries to Advance Energy Transition appeared first on POWER Mag
 
-Researchers at Korea Institute of Machinery and Materials (KIMM), Hanyang University, Sungkyunkwan University et al. published “Thickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scale Atomic-Layer-Controlled WS2 for Reservoir Computing.” Abstract Excerpt “Neuromorphic optoelectronic hard
+### [Renewable Properties Signs PPAs For PG&E Solar Projects in California](https://www.powermag.com/renewable-properties-signs-ppas-for-pge-solar-projects-in-california/)
 
-### [Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)](https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm)
+**Power Systems · Other developments · Score 9 · POWER Magazine**
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
-
-Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co
-
-## Lebanon and Middle East — 1 distinct findings, 0 high-signal
-
-1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt](https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt)
-
-**Lebanon and Middle East · Worth watching · Score 11 · pv magazine**
-
-The proposed Energy Valley project, developed by Norway's Scatec, will combine a 1.95 GW solar plant with 3.9 GWh of battery storage to deliver at least 100 MWac of round-the-clock power. The post EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt appeared first on pv magazine G
-
-## Power Systems — 11 distinct findings, 0 high-signal
-
-11 distinct power systems developments appeared in this time window. Highest-ranked topics: Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone; From pipeline to power: What will determine which data center projects get built?; Three Genset PM Tips to Keep Mission-Critical Standby Power Available. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+A California-based group that specializes in developing and investing in distributed electrical infrastructure projects said it has signed power purchase agreements (PPAs) aligned with four new solar power installations in that state. Renewable Properties on December 1 said the PPAs are with Pacific
 
 ### [Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone](https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/)
 
@@ -90,21 +92,9 @@ The proposed Energy Valley project, developed by Norway's Scatec, will combine a
 
 Fervo Energy’s Cape Station project in Utah began commercial operations on Sept. 30, 2026, marking a significant milestone for enhanced geothermal systems (EGS)—a technology whose development dates to the The post Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal M
 
-### [From pipeline to power: What will determine which data center projects get built?](https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432)
+## Renewable Energy — 32 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 8 · Utility Dive**
-
-Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.
-
-### [Three Genset PM Tips to Keep Mission-Critical Standby Power Available](https://www.powermag.com/three-genset-pm-tips-to-keep-mission-critical-standby-power-available/)
-
-**Power Systems · Other developments · Score 7 · POWER Magazine**
-
-Essential infrastructures, like hospitals or data centers, can’t afford to let severe weather, peak demand, or voltage fluctuations disrupt normal operations for even a moment. Unfortunately, increasing electricity demand and aging grids are making interruptions more likely—spurring facilities to in
-
-## Renewable Energy — 38 distinct findings, 0 high-signal
-
-38 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Researchers propose module-integrated batteries to curb grid expansion; ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations; Samsung SDI announces breakthrough in extending sodium-ion battery lifespan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+32 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Researchers propose module-integrated batteries to curb grid expansion; ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations; Germany sets out solar tariff and grid connection reforms. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Researchers propose module-integrated batteries to curb grid expansion](https://www.pv-magazine.com/2026/12/01/researchers-propose-module-integrated-batteries-to-curb-grid-expansion)
 
@@ -118,15 +108,21 @@ Storage should grow with solar and sit wherever panels are installed, ideally in
 
 ZOE Energy Storage has unveiled an integrated EV charging system combining 218.88 kWh of LFP battery storage with 180 kW of DC fast charging capacity. Designed for grid-constrained locations, the system supports grid connections as low as 30 kVA and enables uninterrupted charging during power outage
 
-### [Samsung SDI announces breakthrough in extending sodium-ion battery lifespan](https://www.pv-magazine.com/2026/12/01/samsung-sdi-announces-breakthrough-in-extending-sodium-ion-battery-lifespan)
+### [Germany sets out solar tariff and grid connection reforms](https://www.pv-magazine.com/2026/12/01/germany-sets-out-solar-tariff-and-grid-connection-reforms)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
-Samsung SDI has developed an anode-free sodium metal battery that retained 95.02% of its initial capacity after 500 cycles at 0.5 C. The 2.3 Ah cell achieved an initial coulombic efficiency of 93.1%, demonstrating the technology’s potential for scalable production, according to the manufacturer. The
+Germany’s governing coalition has agreed on changes to the Renewable Energy Sources Act (EEG) that would retain fixed feed-in tariffs for rooftop solar systems up to 20 kW for five years, while introducing new grid connection limits for renewable energy projects. The post Germany sets out solar tari
 
-## Energy Storage — 8 distinct findings, 0 high-signal
+## Energy Storage — 7 distinct findings, 0 high-signal
 
-8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects; ‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026; Fluence to retrofit 408MWh AC-coupled BESS at Victoria’s Glenrowan solar PV plant in Australia. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: EU Batteries Regulation’s Article 14 turns BESS health data into a contracting issue; Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects; Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [EU Batteries Regulation’s Article 14 turns BESS health data into a contracting issue](https://www.energy-storage.news/eu-batteries-regulations-article-14-turns-bess-health-data-into-a-contracting-issue)
+
+**Energy Storage · Worth watching · Score 10 · Energy Storage News**
+
+The EU Batteries Regulation gives battery energy storage owners and anyone acting for them the right to read state-of-health data.
 
 ### [Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects](https://www.energy-storage.news/japan-orix-hexa-push-forward-ltda-capacity-market-contracted-bess-projects)
 
@@ -134,53 +130,37 @@ Samsung SDI has developed an anode-free sodium metal battery that retained 95.02
 
 Grid-scale battery storage projects that won capacity market auctions for low-carbon resources in Japan are taking shape.
 
-### [‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026](https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026)
-
-**Energy Storage · Other developments · Score 9 · Energy Storage News**
-
-Energy storage has become "the cheapest, fastest, and most reliable way of providing flexibility" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence.
-
-### [Fluence to retrofit 408MWh AC-coupled BESS at Victoria’s Glenrowan solar PV plant in Australia](https://www.energy-storage.news/fluence-to-retrofit-408mwh-ac-coupled-bess-at-victorias-glenrowan-solar-pv-plant-in-australia)
+### [Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America](https://www.energy-storage.news/grenergy-copenhagen-infrastructure-partners-advance-gwh-scale-solar-plus-storage-developments-in-latin-america)
 
 **Energy Storage · Other developments · Score 8 · Energy Storage News**
 
-Fluence will supply a 408MWh battery energy storage system (BESS) to be retrofitted to an operating solar PV plant in Victoria, Australia.
-
-## Control and Automation — 2 distinct findings, 0 high-signal
-
-2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Predictive Operation of Multi-Energy Systems in Sequential Markets: A Case Study; Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Predictive Operation of Multi-Energy Systems in Sequential Markets: A Case Study](https://arxiv.org/abs/2611.41855v1)
-
-**Control and Automation · Other developments · Score 7 · arXiv Search: Renewables and Storage**
-
-We study the dispatching of multi-modal energy systems (MMES) from a sequential market perspective based on hierarchical Model Predictive Control (MPC). In a sequential setting, an upper level determines the purchased electrical power from the day-ahead market, followed by a lower-level MPC responsi
-
-### [Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion](https://arxiv.org/abs/2611.41370v1)
-
-**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
-
-Trajectory optimization is fundamental to robotics and model predictive control (MPC), but in contact-rich or nonconvex settings, it often behaves as a local method whose outcome is dominated by initialization. Moreover, many tasks are intrinsically multi-modal, admitting several qualitatively disti
+CIP has closed financing on a gigawatt-hour-scale solar-plus-storage project in Mexico, while Grenergy has launched a hybrid solar development platform in Peru.
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
-2 distinct power electronics developments appeared in this time window. Highest-ranked topics: TI TPS563200 Synchronous Buck Converter, 200-mm Single-Crystal Diamond, Optimizing power delivery in AI data centers: Power Electronics Week Insights; How rotor position accuracy affects motor drive performance. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry; ST Adds Industrial and Automotive 80V Power MOSFETs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [TI TPS563200 Synchronous Buck Converter, 200-mm Single-Crystal Diamond, Optimizing power delivery in AI data centers: Power Electronics Week Insights](https://www.powerelectronicsnews.com/ti-tps563200-synchronous-buck-converter-200-mm-single-crystal-diamond-optimizing-power-delivery-in-ai-data-centers-power-electronics-week-insights)
+### [PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry](https://www.powerelectronicsnews.com/pcim-india-2026-what-to-watch-as-india-builds-its-power-semiconductor-industry)
 
 **Power Electronics · Other developments · Score 8 · Power Electronics News**
 
-Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on TI TPS563200 Synchronous Buck Converter, 200-mm Single-Crystal Diamond, Optimizing power delivery in AI data centers! The post TI TPS563200 Synchronous Buck Converter, 200-mm Single-Crystal Diamond, Opti
+PCIM India 2026 examines which power semiconductor stages, from design to qualification, India can handle today. The post PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry appeared first on Power Electronics News .
 
-### [How rotor position accuracy affects motor drive performance](https://www.powerelectronicsnews.com/how-rotor-position-accuracy-affects-motor-drive-performance)
+### [ST Adds Industrial and Automotive 80V Power MOSFETs](https://www.powerelectronicsnews.com/st-adds-industrial-and-automotive-80v-power-mosfets)
 
 **Power Electronics · Other developments · Score 6 · Power Electronics News**
 
-Rotor position errors from misalignment, drift, and feedback latency reduce motor torque and increase torque ripple. The post How rotor position accuracy affects motor drive performance appeared first on Power Electronics News .
+The 80V STripFET F8 devices offer up to 220A drain current and low gate charge for efficient, high-density power conversion. The post ST Adds Industrial and Automotive 80V Power MOSFETs appeared first on Power Electronics News .
 
-## Electronics — 9 distinct findings, 0 high-signal
+## Electronics — 10 distinct findings, 0 high-signal
 
-9 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada Tackles Lab-to-Fab Skills Gap; UL-217 Smoke Detector Module with Nuisance Detection; Smart home and smart city design: connectivity, power, and security. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct electronics developments appeared in this time window. Highest-ranked topics: Before Quantum Computers Scale, Someone Has to Test the Chips; Canada Tackles Lab-to-Fab Skills Gap; Direct 800V-to-6V Conversion for AI Compute Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Before Quantum Computers Scale, Someone Has to Test the Chips](https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips)
+
+**Electronics · Other developments · Score 8 · EE Times**
+
+QuantaMap and OrangeQS are tackling complementary problems: measuring qubit performance and finding the physical defects that might explain it. The post Before Quantum Computers Scale, Someone Has to Test the Chips appeared first on EE Times .
 
 ### [Canada Tackles Lab-to-Fab Skills Gap](https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap)
 
@@ -188,21 +168,15 @@ Rotor position errors from misalignment, drift, and feedback latency reduce moto
 
 Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times .
 
-### [UL-217 Smoke Detector Module with Nuisance Detection](https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection)
+### [Direct 800V-to-6V Conversion for AI Compute Infrastructure](https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure)
 
-**Electronics · Other developments · Score 7 · EE Times**
+**Electronics · Other developments · Score 6 · EE Times**
 
-Modern smoke alarms must detect multiple fire types quickly while avoiding false alarms caused by everyday activities such as cooking. This paper explains a practical photoelectric reference design that uses dual-wavelength optical sensing and a tested detection algorithm to distinguish smoke and fi
+AI’s rapid expansion is transforming the electrical architecture of data centers as demands from all components are driving rack power levels beyond what can be served by coventional server infrastrucutures. Read how a direct 800V to 6V conversion solution eliminates intermediate 48V and 12V stages 
 
-### [Smart home and smart city design: connectivity, power, and security](https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security)
+## Semiconductors — 3 distinct findings, 0 high-signal
 
-**Electronics · Other developments · Score 6 · EDN**
-
-Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .
-
-## Semiconductors — 8 distinct findings, 0 high-signal
-
-8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography; Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control; Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography; Chip Industry Technical Paper Roundup: Dec. 1; Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography](https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography)
 
@@ -210,17 +184,17 @@ Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engi
 
 Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt “We investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and id
 
-### [Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control](https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control)
+### [Chip Industry Technical Paper Roundup: Dec. 1](https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1)
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-Researchers at Korea Institute of Machinery and Materials (KIMM), Hanyang University, Sungkyunkwan University et al. published “Thickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scale Atomic-Layer-Controlled WS2 for Reservoir Computing.” Abstract Excerpt “Neuromorphic optoelectronic hard
+Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technic
 
-### [Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)](https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm)
+### [Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)](https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix)
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co
+Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatch between GPU compute throughput and achievable memory bandwidth has made 2.5-D memory integration a cr
 
 ---
 
