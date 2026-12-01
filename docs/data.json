@@ -1,18 +1,68 @@
 {
-  "generated": "2026-12-01T05:27:12.157754+00:00",
+  "generated": "2026-12-01T09:13:18.113123+00:00",
   "window_hours": 24,
-  "window_start": "2026-11-30T05:27:12.157754+00:00",
+  "window_start": "2026-11-30T09:13:18.113123+00:00",
   "stats": {
-    "events": 74,
+    "events": 79,
     "high": 0,
-    "sources_reporting": 14,
-    "categories": 7,
-    "records_inserted": 46,
+    "sources_reporting": 17,
+    "categories": 8,
+    "records_inserted": 18,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "Researchers propose module-integrated batteries to curb grid expansion",
+      "url": "https://www.pv-magazine.com/2026/12/01/researchers-propose-module-integrated-batteries-to-curb-grid-expansion",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-01T08:45:00+00:00",
+      "summary": "Storage should grow with solar and sit wherever panels are installed, ideally inside the modules themselves, to stop grid reinforcement from becoming the main brake on PV expansion, say researchers at Forschungszentrum Jülich and Technical University of Berlin. The post Researchers propose module-integrated batteries to curb grid expansion appeared first on pv magazine Global .",
+      "score": 12,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage",
+        "Research"
+      ],
+      "event_id": "5fbe642354d3",
+      "coverage": []
+    },
+    {
+      "title": "ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations",
+      "url": "https://www.pv-magazine.com/2026/12/01/zoe-energy-storage-unveils-battery-integrated-ev-charger-for-grid-constrained-locations",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-01T07:34:20+00:00",
+      "summary": "ZOE Energy Storage has unveiled an integrated EV charging system combining 218.88 kWh of LFP battery storage with 180 kW of DC fast charging capacity. Designed for grid-constrained locations, the system supports grid connections as low as 30 kVA and enables uninterrupted charging during power outages, subject to available battery energy. The post ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations appeared first on pv magazine Global .",
+      "score": 12,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Energy Storage"
+      ],
+      "event_id": "6f040c9010fb",
+      "coverage": []
+    },
+    {
+      "title": "Samsung SDI announces breakthrough in extending sodium-ion battery lifespan",
+      "url": "https://www.pv-magazine.com/2026/12/01/samsung-sdi-announces-breakthrough-in-extending-sodium-ion-battery-lifespan",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-01T07:18:01+00:00",
+      "summary": "Samsung SDI has developed an anode-free sodium metal battery that retained 95.02% of its initial capacity after 500 cycles at 0.5 C. The 2.3 Ah cell achieved an initial coulombic efficiency of 93.1%, demonstrating the technology’s potential for scalable production, according to the manufacturer. The post Samsung SDI announces breakthrough in extending sodium-ion battery lifespan appeared first on pv magazine Global .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Energy Storage",
+        "Research"
+      ],
+      "event_id": "dedfcf9b5299",
+      "coverage": []
+    },
     {
       "title": "Portugal auctions 300 MVA of grid capacity for renewables with co-located storage",
       "url": "https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage",
@@ -44,6 +94,36 @@
         "Energy Storage"
       ],
       "event_id": "88b5ff38af77",
+      "coverage": []
+    },
+    {
+      "title": "Worldlight launches composite solar module frames for offshore, desert PV",
+      "url": "https://www.pv-magazine.com/2026/12/01/worldlight-launches-composite-solar-module-frames-for-offshore-desert-pv",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-01T07:58:24+00:00",
+      "summary": "The glass-fiber-reinforced polyurethane frames reportedly withstand 9,000 hours of salt spray testing and feature a tensile strength of at least 1,000 MPa. Their carbon footprint is 77% lower than that of conventional Chinese-made aluminum frames, according to the manufacturer. The post Worldlight launches composite solar module frames for offshore, desert PV appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "b05d08dcf17e",
+      "coverage": []
+    },
+    {
+      "title": "Flexible perovskite-CIGS tandem solar cell achieves 28.21% efficiency",
+      "url": "https://www.pv-magazine.com/2026/12/01/flexible-perovskite-cigs-tandem-solar-cell-achieves-28-21-efficiency",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-01T06:28:15+00:00",
+      "summary": "An international research team has developed a flexible perovskite-CIGS tandem solar cell based on a novel molecular interlayer that improves charge extraction and reduces recombination losses. The device achieved a certified efficiency of 27.58% and retained 94.2% of its initial efficiency after 5,000 bending cycles. The post Flexible perovskite-CIGS tandem solar cell achieves 28.21% efficiency appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "dce44e5af61e",
       "coverage": []
     },
     {
@@ -93,83 +173,6 @@
       ],
       "event_id": "b2926044114f",
       "coverage": []
-    },
-    {
-      "title": "US solar module inventories hit record as prices ease ahead of tariffs",
-      "url": "https://www.pv-magazine.com/2026/11/30/us-solar-module-inventories-hit-record-as-prices-ease-ahead-of-tariffs",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-11-30T15:45:00+00:00",
-      "summary": "US solar module inventories reached 589 MW in the third quarter of 2026 as average transaction prices eased to $0.35/W, with buyers stocking up ahead of Dec. 4 minimum import prices, according to A1 SolarStore. The post US solar module inventories hit record as prices ease ahead of tariffs appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "49b5f366ef19",
-      "coverage": []
-    },
-    {
-      "title": "CIP reaches financial close on Mexico’s largest solar-plus-storage cluster",
-      "url": "https://www.pv-tech.org/cip-reaches-financial-close-on-mexicos-largest-solar-plus-storage-cluster/",
-      "source": "PV Tech",
-      "category": "Renewable Energy",
-      "published": "2026-11-30T14:31:10+00:00",
-      "summary": "CIP has reached financial close on Mexico’s 864MWdc La Alegría Solar project, featuring a 313MW/1,501MWh battery storage system.",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "76949fc98dce",
-      "coverage": []
-    },
-    {
-      "title": "Maharashtra approves tariffs for 2GW/4GWh BESS procurement",
-      "url": "https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement",
-      "source": "Energy Storage News",
-      "category": "Energy Storage",
-      "published": "2026-11-30T08:30:00+00:00",
-      "summary": "MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Energy Storage"
-      ],
-      "event_id": "1e272c0f4b1b",
-      "coverage": []
-    },
-    {
-      "title": "Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone",
-      "url": "https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-01T05:11:52+00:00",
-      "summary": "Fervo Energy’s Cape Station project in Utah began commercial operations on Sept. 30, 2026, marking a significant milestone for enhanced geothermal systems (EGS)—a technology whose development dates to the The post Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone appeared first on POWER Magazine .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "4715c82fcfb1",
-      "coverage": []
-    },
-    {
-      "title": "Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects",
-      "url": "https://www.energy-storage.news/japan-orix-hexa-push-forward-ltda-capacity-market-contracted-bess-projects",
-      "source": "Energy Storage News",
-      "category": "Energy Storage",
-      "published": "2026-12-01T03:58:20+00:00",
-      "summary": "Grid-scale battery storage projects that won capacity market auctions for low-carbon resources in Japan are taking shape.",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Energy Storage"
-      ],
-      "event_id": "21007f55aa66",
-      "coverage": []
     }
   ],
   "categories": [
@@ -217,7 +220,7 @@
     },
     {
       "name": "Power Systems",
-      "count": 10,
+      "count": 11,
       "high": 0,
       "top": [
         {
@@ -389,6 +392,21 @@
           "coverage": []
         },
         {
+          "title": "An Accurate Optimal Power Flow for AC-DC Distribution Net- work with Distributed Energy Resources",
+          "url": "https://arxiv.org/abs/2611.41569v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-11-30T16:33:08+00:00",
+          "summary": "Optimal power flow (OPF) analysis in power system networks is challenging due to nonlinear power-flow relations and network characteristics. In addi- tion, the high integration of distributed energy resources (DERs) adds an additional layer of complexity. Conventional nonlinear programming (NLP)- based OPF models suffer from infeasibility and computational challenges, with no guarantee of optimality. To address these issues, this article proposes an NLP-OPF model based on sequential quadratic programming to ensure an accurate solution for AC-DC distribution networks with high DER integra- tion. The solution of the proposed model is compared with those of a convex SOCP-OPF model and an interior-point method OPF model to demonstrate its accuracy and performance. The proposed model is simulated and evalu- ated across multiple distribution systems, considering high DER integration scenarios. The analysis demonstrates that the proposed NLP-OPF model is scalable to large, extensive networks ",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "39cf5b5b86aa",
+          "coverage": []
+        },
+        {
           "title": "Why most MRO RFPs miss the point",
           "url": "https://www.utilitydive.com/spons/why-most-mro-rfps-miss-the-point/874859",
           "source": "Utility Dive",
@@ -415,64 +433,116 @@
           "coverage": []
         }
       ],
-      "narrative": "10 distinct power systems developments appeared in this time window. Highest-ranked topics: Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone; From pipeline to power: What will determine which data center projects get built?; Three Genset PM Tips to Keep Mission-Critical Standby Power Available. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone; From pipeline to power: What will determine which data center projects get built?; Three Genset PM Tips to Keep Mission-Critical Standby Power Available. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 32,
+      "count": 38,
       "high": 0,
       "top": [
         {
-          "title": "Portugal auctions 300 MVA of grid capacity for renewables with co-located storage",
-          "url": "https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage",
+          "title": "Researchers propose module-integrated batteries to curb grid expansion",
+          "url": "https://www.pv-magazine.com/2026/12/01/researchers-propose-module-integrated-batteries-to-curb-grid-expansion",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-11-30T13:00:00+00:00",
-          "summary": "Portugal has launched a competitive auction for up to 300 MVA of grid injection capacity for renewable energy projects paired with battery storage, requiring batteries with at least four hours of storage duration and power equal to at least 20% of the awarded capacity. The post Portugal auctions 300 MVA of grid capacity for renewables with co-located storage appeared first on pv magazine Global .",
-          "score": 11,
+          "published": "2026-12-01T08:45:00+00:00",
+          "summary": "Storage should grow with solar and sit wherever panels are installed, ideally inside the modules themselves, to stop grid reinforcement from becoming the main brake on PV expansion, say researchers at Forschungszentrum Jülich and Technical University of Berlin. The post Researchers propose module-integrated batteries to curb grid expansion appeared first on pv magazine Global .",
+          "score": 12,
           "priority": "Worth watching",
           "interests": [
             "Power Systems",
             "Renewable Energy",
-            "Energy Storage"
+            "Energy Storage",
+            "Research"
           ],
-          "event_id": "18ef6354e89c",
+          "event_id": "5fbe642354d3",
           "coverage": []
         },
         {
-          "title": "US solar module inventories hit record as prices ease ahead of tariffs",
-          "url": "https://www.pv-magazine.com/2026/11/30/us-solar-module-inventories-hit-record-as-prices-ease-ahead-of-tariffs",
+          "title": "ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations",
+          "url": "https://www.pv-magazine.com/2026/12/01/zoe-energy-storage-unveils-battery-integrated-ev-charger-for-grid-constrained-locations",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-11-30T15:45:00+00:00",
-          "summary": "US solar module inventories reached 589 MW in the third quarter of 2026 as average transaction prices eased to $0.35/W, with buyers stocking up ahead of Dec. 4 minimum import prices, according to A1 SolarStore. The post US solar module inventories hit record as prices ease ahead of tariffs appeared first on pv magazine Global .",
-          "score": 10,
+          "published": "2026-12-01T07:34:20+00:00",
+          "summary": "ZOE Energy Storage has unveiled an integrated EV charging system combining 218.88 kWh of LFP battery storage with 180 kW of DC fast charging capacity. Designed for grid-constrained locations, the system supports grid connections as low as 30 kVA and enables uninterrupted charging during power outages, subject to available battery energy. The post ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations appeared first on pv magazine Global .",
+          "score": 12,
           "priority": "Worth watching",
           "interests": [
-            "Renewable Energy"
+            "Power Systems",
+            "Energy Storage"
           ],
-          "event_id": "49b5f366ef19",
+          "event_id": "6f040c9010fb",
           "coverage": []
         },
         {
-          "title": "CIP reaches financial close on Mexico’s largest solar-plus-storage cluster",
-          "url": "https://www.pv-tech.org/cip-reaches-financial-close-on-mexicos-largest-solar-plus-storage-cluster/",
-          "source": "PV Tech",
+          "title": "Samsung SDI announces breakthrough in extending sodium-ion battery lifespan",
+          "url": "https://www.pv-magazine.com/2026/12/01/samsung-sdi-announces-breakthrough-in-extending-sodium-ion-battery-lifespan",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-11-30T14:31:10+00:00",
-          "summary": "CIP has reached financial close on Mexico’s 864MWdc La Alegría Solar project, featuring a 313MW/1,501MWh battery storage system.",
-          "score": 10,
+          "published": "2026-12-01T07:18:01+00:00",
+          "summary": "Samsung SDI has developed an anode-free sodium metal battery that retained 95.02% of its initial capacity after 500 cycles at 0.5 C. The 2.3 Ah cell achieved an initial coulombic efficiency of 93.1%, demonstrating the technology’s potential for scalable production, according to the manufacturer. The post Samsung SDI announces breakthrough in extending sodium-ion battery lifespan appeared first on pv magazine Global .",
+          "score": 11,
           "priority": "Worth watching",
           "interests": [
-            "Renewable Energy",
-            "Energy Storage"
+            "Energy Storage",
+            "Research"
           ],
-          "event_id": "76949fc98dce",
+          "event_id": "dedfcf9b5299",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Researchers propose module-integrated batteries to curb grid expansion",
+          "url": "https://www.pv-magazine.com/2026/12/01/researchers-propose-module-integrated-batteries-to-curb-grid-expansion",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-01T08:45:00+00:00",
+          "summary": "Storage should grow with solar and sit wherever panels are installed, ideally inside the modules themselves, to stop grid reinforcement from becoming the main brake on PV expansion, say researchers at Forschungszentrum Jülich and Technical University of Berlin. The post Researchers propose module-integrated batteries to curb grid expansion appeared first on pv magazine Global .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage",
+            "Research"
+          ],
+          "event_id": "5fbe642354d3",
+          "coverage": []
+        },
+        {
+          "title": "ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations",
+          "url": "https://www.pv-magazine.com/2026/12/01/zoe-energy-storage-unveils-battery-integrated-ev-charger-for-grid-constrained-locations",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-01T07:34:20+00:00",
+          "summary": "ZOE Energy Storage has unveiled an integrated EV charging system combining 218.88 kWh of LFP battery storage with 180 kW of DC fast charging capacity. Designed for grid-constrained locations, the system supports grid connections as low as 30 kVA and enables uninterrupted charging during power outages, subject to available battery energy. The post ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations appeared first on pv magazine Global .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "6f040c9010fb",
+          "coverage": []
+        },
+        {
+          "title": "Samsung SDI announces breakthrough in extending sodium-ion battery lifespan",
+          "url": "https://www.pv-magazine.com/2026/12/01/samsung-sdi-announces-breakthrough-in-extending-sodium-ion-battery-lifespan",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-01T07:18:01+00:00",
+          "summary": "Samsung SDI has developed an anode-free sodium metal battery that retained 95.02% of its initial capacity after 500 cycles at 0.5 C. The 2.3 Ah cell achieved an initial coulombic efficiency of 93.1%, demonstrating the technology’s potential for scalable production, according to the manufacturer. The post Samsung SDI announces breakthrough in extending sodium-ion battery lifespan appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage",
+            "Research"
+          ],
+          "event_id": "dedfcf9b5299",
+          "coverage": []
+        },
+        {
           "title": "Portugal auctions 300 MVA of grid capacity for renewables with co-located storage",
           "url": "https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage",
           "source": "pv magazine",
@@ -487,6 +557,36 @@
             "Energy Storage"
           ],
           "event_id": "18ef6354e89c",
+          "coverage": []
+        },
+        {
+          "title": "Worldlight launches composite solar module frames for offshore, desert PV",
+          "url": "https://www.pv-magazine.com/2026/12/01/worldlight-launches-composite-solar-module-frames-for-offshore-desert-pv",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-01T07:58:24+00:00",
+          "summary": "The glass-fiber-reinforced polyurethane frames reportedly withstand 9,000 hours of salt spray testing and feature a tensile strength of at least 1,000 MPa. Their carbon footprint is 77% lower than that of conventional Chinese-made aluminum frames, according to the manufacturer. The post Worldlight launches composite solar module frames for offshore, desert PV appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "b05d08dcf17e",
+          "coverage": []
+        },
+        {
+          "title": "Flexible perovskite-CIGS tandem solar cell achieves 28.21% efficiency",
+          "url": "https://www.pv-magazine.com/2026/12/01/flexible-perovskite-cigs-tandem-solar-cell-achieves-28-21-efficiency",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-01T06:28:15+00:00",
+          "summary": "An international research team has developed a flexible perovskite-CIGS tandem solar cell based on a novel molecular interlayer that improves charge extraction and reduces recombination losses. The device achieved a certified efficiency of 27.58% and retained 94.2% of its initial efficiency after 5,000 bending cycles. The post Flexible perovskite-CIGS tandem solar cell achieves 28.21% efficiency appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "dce44e5af61e",
           "coverage": []
         },
         {
@@ -518,6 +618,22 @@
             "Energy Storage"
           ],
           "event_id": "76949fc98dce",
+          "coverage": []
+        },
+        {
+          "title": "Italian railway operator seeks to acquire solar plants to power its substations",
+          "url": "https://www.pv-magazine.com/2026/12/01/italian-railway-operator-seeks-to-acquire-solar-plants-to-power-its-substations",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-01T06:52:57+00:00",
+          "summary": "FS Energy has issued a call for expressions of interest targeting PV projects with a minimum capacity of 20 MW. Eligible installations must be located within 10 km of designated electrical substations and be operational by June 30, 2028. The post Italian railway operator seeks to acquire solar plants to power its substations appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "e9888587a0dc",
           "coverage": []
         },
         {
@@ -568,34 +684,18 @@
           "coverage": []
         },
         {
-          "title": "Sinko launches R32 heat pump system for commercial buildings",
-          "url": "https://www.pv-magazine.com/2026/11/30/sinko-launches-r32-heat-pump-system-for-commercial-buildings",
+          "title": "The U.S. will break 10% of electricity from solar in the coming months",
+          "url": "https://www.pv-magazine.com/2026/12/01/the-u-s-will-break-10-of-electricity-from-solar-in-the-coming-months",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-11-30T09:08:20+00:00",
-          "summary": "The Japanese manufacturer has developed a heat pump system combining outdoor units with direct expansion air handling units. The new product reportedly reduces refrigerant charge by an average of 21% compared to conventional R410A-based systems. The post Sinko launches R32 heat pump system for commercial buildings appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-01T05:59:41+00:00",
+          "summary": "Through the end of September on a rolling 12-month basis, the US has generated 9.66% of its electricity from solar photovoltaics. The share is projected to break 10% in January or February 2027. The post The U.S. will break 10% of electricity from solar in the coming months appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "cb20f5b296af",
-          "coverage": []
-        },
-        {
-          "title": "Study shows ‘catastrophic structural failure’ of HDPE floats at Brazilian floating PV plants",
-          "url": "https://www.pv-magazine.com/2026/11/30/study-shows-catastrophic-structural-failure-of-hdpe-floats-at-brazilian-floating-pv-plants",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-11-30T08:28:00+00:00",
-          "summary": "Brazilian researchers have analyzed HDPE floats from two floating solar plants after five years of operation, identifying significant differences in molecular architecture, oxidative stability, and mechanical performance. Their findings could help improve material selection and long-term reliability assessments for floating PV systems. The post Study shows ‘catastrophic structural failure’ of HDPE floats at Brazilian floating PV plants appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "90391653cd40",
+          "event_id": "71ca38c937ee",
           "coverage": []
         },
         {
@@ -629,18 +729,19 @@
           "coverage": []
         },
         {
-          "title": "IPVF, Voltec Solar commission pilot production line for perovskite-silicon tandem modules",
-          "url": "https://www.pv-magazine.com/2026/11/30/ipvf-voltec-solar-commission-pilot-production-line-for-perovskite-silicon-tandem-modules",
+          "title": "Correct core system key for installers looking to change up office habits",
+          "url": "https://www.pv-magazine.com/2026/12/01/correct-core-system-key-for-installers-looking-to-change-up-office-habits",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-11-30T07:45:48+00:00",
-          "summary": "The €30 million ($32.7 million) project aims to validate manufacturing processes ahead of a potential transition to commercial production in Alsace. Further research will focus on optimizing perovskite formulations, with a rooftop demonstrator planned for mid-2027. The post IPVF, Voltec Solar commission pilot production line for perovskite-silicon tandem modules appeared first on pv magazine Global .",
-          "score": 8,
+          "published": "2026-12-01T05:57:03+00:00",
+          "summary": "The pitch many solar and battery installers are hearing is this: move quoting, scheduling, stock, rebates, customer messages and invoicing onto one platform, add AI on top, and the back office takes care of itself. While it sounds appealing, a staggered approach can be more effective. The post Correct core system key for installers looking to change up office habits appeared first on pv magazine Global .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy"
+            "Renewable Energy",
+            "Energy Storage"
           ],
-          "event_id": "f26c60208dd9",
+          "event_id": "3be192c45f4e",
           "coverage": []
         },
         {
@@ -738,19 +839,18 @@
           "coverage": []
         },
         {
-          "title": "Denmark proposes large-scale solar park",
-          "url": "https://www.pv-magazine.com/2026/11/30/denmark-proposes-large-scale-solar-park",
+          "title": "Philippines looks to lower rooftop solar installations costs",
+          "url": "https://www.pv-magazine.com/2026/12/01/philippines-looks-to-lower-rooftop-solar-installations-costs",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-11-30T09:01:44+00:00",
-          "summary": "A 757-hectare area in northern Denmark could accommodate solar PV and battery storage installations with annual electricity generation of up to 757 GWh. The post Denmark proposes large-scale solar park appeared first on pv magazine Global .",
-          "score": 7,
+          "published": "2026-12-01T09:10:21+00:00",
+          "summary": "The Philippine government is looking to reduce upfront costs and bureaucratic barriers for households installing rooftop solar, with state-owned institutions exploring new financing options. The post Philippines looks to lower rooftop solar installations costs appeared first on pv magazine Global .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Energy Storage"
+            "Renewable Energy"
           ],
-          "event_id": "476e35b2f875",
+          "event_id": "d21046feb182",
           "coverage": []
         },
         {
@@ -843,6 +943,21 @@
             "Renewable Energy"
           ],
           "event_id": "d8c4f9220499",
+          "coverage": []
+        },
+        {
+          "title": "‘Heat Pump Cubes’ offer plug-and-play solution for residential heating retrofits",
+          "url": "https://www.pv-magazine.com/2026/12/01/heat-pump-cubes-offer-plug-and-play-solution-for-residential-heating-retrofits",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-01T06:11:26+00:00",
+          "summary": "German housing company Vonovia is deploying prefabricated Heat Pump Cubes that enable heating system replacements within a single day. The company aims to install more than 1,000 units across Germany by 2030, supplying heat to over 20,000 apartments. The post ‘Heat Pump Cubes’ offer plug-and-play solution for residential heating retrofits appeared first on pv magazine Global .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "b11f4c5ca962",
           "coverage": []
         },
         {
@@ -964,28 +1079,13 @@
           "coverage": []
         }
       ],
-      "narrative": "32 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Portugal auctions 300 MVA of grid capacity for renewables with co-located storage; US solar module inventories hit record as prices ease ahead of tariffs; CIP reaches financial close on Mexico’s largest solar-plus-storage cluster. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "38 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Researchers propose module-integrated batteries to curb grid expansion; ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations; Samsung SDI announces breakthrough in extending sodium-ion battery lifespan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 9,
+      "count": 8,
       "high": 0,
       "top": [
-        {
-          "title": "Maharashtra approves tariffs for 2GW/4GWh BESS procurement",
-          "url": "https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-11-30T08:30:00+00:00",
-          "summary": "MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "1e272c0f4b1b",
-          "coverage": []
-        },
         {
           "title": "Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects",
           "url": "https://www.energy-storage.news/japan-orix-hexa-push-forward-ltda-capacity-market-contracted-bess-projects",
@@ -1017,24 +1117,25 @@
           ],
           "event_id": "dec8d82259e9",
           "coverage": []
+        },
+        {
+          "title": "Fluence to retrofit 408MWh AC-coupled BESS at Victoria’s Glenrowan solar PV plant in Australia",
+          "url": "https://www.energy-storage.news/fluence-to-retrofit-408mwh-ac-coupled-bess-at-victorias-glenrowan-solar-pv-plant-in-australia",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-01T00:11:58+00:00",
+          "summary": "Fluence will supply a 408MWh battery energy storage system (BESS) to be retrofitted to an operating solar PV plant in Victoria, Australia.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "f51448ccdc42",
+          "coverage": []
         }
       ],
       "items": [
-        {
-          "title": "Maharashtra approves tariffs for 2GW/4GWh BESS procurement",
-          "url": "https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-11-30T08:30:00+00:00",
-          "summary": "MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "1e272c0f4b1b",
-          "coverage": []
-        },
         {
           "title": "Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects",
           "url": "https://www.energy-storage.news/japan-orix-hexa-push-forward-ltda-capacity-market-contracted-bess-projects",
@@ -1161,7 +1262,77 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maharashtra approves tariffs for 2GW/4GWh BESS procurement; Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects; ‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects; ‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026; Fluence to retrofit 408MWh AC-coupled BESS at Victoria’s Glenrowan solar PV plant in Australia. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Control and Automation",
+      "count": 2,
+      "high": 0,
+      "top": [
+        {
+          "title": "Predictive Operation of Multi-Energy Systems in Sequential Markets: A Case Study",
+          "url": "https://arxiv.org/abs/2611.41855v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Control and Automation",
+          "published": "2026-11-30T18:42:09+00:00",
+          "summary": "We study the dispatching of multi-modal energy systems (MMES) from a sequential market perspective based on hierarchical Model Predictive Control (MPC). In a sequential setting, an upper level determines the purchased electrical power from the day-ahead market, followed by a lower-level MPC responsible for the dispatching of the multi-energy system according to the continuous trading. Our case study consists in an MMES in Hanover, Germany, with electrical and heat demands as well as photovoltaic and wind energy generation, storage and coupling elements. We show that the hierarchical MPC solution can be embedded within the European market and German market area to provide a judicious dispatching of the MMES, also under imperfect uncertainty forecast. In particular, we discuss a reasonable choice for the prediction horizons and the effect of the forecast on the total incurring cost.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "d48cba6dadd6",
+          "coverage": []
+        },
+        {
+          "title": "Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion",
+          "url": "https://arxiv.org/abs/2611.41370v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-11-30T15:12:48+00:00",
+          "summary": "Trajectory optimization is fundamental to robotics and model predictive control (MPC), but in contact-rich or nonconvex settings, it often behaves as a local method whose outcome is dominated by initialization. Moreover, many tasks are intrinsically multi-modal, admitting several qualitatively distinct high-quality solution families that single-trajectory optimizers or unimodal sampling distributions tend to miss. We propose Multi-Modal Trajectory Optimization via Diffusion (MToD), a training-free framework that casts trajectory optimization as sampling from a Boltzmann distribution over control sequences and solves it using a denoising-style reverse diffusion process. Rather than learning a denoiser or differentiating through dynamics, MToD estimates diffusion scores via Monte Carlo importance weighting from physics-simulator rollouts, enabling coarse-to-fine global exploration while naturally preserving multiple modes. Building on this sampler, MToD warm-started MPC decouples offline",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "eddf5afb0dbf",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Predictive Operation of Multi-Energy Systems in Sequential Markets: A Case Study",
+          "url": "https://arxiv.org/abs/2611.41855v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Control and Automation",
+          "published": "2026-11-30T18:42:09+00:00",
+          "summary": "We study the dispatching of multi-modal energy systems (MMES) from a sequential market perspective based on hierarchical Model Predictive Control (MPC). In a sequential setting, an upper level determines the purchased electrical power from the day-ahead market, followed by a lower-level MPC responsible for the dispatching of the multi-energy system according to the continuous trading. Our case study consists in an MMES in Hanover, Germany, with electrical and heat demands as well as photovoltaic and wind energy generation, storage and coupling elements. We show that the hierarchical MPC solution can be embedded within the European market and German market area to provide a judicious dispatching of the MMES, also under imperfect uncertainty forecast. In particular, we discuss a reasonable choice for the prediction horizons and the effect of the forecast on the total incurring cost.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "d48cba6dadd6",
+          "coverage": []
+        },
+        {
+          "title": "Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion",
+          "url": "https://arxiv.org/abs/2611.41370v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-11-30T15:12:48+00:00",
+          "summary": "Trajectory optimization is fundamental to robotics and model predictive control (MPC), but in contact-rich or nonconvex settings, it often behaves as a local method whose outcome is dominated by initialization. Moreover, many tasks are intrinsically multi-modal, admitting several qualitatively distinct high-quality solution families that single-trajectory optimizers or unimodal sampling distributions tend to miss. We propose Multi-Modal Trajectory Optimization via Diffusion (MToD), a training-free framework that casts trajectory optimization as sampling from a Boltzmann distribution over control sequences and solves it using a denoising-style reverse diffusion process. Rather than learning a denoiser or differentiating through dynamics, MToD estimates diffusion scores via Monte Carlo importance weighting from physics-simulator rollouts, enabling coarse-to-fine global exploration while naturally preserving multiple modes. Building on this sampler, MToD warm-started MPC decouples offline",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "eddf5afb0dbf",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Predictive Operation of Multi-Energy Systems in Sequential Markets: A Case Study; Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1235,7 +1406,7 @@
     },
     {
       "name": "Electronics",
-      "count": 11,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -1254,21 +1425,6 @@
           "coverage": []
         },
         {
-          "title": "Solar systems: Grounding truths in lightning and surge protection",
-          "url": "https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-11-30T08:37:38+00:00",
-          "summary": "Every PV project should integrate lightning and surge protection systems as standard practice, not optional add ons. The post Solar systems: Grounding truths in lightning and surge protection appeared first on EDN .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "74ba70dbedae",
-          "coverage": []
-        },
-        {
           "title": "UL-217 Smoke Detector Module with Nuisance Detection",
           "url": "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection",
           "source": "EE Times",
@@ -1279,6 +1435,19 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "747a6cee1a4b",
+          "coverage": []
+        },
+        {
+          "title": "Smart home and smart city design: connectivity, power, and security",
+          "url": "https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-11-30T15:30:56+00:00",
+          "summary": "Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "206790a86f91",
           "coverage": []
         }
       ],
@@ -1296,21 +1465,6 @@
             "Semiconductors"
           ],
           "event_id": "030c27cf4336",
-          "coverage": []
-        },
-        {
-          "title": "Solar systems: Grounding truths in lightning and surge protection",
-          "url": "https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-11-30T08:37:38+00:00",
-          "summary": "Every PV project should integrate lightning and surge protection systems as standard practice, not optional add ons. The post Solar systems: Grounding truths in lightning and surge protection appeared first on EDN .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "74ba70dbedae",
           "coverage": []
         },
         {
@@ -1424,26 +1578,13 @@
           ],
           "event_id": "eef924f914ad",
           "coverage": []
-        },
-        {
-          "title": "LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT",
-          "url": "https://www.eetimes.com/lorawan-reaches-150-million-connected-devices-with-low-power-iot",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-11-30T08:30:00+00:00",
-          "summary": "With 150 million connected devices, LoRaWAN is expanding across cities seeking low-cost IoT networks and greater data sovereignty. The post LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "64f1f571cab3",
-          "coverage": []
         }
       ],
-      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada Tackles Lab-to-Fab Skills Gap; Solar systems: Grounding truths in lightning and surge protection; UL-217 Smoke Detector Module with Nuisance Detection. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada Tackles Lab-to-Fab Skills Gap; UL-217 Smoke Detector Module with Nuisance Detection; Smart home and smart city design: connectivity, power, and security. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
-      "count": 9,
+      "count": 8,
       "high": 0,
       "top": [
         {
@@ -1545,6 +1686,22 @@
           "coverage": []
         },
         {
+          "title": "Chip Industry Technical Paper Roundup: Dec. 1",
+          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-01T08:01:06+00:00",
+          "summary": "Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technical Paper Roundup: Dec. 1 appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "6b5cb7a0875f",
+          "coverage": []
+        },
+        {
           "title": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)",
           "url": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google",
           "source": "Semiconductor Engineering",
@@ -1604,39 +1761,9 @@
           ],
           "event_id": "2603f81325bc",
           "coverage": []
-        },
-        {
-          "title": "Balancing Customization And Standardization In RISC-V Designs",
-          "url": "https://semiengineering.com/balancing-customization-and-standardization-in-risc-v-designs",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-11-30T08:01:28+00:00",
-          "summary": "Unique instructions promise differentiation, but rigid kernels and fragmented toolchains can trap users. The post Balancing Customization And Standardization In RISC-V Designs appeared first on Semiconductor Engineering .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "547f27ceddb9",
-          "coverage": []
-        },
-        {
-          "title": "Strategic Challenges And Options For Nvidia",
-          "url": "https://semiengineering.com/strategic-challenges-and-options-for-nvidia",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-11-30T08:01:48+00:00",
-          "summary": "Jensen is back. Now what? The post Strategic Challenges And Options For Nvidia appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "9fa9ebceedd5",
-          "coverage": []
         }
       ],
-      "narrative": "9 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography; Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control; Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography; Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control; Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1646,7 +1773,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:19.297259+00:00",
+      "last_success": "2026-12-01T09:13:26.103509+00:00",
       "error": ""
     },
     {
@@ -1655,7 +1782,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:32.131753+00:00",
+      "last_success": "2026-12-01T09:13:37.983726+00:00",
       "error": ""
     },
     {
@@ -1664,7 +1791,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:14.844339+00:00",
+      "last_success": "2026-12-01T09:13:20.862625+00:00",
       "error": ""
     },
     {
@@ -1673,7 +1800,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:15.891163+00:00",
+      "last_success": "2026-12-01T09:13:21.584237+00:00",
       "error": ""
     },
     {
@@ -1682,7 +1809,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:15.472583+00:00",
+      "last_success": "2026-12-01T09:13:21.337110+00:00",
       "error": ""
     },
     {
@@ -1691,7 +1818,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:14.441926+00:00",
+      "last_success": "2026-12-01T09:13:20.530968+00:00",
       "error": ""
     },
     {
@@ -1700,7 +1827,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:14.136290+00:00",
+      "last_success": "2026-12-01T09:13:20.247388+00:00",
       "error": ""
     },
     {
@@ -1709,7 +1836,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:18.915732+00:00",
+      "last_success": "2026-12-01T09:13:25.752162+00:00",
       "error": ""
     },
     {
@@ -1718,7 +1845,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:12.602801+00:00",
+      "last_success": "2026-12-01T09:13:18.583646+00:00",
       "error": ""
     },
     {
@@ -1727,7 +1854,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:18.564388+00:00",
+      "last_success": "2026-12-01T09:13:25.287890+00:00",
       "error": ""
     },
     {
@@ -1736,7 +1863,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:18.183475+00:00",
+      "last_success": "2026-12-01T09:13:24.500294+00:00",
       "error": ""
     },
     {
@@ -1745,7 +1872,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:20.553617+00:00",
+      "last_success": "2026-12-01T09:13:27.437943+00:00",
       "error": ""
     },
     {
@@ -1754,7 +1881,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:20.430533+00:00",
+      "last_success": "2026-12-01T09:13:27.299774+00:00",
       "error": ""
     },
     {
@@ -1763,7 +1890,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:15.154279+00:00",
+      "last_success": "2026-12-01T09:13:21.143799+00:00",
       "error": ""
     },
     {
@@ -1772,7 +1899,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:25.346088+00:00",
+      "last_success": "2026-12-01T09:13:31.215219+00:00",
       "error": ""
     },
     {
@@ -1781,7 +1908,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:12.848806+00:00",
+      "last_success": "2026-12-01T09:13:18.930773+00:00",
       "error": ""
     },
     {
@@ -1790,7 +1917,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:21.025152+00:00",
+      "last_success": "2026-12-01T09:13:27.858501+00:00",
       "error": ""
     },
     {
@@ -1799,7 +1926,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:18.915693+00:00",
+      "last_success": "2026-12-01T09:13:25.752102+00:00",
       "error": ""
     },
     {
@@ -1808,7 +1935,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:17.587160+00:00",
+      "last_success": "2026-12-01T09:13:23.442406+00:00",
       "error": ""
     },
     {
@@ -1817,7 +1944,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:13.210867+00:00",
+      "last_success": "2026-12-01T09:13:19.381487+00:00",
       "error": ""
     },
     {
@@ -1826,7 +1953,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:28.727043+00:00",
+      "last_success": "2026-12-01T09:13:34.585563+00:00",
       "error": ""
     },
     {
@@ -1835,7 +1962,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:16.905202+00:00",
+      "last_success": "2026-12-01T09:13:22.464086+00:00",
       "error": ""
     },
     {
@@ -1844,7 +1971,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:13.582039+00:00",
+      "last_success": "2026-12-01T09:13:19.899633+00:00",
       "error": ""
     },
     {
@@ -1853,7 +1980,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:20.135692+00:00",
+      "last_success": "2026-12-01T09:13:26.998841+00:00",
       "error": ""
     },
     {
@@ -1862,7 +1989,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:12.729480+00:00",
+      "last_success": "2026-12-01T09:13:18.728666+00:00",
       "error": ""
     },
     {
@@ -1871,7 +1998,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:13.356485+00:00",
+      "last_success": "2026-12-01T09:13:19.625470+00:00",
       "error": ""
     },
     {
@@ -1880,7 +2007,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:17.277435+00:00",
+      "last_success": "2026-12-01T09:13:22.984953+00:00",
       "error": ""
     },
     {
@@ -1889,7 +2016,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:19.980368+00:00",
+      "last_success": "2026-12-01T09:13:26.826786+00:00",
       "error": ""
     },
     {
@@ -1898,7 +2025,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:18.915030+00:00",
+      "last_success": "2026-12-01T09:13:25.751054+00:00",
       "error": ""
     },
     {
@@ -1907,7 +2034,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:13.123162+00:00",
+      "last_success": "2026-12-01T09:13:19.245043+00:00",
       "error": ""
     },
     {
@@ -1916,7 +2043,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-01T05:27:17.885253+00:00",
+      "last_success": "2026-12-01T09:13:23.836263+00:00",
       "error": ""
     },
     {
@@ -1924,7 +2051,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 15,
+      "failures": 16,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1933,7 +2060,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 15,
+      "failures": 16,
       "last_success": "2026-11-26T17:28:54.004441+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1974,7 +2101,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (3), Semiconductors (3), Energy Storage (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Semiconductors (3), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-01",
     "stories": [
