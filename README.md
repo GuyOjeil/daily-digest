@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-02T12:51:08.128484+00:00  
+**Generated:** 2026-12-02T15:54:52.026257+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 54 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 67 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (1), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -28,6 +28,12 @@ Utility offering plug-in solar kit including panels, microinverter, cables and m
 
 Business plans from Great Britain’s five distribution network operators (DNOs) reveal major uplift in planned spending as network expansion, asset maintenance and increased electrification all drive cost. The post UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid inv
 
+### [Amperon Launches Forecast Platform for PJM Electricity Prices](https://www.powermag.com/amperon-launches-forecast-platform-for-pjm-electricity-prices/)
+
+**Power Systems · Worth watching · Score 10 · POWER Magazine**
+
+Amperon, an artificial intelligence (AI)-powered forecasting and energy analytics platform for the power industry, announced the launch of the group’s day-ahead and real-time electricity price forecasts for PJM Interconnection, the grid and wholesale electricity market operator serving all or parts 
+
 ### [Global solar nears 650 GW in 2026 while 15% U.S. tariffs and China energy standards reshape supply](https://www.pv-magazine.com/2026/12/02/global-solar-nears-650-gw-in-2026-while-15-u-s-tariffs-and-china-energy-standards-reshape-supply)
 
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
@@ -46,39 +52,33 @@ Power Roll's flexible perovskite solar technology relies on an indium-free, back
 
 BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual increase in average lithium-ion (Li-ion) battery pack prices.
 
-### [HSBC buys ib vogt’s Australian business with 4 GW pipeline](https://www.pv-magazine.com/2026/12/01/hsbc-buys-ib-vogts-australian-business-with-4-gw-pipeline)
+### [Can AI Master the Art of Analog Design?](https://www.eetimes.com/can-ai-master-the-art-of-analog-design)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Electronics · Other developments · Score 9 · EE Times**
 
-HSBC Asset Management is acquiring German developer ib vogt’s Australian business, gaining a 4 GW pipeline of solar, battery energy storage system (BESS) and hybrid projects across New South Wales, Victoria and Tasmania. The post HSBC buys ib vogt’s Australian business with 4 GW pipeline appeared fi
+Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .
 
-### [Australia Bets on Batteries to Advance Energy Transition](https://www.powermag.com/australia-bets-on-batteries-to-advance-energy-transition/)
+### [India’s MNRE revises approved list of solar cell manufacturers adding Gopin’s 2GW capacity](https://www.pv-tech.org/mnres-almm-list-ii-revision-approved-solar-cell-capacity-past-15gw/)
 
-**Power Systems · Worth watching · Score 10 · POWER Magazine**
+**Renewable Energy · Other developments · Score 9 · PV Tech**
 
-An energy storage project, located at the site of a massive soon-to-be-closed coal-fired power plant, is an award-winning example of how one country is modernizing its power grid. Australia over the past 25 The post Australia Bets on Batteries to Advance Energy Transition appeared first on POWER Mag
+MNRE’s 15th ALMM revision adds 2,018 MW to Gopin Semicon’s capacity and updates specifications for four existing manufacturers.
 
-### [US imported PV module prices spiked before tariff deadline](https://www.pv-magazine.com/2026/12/01/us-imported-pv-module-prices-spiked-before-tariff-deadline)
-
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-US imported solar module prices rose 43% in July, ahead of Dec. 4 Section 232 tariffs on polysilicon products, according to solar market data provider Anza. The post US imported PV module prices spiked before tariff deadline appeared first on pv magazine Global .
-
-### [BayWa r.e. to become independent company, rebrand as Neo r.e.](https://www.pv-magazine.com/2026/12/02/baywa-r-e-to-become-independent-company-rebrand-as-neo-r-e)
+### [Japanese pilot puts perovskite solar cells on high-voltage power cabinets](https://www.pv-magazine.com/2026/12/02/japanese-pilot-puts-perovskite-cells-on-high-voltage-power-cabinets)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
-BayWa r.e. will rebrand as Neo r.e. on March 1, 2027, as part of its planned transition to independence. The company will retain its focus on wind, solar and battery storage project development, while its solar and energy trading businesses will continue to operate under the BayWa r.e. brand. The po
+A Japanese electrical equipment maker has started a two- to three-year test of perovskite solar cells mounted on the outside of its own high-voltage receiving equipment, to see whether the cabinets found at factories and commercial buildings could serve as sites for the technology. The post Japanese
 
-## Power Systems — 14 distinct findings, 0 high-signal
+## Power Systems — 15 distinct findings, 0 high-signal
 
-14 distinct power systems developments appeared in this time window. Highest-ranked topics: Australia Bets on Batteries to Advance Energy Transition; Renewable Properties Signs PPAs For PG&E Solar Projects in California; Beyond the Alert: Why Asset Performance Management Alone Isn’t Enough for Comprehensive OM. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+15 distinct power systems developments appeared in this time window. Highest-ranked topics: Amperon Launches Forecast Platform for PJM Electricity Prices; Renewable Properties Signs PPAs For PG&E Solar Projects in California; Using Periodic DGA Monitoring to Guide Transformer Asset Decisions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Australia Bets on Batteries to Advance Energy Transition](https://www.powermag.com/australia-bets-on-batteries-to-advance-energy-transition/)
+### [Amperon Launches Forecast Platform for PJM Electricity Prices](https://www.powermag.com/amperon-launches-forecast-platform-for-pjm-electricity-prices/)
 
 **Power Systems · Worth watching · Score 10 · POWER Magazine**
 
-An energy storage project, located at the site of a massive soon-to-be-closed coal-fired power plant, is an award-winning example of how one country is modernizing its power grid. Australia over the past 25 The post Australia Bets on Batteries to Advance Energy Transition appeared first on POWER Mag
+Amperon, an artificial intelligence (AI)-powered forecasting and energy analytics platform for the power industry, announced the launch of the group’s day-ahead and real-time electricity price forecasts for PJM Interconnection, the grid and wholesale electricity market operator serving all or parts 
 
 ### [Renewable Properties Signs PPAs For PG&E Solar Projects in California](https://www.powermag.com/renewable-properties-signs-ppas-for-pge-solar-projects-in-california/)
 
@@ -86,15 +86,15 @@ An energy storage project, located at the site of a massive soon-to-be-closed co
 
 A California-based group that specializes in developing and investing in distributed electrical infrastructure projects said it has signed power purchase agreements (PPAs) aligned with four new solar power installations in that state. Renewable Properties on December 1 said the PPAs are with Pacific
 
-### [Beyond the Alert: Why Asset Performance Management Alone Isn’t Enough for Comprehensive OM](https://www.powermag.com/beyond-the-alert-why-asset-performance-management-alone-isnt-enough-for-comprehensive-om/)
+### [Using Periodic DGA Monitoring to Guide Transformer Asset Decisions](https://www.powermag.com/using-periodic-dga-monitoring-to-guide-transformer-asset-decisions/)
 
 **Power Systems · Other developments · Score 8 · POWER Magazine**
 
-Clean energy, especially solar and storage, has become some of the most cost-competitive sources of new generation. And while that achievement brings opportunity, it also means added pressure. As the leveled cost of energy (LCOE) of solar and storage falls, the margins of projects get tighter, inclu
+After abnormal laboratory results raised concern about an aging Duke Energy transformer, continuous dissolved gas analysis (DGA) helped engineers track the developing trend and plan replacement for a The post Using Periodic DGA Monitoring to Guide Transformer Asset Decisions appeared first on POWER 
 
-## Renewable Energy — 22 distinct findings, 0 high-signal
+## Renewable Energy — 21 distinct findings, 0 high-signal
 
-22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Allegro unveils 800 kWh microemulsion flow battery; British Gas launches plug-in solar kits for UK households; UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid investment. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Allegro unveils 800 kWh microemulsion flow battery; British Gas launches plug-in solar kits for UK households; UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid investment. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Allegro unveils 800 kWh microemulsion flow battery](https://www.pv-magazine.com/2026/12/02/allegro-launches-800-kwh-microemulsion-flow-battery)
 
@@ -114,9 +114,9 @@ Utility offering plug-in solar kit including panels, microinverter, cables and m
 
 Business plans from Great Britain’s five distribution network operators (DNOs) reveal major uplift in planned spending as network expansion, asset maintenance and increased electrification all drive cost. The post UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid inv
 
-## Energy Storage — 6 distinct findings, 0 high-signal
+## Energy Storage — 7 distinct findings, 0 high-signal
 
-6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids; 6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids; 6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026](https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026)
 
@@ -136,43 +136,75 @@ Seven solar-plus-storage projects with a combined 6.5GWh of battery capacity hav
 
 Factorial Energy (NASDAQ: FAC) has now entered into agreements with 6 of the top 10 global automakers to advance its all-solid-state EV battery platform. Its solid-state battery tech is designed for a potential energy density of up to 450 Wh/kg and has been proven in the real world, achieving over 7
 
+## Control and Automation — 1 distinct findings, 0 high-signal
+
+1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Model Predictive Control with Spatial Semantic Pointers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Model Predictive Control with Spatial Semantic Pointers](https://arxiv.org/abs/2612.02137v1)
+
+**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+
+Model-predictive control (MPC) requires repeated path integral evaluation, which is computationally expensive and difficult to parallelize on conventional hardware. Prior neuromorphic approaches to MPC accelerate the optimization step directly, but remain limited to convex, quadratic cost functions.
+
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
-2 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry; ST Adds Industrial and Automotive 80V Power MOSFETs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors; Toshiba Introduces 80V eFuse IC for 48V Power Line Protection. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry](https://www.powerelectronicsnews.com/pcim-india-2026-what-to-watch-as-india-builds-its-power-semiconductor-industry)
+### [Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors](https://www.powerelectronicsnews.com/smart-coils-a-solution-to-uneven-voltage-stress-distribution-in-sic-driven-ac-motors)
 
-**Power Electronics · Other developments · Score 8 · Power Electronics News**
+**Power Electronics · Other developments · Score 7 · Power Electronics News**
 
-PCIM India 2026 examines which power semiconductor stages, from design to qualification, India can handle today. The post PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry appeared first on Power Electronics News .
+In this article, we look at an adaptive mitigation technique to stress distribution using smart coils that feature a fast GaN switch. The post Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors appeared first on Power Electronics News .
 
-### [ST Adds Industrial and Automotive 80V Power MOSFETs](https://www.powerelectronicsnews.com/st-adds-industrial-and-automotive-80v-power-mosfets)
+### [Toshiba Introduces 80V eFuse IC for 48V Power Line Protection](https://www.powerelectronicsnews.com/toshiba-introduces-80v-efuse-ic-for-48v-power-line-protection)
 
 **Power Electronics · Other developments · Score 6 · Power Electronics News**
 
-The 80V STripFET F8 devices offer up to 220A drain current and low gate charge for efficient, high-density power conversion. The post ST Adds Industrial and Automotive 80V Power MOSFETs appeared first on Power Electronics News .
+Toshiba’s 80V TCKE1401NM integrates multiple protection and monitoring functions for compact 24V, 48V and 54V power systems. The post Toshiba Introduces 80V eFuse IC for 48V Power Line Protection appeared first on Power Electronics News .
 
-## Electronics — 10 distinct findings, 0 high-signal
+## Electronics — 15 distinct findings, 0 high-signal
 
-10 distinct electronics developments appeared in this time window. Highest-ranked topics: Low-Power HF Transmitter Design: Building Your Own RF Circuits; HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops; Embedded Embraces AI Agents For Development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+15 distinct electronics developments appeared in this time window. Highest-ranked topics: Can AI Master the Art of Analog Design?; Inside the Search for New Chip Materials; Configuring PIR sensor system with low-battery alert. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Low-Power HF Transmitter Design: Building Your Own RF Circuits](https://www.eenewseurope.com/en/low-power-hf-transmitter-design-building-your-own-rf-circuits/)
+### [Can AI Master the Art of Analog Design?](https://www.eetimes.com/can-ai-master-the-art-of-analog-design)
 
-**Electronics · Other developments · Score 8 · eeNews Europe**
+**Electronics · Other developments · Score 9 · EE Times**
 
-Have you ever built a circuit that behaved differently from what you expected? In high-frequency (HF) transmitter design, even the length of a component lead or the capacitance of an oscilloscope probe can influence circuit performance. In his new book, Practical Low-Power HF Transmitter Design, Dog
+Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .
 
-### [HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops](https://www.eetimes.com/hipeac-2027-sees-surge-in-research-papers-and-corporate-workshops)
+### [Inside the Search for New Chip Materials](https://www.eetimes.com/inside-the-search-for-new-chip-materials)
 
-**Electronics · Other developments · Score 7 · EE Times**
+**Electronics · Other developments · Score 8 · EE Times**
 
-The leading European HPC conference experiences rising corporate demand, more research submissions from China, and visa hurdles for international attendees. The post HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops appeared first on EE Times .
+AI startups are racing to discover new chip materials, but turning simulations into manufacturable materials remains the real test. The post Inside the Search for New Chip Materials appeared first on EE Times .
 
-### [Embedded Embraces AI Agents For Development](https://www.eetimes.com/embedded-embraces-ai-agents-for-development)
+### [Configuring PIR sensor system with low-battery alert](https://www.edn.com/configuring-pir-sensor-system-with-low-battery-alert)
 
-**Electronics · Other developments · Score 7 · EE Times**
+**Electronics · Other developments · Score 8 · EDN**
 
-AI agents are reshaping embedded design, from part selection to code migration, while engineers stay in control. The post Embedded Embraces AI Agents For Development appeared first on EE Times .
+Here is a step-by-step walkthrough of a passive infrared (PIR) sensor design built around a mixed-signal IC. The post Configuring PIR sensor system with low-battery alert appeared first on EDN .
+
+## Semiconductors — 6 distinct findings, 0 high-signal
+
+6 distinct semiconductors developments appeared in this time window. Highest-ranked topics: What It Will Take To Trust AI In Chip Design; Blog Review: Dec. 2; Prepared For The Quantum Age. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [What It Will Take To Trust AI In Chip Design](https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design)
+
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+
+EDA companies are becoming watchdogs of trust as AI agents take on more aspects of design. The post What It Will Take To Trust AI In Chip Design appeared first on Semiconductor Engineering .
+
+### [Blog Review: Dec. 2](https://semiengineering.com/blog-review-dec-2-3)
+
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
+
+Securing PCIe traffic; multi-die design; functional safety language; cryptography and AI; data center bottlenecks; satellite signal acquisition; microarchitecture analysis. The post Blog Review: Dec. 2 appeared first on Semiconductor Engineering .
+
+### [Prepared For The Quantum Age](https://semiengineering.com/prepared-for-the-quantum-age)
+
+**Semiconductors · Other developments · Score 6 · Semiconductor Engineering**
+
+The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantum cryptography, including market opportunities, industrial applications, and policy considerations. The post Prepared For The Quantum Age appeared first on Semiconductor Engineering .
 
 ---
 

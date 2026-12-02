@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-02T12:51:08.128484+00:00",
+  "generated": "2026-12-02T15:54:52.026257+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-01T12:51:08.128484+00:00",
+  "window_start": "2026-12-01T15:54:52.026257+00:00",
   "stats": {
-    "events": 54,
+    "events": 67,
     "high": 0,
-    "sources_reporting": 13,
-    "categories": 5,
-    "records_inserted": 30,
-    "fetched": 318,
-    "sources_failed": 11,
+    "sources_reporting": 14,
+    "categories": 7,
+    "records_inserted": 50,
+    "fetched": 350,
+    "sources_failed": 7,
     "source_checks": 37
   },
   "top": [
@@ -62,6 +62,21 @@
       "coverage": []
     },
     {
+      "title": "Amperon Launches Forecast Platform for PJM Electricity Prices",
+      "url": "https://www.powermag.com/amperon-launches-forecast-platform-for-pjm-electricity-prices/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-02T15:26:34+00:00",
+      "summary": "Amperon, an artificial intelligence (AI)-powered forecasting and energy analytics platform for the power industry, announced the launch of the group’s day-ahead and real-time electricity price forecasts for PJM Interconnection, the grid and wholesale electricity market operator serving all or parts of 13 states and Washington, D.C. Amperon on December 2 said the price forecasts will […] The post Amperon Launches Forecast Platform for PJM Electricity Prices appeared first on POWER Magazine .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems"
+      ],
+      "event_id": "1e1664b17e84",
+      "coverage": []
+    },
+    {
       "title": "Global solar nears 650 GW in 2026 while 15% U.S. tariffs and China energy standards reshape supply",
       "url": "https://www.pv-magazine.com/2026/12/02/global-solar-nears-650-gw-in-2026-while-15-u-s-tariffs-and-china-energy-standards-reshape-supply",
       "source": "pv magazine",
@@ -107,89 +122,71 @@
       "coverage": []
     },
     {
-      "title": "HSBC buys ib vogt’s Australian business with 4 GW pipeline",
-      "url": "https://www.pv-magazine.com/2026/12/01/hsbc-buys-ib-vogts-australian-business-with-4-gw-pipeline",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-01T15:30:00+00:00",
-      "summary": "HSBC Asset Management is acquiring German developer ib vogt’s Australian business, gaining a 4 GW pipeline of solar, battery energy storage system (BESS) and hybrid projects across New South Wales, Victoria and Tasmania. The post HSBC buys ib vogt’s Australian business with 4 GW pipeline appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
+      "title": "Can AI Master the Art of Analog Design?",
+      "url": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design",
+      "source": "EE Times",
+      "category": "Electronics",
+      "published": "2026-12-02T14:00:00+00:00",
+      "summary": "Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .",
+      "score": 9,
+      "priority": "Other developments",
       "interests": [
-        "Renewable Energy",
-        "Energy Storage"
+        "Electronics"
       ],
-      "event_id": "a64cfef2980b",
+      "event_id": "9296acc55f42",
       "coverage": []
     },
     {
-      "title": "Australia Bets on Batteries to Advance Energy Transition",
-      "url": "https://www.powermag.com/australia-bets-on-batteries-to-advance-energy-transition/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-01T14:34:57+00:00",
-      "summary": "An energy storage project, located at the site of a massive soon-to-be-closed coal-fired power plant, is an award-winning example of how one country is modernizing its power grid. Australia over the past 25 The post Australia Bets on Batteries to Advance Energy Transition appeared first on POWER Magazine .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Systems",
-        "Energy Storage"
-      ],
-      "event_id": "1a0818795f7e",
-      "coverage": []
-    },
-    {
-      "title": "US imported PV module prices spiked before tariff deadline",
-      "url": "https://www.pv-magazine.com/2026/12/01/us-imported-pv-module-prices-spiked-before-tariff-deadline",
-      "source": "pv magazine",
+      "title": "India’s MNRE revises approved list of solar cell manufacturers adding Gopin’s 2GW capacity",
+      "url": "https://www.pv-tech.org/mnres-almm-list-ii-revision-approved-solar-cell-capacity-past-15gw/",
+      "source": "PV Tech",
       "category": "Renewable Energy",
-      "published": "2026-12-01T13:59:57+00:00",
-      "summary": "US imported solar module prices rose 43% in July, ahead of Dec. 4 Section 232 tariffs on polysilicon products, according to solar market data provider Anza. The post US imported PV module prices spiked before tariff deadline appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
+      "published": "2026-12-02T13:41:48+00:00",
+      "summary": "MNRE’s 15th ALMM revision adds 2,018 MW to Gopin Semicon’s capacity and updates specifications for four existing manufacturers.",
+      "score": 9,
+      "priority": "Other developments",
       "interests": [
         "Renewable Energy"
       ],
-      "event_id": "d6b59b10cd25",
+      "event_id": "0f97e14f53f9",
       "coverage": []
     },
     {
-      "title": "BayWa r.e. to become independent company, rebrand as Neo r.e.",
-      "url": "https://www.pv-magazine.com/2026/12/02/baywa-r-e-to-become-independent-company-rebrand-as-neo-r-e",
+      "title": "Japanese pilot puts perovskite solar cells on high-voltage power cabinets",
+      "url": "https://www.pv-magazine.com/2026/12/02/japanese-pilot-puts-perovskite-cells-on-high-voltage-power-cabinets",
       "source": "pv magazine",
       "category": "Renewable Energy",
-      "published": "2026-12-02T12:43:32+00:00",
-      "summary": "BayWa r.e. will rebrand as Neo r.e. on March 1, 2027, as part of its planned transition to independence. The company will retain its focus on wind, solar and battery storage project development, while its solar and energy trading businesses will continue to operate under the BayWa r.e. brand. The post BayWa r.e. to become independent company, rebrand as Neo r.e. appeared first on pv magazine Global .",
+      "published": "2026-12-02T13:15:00+00:00",
+      "summary": "A Japanese electrical equipment maker has started a two- to three-year test of perovskite solar cells mounted on the outside of its own high-voltage receiving equipment, to see whether the cabinets found at factories and commercial buildings could serve as sites for the technology. The post Japanese pilot puts perovskite solar cells on high-voltage power cabinets appeared first on pv magazine Global .",
       "score": 9,
       "priority": "Other developments",
       "interests": [
         "Renewable Energy",
-        "Energy Storage"
+        "Electronics"
       ],
-      "event_id": "8066857bc02d",
+      "event_id": "ea2addcbe8ee",
       "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 14,
+      "count": 15,
       "high": 0,
       "top": [
         {
-          "title": "Australia Bets on Batteries to Advance Energy Transition",
-          "url": "https://www.powermag.com/australia-bets-on-batteries-to-advance-energy-transition/",
+          "title": "Amperon Launches Forecast Platform for PJM Electricity Prices",
+          "url": "https://www.powermag.com/amperon-launches-forecast-platform-for-pjm-electricity-prices/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-01T14:34:57+00:00",
-          "summary": "An energy storage project, located at the site of a massive soon-to-be-closed coal-fired power plant, is an award-winning example of how one country is modernizing its power grid. Australia over the past 25 The post Australia Bets on Batteries to Advance Energy Transition appeared first on POWER Magazine .",
+          "published": "2026-12-02T15:26:34+00:00",
+          "summary": "Amperon, an artificial intelligence (AI)-powered forecasting and energy analytics platform for the power industry, announced the launch of the group’s day-ahead and real-time electricity price forecasts for PJM Interconnection, the grid and wholesale electricity market operator serving all or parts of 13 states and Washington, D.C. Amperon on December 2 said the price forecasts will […] The post Amperon Launches Forecast Platform for PJM Electricity Prices appeared first on POWER Magazine .",
           "score": 10,
           "priority": "Worth watching",
           "interests": [
-            "Power Systems",
-            "Energy Storage"
+            "Power Systems"
           ],
-          "event_id": "1a0818795f7e",
+          "event_id": "1e1664b17e84",
           "coverage": []
         },
         {
@@ -209,36 +206,36 @@
           "coverage": []
         },
         {
-          "title": "Beyond the Alert: Why Asset Performance Management Alone Isn’t Enough for Comprehensive OM",
-          "url": "https://www.powermag.com/beyond-the-alert-why-asset-performance-management-alone-isnt-enough-for-comprehensive-om/",
+          "title": "Using Periodic DGA Monitoring to Guide Transformer Asset Decisions",
+          "url": "https://www.powermag.com/using-periodic-dga-monitoring-to-guide-transformer-asset-decisions/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-01T19:46:30+00:00",
-          "summary": "Clean energy, especially solar and storage, has become some of the most cost-competitive sources of new generation. And while that achievement brings opportunity, it also means added pressure. As the leveled cost of energy (LCOE) of solar and storage falls, the margins of projects get tighter, including operating margins. At the same time, the growing […] The post Beyond the Alert: Why Asset Performance Management Alone Isn’t Enough for Comprehensive O&M appeared first on POWER Magazine .",
+          "published": "2026-12-02T15:08:09+00:00",
+          "summary": "After abnormal laboratory results raised concern about an aging Duke Energy transformer, continuous dissolved gas analysis (DGA) helped engineers track the developing trend and plan replacement for a The post Using Periodic DGA Monitoring to Guide Transformer Asset Decisions appeared first on POWER Magazine .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy"
+            "Power Systems",
+            "Research"
           ],
-          "event_id": "cbd5fc1d223f",
+          "event_id": "9a631c30b7d7",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Australia Bets on Batteries to Advance Energy Transition",
-          "url": "https://www.powermag.com/australia-bets-on-batteries-to-advance-energy-transition/",
+          "title": "Amperon Launches Forecast Platform for PJM Electricity Prices",
+          "url": "https://www.powermag.com/amperon-launches-forecast-platform-for-pjm-electricity-prices/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-01T14:34:57+00:00",
-          "summary": "An energy storage project, located at the site of a massive soon-to-be-closed coal-fired power plant, is an award-winning example of how one country is modernizing its power grid. Australia over the past 25 The post Australia Bets on Batteries to Advance Energy Transition appeared first on POWER Magazine .",
+          "published": "2026-12-02T15:26:34+00:00",
+          "summary": "Amperon, an artificial intelligence (AI)-powered forecasting and energy analytics platform for the power industry, announced the launch of the group’s day-ahead and real-time electricity price forecasts for PJM Interconnection, the grid and wholesale electricity market operator serving all or parts of 13 states and Washington, D.C. Amperon on December 2 said the price forecasts will […] The post Amperon Launches Forecast Platform for PJM Electricity Prices appeared first on POWER Magazine .",
           "score": 10,
           "priority": "Worth watching",
           "interests": [
-            "Power Systems",
-            "Energy Storage"
+            "Power Systems"
           ],
-          "event_id": "1a0818795f7e",
+          "event_id": "1e1664b17e84",
           "coverage": []
         },
         {
@@ -255,6 +252,38 @@
             "Renewable Energy"
           ],
           "event_id": "9533a9b9a367",
+          "coverage": []
+        },
+        {
+          "title": "Using Periodic DGA Monitoring to Guide Transformer Asset Decisions",
+          "url": "https://www.powermag.com/using-periodic-dga-monitoring-to-guide-transformer-asset-decisions/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-02T15:08:09+00:00",
+          "summary": "After abnormal laboratory results raised concern about an aging Duke Energy transformer, continuous dissolved gas analysis (DGA) helped engineers track the developing trend and plan replacement for a The post Using Periodic DGA Monitoring to Guide Transformer Asset Decisions appeared first on POWER Magazine .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Research"
+          ],
+          "event_id": "9a631c30b7d7",
+          "coverage": []
+        },
+        {
+          "title": "Application of Battery Energy Storage Systems in 110-kV Substations",
+          "url": "https://www.powermag.com/application-of-battery-energy-storage-systems-in-110-kv-substations/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-02T15:07:12+00:00",
+          "summary": "A 10-MW/20-MWh battery system at a 110-kV substation can shave evening peaks, protect an overloaded transformer, and improve power quality for nearby industrial loads. Within the global energy transition The post Application of Battery Energy Storage Systems in 110-kV Substations appeared first on POWER Magazine .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "a7def7ff852f",
           "coverage": []
         },
         {
@@ -285,6 +314,21 @@
             "Energy Storage"
           ],
           "event_id": "316548305214",
+          "coverage": []
+        },
+        {
+          "title": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
+          "url": "https://www.utilitydive.com/news/ontario-to-stand-up-canadas-first-multi-utility-flexibility-market/876129",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-02T15:05:31+00:00",
+          "summary": "The initiative will tap the province’s growing distributed energy portfolio alongside a separate, related effort to plan for long-range grid flexibility investments.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "47719bd15604",
           "coverage": []
         },
         {
@@ -331,21 +375,6 @@
           "coverage": []
         },
         {
-          "title": "Transmission Upgrade Project Navigates Challenges to Cross California River",
-          "url": "https://www.powermag.com/transmission-upgrade-project-navigates-challenges-to-cross-california-river/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-01T14:33:28+00:00",
-          "summary": "Pacific Gas & Electric’s modernization of a critical transmission corridor in Northern California is a towering example of an award-winning transmission and distribution installation. A power The post Transmission Upgrade Project Navigates Challenges to Cross California River appeared first on POWER Magazine .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "7bb03fefc983",
-          "coverage": []
-        },
-        {
           "title": "Siemens Energy, Siemens Gamesa unite under Omterra brand as power demand accelerates",
           "url": "https://www.power-eng.com/energy-storage/siemens-energy-gamesa-omterra-rebranding-power",
           "source": "Power Engineering",
@@ -374,18 +403,18 @@
           "coverage": []
         },
         {
-          "title": "FirstEnergy Ohio defends rate hikes ahead of public hearings",
-          "url": "https://www.utilitydive.com/news/firstenergy-ohio-defends-rate-hike-request-ahead-of-public-hearings/875985",
-          "source": "Utility Dive",
+          "title": "Why Membrane Technology Deserves a Seat at the Hydrogen Scale-Up Table",
+          "url": "https://www.powermag.com/why-membrane-technology-deserves-a-seat-at-the-hydrogen-scale-up-table/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-01T14:11:45+00:00",
-          "summary": "A PUCO staff report issued Monday recommended steep cuts to the utilities’ requests, including more than $20 million in unattributed miscellaneous general expenses and $394,000 for coffee service.",
-          "score": 6,
+          "published": "2026-12-02T15:00:00+00:00",
+          "summary": "The maturity and cost-effectiveness of alkaline water electrolysis (AWE) have firmly positioned this technology among the most effective electrolysis techniques in the green hydrogen sector. But as AWE is The post Why Membrane Technology Deserves a Seat at the Hydrogen Scale-Up Table appeared first on POWER Magazine .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
+            "Renewable Energy"
           ],
-          "event_id": "465192dafc9c",
+          "event_id": "0a8c1eb48826",
           "coverage": []
         },
         {
@@ -402,19 +431,6 @@
           "coverage": []
         },
         {
-          "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
-          "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-01T14:00:01+00:00",
-          "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacking in” to describe the communications landscape to come. It was also the year that a precocious Brown University engineering graduate named Glenn Zorpette started at this magazine fresh off a nine-month stint at the CIA. Zorpette had a taste for derring-do and his preference was, as he told me one afternoon last month, to experience adventures as a journalist. He had an idea of what he was getting himself into. He had fallen in love with news and media while spending three years at Brown working at the 20,000-watt campus radio station. “ Somewhere around junior year I decided I had to be a jou",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "8d8e31b5f749",
-          "coverage": []
-        },
-        {
           "title": "Bloom Energy and Equinix: A Decade of Distributed Fuel Cell Power",
           "url": "https://www.powermag.com/bloom-energy-equinix-data-center-fuel-cells/",
           "source": "POWER Magazine",
@@ -428,11 +444,11 @@
           "coverage": []
         }
       ],
-      "narrative": "14 distinct power systems developments appeared in this time window. Highest-ranked topics: Australia Bets on Batteries to Advance Energy Transition; Renewable Properties Signs PPAs For PG&E Solar Projects in California; Beyond the Alert: Why Asset Performance Management Alone Isn’t Enough for Comprehensive OM. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "15 distinct power systems developments appeared in this time window. Highest-ranked topics: Amperon Launches Forecast Platform for PJM Electricity Prices; Renewable Properties Signs PPAs For PG&E Solar Projects in California; Using Periodic DGA Monitoring to Guide Transformer Asset Decisions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 22,
+      "count": 21,
       "high": 0,
       "top": [
         {
@@ -564,34 +580,34 @@
           "coverage": []
         },
         {
-          "title": "HSBC buys ib vogt’s Australian business with 4 GW pipeline",
-          "url": "https://www.pv-magazine.com/2026/12/01/hsbc-buys-ib-vogts-australian-business-with-4-gw-pipeline",
-          "source": "pv magazine",
+          "title": "India’s MNRE revises approved list of solar cell manufacturers adding Gopin’s 2GW capacity",
+          "url": "https://www.pv-tech.org/mnres-almm-list-ii-revision-approved-solar-cell-capacity-past-15gw/",
+          "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-01T15:30:00+00:00",
-          "summary": "HSBC Asset Management is acquiring German developer ib vogt’s Australian business, gaining a 4 GW pipeline of solar, battery energy storage system (BESS) and hybrid projects across New South Wales, Victoria and Tasmania. The post HSBC buys ib vogt’s Australian business with 4 GW pipeline appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "a64cfef2980b",
-          "coverage": []
-        },
-        {
-          "title": "US imported PV module prices spiked before tariff deadline",
-          "url": "https://www.pv-magazine.com/2026/12/01/us-imported-pv-module-prices-spiked-before-tariff-deadline",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-01T13:59:57+00:00",
-          "summary": "US imported solar module prices rose 43% in July, ahead of Dec. 4 Section 232 tariffs on polysilicon products, according to solar market data provider Anza. The post US imported PV module prices spiked before tariff deadline appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
+          "published": "2026-12-02T13:41:48+00:00",
+          "summary": "MNRE’s 15th ALMM revision adds 2,018 MW to Gopin Semicon’s capacity and updates specifications for four existing manufacturers.",
+          "score": 9,
+          "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "d6b59b10cd25",
+          "event_id": "0f97e14f53f9",
+          "coverage": []
+        },
+        {
+          "title": "Japanese pilot puts perovskite solar cells on high-voltage power cabinets",
+          "url": "https://www.pv-magazine.com/2026/12/02/japanese-pilot-puts-perovskite-cells-on-high-voltage-power-cabinets",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-02T13:15:00+00:00",
+          "summary": "A Japanese electrical equipment maker has started a two- to three-year test of perovskite solar cells mounted on the outside of its own high-voltage receiving equipment, to see whether the cabinets found at factories and commercial buildings could serve as sites for the technology. The post Japanese pilot puts perovskite solar cells on high-voltage power cabinets appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Electronics"
+          ],
+          "event_id": "ea2addcbe8ee",
           "coverage": []
         },
         {
@@ -653,21 +669,6 @@
             "Renewable Energy"
           ],
           "event_id": "7d294483297f",
-          "coverage": []
-        },
-        {
-          "title": "Enerparc insolvency proceedings open as investor talks advance",
-          "url": "https://www.pv-magazine.com/2026/12/01/enerparc-insolvency-proceedings-open-as-investor-talks-advance",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-01T14:45:00+00:00",
-          "summary": "German solar developer Enerparc has entered formal insolvency proceedings, with its administrator negotiating with a shortlist of potential investors and aiming to finalize a sale of the business and project portfolio in December. The post Enerparc insolvency proceedings open as investor talks advance appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "82794b632fb5",
           "coverage": []
         },
         {
@@ -734,19 +735,18 @@
           "coverage": []
         },
         {
-          "title": "Google, Malaysian utility TNB to develop new renewables and AI-powered grid intelligence",
-          "url": "https://www.pv-tech.org/google-tnb-malaysia-renewable-energy-partnership/",
-          "source": "PV Tech",
+          "title": "US module prices reach over $0.40/W after Section 232 rules",
+          "url": "https://www.pv-magazine.com/2026/12/02/u-s-module-prices-reach-over-0-40-per-watt-after-section-232-rules-as-global-oversupply-hits-430-gw-to-1190-gw",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-01T14:42:12+00:00",
-          "summary": "Tech giant Google has signed a memorandum of understanding (MoU) with Malaysian utility Tenaga Nasional Berhad (TNB) to collaborate on new renewable energy capacity in the Southeast Asian country.",
-          "score": 7,
+          "published": "2026-12-02T15:31:32+00:00",
+          "summary": "A new Intertek CEA analysis details how Dec. 4 U.S. minimum import prices, 430 GW to 1,190 GW of global supply-demand gaps, and regional local-content rules are resetting solar module pricing through 2030. The post US module prices reach over $0.40/W after Section 232 rules appeared first on pv magazine Global .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "1c46c3512a75",
+          "event_id": "58bec72d67f1",
           "coverage": []
         },
         {
@@ -811,26 +811,24 @@
           "coverage": []
         },
         {
-          "title": "Solar module price hikes expected through 2029 – Intertek CEA",
-          "url": "https://www.pv-tech.org/solar-module-price-hikes-expected-through-2029-intertek-cea/",
+          "title": "US House approves BAAJA permitting reform bill",
+          "url": "https://www.pv-tech.org/us-house-approves-baaja-permitting-reform-bill/",
           "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-01T14:47:32+00:00",
-          "summary": "Global solar module prices are expected to rise in the coming years, as a result of changes in Chinese manufacturing and policy shifts.",
-          "score": 5,
+          "published": "2026-12-02T14:18:31+00:00",
+          "summary": "The US House of Representatives has approved key infrastructure permitting legislation, which will now move to the desk of president Trump.",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "a69f3d0bb845",
+          "interests": [],
+          "event_id": "e09a518ceefa",
           "coverage": []
         }
       ],
-      "narrative": "22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Allegro unveils 800 kWh microemulsion flow battery; British Gas launches plug-in solar kits for UK households; UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid investment. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Allegro unveils 800 kWh microemulsion flow battery; British Gas launches plug-in solar kits for UK households; UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid investment. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 6,
+      "count": 7,
       "high": 0,
       "top": [
         {
@@ -928,19 +926,19 @@
           "coverage": []
         },
         {
-          "title": "RE+ 2026 takeaways: Industry resilience, community buy-in, and growth of non-lithium BESS",
-          "url": "https://www.energy-storage.news/re-2026-takeaways-industry-resilience-community-buy-in-and-growth-of-non-lithium-bess",
+          "title": "OCI Energy: US policy uncertainty ‘equally painful’ as interconnection delays",
+          "url": "https://www.energy-storage.news/oci-energy-us-policy-uncertainty-equally-painful-as-interconnection-delays",
           "source": "Energy Storage News",
           "category": "Energy Storage",
-          "published": "2026-12-01T13:56:13+00:00",
-          "summary": "RE+ 2026, North America’s largest renewable energy conference and expo, took place on 16-19 November in Las Vegas, Nevada, US, offering unique insights into the current renewables and energy storage market. Among multiple deals, product announcements, and conference education sessions from some of the biggest names in the battery energy storage system (BESS) industry, multiple […]",
-          "score": 7,
+          "published": "2026-12-02T13:53:37+00:00",
+          "summary": "Regulatory uncertainty from federal measures is proving just as damaging to the US solar and storage sector as interconnection delays, according to Sabah Bayatli, president of OCI Energy.",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Energy Storage"
+            "Power Systems",
+            "Renewable Energy"
           ],
-          "event_id": "fdc2a5124688",
+          "event_id": "bf454a03aa50",
           "coverage": []
         },
         {
@@ -972,9 +970,62 @@
           ],
           "event_id": "9c9cf34126f3",
           "coverage": []
+        },
+        {
+          "title": "US permitting reform bill BAAJA passes House, awaits Trump’s sign-off",
+          "url": "https://www.energy-storage.news/us-permitting-reform-bill-baaja-passes-house-awaits-trumps-sign-off",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-02T11:56:52+00:00",
+          "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) permitting-reform legislation has cleared another major hurdle and will become law with a presidential signature.",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "4f7c7d008fb3",
+          "coverage": []
         }
       ],
-      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids; 6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids; 6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Control and Automation",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "Model Predictive Control with Spatial Semantic Pointers",
+          "url": "https://arxiv.org/abs/2612.02137v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-01T16:14:57+00:00",
+          "summary": "Model-predictive control (MPC) requires repeated path integral evaluation, which is computationally expensive and difficult to parallelize on conventional hardware. Prior neuromorphic approaches to MPC accelerate the optimization step directly, but remain limited to convex, quadratic cost functions. Vector symbolic algebras (VSAs) provide a structured, high-dimensional representation that linearizes cost evaluation into a single inner product, replacing sequential trajectory integration with a learned linear map. Candidate trajectory evaluation is trivially batched in VSA space, reducing to a single matrix-vector product. We demonstrate that both the trajectory prediction and cost evaluation can be expressed in VSA space using a neural network, achieving a $1.5$--$1.9\\times$ speedup over forward-simulation when candidates are evaluated sequentially and a $4.0$--$7.3\\times$ speedup over an equally batched forward simulation pipeline on a GPU, at a measurable cost in control quality, tes",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "f5ba81f65137",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Model Predictive Control with Spatial Semantic Pointers",
+          "url": "https://arxiv.org/abs/2612.02137v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-01T16:14:57+00:00",
+          "summary": "Model-predictive control (MPC) requires repeated path integral evaluation, which is computationally expensive and difficult to parallelize on conventional hardware. Prior neuromorphic approaches to MPC accelerate the optimization step directly, but remain limited to convex, quadratic cost functions. Vector symbolic algebras (VSAs) provide a structured, high-dimensional representation that linearizes cost evaluation into a single inner product, replacing sequential trajectory integration with a learned linear map. Candidate trajectory evaluation is trivially batched in VSA space, reducing to a single matrix-vector product. We demonstrate that both the trajectory prediction and cost evaluation can be expressed in VSA space using a neural network, achieving a $1.5$--$1.9\\times$ speedup over forward-simulation when candidates are evaluated sequentially and a $4.0$--$7.3\\times$ speedup over an equally batched forward simulation pipeline on a GPU, at a measurable cost in control quality, tes",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "f5ba81f65137",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Model Predictive Control with Spatial Semantic Pointers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -982,121 +1033,174 @@
       "high": 0,
       "top": [
         {
-          "title": "PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry",
-          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-what-to-watch-as-india-builds-its-power-semiconductor-industry",
+          "title": "Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors",
+          "url": "https://www.powerelectronicsnews.com/smart-coils-a-solution-to-uneven-voltage-stress-distribution-in-sic-driven-ac-motors",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-01T13:00:00+00:00",
-          "summary": "PCIM India 2026 examines which power semiconductor stages, from design to qualification, India can handle today. The post PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry appeared first on Power Electronics News .",
-          "score": 8,
+          "published": "2026-12-02T13:00:00+00:00",
+          "summary": "In this article, we look at an adaptive mitigation technique to stress distribution using smart coils that feature a fast GaN switch. The post Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors appeared first on Power Electronics News .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Power Electronics",
-            "Semiconductors"
+            "Electronics"
           ],
-          "event_id": "bb474f50b47e",
+          "event_id": "745e99555d95",
           "coverage": []
         },
         {
-          "title": "ST Adds Industrial and Automotive 80V Power MOSFETs",
-          "url": "https://www.powerelectronicsnews.com/st-adds-industrial-and-automotive-80v-power-mosfets",
+          "title": "Toshiba Introduces 80V eFuse IC for 48V Power Line Protection",
+          "url": "https://www.powerelectronicsnews.com/toshiba-introduces-80v-efuse-ic-for-48v-power-line-protection",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-01T15:00:00+00:00",
-          "summary": "The 80V STripFET F8 devices offer up to 220A drain current and low gate charge for efficient, high-density power conversion. The post ST Adds Industrial and Automotive 80V Power MOSFETs appeared first on Power Electronics News .",
+          "published": "2026-12-02T15:00:00+00:00",
+          "summary": "Toshiba’s 80V TCKE1401NM integrates multiple protection and monitoring functions for compact 24V, 48V and 54V power systems. The post Toshiba Introduces 80V eFuse IC for 48V Power Line Protection appeared first on Power Electronics News .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
+            "Power Systems",
             "Power Electronics"
           ],
-          "event_id": "ff8556c45072",
+          "event_id": "58eb4ce0a6e1",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry",
-          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-what-to-watch-as-india-builds-its-power-semiconductor-industry",
+          "title": "Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors",
+          "url": "https://www.powerelectronicsnews.com/smart-coils-a-solution-to-uneven-voltage-stress-distribution-in-sic-driven-ac-motors",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-01T13:00:00+00:00",
-          "summary": "PCIM India 2026 examines which power semiconductor stages, from design to qualification, India can handle today. The post PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry appeared first on Power Electronics News .",
-          "score": 8,
+          "published": "2026-12-02T13:00:00+00:00",
+          "summary": "In this article, we look at an adaptive mitigation technique to stress distribution using smart coils that feature a fast GaN switch. The post Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors appeared first on Power Electronics News .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Power Electronics",
-            "Semiconductors"
+            "Electronics"
           ],
-          "event_id": "bb474f50b47e",
+          "event_id": "745e99555d95",
           "coverage": []
         },
         {
-          "title": "ST Adds Industrial and Automotive 80V Power MOSFETs",
-          "url": "https://www.powerelectronicsnews.com/st-adds-industrial-and-automotive-80v-power-mosfets",
+          "title": "Toshiba Introduces 80V eFuse IC for 48V Power Line Protection",
+          "url": "https://www.powerelectronicsnews.com/toshiba-introduces-80v-efuse-ic-for-48v-power-line-protection",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-01T15:00:00+00:00",
-          "summary": "The 80V STripFET F8 devices offer up to 220A drain current and low gate charge for efficient, high-density power conversion. The post ST Adds Industrial and Automotive 80V Power MOSFETs appeared first on Power Electronics News .",
+          "published": "2026-12-02T15:00:00+00:00",
+          "summary": "Toshiba’s 80V TCKE1401NM integrates multiple protection and monitoring functions for compact 24V, 48V and 54V power systems. The post Toshiba Introduces 80V eFuse IC for 48V Power Line Protection appeared first on Power Electronics News .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
+            "Power Systems",
             "Power Electronics"
           ],
-          "event_id": "ff8556c45072",
+          "event_id": "58eb4ce0a6e1",
           "coverage": []
         }
       ],
-      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: What to Watch as India Builds its Power Semiconductor Industry; ST Adds Industrial and Automotive 80V Power MOSFETs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors; Toshiba Introduces 80V eFuse IC for 48V Power Line Protection. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 10,
+      "count": 15,
       "high": 0,
       "top": [
         {
-          "title": "Low-Power HF Transmitter Design: Building Your Own RF Circuits",
-          "url": "https://www.eenewseurope.com/en/low-power-hf-transmitter-design-building-your-own-rf-circuits/",
-          "source": "eeNews Europe",
+          "title": "Can AI Master the Art of Analog Design?",
+          "url": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-02T12:04:46+00:00",
-          "summary": "Have you ever built a circuit that behaved differently from what you expected? In high-frequency (HF) transmitter design, even the length of a component lead or the capacitance of an oscilloscope probe can influence circuit performance. In his new book, Practical Low-Power HF Transmitter Design, Dogan Ibrahim explores these challenges while showing readers how to […] The post Low-Power HF Transmitter Design: Building Your Own RF Circuits appeared first on eeNews Europe .",
-          "score": 8,
+          "published": "2026-12-02T14:00:00+00:00",
+          "summary": "Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .",
+          "score": 9,
           "priority": "Other developments",
           "interests": [
             "Electronics"
           ],
-          "event_id": "54f85ef63ea8",
+          "event_id": "9296acc55f42",
           "coverage": []
         },
         {
-          "title": "HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops",
-          "url": "https://www.eetimes.com/hipeac-2027-sees-surge-in-research-papers-and-corporate-workshops",
+          "title": "Inside the Search for New Chip Materials",
+          "url": "https://www.eetimes.com/inside-the-search-for-new-chip-materials",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-02T08:45:00+00:00",
-          "summary": "The leading European HPC conference experiences rising corporate demand, more research submissions from China, and visa hurdles for international attendees. The post HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops appeared first on EE Times .",
-          "score": 7,
+          "published": "2026-12-02T13:44:38+00:00",
+          "summary": "AI startups are racing to discover new chip materials, but turning simulations into manufacturable materials remains the real test. The post Inside the Search for New Chip Materials appeared first on EE Times .",
+          "score": 8,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "150445f48400",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "6c7dce4cc766",
           "coverage": []
         },
         {
-          "title": "Embedded Embraces AI Agents For Development",
-          "url": "https://www.eetimes.com/embedded-embraces-ai-agents-for-development",
-          "source": "EE Times",
+          "title": "Configuring PIR sensor system with low-battery alert",
+          "url": "https://www.edn.com/configuring-pir-sensor-system-with-low-battery-alert",
+          "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-01T23:00:00+00:00",
-          "summary": "AI agents are reshaping embedded design, from part selection to code migration, while engineers stay in control. The post Embedded Embraces AI Agents For Development appeared first on EE Times .",
-          "score": 7,
+          "published": "2026-12-02T13:41:53+00:00",
+          "summary": "Here is a step-by-step walkthrough of a passive infrared (PIR) sensor design built around a mixed-signal IC. The post Configuring PIR sensor system with low-battery alert appeared first on EDN .",
+          "score": 8,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "bd3af5f06c14",
+          "interests": [
+            "Energy Storage",
+            "Electronics"
+          ],
+          "event_id": "0b9772c9e5c3",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Can AI Master the Art of Analog Design?",
+          "url": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-02T14:00:00+00:00",
+          "summary": "Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "9296acc55f42",
+          "coverage": []
+        },
+        {
+          "title": "Inside the Search for New Chip Materials",
+          "url": "https://www.eetimes.com/inside-the-search-for-new-chip-materials",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-02T13:44:38+00:00",
+          "summary": "AI startups are racing to discover new chip materials, but turning simulations into manufacturable materials remains the real test. The post Inside the Search for New Chip Materials appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "6c7dce4cc766",
+          "coverage": []
+        },
+        {
+          "title": "Configuring PIR sensor system with low-battery alert",
+          "url": "https://www.edn.com/configuring-pir-sensor-system-with-low-battery-alert",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-02T13:41:53+00:00",
+          "summary": "Here is a step-by-step walkthrough of a passive infrared (PIR) sensor design built around a mixed-signal IC. The post Configuring PIR sensor system with low-battery alert appeared first on EDN .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage",
+            "Electronics"
+          ],
+          "event_id": "0b9772c9e5c3",
+          "coverage": []
+        },
+        {
           "title": "Low-Power HF Transmitter Design: Building Your Own RF Circuits",
           "url": "https://www.eenewseurope.com/en/low-power-hf-transmitter-design-building-your-own-rf-circuits/",
           "source": "eeNews Europe",
@@ -1109,6 +1213,21 @@
             "Electronics"
           ],
           "event_id": "54f85ef63ea8",
+          "coverage": []
+        },
+        {
+          "title": "How Nordic Semiconductor is Building the Complete Wireless IoT Solution",
+          "url": "https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-02T14:53:12+00:00",
+          "summary": "Explore how Nordic combines silicon, software, cloud, security and edge AI into a chip-to-cloud wireless IoT platform. The post How Nordic Semiconductor is Building the Complete Wireless IoT Solution appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "e3435945eacc",
           "coverage": []
         },
         {
@@ -1135,6 +1254,36 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "bd3af5f06c14",
+          "coverage": []
+        },
+        {
+          "title": "How ADI Technology Powers Dexterous Manipulation in Humanoid Robots",
+          "url": "https://www.eetimes.com/how-adi-technology-powers-dexterous-manipulation-in-humanoid-robots",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-02T13:56:36+00:00",
+          "summary": "See how ADI sensing, motor control, and edge intelligence enable humanoid robot hands to grasp and manipulate objects with precision. The post How ADI Technology Powers Dexterous Manipulation in Humanoid Robots appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "f4f65484950b",
+          "coverage": []
+        },
+        {
+          "title": "New Features, Same Footprint: Spectral Light Sensors for Smart Glasses",
+          "url": "https://www.eetimes.com/new-features-same-footprint-spectral-light-sensors-for-smart-glasses",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-02T13:15:28+00:00",
+          "summary": "Discover how spectral light sensors enable camera color correction, display management and health and wellness features in smart glasses. The post New Features, Same Footprint: Spectral Light Sensors for Smart Glasses appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "3a95264924d8",
           "coverage": []
         },
         {
@@ -1154,18 +1303,16 @@
           "coverage": []
         },
         {
-          "title": "Direct 800V-to-6V Conversion for AI Compute Infrastructure",
-          "url": "https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure",
+          "title": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
+          "url": "https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-01T15:00:00+00:00",
-          "summary": "AI’s rapid expansion is transforming the electrical architecture of data centers as demands from all components are driving rack power levels beyond what can be served by coventional server infrastrucutures. Read how a direct 800V to 6V conversion solution eliminates intermediate 48V and 12V stages from the xPU power chain, retains the benefits of high-voltage […] The post Direct 800V-to-6V Conversion for AI Compute Infrastructure appeared first on EE Times .",
-          "score": 6,
+          "published": "2026-12-02T14:19:20+00:00",
+          "summary": "Explore BIWIN’s enterprise SSD lineup for AI throughput, dense capacity, OCP management, and resilient data-center storage. Watch the interview. The post BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience appeared first on EE Times .",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "bb92ed6377a0",
+          "interests": [],
+          "event_id": "074d521da02b",
           "coverage": []
         },
         {
@@ -1195,31 +1342,16 @@
           "coverage": []
         },
         {
-          "title": "Accelerating LLM Inference for Physical AI with Speculative Decoding",
-          "url": "https://www.eetimes.com/accelerating-llm-inference-for-physical-ai-with-speculative-decoding",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-01T15:00:00+00:00",
-          "summary": "For Physical AI applications, responsive on-device intelligence is essential, yet traditional Large Language Model (LLM) inference can struggle to deliver fast responses within tight power and memory constraints. Accelerating LLM inference without increasing power consumption is critical for enabling more capable Physical AI systems. This paper explores how SiMa.ai has implemented speculative decoding on its […] The post Accelerating LLM Inference for Physical AI with Speculative Decoding appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "4962eb540dc5",
-          "coverage": []
-        },
-        {
-          "title": "Analog preamplifier with selective bass control",
-          "url": "https://www.edn.com/analog-preamplifier-with-selective-bass-control",
+          "title": "15-bit digital potentiometer sets with a twist",
+          "url": "https://www.edn.com/15-bit-digital-potentiometer-sets-with-a-twist",
           "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-01T13:00:23+00:00",
-          "summary": "Extend the the low frequency response of your woofer by selectively increasing the output of the signal feeding it. The post Analog preamplifier with selective bass control appeared first on EDN .",
-          "score": 5,
+          "published": "2026-12-02T13:00:18+00:00",
+          "summary": "Quickly and intuitively adjust an incoming signal with high resolution using just a twist of the wrist…or two. The post 15-bit digital potentiometer sets with a twist appeared first on EDN .",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "a0edda4db0d8",
+          "interests": [],
+          "event_id": "220174e04670",
           "coverage": []
         },
         {
@@ -1236,7 +1368,152 @@
           "coverage": []
         }
       ],
-      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: Low-Power HF Transmitter Design: Building Your Own RF Circuits; HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops; Embedded Embraces AI Agents For Development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "15 distinct electronics developments appeared in this time window. Highest-ranked topics: Can AI Master the Art of Analog Design?; Inside the Search for New Chip Materials; Configuring PIR sensor system with low-battery alert. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Semiconductors",
+      "count": 6,
+      "high": 0,
+      "top": [
+        {
+          "title": "What It Will Take To Trust AI In Chip Design",
+          "url": "https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-02T08:01:49+00:00",
+          "summary": "EDA companies are becoming watchdogs of trust as AI agents take on more aspects of design. The post What It Will Take To Trust AI In Chip Design appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "e64caf6c9aa2",
+          "coverage": []
+        },
+        {
+          "title": "Blog Review: Dec. 2",
+          "url": "https://semiengineering.com/blog-review-dec-2-3",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-02T08:01:58+00:00",
+          "summary": "Securing PCIe traffic; multi-die design; functional safety language; cryptography and AI; data center bottlenecks; satellite signal acquisition; microarchitecture analysis. The post Blog Review: Dec. 2 appeared first on Semiconductor Engineering .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "2a140db78b82",
+          "coverage": []
+        },
+        {
+          "title": "Prepared For The Quantum Age",
+          "url": "https://semiengineering.com/prepared-for-the-quantum-age",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-02T08:03:17+00:00",
+          "summary": "The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantum cryptography, including market opportunities, industrial applications, and policy considerations. The post Prepared For The Quantum Age appeared first on Semiconductor Engineering .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "976dad763f8c",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "What It Will Take To Trust AI In Chip Design",
+          "url": "https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-02T08:01:49+00:00",
+          "summary": "EDA companies are becoming watchdogs of trust as AI agents take on more aspects of design. The post What It Will Take To Trust AI In Chip Design appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "e64caf6c9aa2",
+          "coverage": []
+        },
+        {
+          "title": "Blog Review: Dec. 2",
+          "url": "https://semiengineering.com/blog-review-dec-2-3",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-02T08:01:58+00:00",
+          "summary": "Securing PCIe traffic; multi-die design; functional safety language; cryptography and AI; data center bottlenecks; satellite signal acquisition; microarchitecture analysis. The post Blog Review: Dec. 2 appeared first on Semiconductor Engineering .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "2a140db78b82",
+          "coverage": []
+        },
+        {
+          "title": "Prepared For The Quantum Age",
+          "url": "https://semiengineering.com/prepared-for-the-quantum-age",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-02T08:03:17+00:00",
+          "summary": "The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantum cryptography, including market opportunities, industrial applications, and policy considerations. The post Prepared For The Quantum Age appeared first on Semiconductor Engineering .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "976dad763f8c",
+          "coverage": []
+        },
+        {
+          "title": "Confidence-Aware Radar Vital Sign Monitoring In Dynamic Scenarios",
+          "url": "https://semiengineering.com/confidence-aware-radar-vital-sign-monitoring-in-dynamic-scenarios",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-02T08:02:29+00:00",
+          "summary": "Reliable radar-based vital sign monitoring in dynamic automotive environments requires a fundamental shift from detection-centric to coherence-preserving processing. The post Confidence-Aware Radar Vital Sign Monitoring In Dynamic Scenarios appeared first on Semiconductor Engineering .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "d4a8f89faa3c",
+          "coverage": []
+        },
+        {
+          "title": "Engineering The Software-Defined Vehicle (SDV) From Silicon to Systems",
+          "url": "https://semiengineering.com/engineering-the-software-defined-vehicle-sdv-from-silicon-to-systems",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-02T08:01:28+00:00",
+          "summary": "How to support silicon-to-systems engineering across the full vehicle lifecycle. The post Engineering The Software-Defined Vehicle (SDV) From Silicon to Systems appeared first on Semiconductor Engineering .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "e3cf09082530",
+          "coverage": []
+        },
+        {
+          "title": "Protecting 10BASE-T1S Ethernet With MACsec",
+          "url": "https://semiengineering.com/protecting-10base-t1s-ethernet-with-macsec",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-02T08:01:02+00:00",
+          "summary": "Practical approaches for implementing MACsec in automotive security and 10BASE-T1S links. The post Protecting 10BASE-T1S Ethernet With MACsec appeared first on Semiconductor Engineering .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "eba39e7d5c99",
+          "coverage": []
+        }
+      ],
+      "narrative": "6 distinct semiconductors developments appeared in this time window. Highest-ranked topics: What It Will Take To Trust AI In Chip Design; Blog Review: Dec. 2; Prepared For The Quantum Age. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1246,7 +1523,16 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:30.929355+00:00",
+      "last_success": "2026-12-02T15:55:00.121502+00:00",
+      "error": ""
+    },
+    {
+      "source": "Control",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-12-02T15:55:12.378898+00:00",
       "error": ""
     },
     {
@@ -1255,7 +1541,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:09.710106+00:00",
+      "last_success": "2026-12-02T15:54:54.699385+00:00",
       "error": ""
     },
     {
@@ -1264,7 +1550,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:10.404391+00:00",
+      "last_success": "2026-12-02T15:54:55.713630+00:00",
       "error": ""
     },
     {
@@ -1273,7 +1559,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:10.239533+00:00",
+      "last_success": "2026-12-02T15:54:55.307384+00:00",
       "error": ""
     },
     {
@@ -1282,7 +1568,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:09.522546+00:00",
+      "last_success": "2026-12-02T15:54:54.426427+00:00",
       "error": ""
     },
     {
@@ -1291,7 +1577,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:09.352811+00:00",
+      "last_success": "2026-12-02T15:54:54.155313+00:00",
       "error": ""
     },
     {
@@ -1300,7 +1586,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:30.777712+00:00",
+      "last_success": "2026-12-02T15:54:59.835914+00:00",
       "error": ""
     },
     {
@@ -1309,7 +1595,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:08.337165+00:00",
+      "last_success": "2026-12-02T15:54:52.498839+00:00",
       "error": ""
     },
     {
@@ -1318,7 +1604,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:30.408305+00:00",
+      "last_success": "2026-12-02T15:54:59.418145+00:00",
       "error": ""
     },
     {
@@ -1327,7 +1613,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:29.915608+00:00",
+      "last_success": "2026-12-02T15:54:58.478955+00:00",
       "error": ""
     },
     {
@@ -1336,7 +1622,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:33.628485+00:00",
+      "last_success": "2026-12-02T15:55:01.689895+00:00",
       "error": ""
     },
     {
@@ -1345,7 +1631,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:33.567247+00:00",
+      "last_success": "2026-12-02T15:55:00.959123+00:00",
       "error": ""
     },
     {
@@ -1354,7 +1640,16 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:09.948096+00:00",
+      "last_success": "2026-12-02T15:54:55.042937+00:00",
+      "error": ""
+    },
+    {
+      "source": "Power Electronics and Drives",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-12-02T15:55:05.524266+00:00",
       "error": ""
     },
     {
@@ -1363,16 +1658,25 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:08.503589+00:00",
+      "last_success": "2026-12-02T15:54:52.783046+00:00",
+      "error": ""
+    },
+    {
+      "source": "Power Systems",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-12-02T15:55:02.157753+00:00",
       "error": ""
     },
     {
       "source": "Primary feeds (aggregate)",
       "kind": "batch",
       "status": "ok",
-      "count": 188,
+      "count": 198,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:30.777691+00:00",
+      "last_success": "2026-12-02T15:54:59.835891+00:00",
       "error": ""
     },
     {
@@ -1381,7 +1685,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:29.226438+00:00",
+      "last_success": "2026-12-02T15:54:57.542283+00:00",
       "error": ""
     },
     {
@@ -1390,7 +1694,25 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:08.863469+00:00",
+      "last_success": "2026-12-02T15:54:53.217688+00:00",
+      "error": ""
+    },
+    {
+      "source": "Renewables and Storage",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-12-02T15:55:09.016164+00:00",
+      "error": ""
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "kind": "feed",
+      "status": "ok",
+      "count": 10,
+      "failures": 0,
+      "last_success": "2026-12-02T15:54:56.687143+00:00",
       "error": ""
     },
     {
@@ -1399,16 +1721,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:09.136174+00:00",
-      "error": ""
-    },
-    {
-      "source": "SolarQuarter Middle East",
-      "kind": "feed",
-      "status": "ok",
-      "count": 10,
-      "failures": 0,
-      "last_success": "2026-12-02T12:51:33.349121+00:00",
+      "last_success": "2026-12-02T15:54:53.666184+00:00",
       "error": ""
     },
     {
@@ -1417,7 +1730,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:08.410712+00:00",
+      "last_success": "2026-12-02T15:54:52.627234+00:00",
       "error": ""
     },
     {
@@ -1426,7 +1739,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:08.986854+00:00",
+      "last_success": "2026-12-02T15:54:53.459581+00:00",
       "error": ""
     },
     {
@@ -1435,7 +1748,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:28.865667+00:00",
+      "last_success": "2026-12-02T15:54:57.177455+00:00",
       "error": ""
     },
     {
@@ -1444,7 +1757,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:31.735839+00:00",
+      "last_success": "2026-12-02T15:55:00.547295+00:00",
       "error": ""
     },
     {
@@ -1453,7 +1766,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:30.776932+00:00",
+      "last_success": "2026-12-02T15:54:59.834961+00:00",
       "error": ""
     },
     {
@@ -1462,7 +1775,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:08.743068+00:00",
+      "last_success": "2026-12-02T15:54:53.073646+00:00",
       "error": ""
     },
     {
@@ -1471,7 +1784,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-02T12:51:29.594075+00:00",
+      "last_success": "2026-12-02T15:54:58.018057+00:00",
       "error": ""
     },
     {
@@ -1479,7 +1792,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 19,
+      "failures": 20,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1488,45 +1801,9 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 19,
+      "failures": 20,
       "last_success": "2026-11-26T17:28:54.004441+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
-    },
-    {
-      "source": "Control",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 2,
-      "last_success": "2026-12-01T20:00:49.537891+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=all%3A%22model+predictive+control%22+OR+all%3A%22power+system+stability%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
-    },
-    {
-      "source": "Power Electronics and Drives",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 2,
-      "last_success": "2026-12-01T20:00:39.602541+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+electronics%22+OR+all%3A%22motor+drive%22+OR+all%3A%22inverter+control%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
-    },
-    {
-      "source": "Power Systems",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 2,
-      "last_success": "2026-12-01T20:00:36.236633+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+system%22+OR+all%3A%22smart+grid%22+OR+all%3A%22microgrid%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
-    },
-    {
-      "source": "Renewables and Storage",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 2,
-      "last_success": "2026-12-01T20:00:46.073353+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=all%3A%22photovoltaic%22+OR+all%3A%22wind+power%22+OR+all%3A%22battery+energy+storage%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
     },
     {
       "source": "AGBI",
@@ -1556,13 +1833,13 @@
       "error": "404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed"
     },
     {
-      "source": "Semiconductor Engineering",
+      "source": "SolarQuarter Middle East",
       "kind": "feed",
       "status": "error",
       "count": 0,
       "failures": 1,
-      "last_success": "2026-12-02T01:06:38.578752+00:00",
-      "error": "HTTPSConnectionPool(host='semiengineering.com', port=443): Read timed out. (read timeout=18)"
+      "last_success": "2026-12-02T12:51:33.349121+00:00",
+      "error": "403 Client Error: Forbidden for url: https://solarquarter.com/tag/middle-east/feed/"
     },
     {
       "source": "T&D World",
@@ -1574,7 +1851,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (1), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-02",
     "stories": [
