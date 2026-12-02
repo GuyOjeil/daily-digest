@@ -1,8 +1,8 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-01T20:00:28.199562+00:00  
+**Generated:** 2026-12-02T01:06:15.667524+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 68 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 62 · **High-signal candidates:** 0 · **Sources reporting:** 15
 
 ## Executive brief
 
@@ -70,9 +70,9 @@ The glass-fiber-reinforced polyurethane frames reportedly withstand 9,000 hours 
 
 An international research team has developed a flexible perovskite-CIGS tandem solar cell based on a novel molecular interlayer that improves charge extraction and reduces recombination losses. The device achieved a certified efficiency of 27.58% and retained 94.2% of its initial efficiency after 5,
 
-## Power Systems — 14 distinct findings, 0 high-signal
+## Power Systems — 16 distinct findings, 0 high-signal
 
-14 distinct power systems developments appeared in this time window. Highest-ranked topics: Australia Bets on Batteries to Advance Energy Transition; Renewable Properties Signs PPAs For PG&E Solar Projects in California; Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+16 distinct power systems developments appeared in this time window. Highest-ranked topics: Australia Bets on Batteries to Advance Energy Transition; Renewable Properties Signs PPAs For PG&E Solar Projects in California; Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Australia Bets on Batteries to Advance Energy Transition](https://www.powermag.com/australia-bets-on-batteries-to-advance-energy-transition/)
 
@@ -92,9 +92,9 @@ A California-based group that specializes in developing and investing in distrib
 
 Fervo Energy’s Cape Station project in Utah began commercial operations on Sept. 30, 2026, marking a significant milestone for enhanced geothermal systems (EGS)—a technology whose development dates to the The post Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal M
 
-## Renewable Energy — 32 distinct findings, 0 high-signal
+## Renewable Energy — 26 distinct findings, 0 high-signal
 
-32 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Researchers propose module-integrated batteries to curb grid expansion; ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations; Germany sets out solar tariff and grid connection reforms. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+26 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Researchers propose module-integrated batteries to curb grid expansion; ZOE Energy Storage unveils battery-integrated EV charger for grid-constrained locations; Germany sets out solar tariff and grid connection reforms. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Researchers propose module-integrated batteries to curb grid expansion](https://www.pv-magazine.com/2026/12/01/researchers-propose-module-integrated-batteries-to-curb-grid-expansion)
 
@@ -116,7 +116,7 @@ Germany’s governing coalition has agreed on changes to the Renewable Energy So
 
 ## Energy Storage — 7 distinct findings, 0 high-signal
 
-7 distinct energy storage developments appeared in this time window. Highest-ranked topics: EU Batteries Regulation’s Article 14 turns BESS health data into a contracting issue; Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects; Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: EU Batteries Regulation’s Article 14 turns BESS health data into a contracting issue; Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects; 6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [EU Batteries Regulation’s Article 14 turns BESS health data into a contracting issue](https://www.energy-storage.news/eu-batteries-regulations-article-14-turns-bess-health-data-into-a-contracting-issue)
 
@@ -130,11 +130,11 @@ The EU Batteries Regulation gives battery energy storage owners and anyone actin
 
 Grid-scale battery storage projects that won capacity market auctions for low-carbon resources in Japan are taking shape.
 
-### [Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America](https://www.energy-storage.news/grenergy-copenhagen-infrastructure-partners-advance-gwh-scale-solar-plus-storage-developments-in-latin-america)
+### [6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker](https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker)
 
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
+**Energy Storage · Other developments · Score 8 · Electrek**
 
-CIP has closed financing on a gigawatt-hour-scale solar-plus-storage project in Mexico, while Grenergy has launched a hybrid solar development platform in Peru.
+Factorial Energy (NASDAQ: FAC) has now entered into agreements with 6 of the top 10 global automakers to advance its all-solid-state EV battery platform. Its solid-state battery tech is designed for a potential energy density of up to 450 Wh/kg and has been proven in the real world, achieving over 7
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
@@ -154,7 +154,7 @@ The 80V STripFET F8 devices offer up to 220A drain current and low gate charge f
 
 ## Electronics — 10 distinct findings, 0 high-signal
 
-10 distinct electronics developments appeared in this time window. Highest-ranked topics: Before Quantum Computers Scale, Someone Has to Test the Chips; Canada Tackles Lab-to-Fab Skills Gap; Direct 800V-to-6V Conversion for AI Compute Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct electronics developments appeared in this time window. Highest-ranked topics: Before Quantum Computers Scale, Someone Has to Test the Chips; Embedded Embraces AI Agents For Development; Direct 800V-to-6V Conversion for AI Compute Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Before Quantum Computers Scale, Someone Has to Test the Chips](https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips)
 
@@ -162,11 +162,11 @@ The 80V STripFET F8 devices offer up to 220A drain current and low gate charge f
 
 QuantaMap and OrangeQS are tackling complementary problems: measuring qubit performance and finding the physical defects that might explain it. The post Before Quantum Computers Scale, Someone Has to Test the Chips appeared first on EE Times .
 
-### [Canada Tackles Lab-to-Fab Skills Gap](https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap)
+### [Embedded Embraces AI Agents For Development](https://www.eetimes.com/embedded-embraces-ai-agents-for-development)
 
-**Electronics · Other developments · Score 8 · EE Times**
+**Electronics · Other developments · Score 7 · EE Times**
 
-Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times .
+AI agents are reshaping embedded design, from part selection to code migration, while engineers stay in control. The post Embedded Embraces AI Agents For Development appeared first on EE Times .
 
 ### [Direct 800V-to-6V Conversion for AI Compute Infrastructure](https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure)
 
@@ -174,27 +174,15 @@ Hands-on training, accessible prototyping and testing facilities, and a larger b
 
 AI’s rapid expansion is transforming the electrical architecture of data centers as demands from all components are driving rack power levels beyond what can be served by coventional server infrastrucutures. Read how a direct 800V to 6V conversion solution eliminates intermediate 48V and 12V stages 
 
-## Semiconductors — 3 distinct findings, 0 high-signal
+## Semiconductors — 1 distinct findings, 0 high-signal
 
-3 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography; Chip Industry Technical Paper Roundup: Dec. 1; Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography](https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography)
-
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
-
-Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt “We investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and id
+1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Technical Paper Roundup: Dec. 1. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Chip Industry Technical Paper Roundup: Dec. 1](https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1)
 
 **Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
 Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technic
-
-### [Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)](https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix)
-
-**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
-
-Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatch between GPU compute throughput and achievable memory bandwidth has made 2.5-D memory integration a cr
 
 ---
 
