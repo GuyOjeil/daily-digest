@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-03T06:09:08.724191+00:00  
+**Generated:** 2026-12-03T17:00:37.038919+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 84 · **High-signal candidates:** 0 · **Sources reporting:** 17
+**Distinct events:** 74 · **High-signal candidates:** 0 · **Sources reporting:** 17
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Systems (3), Semiconductors (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [Distributed Energy Award Finalist: Joint Forces Training Base Microgrid Project](https://www.powermag.com/distributed-energy-award-finalist-joint-forces-training-base-microgrid-project/)
+
+**Power Systems · Worth watching · Score 13 · POWER Magazine**
+
+The Joint Forces Training Base at Los Alamitos, California, is one of the most important military microgrid projects on the West Coast, delivering reliable, sustainable, and mission-critical distributed energy for Southern California’s top emergency response hub. The project, developed by Ameresco i
 
 ### [Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency](https://arxiv.org/abs/2612.04295v1)
 
@@ -16,23 +22,23 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 Metal-halide perovskite solar cells have emerged as promising candidates for next-generation photovoltaic technologies, yet nonradiative recombination continues to limit their open-circuit voltage and power conversion efficiency. Improving device performance requires identifying where they originate
 
-### [Allegro unveils 800 kWh microemulsion flow battery](https://www.pv-magazine.com/2026/12/02/allegro-launches-800-kwh-microemulsion-flow-battery)
+### [Smart Grid Award Finalist: Wattsmart Battery VPP Program](https://www.powermag.com/smart-grid-award-finalist-wattsmart-battery-vpp-program/)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Power Systems · Worth watching · Score 10 · POWER Magazine**
 
-Australian energy storage company Allegro Energy has commissioned an 800 kWh microemulsion flow battery at Origin Energy’s Eraring power station in New South Wales, demonstrating an eight-hour system designed for long-duration energy storage (LDES). The post Allegro unveils 800 kWh microemulsion flo
+The Wattsmart Battery virtual power plant (VPP) program, developed by sonnen and Rocky Mountain Power, demonstrates a scalable pathway to dispatching the renewable energy grid of the future. The large-scale VPP aggregates both residential and commercial solar batteries to strengthen grid stability, 
 
-### [British Gas launches plug-in solar kits for UK households](https://www.pv-magazine.com/2026/12/02/british-gas-launches-plug-in-solar-kits-for-uk-households)
+### [Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9](https://www.pv-tech.org/australia-awards-2-66gw-solar-pv-seven-solar-plus-storage-projects-cis-tender-9/)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · PV Tech**
 
-Utility offering plug-in solar kit including panels, microinverter, cables and mounting equipment. The launch follows regulations coming into force legalizing plug-in solar in Great Britain from August 2026. The post British Gas launches plug-in solar kits for UK households appeared first on pv maga
+The results of Tender 9 of the Australian CIS include 2.66GW of solar PV capacity and 6.5GWh of battery energy storage systems (BESS).
 
-### [UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid investment](https://www.pv-magazine.com/2026/12/02/uk-distribution-networks-publish-gbp-47-3-billion-five-year-plans-ramping-up-grid-investment)
+### [Data Center Power Systems Become A Cybersecurity Battleground](https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
 
-Business plans from Great Britain’s five distribution network operators (DNOs) reveal major uplift in planned spending as network expansion, asset maintenance and increased electrification all drive cost. The post UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid inv
+Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid. The post Data Center Power Systems Become A Cybersecurity Battleground appeared first on Semiconductor Engineering .
 
 ### [China issues national guidelines for virtual power plant participation in electricity markets](https://www.pv-magazine.com/2026/12/03/china-issues-national-guidelines-for-virtual-power-plant-participation-in-electricity-markets)
 
@@ -40,61 +46,55 @@ Business plans from Great Britain’s five distribution network operators (DNOs)
 
 China has introduced national guidelines for virtual power plants (VPPs), standardizing market access, trading, capacity assessment and settlement rules. The framework could open up new revenue streams for distributed solar and battery storage systems. The post China issues national guidelines for v
 
-### [Amperon Launches Forecast Platform for PJM Electricity Prices](https://www.powermag.com/amperon-launches-forecast-platform-for-pjm-electricity-prices/)
+### [Solar set to overtake coal in 2034 and gas in 2035, say analysts](https://www.pv-magazine.com/2026/12/03/solar-set-to-overtake-coal-in-2034-and-gas-in-2035-say-analysts)
 
-**Power Systems · Worth watching · Score 10 · POWER Magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Amperon, an artificial intelligence (AI)-powered forecasting and energy analytics platform for the power industry, announced the launch of the group’s day-ahead and real-time electricity price forecasts for PJM Interconnection, the grid and wholesale electricity market operator serving all or parts 
+Global solar generation could double by 2032 and overtake coal and gas by 2035, with grids and electrification accounting for more than half of up to $189 trillion in transition investment to 2060, says energy research firm Wood Mackenzie. The post Solar set to overtake coal in 2034 and gas in 2035,
 
-### [Global solar nears 650 GW in 2026 while 15% U.S. tariffs and China energy standards reshape supply](https://www.pv-magazine.com/2026/12/02/global-solar-nears-650-gw-in-2026-while-15-u-s-tariffs-and-china-energy-standards-reshape-supply)
+### [Cypress Creek reaches commercial operation on 98MW Colorado solar-plus-storage project](https://www.pv-tech.org/cypress-creek-cod-98mw-colorado-solar-plus-storage-project/)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · PV Tech**
 
-A new Intertek CEA analysis reveals how U.S. import caps, Chinese polysilicon plant phaseouts, and emerging back-contact cell efficiencies are reshaping solar supply chains as global installations approach 650 GW. The post Global solar nears 650 GW in 2026 while 15% U.S. tariffs and China energy sta
+Cypress Creek Energy's Sundance project in Colorado has reached commercial operation, pairing 75MWac of PV with 50MW/200MWh of battery storage.
 
-### [Power Roll claims world record efficiency of 12.5% for 48.2 cm2 printable perovskite solar module](https://www.pv-magazine.com/2026/12/02/power-roll-claims-world-record-efficiency-of-12-5-for-48-2-cm2-printable-peroskvite-solar-module)
-
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Power Roll's flexible perovskite solar technology relies on an indium-free, back-contact microgroove architecture designed for low-cost, high-throughput manufacturing. The UK company is targeting commercial production in 2028, with applications ranging from lightweight rooftop PV to agrivoltaics. Th
-
-### [Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026](https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026)
-
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
-
-BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual increase in average lithium-ion (Li-ion) battery pack prices.
-
-### [Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies](https://www.powermag.com/exclusive-arpa-e-launches-faster-to-accelerate-the-discovery-of-breakthrough-energy-technologies/)
+### [Battery Backup Replaces Diesel at Erie County Wastewater Pumping Station](https://www.powermag.com/battery-backup-replaces-diesel-at-erie-county-wastewater-pumping-station/)
 
 **Power Systems · Other developments · Score 9 · POWER Magazine**
 
-To address rising global energy demand and sustain U.S. leadership in an era of rapid scientific and computational advances, the federal energy research agency is testing a new approach to exploratory research. The effort seeks to accelerate funding decisions, cultivate scientific talent, and identi
+A wastewater pumping station in Hamburg, New York, is riding out power outages on batteries instead of a diesel generator. The project was a finalist for POWER’s 2026 Distributed Energy Award. The station is part of Erie County Sewer District No. 2. It now relies on Viridi’s RPSLink battery energy s
 
-## Power Systems — 18 distinct findings, 0 high-signal
+### [Costa Rica study proposes roadmap for energy communities](https://www.pv-magazine.com/2026/12/03/costa-rica-study-proposes-roadmap-for-energy-communities)
 
-18 distinct power systems developments appeared in this time window. Highest-ranked topics: Amperon Launches Forecast Platform for PJM Electricity Prices; Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies; Permitting bill heads to Trump’s desk as Democrats eye additional reforms. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-### [Amperon Launches Forecast Platform for PJM Electricity Prices](https://www.powermag.com/amperon-launches-forecast-platform-for-pjm-electricity-prices/)
+A study by researchers at the University of Costa Rica and the Autonomous University of Barcelona identifies regulatory barriers to energy communities and proposes a three-stage reform plan covering collective self-consumption, shared storage and electricity flexibility services. The post Costa Rica
+
+## Power Systems — 14 distinct findings, 0 high-signal
+
+14 distinct power systems developments appeared in this time window. Highest-ranked topics: Distributed Energy Award Finalist: Joint Forces Training Base Microgrid Project; Smart Grid Award Finalist: Wattsmart Battery VPP Program; Battery Backup Replaces Diesel at Erie County Wastewater Pumping Station. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Distributed Energy Award Finalist: Joint Forces Training Base Microgrid Project](https://www.powermag.com/distributed-energy-award-finalist-joint-forces-training-base-microgrid-project/)
+
+**Power Systems · Worth watching · Score 13 · POWER Magazine**
+
+The Joint Forces Training Base at Los Alamitos, California, is one of the most important military microgrid projects on the West Coast, delivering reliable, sustainable, and mission-critical distributed energy for Southern California’s top emergency response hub. The project, developed by Ameresco i
+
+### [Smart Grid Award Finalist: Wattsmart Battery VPP Program](https://www.powermag.com/smart-grid-award-finalist-wattsmart-battery-vpp-program/)
 
 **Power Systems · Worth watching · Score 10 · POWER Magazine**
 
-Amperon, an artificial intelligence (AI)-powered forecasting and energy analytics platform for the power industry, announced the launch of the group’s day-ahead and real-time electricity price forecasts for PJM Interconnection, the grid and wholesale electricity market operator serving all or parts 
+The Wattsmart Battery virtual power plant (VPP) program, developed by sonnen and Rocky Mountain Power, demonstrates a scalable pathway to dispatching the renewable energy grid of the future. The large-scale VPP aggregates both residential and commercial solar batteries to strengthen grid stability, 
 
-### [Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies](https://www.powermag.com/exclusive-arpa-e-launches-faster-to-accelerate-the-discovery-of-breakthrough-energy-technologies/)
+### [Battery Backup Replaces Diesel at Erie County Wastewater Pumping Station](https://www.powermag.com/battery-backup-replaces-diesel-at-erie-county-wastewater-pumping-station/)
 
 **Power Systems · Other developments · Score 9 · POWER Magazine**
 
-To address rising global energy demand and sustain U.S. leadership in an era of rapid scientific and computational advances, the federal energy research agency is testing a new approach to exploratory research. The effort seeks to accelerate funding decisions, cultivate scientific talent, and identi
+A wastewater pumping station in Hamburg, New York, is riding out power outages on batteries instead of a diesel generator. The project was a finalist for POWER’s 2026 Distributed Energy Award. The station is part of Erie County Sewer District No. 2. It now relies on Viridi’s RPSLink battery energy s
 
-### [Permitting bill heads to Trump’s desk as Democrats eye additional reforms](https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143)
+## Renewable Energy — 24 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 9 · Utility Dive**
-
-“The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,” Rep. Josh Harder, D-Calif., told Utility Dive.
-
-## Renewable Energy — 25 distinct findings, 0 high-signal
-
-25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency; Allegro unveils 800 kWh microemulsion flow battery; British Gas launches plug-in solar kits for UK households. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency; Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9; China issues national guidelines for virtual power plant participation in electricity markets. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency](https://arxiv.org/abs/2612.04295v1)
 
@@ -102,27 +102,21 @@ To address rising global energy demand and sustain U.S. leadership in an era of 
 
 Metal-halide perovskite solar cells have emerged as promising candidates for next-generation photovoltaic technologies, yet nonradiative recombination continues to limit their open-circuit voltage and power conversion efficiency. Improving device performance requires identifying where they originate
 
-### [Allegro unveils 800 kWh microemulsion flow battery](https://www.pv-magazine.com/2026/12/02/allegro-launches-800-kwh-microemulsion-flow-battery)
+### [Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9](https://www.pv-tech.org/australia-awards-2-66gw-solar-pv-seven-solar-plus-storage-projects-cis-tender-9/)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · PV Tech**
 
-Australian energy storage company Allegro Energy has commissioned an 800 kWh microemulsion flow battery at Origin Energy’s Eraring power station in New South Wales, demonstrating an eight-hour system designed for long-duration energy storage (LDES). The post Allegro unveils 800 kWh microemulsion flo
+The results of Tender 9 of the Australian CIS include 2.66GW of solar PV capacity and 6.5GWh of battery energy storage systems (BESS).
 
-### [British Gas launches plug-in solar kits for UK households](https://www.pv-magazine.com/2026/12/02/british-gas-launches-plug-in-solar-kits-for-uk-households)
+### [China issues national guidelines for virtual power plant participation in electricity markets](https://www.pv-magazine.com/2026/12/03/china-issues-national-guidelines-for-virtual-power-plant-participation-in-electricity-markets)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-Utility offering plug-in solar kit including panels, microinverter, cables and mounting equipment. The launch follows regulations coming into force legalizing plug-in solar in Great Britain from August 2026. The post British Gas launches plug-in solar kits for UK households appeared first on pv maga
+China has introduced national guidelines for virtual power plants (VPPs), standardizing market access, trading, capacity assessment and settlement rules. The framework could open up new revenue streams for distributed solar and battery storage systems. The post China issues national guidelines for v
 
 ## Energy Storage — 7 distinct findings, 0 high-signal
 
-7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping; Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026](https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026)
-
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
-
-BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual increase in average lithium-ion (Li-ion) battery pack prices.
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping; Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application; DNV: BESS industry evolution makes technical due diligence ‘more important than ever’. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping](https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel)
 
@@ -130,87 +124,77 @@ BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual
 
 Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back because the facility meant to house it isn’t ready, according to a new report from The Information (paywalled). The same report describes roughly 
 
-### [Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct](https://www.energy-storage.news/origin-allegro-flow-battery-eraring)
+### [Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application](https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application)
+
+**Energy Storage · Other developments · Score 7 · Energy Storage News**
+
+Verse, an energy intelligence platform focused on power provisioning for AI infrastructure, has reported dispatching a battery energy storage system (BESS) in response to a grid signal sent over NVIDIA DSX Exchange using the NVIDIA DSX Flex protocol.
+
+### [DNV: BESS industry evolution makes technical due diligence ‘more important than ever’](https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever)
 
 **Energy Storage · Other developments · Score 6 · Energy Storage News**
 
-Allegro Energy's 800kWh microemulsion flow battery starts operation at Origin's Eraring site in NSW, discharging for up to 8 hours.
-
-## Control and Automation — 2 distinct findings, 0 high-signal
-
-2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Co-Designing Stochastic Systems with Model Predictive Control in Closed Loop; T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Co-Designing Stochastic Systems with Model Predictive Control in Closed Loop](https://arxiv.org/abs/2612.04085v1)
-
-**Control and Automation · Other developments · Score 7 · arXiv Search: Control**
-
-We consider the simulation-based co-design of a stochastic system and the model predictive controller (MPC) that operates it. The design variables of the system are optimized jointly with the parameters of the MPC. The main challenge is that the design affects the closed loop through the system dyna
-
-### [T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics](https://arxiv.org/abs/2612.03242v1)
-
-**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
-
-Robots deployed in the physical world often operate under time-varying dynamics, where evolving disturbances, contact conditions, and system properties can cause persistent model mismatch and degrade closed-loop performance. Learning-based model predictive control (MPC) provides a natural framework 
+The rapid growth and evolution of the battery storage market demand a deep understanding of system-level performance and product quality, Energy-Storage.news has heard.
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
-2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors; Toshiba Introduces 80V eFuse IC for 48V Power Line Protection. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Power Corner: Empower’s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power; onsemi Expands Automotive Power Collaboration with Toyota Industries and Nidec Mobility. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors](https://www.powerelectronicsnews.com/smart-coils-a-solution-to-uneven-voltage-stress-distribution-in-sic-driven-ac-motors)
-
-**Power Electronics · Other developments · Score 7 · Power Electronics News**
-
-In this article, we look at an adaptive mitigation technique to stress distribution using smart coils that feature a fast GaN switch. The post Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors appeared first on Power Electronics News .
-
-### [Toshiba Introduces 80V eFuse IC for 48V Power Line Protection](https://www.powerelectronicsnews.com/toshiba-introduces-80v-efuse-ic-for-48v-power-line-protection)
+### [Power Corner: Empower’s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power](https://www.powerelectronicsnews.com/power-corner-empowers-mukund-krishna-on-ivrs-silicon-capacitors-and-vertical-power)
 
 **Power Electronics · Other developments · Score 6 · Power Electronics News**
 
-Toshiba’s 80V TCKE1401NM integrates multiple protection and monitoring functions for compact 24V, 48V and 54V power systems. The post Toshiba Introduces 80V eFuse IC for 48V Power Line Protection appeared first on Power Electronics News .
+Now part of ADI, Empower's Mukund Krishna explains how FinFast IVRs and ECAPs reshape AI power delivery. The post Power Corner: Empower’s Mukund Krishna on IVRs, Silicon Capacitors, and Vertical Power appeared first on Power Electronics News .
 
-## Electronics — 24 distinct findings, 0 high-signal
+### [onsemi Expands Automotive Power Collaboration with Toyota Industries and Nidec Mobility](https://www.powerelectronicsnews.com/onsemi-expands-automotive-power-collaboration-with-toyota-industries-and-nidec-mobility)
 
-24 distinct electronics developments appeared in this time window. Highest-ranked topics: Can AI Master the Art of Analog Design?; Inside the Search for New Chip Materials; Configuring PIR sensor system with low-battery alert. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Power Electronics · Other developments · Score 6 · Power Electronics News**
 
-### [Can AI Master the Art of Analog Design?](https://www.eetimes.com/can-ai-master-the-art-of-analog-design)
+onsemi works with Toyota Industries on electric compressors and supplies EliteSiC JFETs for Nidec Mobility hybrid-vehicle converters. The post onsemi Expands Automotive Power Collaboration with Toyota Industries and Nidec Mobility appeared first on Power Electronics News .
 
-**Electronics · Other developments · Score 9 · EE Times**
+## Electronics — 18 distinct findings, 0 high-signal
 
-Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .
+18 distinct electronics developments appeared in this time window. Highest-ranked topics: Project Solas: Connecting AI coding with chip design resources; SSDs serve data center boot drive needs; Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Inside the Search for New Chip Materials](https://www.eetimes.com/inside-the-search-for-new-chip-materials)
+### [Project Solas: Connecting AI coding with chip design resources](https://www.edn.com/project-solas-connecting-ai-coding-with-chip-design-resources)
 
-**Electronics · Other developments · Score 8 · EE Times**
+**Electronics · Other developments · Score 7 · EDN**
 
-AI startups are racing to discover new chip materials, but turning simulations into manufacturable materials remains the real test. The post Inside the Search for New Chip Materials appeared first on EE Times .
+This AI-native engineering platform brings ADI's hardware, software, and technical documentation directly into AI coding environments. The post Project Solas: Connecting AI coding with chip design resources appeared first on EDN .
 
-### [Configuring PIR sensor system with low-battery alert](https://www.edn.com/configuring-pir-sensor-system-with-low-battery-alert)
+### [SSDs serve data center boot drive needs](https://www.edn.com/ssds-serve-data-center-boot-drive-needs)
 
-**Electronics · Other developments · Score 8 · EDN**
+**Electronics · Other developments · Score 7 · EDN**
 
-Here is a step-by-step walkthrough of a passive infrared (PIR) sensor design built around a mixed-signal IC. The post Configuring PIR sensor system with low-battery alert appeared first on EDN .
+Two DRAM-less SSDs from Penguin Solutions, the QP6900 and QS4500, are designed for boot drive applications in networking platforms. The post SSDs serve data center boot drive needs appeared first on EDN .
 
-## Semiconductors — 6 distinct findings, 0 high-signal
+### [Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions](https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions)
 
-6 distinct semiconductors developments appeared in this time window. Highest-ranked topics: What It Will Take To Trust AI In Chip Design; Blog Review: Dec. 2; Prepared For The Quantum Age. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Electronics · Other developments · Score 6 · EE Times**
 
-### [What It Will Take To Trust AI In Chip Design](https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design)
+Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses. The post Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions appeared first on EE Times .
+
+## Semiconductors — 9 distinct findings, 0 high-signal
+
+9 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Data Center Power Systems Become A Cybersecurity Battleground; Designing Automotive SoCs For The AI-Defined Vehicle; Are Automobiles Physical AI?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Data Center Power Systems Become A Cybersecurity Battleground](https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground)
+
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+
+Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid. The post Data Center Power Systems Become A Cybersecurity Battleground appeared first on Semiconductor Engineering .
+
+### [Designing Automotive SoCs For The AI-Defined Vehicle](https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle)
 
 **Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-EDA companies are becoming watchdogs of trust as AI agents take on more aspects of design. The post What It Will Take To Trust AI In Chip Design appeared first on Semiconductor Engineering .
+Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .
 
-### [Blog Review: Dec. 2](https://semiengineering.com/blog-review-dec-2-3)
+### [Are Automobiles Physical AI?](https://semiengineering.com/are-automobiles-physical-ai)
 
-**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-Securing PCIe traffic; multi-die design; functional safety language; cryptography and AI; data center bottlenecks; satellite signal acquisition; microarchitecture analysis. The post Blog Review: Dec. 2 appeared first on Semiconductor Engineering .
-
-### [Prepared For The Quantum Age](https://semiengineering.com/prepared-for-the-quantum-age)
-
-**Semiconductors · Other developments · Score 6 · Semiconductor Engineering**
-
-The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantum cryptography, including market opportunities, industrial applications, and policy considerations. The post Prepared For The Quantum Age appeared first on Semiconductor Engineering .
+Some automotive functions already qualify as physical AI, but expanding autonomy raises new challenges for chip design, verification, and functional safety. The post Are Automobiles Physical AI? appeared first on Semiconductor Engineering .
 
 ---
 
