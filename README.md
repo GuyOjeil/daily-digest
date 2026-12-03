@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-02T15:54:52.026257+00:00  
+**Generated:** 2026-12-03T01:10:33.793811+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 67 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 75 · **High-signal candidates:** 0 · **Sources reporting:** 13
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (1), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (3), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -52,27 +52,27 @@ Power Roll's flexible perovskite solar technology relies on an indium-free, back
 
 BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual increase in average lithium-ion (Li-ion) battery pack prices.
 
+### [Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies](https://www.powermag.com/exclusive-arpa-e-launches-faster-to-accelerate-the-discovery-of-breakthrough-energy-technologies/)
+
+**Power Systems · Other developments · Score 9 · POWER Magazine**
+
+To address rising global energy demand and sustain U.S. leadership in an era of rapid scientific and computational advances, the federal energy research agency is testing a new approach to exploratory research. The effort seeks to accelerate funding decisions, cultivate scientific talent, and identi
+
+### [Permitting bill heads to Trump’s desk as Democrats eye additional reforms](https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143)
+
+**Power Systems · Other developments · Score 9 · Utility Dive**
+
+“The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,” Rep. Josh Harder, D-Calif., told Utility Dive.
+
 ### [Can AI Master the Art of Analog Design?](https://www.eetimes.com/can-ai-master-the-art-of-analog-design)
 
 **Electronics · Other developments · Score 9 · EE Times**
 
 Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .
 
-### [India’s MNRE revises approved list of solar cell manufacturers adding Gopin’s 2GW capacity](https://www.pv-tech.org/mnres-almm-list-ii-revision-approved-solar-cell-capacity-past-15gw/)
-
-**Renewable Energy · Other developments · Score 9 · PV Tech**
-
-MNRE’s 15th ALMM revision adds 2,018 MW to Gopin Semicon’s capacity and updates specifications for four existing manufacturers.
-
-### [Japanese pilot puts perovskite solar cells on high-voltage power cabinets](https://www.pv-magazine.com/2026/12/02/japanese-pilot-puts-perovskite-cells-on-high-voltage-power-cabinets)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-A Japanese electrical equipment maker has started a two- to three-year test of perovskite solar cells mounted on the outside of its own high-voltage receiving equipment, to see whether the cabinets found at factories and commercial buildings could serve as sites for the technology. The post Japanese
-
 ## Power Systems — 15 distinct findings, 0 high-signal
 
-15 distinct power systems developments appeared in this time window. Highest-ranked topics: Amperon Launches Forecast Platform for PJM Electricity Prices; Renewable Properties Signs PPAs For PG&E Solar Projects in California; Using Periodic DGA Monitoring to Guide Transformer Asset Decisions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+15 distinct power systems developments appeared in this time window. Highest-ranked topics: Amperon Launches Forecast Platform for PJM Electricity Prices; Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies; Permitting bill heads to Trump’s desk as Democrats eye additional reforms. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Amperon Launches Forecast Platform for PJM Electricity Prices](https://www.powermag.com/amperon-launches-forecast-platform-for-pjm-electricity-prices/)
 
@@ -80,17 +80,17 @@ A Japanese electrical equipment maker has started a two- to three-year test of p
 
 Amperon, an artificial intelligence (AI)-powered forecasting and energy analytics platform for the power industry, announced the launch of the group’s day-ahead and real-time electricity price forecasts for PJM Interconnection, the grid and wholesale electricity market operator serving all or parts 
 
-### [Renewable Properties Signs PPAs For PG&E Solar Projects in California](https://www.powermag.com/renewable-properties-signs-ppas-for-pge-solar-projects-in-california/)
+### [Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies](https://www.powermag.com/exclusive-arpa-e-launches-faster-to-accelerate-the-discovery-of-breakthrough-energy-technologies/)
 
 **Power Systems · Other developments · Score 9 · POWER Magazine**
 
-A California-based group that specializes in developing and investing in distributed electrical infrastructure projects said it has signed power purchase agreements (PPAs) aligned with four new solar power installations in that state. Renewable Properties on December 1 said the PPAs are with Pacific
+To address rising global energy demand and sustain U.S. leadership in an era of rapid scientific and computational advances, the federal energy research agency is testing a new approach to exploratory research. The effort seeks to accelerate funding decisions, cultivate scientific talent, and identi
 
-### [Using Periodic DGA Monitoring to Guide Transformer Asset Decisions](https://www.powermag.com/using-periodic-dga-monitoring-to-guide-transformer-asset-decisions/)
+### [Permitting bill heads to Trump’s desk as Democrats eye additional reforms](https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143)
 
-**Power Systems · Other developments · Score 8 · POWER Magazine**
+**Power Systems · Other developments · Score 9 · Utility Dive**
 
-After abnormal laboratory results raised concern about an aging Duke Energy transformer, continuous dissolved gas analysis (DGA) helped engineers track the developing trend and plan replacement for a The post Using Periodic DGA Monitoring to Guide Transformer Asset Decisions appeared first on POWER 
+“The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,” Rep. Josh Harder, D-Calif., told Utility Dive.
 
 ## Renewable Energy — 21 distinct findings, 0 high-signal
 
@@ -114,9 +114,9 @@ Utility offering plug-in solar kit including panels, microinverter, cables and m
 
 Business plans from Great Britain’s five distribution network operators (DNOs) reveal major uplift in planned spending as network expansion, asset maintenance and increased electrification all drive cost. The post UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid inv
 
-## Energy Storage — 7 distinct findings, 0 high-signal
+## Energy Storage — 8 distinct findings, 0 high-signal
 
-7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids; 6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids; Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026](https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026)
 
@@ -130,21 +130,11 @@ BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual
 
 Seven solar-plus-storage projects with a combined 6.5GWh of battery capacity have been successful in Tender 9 of Australia's Capacity Investment Scheme (CIS).
 
-### [6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker](https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker)
+### [Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping](https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel)
 
 **Energy Storage · Other developments · Score 8 · Electrek**
 
-Factorial Energy (NASDAQ: FAC) has now entered into agreements with 6 of the top 10 global automakers to advance its all-solid-state EV battery platform. Its solid-state battery tech is designed for a potential energy density of up to 450 Wh/kg and has been proven in the real world, achieving over 7
-
-## Control and Automation — 1 distinct findings, 0 high-signal
-
-1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Model Predictive Control with Spatial Semantic Pointers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Model Predictive Control with Spatial Semantic Pointers](https://arxiv.org/abs/2612.02137v1)
-
-**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
-
-Model-predictive control (MPC) requires repeated path integral evaluation, which is computationally expensive and difficult to parallelize on conventional hardware. Prior neuromorphic approaches to MPC accelerate the optimization step directly, but remain limited to convex, quadratic cost functions.
+Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back because the facility meant to house it isn’t ready, according to a new report from The Information (paywalled). The same report describes roughly 
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
@@ -162,9 +152,9 @@ In this article, we look at an adaptive mitigation technique to stress distribut
 
 Toshiba’s 80V TCKE1401NM integrates multiple protection and monitoring functions for compact 24V, 48V and 54V power systems. The post Toshiba Introduces 80V eFuse IC for 48V Power Line Protection appeared first on Power Electronics News .
 
-## Electronics — 15 distinct findings, 0 high-signal
+## Electronics — 23 distinct findings, 0 high-signal
 
-15 distinct electronics developments appeared in this time window. Highest-ranked topics: Can AI Master the Art of Analog Design?; Inside the Search for New Chip Materials; Configuring PIR sensor system with low-battery alert. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+23 distinct electronics developments appeared in this time window. Highest-ranked topics: Can AI Master the Art of Analog Design?; Inside the Search for New Chip Materials; Configuring PIR sensor system with low-battery alert. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Can AI Master the Art of Analog Design?](https://www.eetimes.com/can-ai-master-the-art-of-analog-design)
 
