@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-03T17:00:37.038919+00:00",
+  "generated": "2026-12-03T20:24:35.923424+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-02T17:00:37.038919+00:00",
+  "window_start": "2026-12-02T20:24:35.923424+00:00",
   "stats": {
-    "events": 74,
+    "events": 63,
     "high": 0,
-    "sources_reporting": 17,
+    "sources_reporting": 14,
     "categories": 6,
-    "records_inserted": 54,
-    "fetched": 360,
-    "sources_failed": 6,
+    "records_inserted": 12,
+    "fetched": 350,
+    "sources_failed": 7,
     "source_checks": 37
   },
   "top": [
@@ -29,22 +29,6 @@
       "coverage": []
     },
     {
-      "title": "Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency",
-      "url": "https://arxiv.org/abs/2612.04295v1",
-      "source": "arXiv Search: Renewables and Storage",
-      "category": "Renewable Energy",
-      "published": "2026-12-02T18:31:46+00:00",
-      "summary": "Metal-halide perovskite solar cells have emerged as promising candidates for next-generation photovoltaic technologies, yet nonradiative recombination continues to limit their open-circuit voltage and power conversion efficiency. Improving device performance requires identifying where they originate, particularly within the absorber bulk and at interfaces with charge-transport layers. However, conventional luminescence measurements provide an integrated response from the entire device, making it difficult to distinguish between different sources of recombination losses. Here, we introduce spatial external luminescence efficiency (SELE) analysis as a nondestructive approach for investigating the spatial origin of luminescence losses in multilayer perovskite solar cells. By combining wavelength-dependent luminescence measurements with optical modeling, we extract the depth-dependent contribution of different regions within the device to its external photoluminescence emission. The extrac",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Electronics"
-      ],
-      "event_id": "72967b400d24",
-      "coverage": []
-    },
-    {
       "title": "Smart Grid Award Finalist: Wattsmart Battery VPP Program",
       "url": "https://www.powermag.com/smart-grid-award-finalist-wattsmart-battery-vpp-program/",
       "source": "POWER Magazine",
@@ -60,6 +44,21 @@
         "Control and Automation"
       ],
       "event_id": "659ffd0c3728",
+      "coverage": []
+    },
+    {
+      "title": "Not every planned data center is a reliable infrastructure investment: NextEra business manager",
+      "url": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467",
+      "source": "Utility Dive",
+      "category": "Power Systems",
+      "published": "2026-12-03T13:50:29+00:00",
+      "summary": "With capital increasingly deployed to accommodate concentrated loads, utilities must become more sophisticated in evaluating the commercial durability of demand, writes NextEra’s Oladolapo Bello.",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems"
+      ],
+      "event_id": "b4924b4dd590",
       "coverage": []
     },
     {
@@ -113,6 +112,19 @@
       "coverage": []
     },
     {
+      "title": "ISO-NE aims at market reforms that enable power plant investment",
+      "url": "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254",
+      "source": "Utility Dive",
+      "category": "Power Systems",
+      "published": "2026-12-03T14:16:51+00:00",
+      "summary": "New England is “a really tough place” to invest, but it’s unlikely the region will build new gas-fired power plants, so the value of the existing generating fleet will eventually rise, said Energy Capital Partners’ Andrew Gilbert.",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [],
+      "event_id": "d2864f54aeed",
+      "coverage": []
+    },
+    {
       "title": "Solar set to overtake coal in 2034 and gas in 2035, say analysts",
       "url": "https://www.pv-magazine.com/2026/12/03/solar-set-to-overtake-coal-in-2034-and-gas-in-2035-say-analysts",
       "source": "pv magazine",
@@ -159,28 +171,12 @@
       ],
       "event_id": "e7d0a1b22fb7",
       "coverage": []
-    },
-    {
-      "title": "Costa Rica study proposes roadmap for energy communities",
-      "url": "https://www.pv-magazine.com/2026/12/03/costa-rica-study-proposes-roadmap-for-energy-communities",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-03T11:30:00+00:00",
-      "summary": "A study by researchers at the University of Costa Rica and the Autonomous University of Barcelona identifies regulatory barriers to energy communities and proposes a three-stage reform plan covering collective self-consumption, shared storage and electricity flexibility services. The post Costa Rica study proposes roadmap for energy communities appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Research"
-      ],
-      "event_id": "7677754eb8b6",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 14,
+      "count": 10,
       "high": 0,
       "top": [
         {
@@ -217,19 +213,18 @@
           "coverage": []
         },
         {
-          "title": "Battery Backup Replaces Diesel at Erie County Wastewater Pumping Station",
-          "url": "https://www.powermag.com/battery-backup-replaces-diesel-at-erie-county-wastewater-pumping-station/",
-          "source": "POWER Magazine",
+          "title": "Not every planned data center is a reliable infrastructure investment: NextEra business manager",
+          "url": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467",
+          "source": "Utility Dive",
           "category": "Power Systems",
-          "published": "2026-12-03T11:39:50+00:00",
-          "summary": "A wastewater pumping station in Hamburg, New York, is riding out power outages on batteries instead of a diesel generator. The project was a finalist for POWER’s 2026 Distributed Energy Award. The station is part of Erie County Sewer District No. 2. It now relies on Viridi’s RPSLink battery energy storage system (BESS). The 150-kWh […] The post Battery Backup Replaces Diesel at Erie County Wastewater Pumping Station appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
+          "published": "2026-12-03T13:50:29+00:00",
+          "summary": "With capital increasingly deployed to accommodate concentrated loads, utilities must become more sophisticated in evaluating the commercial durability of demand, writes NextEra’s Oladolapo Bello.",
+          "score": 10,
+          "priority": "Worth watching",
           "interests": [
-            "Power Systems",
-            "Energy Storage"
+            "Power Systems"
           ],
-          "event_id": "e7d0a1b22fb7",
+          "event_id": "b4924b4dd590",
           "coverage": []
         }
       ],
@@ -268,6 +263,34 @@
           "coverage": []
         },
         {
+          "title": "Not every planned data center is a reliable infrastructure investment: NextEra business manager",
+          "url": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-03T13:50:29+00:00",
+          "summary": "With capital increasingly deployed to accommodate concentrated loads, utilities must become more sophisticated in evaluating the commercial durability of demand, writes NextEra’s Oladolapo Bello.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "b4924b4dd590",
+          "coverage": []
+        },
+        {
+          "title": "ISO-NE aims at market reforms that enable power plant investment",
+          "url": "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-03T14:16:51+00:00",
+          "summary": "New England is “a really tough place” to invest, but it’s unlikely the region will build new gas-fired power plants, so the value of the existing generating fleet will eventually rise, said Energy Capital Partners’ Andrew Gilbert.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "d2864f54aeed",
+          "coverage": []
+        },
+        {
           "title": "Battery Backup Replaces Diesel at Erie County Wastewater Pumping Station",
           "url": "https://www.powermag.com/battery-backup-replaces-diesel-at-erie-county-wastewater-pumping-station/",
           "source": "POWER Magazine",
@@ -281,21 +304,6 @@
             "Energy Storage"
           ],
           "event_id": "e7d0a1b22fb7",
-          "coverage": []
-        },
-        {
-          "title": "Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies",
-          "url": "https://www.powermag.com/exclusive-arpa-e-launches-faster-to-accelerate-the-discovery-of-breakthrough-energy-technologies/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-02T17:36:41+00:00",
-          "summary": "To address rising global energy demand and sustain U.S. leadership in an era of rapid scientific and computational advances, the federal energy research agency is testing a new approach to exploratory research. The effort seeks to accelerate funding decisions, cultivate scientific talent, and identify technological opportunities beyond its established research programs. The U.S. Department of […] The post Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Research"
-          ],
-          "event_id": "36e03ffee9c9",
           "coverage": []
         },
         {
@@ -314,18 +322,18 @@
           "coverage": []
         },
         {
-          "title": "Congress Approves Bipartisan Energy Permitting Bill, Sends Measure to Trump",
-          "url": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/",
-          "source": "POWER Magazine",
+          "title": "What the permitting reform bill could do for renewable energy",
+          "url": "https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312",
+          "source": "Utility Dive",
           "category": "Power Systems",
-          "published": "2026-12-02T20:14:06+00:00",
-          "summary": "Congress has approved a bipartisan overhaul of federal energy and infrastructure permitting that would establish new deadlines for federal project authorizations, restrict judicial challenges and the revocation of issued permits, expand federal authority over interstate electric transmission siting, and direct federal regulators to prevent incremental grid costs attributable to data centers from shifting to other […] The post Congress Approves Bipartisan Energy Permitting Bill, Sends Measure to Trump appeared first on POWER Magazine .",
-          "score": 8,
+          "published": "2026-12-03T17:58:59+00:00",
+          "summary": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to find other ways to limit clean energy development.",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
+            "Renewable Energy"
           ],
-          "event_id": "6f350525b2fa",
+          "event_id": "b33b919a2021",
           "coverage": []
         },
         {
@@ -339,70 +347,6 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "a98b65294b4f",
-          "coverage": [
-            {
-              "source": "Renewable Energy World",
-              "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/baaja-passes-in-the-house-landmark-federal-permitting-reform-bill-heads-to-the-presidents-desk"
-            }
-          ]
-        },
-        {
-          "title": "Groups Form U.S. Renewable Energy Giant in $375-Million Deal",
-          "url": "https://www.powermag.com/groups-form-u-s-renewable-energy-giant-in-375-million-deal/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-02T19:23:31+00:00",
-          "summary": "Two New York-headquartered energy companies are combining to form a group that will own and operate more than 6 GW of power generation projects across 33 states. MN8 Energy Holdings LLC, which calls itself a power platform that develops, owns, and operates “modern energy solutions for enterprise customers,” on December 1 said it has completed […] The post Groups Form U.S. Renewable Energy Giant in $375-Million Deal appeared first on POWER Magazine .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "38e0e8476ddf",
-          "coverage": []
-        },
-        {
-          "title": "DC council passes sweeping energy, utility reform legislation",
-          "url": "https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-02T17:17:32+00:00",
-          "summary": "The final version softens a provision that would have tied utilities’ return on equity to a fluctuating U.S. Treasury benchmark.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "aff736cbdf3f",
-          "coverage": []
-        },
-        {
-          "title": "Ocean Atomics Attracts $75M in Capital and Links up with US Navy to Advance Maritime Nuclear",
-          "url": "https://www.powermag.com/ocean-atomics-attracts-75m-in-capital-and-links-up-with-us-navy-to-advance-maritime-nuclear/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-02T19:55:51+00:00",
-          "summary": "A nuclear energy startup which plans to develop a reactor for maritime vessels is emerging from its initial stealth phase by announcing $75 million in seed funding and a research collaboration with the U.S. Navy. Ocean Atomics will work with Naval Reactors and the Naval Facilities Engineering and Expeditionary Warfare Center to focus on floating […] The post Ocean Atomics Attracts $75M in Capital and Links up with US Navy to Advance Maritime Nuclear appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "f252858f2e9a",
-          "coverage": []
-        },
-        {
-          "title": "NERC, PJM Advance Computational Load Reliability Requirements as Large-Load Transfers Raise Stability Concerns",
-          "url": "https://www.powermag.com/nerc-pjm-advance-computational-load-reliability-requirements-as-large-load-transfers-raise-stability-concerns/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-02T19:25:29+00:00",
-          "summary": "The North American Electric Reliability Corporation (NERC) and PJM Interconnection in November submitted separate proposals to the Federal Energy Regulatory Commission (FERC) that would establish new reliability obligations for large computational loads, including requirements governing how data centers and other power electronics–intensive facilities respond to electrical disturbances. The filings address complementary aspects of a growing […] The post NERC, PJM Advance Computational Load Reliability Requirements as Large-Load Transfers Raise Stability Concerns appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Power Electronics"
-          ],
-          "event_id": "cd28d6d44a22",
           "coverage": []
         },
         {
@@ -432,47 +376,15 @@
           ],
           "event_id": "784d9e8fd382",
           "coverage": []
-        },
-        {
-          "title": "Passivity-Based Decentralized Safe Policy Synthesis for DC Microgrids",
-          "url": "https://arxiv.org/abs/2612.04182v1",
-          "source": "arXiv Search: Power Systems",
-          "category": "Power Systems",
-          "published": "2026-12-02T17:09:37+00:00",
-          "summary": "This paper presents a decentralized framework for safe policy synthesis in interconnected DC microgrids that are composed of distributed generation units (DGUs) under parametric uncertainties and finite-energy disturbances. Each DGU is modeled as a switched affine system, which captures the inherent switching behavior of buck and boost converters and provides a more realistic representation than commonly used averaged models. Building on a passivity-based characterization of storage functions, we introduce the notion of safe stability, which combines practical voltage regulation and safety guarantees under parametric uncertainty and interconnection disturbances of bounded energy. A local switching policy is synthesized for each DGU, allowing for a fully decentralized implementation. The proposed framework ensures that the voltage trajectories of the interconnected DC microgrid remain within certified safe sets as they converge to a neighborhood of the desired voltage reference. We vali",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Power Electronics"
-          ],
-          "event_id": "74269cec4f03",
-          "coverage": []
         }
       ],
-      "narrative": "14 distinct power systems developments appeared in this time window. Highest-ranked topics: Distributed Energy Award Finalist: Joint Forces Training Base Microgrid Project; Smart Grid Award Finalist: Wattsmart Battery VPP Program; Battery Backup Replaces Diesel at Erie County Wastewater Pumping Station. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct power systems developments appeared in this time window. Highest-ranked topics: Distributed Energy Award Finalist: Joint Forces Training Base Microgrid Project; Smart Grid Award Finalist: Wattsmart Battery VPP Program; Not every planned data center is a reliable infrastructure investment: NextEra business manager. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 24,
+      "count": 23,
       "high": 0,
       "top": [
-        {
-          "title": "Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency",
-          "url": "https://arxiv.org/abs/2612.04295v1",
-          "source": "arXiv Search: Renewables and Storage",
-          "category": "Renewable Energy",
-          "published": "2026-12-02T18:31:46+00:00",
-          "summary": "Metal-halide perovskite solar cells have emerged as promising candidates for next-generation photovoltaic technologies, yet nonradiative recombination continues to limit their open-circuit voltage and power conversion efficiency. Improving device performance requires identifying where they originate, particularly within the absorber bulk and at interfaces with charge-transport layers. However, conventional luminescence measurements provide an integrated response from the entire device, making it difficult to distinguish between different sources of recombination losses. Here, we introduce spatial external luminescence efficiency (SELE) analysis as a nondestructive approach for investigating the spatial origin of luminescence losses in multilayer perovskite solar cells. By combining wavelength-dependent luminescence measurements with optical modeling, we extract the depth-dependent contribution of different regions within the device to its external photoluminescence emission. The extrac",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Electronics"
-          ],
-          "event_id": "72967b400d24",
-          "coverage": []
-        },
         {
           "title": "Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9",
           "url": "https://www.pv-tech.org/australia-awards-2-66gw-solar-pv-seven-solar-plus-storage-projects-cis-tender-9/",
@@ -505,25 +417,25 @@
           ],
           "event_id": "5214f35433ee",
           "coverage": []
+        },
+        {
+          "title": "Solar set to overtake coal in 2034 and gas in 2035, say analysts",
+          "url": "https://www.pv-magazine.com/2026/12/03/solar-set-to-overtake-coal-in-2034-and-gas-in-2035-say-analysts",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-03T13:30:00+00:00",
+          "summary": "Global solar generation could double by 2032 and overtake coal and gas by 2035, with grids and electrification accounting for more than half of up to $189 trillion in transition investment to 2060, says energy research firm Wood Mackenzie. The post Solar set to overtake coal in 2034 and gas in 2035, say analysts appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "27673848a78e",
+          "coverage": []
         }
       ],
       "items": [
-        {
-          "title": "Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency",
-          "url": "https://arxiv.org/abs/2612.04295v1",
-          "source": "arXiv Search: Renewables and Storage",
-          "category": "Renewable Energy",
-          "published": "2026-12-02T18:31:46+00:00",
-          "summary": "Metal-halide perovskite solar cells have emerged as promising candidates for next-generation photovoltaic technologies, yet nonradiative recombination continues to limit their open-circuit voltage and power conversion efficiency. Improving device performance requires identifying where they originate, particularly within the absorber bulk and at interfaces with charge-transport layers. However, conventional luminescence measurements provide an integrated response from the entire device, making it difficult to distinguish between different sources of recombination losses. Here, we introduce spatial external luminescence efficiency (SELE) analysis as a nondestructive approach for investigating the spatial origin of luminescence losses in multilayer perovskite solar cells. By combining wavelength-dependent luminescence measurements with optical modeling, we extract the depth-dependent contribution of different regions within the device to its external photoluminescence emission. The extrac",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Electronics"
-          ],
-          "event_id": "72967b400d24",
-          "coverage": []
-        },
         {
           "title": "Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9",
           "url": "https://www.pv-tech.org/australia-awards-2-66gw-solar-pv-seven-solar-plus-storage-projects-cis-tender-9/",
@@ -635,6 +547,21 @@
             "Energy Storage"
           ],
           "event_id": "e41c7388cbad",
+          "coverage": []
+        },
+        {
+          "title": "Puerto Rican utility aims to address outages with new grid project",
+          "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/puerto-rican-utility-aims-to-address-outages-with-new-grid-project",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-03T19:35:22+00:00",
+          "summary": "LUMA's project in Arroyo and Patillas, Puerto Rico, aims to reduce outage minutes by 30% for 15,000 customers through automated technology.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "b3067b597c70",
           "coverage": []
         },
         {
@@ -850,21 +777,6 @@
           "coverage": []
         },
         {
-          "title": "Do data centers drive up energy prices? Well, it depends",
-          "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends",
-          "source": "Renewable Energy World",
-          "category": "Renewable Energy",
-          "published": "2026-12-02T19:53:31+00:00",
-          "summary": "Colin Gibbs, SVP at grid-edge analytics company Sense, examines the relationship between data centers and energy prices in an interview with Factor This.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "bf3920be1af1",
-          "coverage": []
-        },
-        {
           "title": "BlackRock-led consortium completes US$10.7 billion AES acquisition",
           "url": "https://www.pv-tech.org/blackrock-led-consortium-completes-us10-7-billion-aes-acquisition/",
           "source": "PV Tech",
@@ -878,28 +790,13 @@
           "coverage": []
         }
       ],
-      "narrative": "24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency; Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9; China issues national guidelines for virtual power plant participation in electricity markets. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "23 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9; China issues national guidelines for virtual power plant participation in electricity markets; Solar set to overtake coal in 2034 and gas in 2035, say analysts. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 7,
+      "count": 6,
       "high": 0,
       "top": [
-        {
-          "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
-          "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-02T20:11:09+00:00",
-          "summary": "Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back because the facility meant to house it isn’t ready, according to a new report from The Information (paywalled). The same report describes roughly 300 SpaceX and Tesla employees working on Terafab as a single team in Austin, and the project is shaping up as Musk’s main argument for merging the two companies, with a proposal to shareholders expected by the end of the year. more…",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "1e3fa57847db",
-          "coverage": []
-        },
         {
           "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
           "url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application",
@@ -930,24 +827,24 @@
           ],
           "event_id": "1c778759ba03",
           "coverage": []
+        },
+        {
+          "title": "Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct",
+          "url": "https://www.energy-storage.news/origin-allegro-flow-battery-eraring",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-02T23:12:44+00:00",
+          "summary": "Allegro Energy's 800kWh microemulsion flow battery starts operation at Origin's Eraring site in NSW, discharging for up to 8 hours.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "e44563fd13b0",
+          "coverage": []
         }
       ],
       "items": [
-        {
-          "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
-          "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-02T20:11:09+00:00",
-          "summary": "Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back because the facility meant to house it isn’t ready, according to a new report from The Information (paywalled). The same report describes roughly 300 SpaceX and Tesla employees working on Terafab as a single team in Austin, and the project is shaping up as Musk’s main argument for merging the two companies, with a proposal to shareholders expected by the end of the year. more…",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "1e3fa57847db",
-          "coverage": []
-        },
         {
           "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
           "url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application",
@@ -1040,7 +937,7 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping; Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application; DNV: BESS industry evolution makes technical due diligence ‘more important than ever’. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application; DNV: BESS industry evolution makes technical due diligence ‘more important than ever’; Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1116,7 +1013,7 @@
     },
     {
       "name": "Electronics",
-      "count": 18,
+      "count": 13,
       "high": 0,
       "top": [
         {
@@ -1135,21 +1032,6 @@
           "coverage": []
         },
         {
-          "title": "SSDs serve data center boot drive needs",
-          "url": "https://www.edn.com/ssds-serve-data-center-boot-drive-needs",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-02T19:40:55+00:00",
-          "summary": "Two DRAM-less SSDs from Penguin Solutions, the QP6900 and QS4500, are designed for boot drive applications in networking platforms. The post SSDs serve data center boot drive needs appeared first on EDN .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "61f0f642bc05",
-          "coverage": []
-        },
-        {
           "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
           "url": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions",
           "source": "EE Times",
@@ -1162,6 +1044,19 @@
             "Semiconductors"
           ],
           "event_id": "cc449783efce",
+          "coverage": []
+        },
+        {
+          "title": "Hands-free Car Access with 24 GHz Radar",
+          "url": "https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-03T14:00:00+00:00",
+          "summary": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology. The post Hands-free Car Access with 24 GHz Radar appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "1f08ed009090",
           "coverage": []
         }
       ],
@@ -1182,21 +1077,6 @@
           "coverage": []
         },
         {
-          "title": "SSDs serve data center boot drive needs",
-          "url": "https://www.edn.com/ssds-serve-data-center-boot-drive-needs",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-02T19:40:55+00:00",
-          "summary": "Two DRAM-less SSDs from Penguin Solutions, the QP6900 and QS4500, are designed for boot drive applications in networking platforms. The post SSDs serve data center boot drive needs appeared first on EDN .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "61f0f642bc05",
-          "coverage": []
-        },
-        {
           "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
           "url": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions",
           "source": "EE Times",
@@ -1209,21 +1089,6 @@
             "Semiconductors"
           ],
           "event_id": "cc449783efce",
-          "coverage": []
-        },
-        {
-          "title": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
-          "url": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-02T19:31:29+00:00",
-          "summary": "Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chips beyond AWS. The post The Secret Sauce: Why Amazon Is Paying $7.5B for Decart appeared first on EE Times .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "2348c8b70908",
           "coverage": []
         },
         {
@@ -1333,6 +1198,19 @@
           "coverage": []
         },
         {
+          "title": "Microsoft, Anthropic urge post-quantum cryptography migration",
+          "url": "https://www.eenewseurope.com/en/microsoft-anthropic-post-quantum-cryptography-migration/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-03T17:22:13+00:00",
+          "summary": "Microsoft, Anthropic, OpenAI, Google, Amazon, Apple, Cloudflare and Oracle have issued a joint statement calling for accelerated post-quantum cryptography migration following a warning from the US National Security Agency (NSA) that recent advances in artificial intelligence could threaten cryptographic systems currently in use. The eight companies issued their statement on 2 December, backing US government […] The post Microsoft, Anthropic urge post-quantum cryptography migration appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "3cf87c3c20e2",
+          "coverage": []
+        },
+        {
           "title": "Circumventing storage supply constraints: Resurrection, refurbs, and scammer complaints",
           "url": "https://www.edn.com/circumventing-storage-supply-constraints-resurrection-refurbs-and-scammer-complaints",
           "source": "EDN",
@@ -1357,61 +1235,9 @@
           "interests": [],
           "event_id": "aba4d4e8d0dd",
           "coverage": []
-        },
-        {
-          "title": "MEMS switch logs 18 billion switching cycles",
-          "url": "https://www.edn.com/mems-switch-logs-18-billion-switching-cycles",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-02T19:40:05+00:00",
-          "summary": "Cenfire’s CF2140 silicon-based, CMOS-compatible MEMS switch has completed more than 18 billion switching cycles without a single failure. The post MEMS switch logs 18 billion switching cycles appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "fc8807e2bb48",
-          "coverage": []
-        },
-        {
-          "title": "Radar MMIC enables centralized vehicle sensing",
-          "url": "https://www.edn.com/radar-mmic-enables-centralized-vehicle-sensing",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-02T19:39:29+00:00",
-          "summary": "Infineon’s CTRX8144FS 76-GHz to 81-GHz automotive radar MMIC targets L2+ to L4 automated and autonomous driving. The post Radar MMIC enables centralized vehicle sensing appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "8e6286839414",
-          "coverage": []
-        },
-        {
-          "title": "SSDs accelerate AI data access",
-          "url": "https://www.edn.com/ssds-accelerate-ai-data-access",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-02T19:38:42+00:00",
-          "summary": "Optimized for direct GPU access, Kioxia’s GP2 series of SSDs delivers over 18 million random-read IOPS at a 512-byte block size. The post SSDs accelerate AI data access appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "284eba3f53ce",
-          "coverage": []
-        },
-        {
-          "title": "Linear-motor stage delivers precise XY motion",
-          "url": "https://www.edn.com/linear-motor-stage-delivers-precise-xy-motion",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-02T19:37:40+00:00",
-          "summary": "The V-783 planar XY stage from Physik Instrumente combines geometric stability, high positioning accuracy, and fast, repeatable motion. The post Linear-motor stage delivers precise XY motion appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "647690724365",
-          "coverage": []
         }
       ],
-      "narrative": "18 distinct electronics developments appeared in this time window. Highest-ranked topics: Project Solas: Connecting AI coding with chip design resources; SSDs serve data center boot drive needs; Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "13 distinct electronics developments appeared in this time window. Highest-ranked topics: Project Solas: Connecting AI coding with chip design resources; Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions; Hands-free Car Access with 24 GHz Radar. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1618,7 +1444,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:47.974315+00:00",
+      "last_success": "2026-12-03T20:24:46.414088+00:00",
       "error": ""
     },
     {
@@ -1627,7 +1453,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-03T17:01:08.268431+00:00",
+      "last_success": "2026-12-03T20:24:58.174545+00:00",
       "error": ""
     },
     {
@@ -1636,7 +1462,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:42.952349+00:00",
+      "last_success": "2026-12-03T20:24:41.502885+00:00",
       "error": ""
     },
     {
@@ -1645,7 +1471,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:43.643408+00:00",
+      "last_success": "2026-12-03T20:24:42.199834+00:00",
       "error": ""
     },
     {
@@ -1654,7 +1480,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:43.385377+00:00",
+      "last_success": "2026-12-03T20:24:41.974053+00:00",
       "error": ""
     },
     {
@@ -1663,7 +1489,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:42.017854+00:00",
+      "last_success": "2026-12-03T20:24:40.921091+00:00",
       "error": ""
     },
     {
@@ -1672,7 +1498,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:41.814985+00:00",
+      "last_success": "2026-12-03T20:24:40.605118+00:00",
       "error": ""
     },
     {
@@ -1681,7 +1507,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:47.259246+00:00",
+      "last_success": "2026-12-03T20:24:45.760208+00:00",
       "error": ""
     },
     {
@@ -1690,7 +1516,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:37.248146+00:00",
+      "last_success": "2026-12-03T20:24:38.384825+00:00",
       "error": ""
     },
     {
@@ -1699,7 +1525,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:46.900545+00:00",
+      "last_success": "2026-12-03T20:24:45.381473+00:00",
       "error": ""
     },
     {
@@ -1708,7 +1534,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:46.412935+00:00",
+      "last_success": "2026-12-03T20:24:44.868551+00:00",
       "error": ""
     },
     {
@@ -1717,7 +1543,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:49.455181+00:00",
+      "last_success": "2026-12-03T20:24:47.599587+00:00",
       "error": ""
     },
     {
@@ -1726,7 +1552,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:49.384509+00:00",
+      "last_success": "2026-12-03T20:24:47.501258+00:00",
       "error": ""
     },
     {
@@ -1735,7 +1561,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:43.222211+00:00",
+      "last_success": "2026-12-03T20:24:41.770600+00:00",
       "error": ""
     },
     {
@@ -1744,7 +1570,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:58.559228+00:00",
+      "last_success": "2026-12-03T20:24:51.402648+00:00",
       "error": ""
     },
     {
@@ -1753,7 +1579,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:37.766253+00:00",
+      "last_success": "2026-12-03T20:24:38.730422+00:00",
       "error": ""
     },
     {
@@ -1762,7 +1588,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:50.584192+00:00",
+      "last_success": "2026-12-03T20:24:47.990543+00:00",
       "error": ""
     },
     {
@@ -1771,7 +1597,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:47.259214+00:00",
+      "last_success": "2026-12-03T20:24:45.760188+00:00",
       "error": ""
     },
     {
@@ -1780,7 +1606,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:45.728771+00:00",
+      "last_success": "2026-12-03T20:24:44.181574+00:00",
       "error": ""
     },
     {
@@ -1789,7 +1615,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:38.501211+00:00",
+      "last_success": "2026-12-03T20:24:39.351736+00:00",
       "error": ""
     },
     {
@@ -1798,7 +1624,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-03T17:01:04.697775+00:00",
+      "last_success": "2026-12-03T20:24:54.812150+00:00",
       "error": ""
     },
     {
@@ -1807,7 +1633,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:44.967364+00:00",
+      "last_success": "2026-12-03T20:24:43.491624+00:00",
       "error": ""
     },
     {
@@ -1816,16 +1642,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:39.271404+00:00",
-      "error": ""
-    },
-    {
-      "source": "SolarQuarter Middle East",
-      "kind": "feed",
-      "status": "ok",
-      "count": 10,
-      "failures": 0,
-      "last_success": "2026-12-03T17:00:48.606366+00:00",
+      "last_success": "2026-12-03T20:24:39.960061+00:00",
       "error": ""
     },
     {
@@ -1834,7 +1651,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:37.447543+00:00",
+      "last_success": "2026-12-03T20:24:38.553628+00:00",
       "error": ""
     },
     {
@@ -1843,7 +1660,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:38.950295+00:00",
+      "last_success": "2026-12-03T20:24:39.693041+00:00",
       "error": ""
     },
     {
@@ -1852,7 +1669,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:45.341205+00:00",
+      "last_success": "2026-12-03T20:24:43.877762+00:00",
       "error": ""
     },
     {
@@ -1861,7 +1678,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:48.526762+00:00",
+      "last_success": "2026-12-03T20:24:47.061820+00:00",
       "error": ""
     },
     {
@@ -1870,7 +1687,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:47.258405+00:00",
+      "last_success": "2026-12-03T20:24:45.759300+00:00",
       "error": ""
     },
     {
@@ -1879,7 +1696,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:38.273358+00:00",
+      "last_success": "2026-12-03T20:24:39.210300+00:00",
       "error": ""
     },
     {
@@ -1888,7 +1705,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T17:00:46.089202+00:00",
+      "last_success": "2026-12-03T20:24:44.540347+00:00",
       "error": ""
     },
     {
@@ -1896,7 +1713,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 23,
+      "failures": 24,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1905,7 +1722,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 23,
+      "failures": 24,
       "last_success": "2026-11-26T17:28:54.004441+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1937,6 +1754,15 @@
       "error": "404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed"
     },
     {
+      "source": "SolarQuarter Middle East",
+      "kind": "feed",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-03T17:00:48.606366+00:00",
+      "error": "403 Client Error: Forbidden for url: https://solarquarter.com/tag/middle-east/feed/"
+    },
+    {
       "source": "T&D World",
       "kind": "feed",
       "status": "error",
@@ -1946,7 +1772,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Systems (3), Semiconductors (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Systems (5), Renewable Energy (4), Semiconductors (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-03",
     "stories": [
