@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-03T01:10:33.793811+00:00  
+**Generated:** 2026-12-03T06:09:08.724191+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 75 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 84 · **High-signal candidates:** 0 · **Sources reporting:** 17
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (3), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency](https://arxiv.org/abs/2612.04295v1)
+
+**Renewable Energy · Worth watching · Score 11 · arXiv Search: Renewables and Storage**
+
+Metal-halide perovskite solar cells have emerged as promising candidates for next-generation photovoltaic technologies, yet nonradiative recombination continues to limit their open-circuit voltage and power conversion efficiency. Improving device performance requires identifying where they originate
 
 ### [Allegro unveils 800 kWh microemulsion flow battery](https://www.pv-magazine.com/2026/12/02/allegro-launches-800-kwh-microemulsion-flow-battery)
 
@@ -27,6 +33,12 @@ Utility offering plug-in solar kit including panels, microinverter, cables and m
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
 Business plans from Great Britain’s five distribution network operators (DNOs) reveal major uplift in planned spending as network expansion, asset maintenance and increased electrification all drive cost. The post UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid inv
+
+### [China issues national guidelines for virtual power plant participation in electricity markets](https://www.pv-magazine.com/2026/12/03/china-issues-national-guidelines-for-virtual-power-plant-participation-in-electricity-markets)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+China has introduced national guidelines for virtual power plants (VPPs), standardizing market access, trading, capacity assessment and settlement rules. The framework could open up new revenue streams for distributed solar and battery storage systems. The post China issues national guidelines for v
 
 ### [Amperon Launches Forecast Platform for PJM Electricity Prices](https://www.powermag.com/amperon-launches-forecast-platform-for-pjm-electricity-prices/)
 
@@ -58,21 +70,9 @@ BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual
 
 To address rising global energy demand and sustain U.S. leadership in an era of rapid scientific and computational advances, the federal energy research agency is testing a new approach to exploratory research. The effort seeks to accelerate funding decisions, cultivate scientific talent, and identi
 
-### [Permitting bill heads to Trump’s desk as Democrats eye additional reforms](https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143)
+## Power Systems — 18 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 9 · Utility Dive**
-
-“The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,” Rep. Josh Harder, D-Calif., told Utility Dive.
-
-### [Can AI Master the Art of Analog Design?](https://www.eetimes.com/can-ai-master-the-art-of-analog-design)
-
-**Electronics · Other developments · Score 9 · EE Times**
-
-Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .
-
-## Power Systems — 15 distinct findings, 0 high-signal
-
-15 distinct power systems developments appeared in this time window. Highest-ranked topics: Amperon Launches Forecast Platform for PJM Electricity Prices; Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies; Permitting bill heads to Trump’s desk as Democrats eye additional reforms. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+18 distinct power systems developments appeared in this time window. Highest-ranked topics: Amperon Launches Forecast Platform for PJM Electricity Prices; Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies; Permitting bill heads to Trump’s desk as Democrats eye additional reforms. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Amperon Launches Forecast Platform for PJM Electricity Prices](https://www.powermag.com/amperon-launches-forecast-platform-for-pjm-electricity-prices/)
 
@@ -92,9 +92,15 @@ To address rising global energy demand and sustain U.S. leadership in an era of 
 
 “The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,” Rep. Josh Harder, D-Calif., told Utility Dive.
 
-## Renewable Energy — 21 distinct findings, 0 high-signal
+## Renewable Energy — 25 distinct findings, 0 high-signal
 
-21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Allegro unveils 800 kWh microemulsion flow battery; British Gas launches plug-in solar kits for UK households; UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid investment. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency; Allegro unveils 800 kWh microemulsion flow battery; British Gas launches plug-in solar kits for UK households. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency](https://arxiv.org/abs/2612.04295v1)
+
+**Renewable Energy · Worth watching · Score 11 · arXiv Search: Renewables and Storage**
+
+Metal-halide perovskite solar cells have emerged as promising candidates for next-generation photovoltaic technologies, yet nonradiative recombination continues to limit their open-circuit voltage and power conversion efficiency. Improving device performance requires identifying where they originate
 
 ### [Allegro unveils 800 kWh microemulsion flow battery](https://www.pv-magazine.com/2026/12/02/allegro-launches-800-kwh-microemulsion-flow-battery)
 
@@ -108,15 +114,9 @@ Australian energy storage company Allegro Energy has commissioned an 800 kWh mic
 
 Utility offering plug-in solar kit including panels, microinverter, cables and mounting equipment. The launch follows regulations coming into force legalizing plug-in solar in Great Britain from August 2026. The post British Gas launches plug-in solar kits for UK households appeared first on pv maga
 
-### [UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid investment](https://www.pv-magazine.com/2026/12/02/uk-distribution-networks-publish-gbp-47-3-billion-five-year-plans-ramping-up-grid-investment)
+## Energy Storage — 7 distinct findings, 0 high-signal
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
-
-Business plans from Great Britain’s five distribution network operators (DNOs) reveal major uplift in planned spending as network expansion, asset maintenance and increased electrification all drive cost. The post UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid inv
-
-## Energy Storage — 8 distinct findings, 0 high-signal
-
-8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids; Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping; Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026](https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026)
 
@@ -124,17 +124,33 @@ Business plans from Great Britain’s five distribution network operators (DNOs)
 
 BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual increase in average lithium-ion (Li-ion) battery pack prices.
 
-### [Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids](https://www.energy-storage.news/australias-cis-tender-9-backs-6-5gwh-of-bess-in-seven-solar-plus-storage-hybrids)
-
-**Energy Storage · Other developments · Score 9 · Energy Storage News**
-
-Seven solar-plus-storage projects with a combined 6.5GWh of battery capacity have been successful in Tender 9 of Australia's Capacity Investment Scheme (CIS).
-
 ### [Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping](https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel)
 
 **Energy Storage · Other developments · Score 8 · Electrek**
 
 Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back because the facility meant to house it isn’t ready, according to a new report from The Information (paywalled). The same report describes roughly 
+
+### [Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct](https://www.energy-storage.news/origin-allegro-flow-battery-eraring)
+
+**Energy Storage · Other developments · Score 6 · Energy Storage News**
+
+Allegro Energy's 800kWh microemulsion flow battery starts operation at Origin's Eraring site in NSW, discharging for up to 8 hours.
+
+## Control and Automation — 2 distinct findings, 0 high-signal
+
+2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Co-Designing Stochastic Systems with Model Predictive Control in Closed Loop; T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Co-Designing Stochastic Systems with Model Predictive Control in Closed Loop](https://arxiv.org/abs/2612.04085v1)
+
+**Control and Automation · Other developments · Score 7 · arXiv Search: Control**
+
+We consider the simulation-based co-design of a stochastic system and the model predictive controller (MPC) that operates it. The design variables of the system are optimized jointly with the parameters of the MPC. The main challenge is that the design affects the closed loop through the system dyna
+
+### [T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics](https://arxiv.org/abs/2612.03242v1)
+
+**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+
+Robots deployed in the physical world often operate under time-varying dynamics, where evolving disturbances, contact conditions, and system properties can cause persistent model mismatch and degrade closed-loop performance. Learning-based model predictive control (MPC) provides a natural framework 
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
@@ -152,9 +168,9 @@ In this article, we look at an adaptive mitigation technique to stress distribut
 
 Toshiba’s 80V TCKE1401NM integrates multiple protection and monitoring functions for compact 24V, 48V and 54V power systems. The post Toshiba Introduces 80V eFuse IC for 48V Power Line Protection appeared first on Power Electronics News .
 
-## Electronics — 23 distinct findings, 0 high-signal
+## Electronics — 24 distinct findings, 0 high-signal
 
-23 distinct electronics developments appeared in this time window. Highest-ranked topics: Can AI Master the Art of Analog Design?; Inside the Search for New Chip Materials; Configuring PIR sensor system with low-battery alert. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+24 distinct electronics developments appeared in this time window. Highest-ranked topics: Can AI Master the Art of Analog Design?; Inside the Search for New Chip Materials; Configuring PIR sensor system with low-battery alert. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Can AI Master the Art of Analog Design?](https://www.eetimes.com/can-ai-master-the-art-of-analog-design)
 

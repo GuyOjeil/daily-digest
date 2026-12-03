@@ -1,18 +1,34 @@
 {
-  "generated": "2026-12-03T01:10:33.793811+00:00",
+  "generated": "2026-12-03T06:09:08.724191+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-02T01:10:33.793811+00:00",
+  "window_start": "2026-12-02T06:09:08.724191+00:00",
   "stats": {
-    "events": 75,
+    "events": 84,
     "high": 0,
-    "sources_reporting": 13,
-    "categories": 6,
-    "records_inserted": 32,
+    "sources_reporting": 17,
+    "categories": 7,
+    "records_inserted": 27,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency",
+      "url": "https://arxiv.org/abs/2612.04295v1",
+      "source": "arXiv Search: Renewables and Storage",
+      "category": "Renewable Energy",
+      "published": "2026-12-02T18:31:46+00:00",
+      "summary": "Metal-halide perovskite solar cells have emerged as promising candidates for next-generation photovoltaic technologies, yet nonradiative recombination continues to limit their open-circuit voltage and power conversion efficiency. Improving device performance requires identifying where they originate, particularly within the absorber bulk and at interfaces with charge-transport layers. However, conventional luminescence measurements provide an integrated response from the entire device, making it difficult to distinguish between different sources of recombination losses. Here, we introduce spatial external luminescence efficiency (SELE) analysis as a nondestructive approach for investigating the spatial origin of luminescence losses in multilayer perovskite solar cells. By combining wavelength-dependent luminescence measurements with optical modeling, we extract the depth-dependent contribution of different regions within the device to its external photoluminescence emission. The extrac",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Electronics"
+      ],
+      "event_id": "72967b400d24",
+      "coverage": []
+    },
     {
       "title": "Allegro unveils 800 kWh microemulsion flow battery",
       "url": "https://www.pv-magazine.com/2026/12/02/allegro-launches-800-kwh-microemulsion-flow-battery",
@@ -59,6 +75,23 @@
         "Renewable Energy"
       ],
       "event_id": "05bb529d2595",
+      "coverage": []
+    },
+    {
+      "title": "China issues national guidelines for virtual power plant participation in electricity markets",
+      "url": "https://www.pv-magazine.com/2026/12/03/china-issues-national-guidelines-for-virtual-power-plant-participation-in-electricity-markets",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-03T05:30:00+00:00",
+      "summary": "China has introduced national guidelines for virtual power plants (VPPs), standardizing market access, trading, capacity assessment and settlement rules. The framework could open up new revenue streams for distributed solar and battery storage systems. The post China issues national guidelines for virtual power plant participation in electricity markets appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "5214f35433ee",
       "coverage": []
     },
     {
@@ -135,43 +168,12 @@
       ],
       "event_id": "36e03ffee9c9",
       "coverage": []
-    },
-    {
-      "title": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms",
-      "url": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143",
-      "source": "Utility Dive",
-      "category": "Power Systems",
-      "published": "2026-12-02T15:46:32+00:00",
-      "summary": "“The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,” Rep. Josh Harder, D-Calif., told Utility Dive.",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "0c99ada7a20d",
-      "coverage": []
-    },
-    {
-      "title": "Can AI Master the Art of Analog Design?",
-      "url": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-02T14:00:00+00:00",
-      "summary": "Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Electronics"
-      ],
-      "event_id": "9296acc55f42",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 15,
+      "count": 18,
       "high": 0,
       "top": [
         {
@@ -364,6 +366,23 @@
           "coverage": []
         },
         {
+          "title": "Optimal Quantization for the Cost-Optimal Control of a Photovoltaic-Based Microgrid under Uncertainty",
+          "url": "https://arxiv.org/abs/2612.04063v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-02T16:00:13+00:00",
+          "summary": "We investigate the cost-optimal management of a photovoltaic-based microgrid with battery storage that is connected to the main grid. Photovoltaic production, household demand and electricity price are modelled by Ornstein-Uhlenbeck-type processes with deterministic seasonal components calibrated on real data. The battery state-of-charge (SoC) is described by an ODE with self-discharge and state-dependent efficiencies, for which we derive an exact energy-content time-stepping scheme. The stochastic optimal control problem is discretized in time into a finite-horizon Markov decision process whose Bellman equation is solved by backward recursion. The conditional expectations are approximated by a classical Markov chain scheme and by optimal quantization of the Gaussian noise. We establish invariance and well-posedness of the discrete problem, prove a bound on the total approximation error, and analyse numerically the convergence of the quantization scheme for up to $N_q=1000$ quantizatio",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "9f069be8de74",
+          "coverage": []
+        },
+        {
           "title": "IPPs see power supply hedging, load management as keys to affordability",
           "url": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131",
           "source": "Utility Dive",
@@ -392,6 +411,21 @@
             "Power Systems"
           ],
           "event_id": "47719bd15604",
+          "coverage": []
+        },
+        {
+          "title": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
+          "url": "https://arxiv.org/abs/2612.03677v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-02T11:49:47+00:00",
+          "summary": "Predicting how a physical system behaves after a structural change, such as wiring a new generator into a power grid or reusing a leg model on another robot, is hard because the proposed configuration has no training data and testing it directly risks failure. We introduce C-PHAST, a compositional port-Hamiltonian world model that separates how components store and dissipate energy from how they interact. Repeated components share one learned local law, while power-preserving interconnections assemble them into new configurations without retraining and infer hidden starting states from partial measurement histories. For known linear systems, we establish when one component's damping drains energy from another and when an existing sensor improves estimation of a hidden state elsewhere. We also derive error margins under which predictions certify which of two proposed configurations scores better. Across microgrid reconfiguration, partial-sensing forecasting, and zero-shot quadruped tran",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "aa649d74f35c",
           "coverage": []
         },
         {
@@ -424,6 +458,22 @@
           "coverage": []
         },
         {
+          "title": "Passivity-Based Decentralized Safe Policy Synthesis for DC Microgrids",
+          "url": "https://arxiv.org/abs/2612.04182v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-02T17:09:37+00:00",
+          "summary": "This paper presents a decentralized framework for safe policy synthesis in interconnected DC microgrids that are composed of distributed generation units (DGUs) under parametric uncertainties and finite-energy disturbances. Each DGU is modeled as a switched affine system, which captures the inherent switching behavior of buck and boost converters and provides a more realistic representation than commonly used averaged models. Building on a passivity-based characterization of storage functions, we introduce the notion of safe stability, which combines practical voltage regulation and safety guarantees under parametric uncertainty and interconnection disturbances of bounded energy. A local switching policy is synthesized for each DGU, allowing for a fully decentralized implementation. The proposed framework ensures that the voltage trajectories of the interconnected DC microgrid remain within certified safe sets as they converge to a neighborhood of the desired voltage reference. We vali",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Power Electronics"
+          ],
+          "event_id": "74269cec4f03",
+          "coverage": []
+        },
+        {
           "title": "Why Membrane Technology Deserves a Seat at the Hydrogen Scale-Up Table",
           "url": "https://www.powermag.com/why-membrane-technology-deserves-a-seat-at-the-hydrogen-scale-up-table/",
           "source": "POWER Magazine",
@@ -452,13 +502,29 @@
           "coverage": []
         }
       ],
-      "narrative": "15 distinct power systems developments appeared in this time window. Highest-ranked topics: Amperon Launches Forecast Platform for PJM Electricity Prices; Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies; Permitting bill heads to Trump’s desk as Democrats eye additional reforms. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "18 distinct power systems developments appeared in this time window. Highest-ranked topics: Amperon Launches Forecast Platform for PJM Electricity Prices; Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies; Permitting bill heads to Trump’s desk as Democrats eye additional reforms. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 21,
+      "count": 25,
       "high": 0,
       "top": [
+        {
+          "title": "Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency",
+          "url": "https://arxiv.org/abs/2612.04295v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Renewable Energy",
+          "published": "2026-12-02T18:31:46+00:00",
+          "summary": "Metal-halide perovskite solar cells have emerged as promising candidates for next-generation photovoltaic technologies, yet nonradiative recombination continues to limit their open-circuit voltage and power conversion efficiency. Improving device performance requires identifying where they originate, particularly within the absorber bulk and at interfaces with charge-transport layers. However, conventional luminescence measurements provide an integrated response from the entire device, making it difficult to distinguish between different sources of recombination losses. Here, we introduce spatial external luminescence efficiency (SELE) analysis as a nondestructive approach for investigating the spatial origin of luminescence losses in multilayer perovskite solar cells. By combining wavelength-dependent luminescence measurements with optical modeling, we extract the depth-dependent contribution of different regions within the device to its external photoluminescence emission. The extrac",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Electronics"
+          ],
+          "event_id": "72967b400d24",
+          "coverage": []
+        },
         {
           "title": "Allegro unveils 800 kWh microemulsion flow battery",
           "url": "https://www.pv-magazine.com/2026/12/02/allegro-launches-800-kwh-microemulsion-flow-battery",
@@ -489,27 +555,27 @@
             "Renewable Energy"
           ],
           "event_id": "f4e99eae30ec",
-          "coverage": []
-        },
-        {
-          "title": "UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid investment",
-          "url": "https://www.pv-magazine.com/2026/12/02/uk-distribution-networks-publish-gbp-47-3-billion-five-year-plans-ramping-up-grid-investment",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-02T09:44:57+00:00",
-          "summary": "Business plans from Great Britain’s five distribution network operators (DNOs) reveal major uplift in planned spending as network expansion, asset maintenance and increased electrification all drive cost. The post UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid investment appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "05bb529d2595",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency",
+          "url": "https://arxiv.org/abs/2612.04295v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Renewable Energy",
+          "published": "2026-12-02T18:31:46+00:00",
+          "summary": "Metal-halide perovskite solar cells have emerged as promising candidates for next-generation photovoltaic technologies, yet nonradiative recombination continues to limit their open-circuit voltage and power conversion efficiency. Improving device performance requires identifying where they originate, particularly within the absorber bulk and at interfaces with charge-transport layers. However, conventional luminescence measurements provide an integrated response from the entire device, making it difficult to distinguish between different sources of recombination losses. Here, we introduce spatial external luminescence efficiency (SELE) analysis as a nondestructive approach for investigating the spatial origin of luminescence losses in multilayer perovskite solar cells. By combining wavelength-dependent luminescence measurements with optical modeling, we extract the depth-dependent contribution of different regions within the device to its external photoluminescence emission. The extrac",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Electronics"
+          ],
+          "event_id": "72967b400d24",
+          "coverage": []
+        },
+        {
           "title": "Allegro unveils 800 kWh microemulsion flow battery",
           "url": "https://www.pv-magazine.com/2026/12/02/allegro-launches-800-kwh-microemulsion-flow-battery",
           "source": "pv magazine",
@@ -555,6 +621,23 @@
             "Renewable Energy"
           ],
           "event_id": "05bb529d2595",
+          "coverage": []
+        },
+        {
+          "title": "China issues national guidelines for virtual power plant participation in electricity markets",
+          "url": "https://www.pv-magazine.com/2026/12/03/china-issues-national-guidelines-for-virtual-power-plant-participation-in-electricity-markets",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-03T05:30:00+00:00",
+          "summary": "China has introduced national guidelines for virtual power plants (VPPs), standardizing market access, trading, capacity assessment and settlement rules. The framework could open up new revenue streams for distributed solar and battery storage systems. The post China issues national guidelines for virtual power plant participation in electricity markets appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "5214f35433ee",
           "coverage": []
         },
         {
@@ -647,6 +730,21 @@
             "Renewable Energy"
           ],
           "event_id": "f173590d236c",
+          "coverage": []
+        },
+        {
+          "title": "Chile’s PV capacity tops 13.1 GW",
+          "url": "https://www.pv-magazine.com/2026/12/03/chiles-pv-capacity-tops-13-1-gw",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-03T06:00:00+00:00",
+          "summary": "Chile granted environmental approval to seven solar-plus-storage projects totaling 1.3 GW of PV capacity in October 2026. The country’s cumulative environmentally approved solar capacity now stands at 53.6 GW, with another 4.3 GW undergoing environmental assessment. The post Chile’s PV capacity tops 13.1 GW appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "6dd2194420fd",
           "coverage": []
         },
         {
@@ -758,6 +856,21 @@
           "coverage": []
         },
         {
+          "title": "Energy permitting reform could reshape the U.S. solar market, but with trade-offs",
+          "url": "https://www.solarpowerworldonline.com/2026/12/energy-permitting-reform-could-reshape-the-u-s-solar-market-but-with-trade-offs",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-12-03T01:47:28+00:00",
+          "summary": "The Bipartisan American Affordability and Jobs Act (BAAJA) has moved from a Senate proposal to a federal permitting overhaul with significant consequences for the U.S. solar industry. The House passed the legislation 249-176 on Dec. 1, sending it to the President. While the bill is not yet law as of Dec. 2, its passage marks… The post Energy permitting reform could reshape the U.S. solar market, but with trade-offs appeared first on Solar Power World .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "6bd22fe88847",
+          "coverage": []
+        },
+        {
           "title": "Do data centers drive up energy prices? Well, it depends",
           "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends",
           "source": "Renewable Energy World",
@@ -831,11 +944,11 @@
           "coverage": []
         }
       ],
-      "narrative": "21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Allegro unveils 800 kWh microemulsion flow battery; British Gas launches plug-in solar kits for UK households; UK distribution networks publish GBP 47.3 billion five-year plans, ramping up grid investment. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Elucidating Bulk and Interfacial Recombination Losses in Perovskite Solar Cells Using Spatial External Luminescence Efficiency; Allegro unveils 800 kWh microemulsion flow battery; British Gas launches plug-in solar kits for UK households. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 8,
+      "count": 7,
       "high": 0,
       "top": [
         {
@@ -854,22 +967,6 @@
           "coverage": []
         },
         {
-          "title": "Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids",
-          "url": "https://www.energy-storage.news/australias-cis-tender-9-backs-6-5gwh-of-bess-in-seven-solar-plus-storage-hybrids",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-02T04:14:38+00:00",
-          "summary": "Seven solar-plus-storage projects with a combined 6.5GWh of battery capacity have been successful in Tender 9 of Australia's Capacity Investment Scheme (CIS).",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "801b356f2657",
-          "coverage": []
-        },
-        {
           "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
           "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel",
           "source": "Electrek",
@@ -882,6 +979,21 @@
             "Semiconductors"
           ],
           "event_id": "1e3fa57847db",
+          "coverage": []
+        },
+        {
+          "title": "Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct",
+          "url": "https://www.energy-storage.news/origin-allegro-flow-battery-eraring",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-02T23:12:44+00:00",
+          "summary": "Allegro Energy's 800kWh microemulsion flow battery starts operation at Origin's Eraring site in NSW, discharging for up to 8 hours.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "e44563fd13b0",
           "coverage": []
         }
       ],
@@ -899,22 +1011,6 @@
             "Energy Storage"
           ],
           "event_id": "56d7c0078e60",
-          "coverage": []
-        },
-        {
-          "title": "Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids",
-          "url": "https://www.energy-storage.news/australias-cis-tender-9-backs-6-5gwh-of-bess-in-seven-solar-plus-storage-hybrids",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-02T04:14:38+00:00",
-          "summary": "Seven solar-plus-storage projects with a combined 6.5GWh of battery capacity have been successful in Tender 9 of Australia's Capacity Investment Scheme (CIS).",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "801b356f2657",
           "coverage": []
         },
         {
@@ -1007,7 +1103,77 @@
           "coverage": []
         }
       ],
-      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids; Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026; Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping; Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Control and Automation",
+      "count": 2,
+      "high": 0,
+      "top": [
+        {
+          "title": "Co-Designing Stochastic Systems with Model Predictive Control in Closed Loop",
+          "url": "https://arxiv.org/abs/2612.04085v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-02T16:12:17+00:00",
+          "summary": "We consider the simulation-based co-design of a stochastic system and the model predictive controller (MPC) that operates it. The design variables of the system are optimized jointly with the parameters of the MPC. The main challenge is that the design affects the closed loop through the system dynamics and also through the MPC, which depends on the design implicitly through its prediction model and constraints. Existing derivative-free co-design methods scale poorly with the number of design variables, and gradient-based methods replace the MPC by an explicit MPC computed offline, embed all its instances in one large program, or are restricted to unconstrained controllers. We derive the exact co-design gradient and compute it by backpropagation through a differentiable stochastic simulator, the MPC and the construction of the MPC from the design, including a possible re-identification of the MPC prediction model from data of the updated system. We show that the contribution of the MPC",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "a84987398bef",
+          "coverage": []
+        },
+        {
+          "title": "T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics",
+          "url": "https://arxiv.org/abs/2612.03242v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-02T06:18:00+00:00",
+          "summary": "Robots deployed in the physical world often operate under time-varying dynamics, where evolving disturbances, contact conditions, and system properties can cause persistent model mismatch and degrade closed-loop performance. Learning-based model predictive control (MPC) provides a natural framework for addressing this mismatch, but existing online approaches face challenges in continuously adapting ex- pressive dynamics models while meeting tight computational requirements. We propose two-timescale model predictive control (T2S-MPC), a fully online learning-based MPC framework for real-time con- trol under continuously changing dynamics. T2S-MPC learns a neural residual dynamics model using a two-timescale update scheme: the linear output layer adapts rapidly to recent changes, while the hidden- layer representation is refined more slowly using accumulated deployment data. A time-conditioned dy- namics model captures temporal variation over the prediction horizon, while a local linear ",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "070b4debc9e8",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Co-Designing Stochastic Systems with Model Predictive Control in Closed Loop",
+          "url": "https://arxiv.org/abs/2612.04085v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-02T16:12:17+00:00",
+          "summary": "We consider the simulation-based co-design of a stochastic system and the model predictive controller (MPC) that operates it. The design variables of the system are optimized jointly with the parameters of the MPC. The main challenge is that the design affects the closed loop through the system dynamics and also through the MPC, which depends on the design implicitly through its prediction model and constraints. Existing derivative-free co-design methods scale poorly with the number of design variables, and gradient-based methods replace the MPC by an explicit MPC computed offline, embed all its instances in one large program, or are restricted to unconstrained controllers. We derive the exact co-design gradient and compute it by backpropagation through a differentiable stochastic simulator, the MPC and the construction of the MPC from the design, including a possible re-identification of the MPC prediction model from data of the updated system. We show that the contribution of the MPC",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "a84987398bef",
+          "coverage": []
+        },
+        {
+          "title": "T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics",
+          "url": "https://arxiv.org/abs/2612.03242v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-02T06:18:00+00:00",
+          "summary": "Robots deployed in the physical world often operate under time-varying dynamics, where evolving disturbances, contact conditions, and system properties can cause persistent model mismatch and degrade closed-loop performance. Learning-based model predictive control (MPC) provides a natural framework for addressing this mismatch, but existing online approaches face challenges in continuously adapting ex- pressive dynamics models while meeting tight computational requirements. We propose two-timescale model predictive control (T2S-MPC), a fully online learning-based MPC framework for real-time con- trol under continuously changing dynamics. T2S-MPC learns a neural residual dynamics model using a two-timescale update scheme: the linear output layer adapts rapidly to recent changes, while the hidden- layer representation is refined more slowly using accumulated deployment data. A time-conditioned dy- namics model captures temporal variation over the prediction horizon, while a local linear ",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "070b4debc9e8",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Co-Designing Stochastic Systems with Model Predictive Control in Closed Loop; T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1085,7 +1251,7 @@
     },
     {
       "name": "Electronics",
-      "count": 23,
+      "count": 24,
       "high": 0,
       "top": [
         {
@@ -1384,6 +1550,19 @@
           "coverage": []
         },
         {
+          "title": "Edge AI for autonomous drones: Getting workload partitioning right",
+          "url": "https://www.edn.com/edge-ai-for-autonomous-drones-getting-workload-partitioning-right",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-03T04:45:30+00:00",
+          "summary": "As drones take on more demanding missions, interaction between sensing, AI inference, and real-time control places growing pressure on processing architectures. The post Edge AI for autonomous drones: Getting workload partitioning right appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "aba4d4e8d0dd",
+          "coverage": []
+        },
+        {
           "title": "MEMS switch logs 18 billion switching cycles",
           "url": "https://www.edn.com/mems-switch-logs-18-billion-switching-cycles",
           "source": "EDN",
@@ -1462,7 +1641,7 @@
           "coverage": []
         }
       ],
-      "narrative": "23 distinct electronics developments appeared in this time window. Highest-ranked topics: Can AI Master the Art of Analog Design?; Inside the Search for New Chip Materials; Configuring PIR sensor system with low-battery alert. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "24 distinct electronics developments appeared in this time window. Highest-ranked topics: Can AI Master the Art of Analog Design?; Inside the Search for New Chip Materials; Configuring PIR sensor system with low-battery alert. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1617,7 +1796,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:39.875250+00:00",
+      "last_success": "2026-12-03T06:09:15.829620+00:00",
       "error": ""
     },
     {
@@ -1626,7 +1805,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:51.911762+00:00",
+      "last_success": "2026-12-03T06:09:27.821572+00:00",
       "error": ""
     },
     {
@@ -1635,7 +1814,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:35.952626+00:00",
+      "last_success": "2026-12-03T06:09:10.920505+00:00",
       "error": ""
     },
     {
@@ -1644,7 +1823,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:36.494580+00:00",
+      "last_success": "2026-12-03T06:09:11.988637+00:00",
       "error": ""
     },
     {
@@ -1653,7 +1832,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:36.311105+00:00",
+      "last_success": "2026-12-03T06:09:11.688026+00:00",
       "error": ""
     },
     {
@@ -1662,7 +1841,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:35.749003+00:00",
+      "last_success": "2026-12-03T06:09:10.633902+00:00",
       "error": ""
     },
     {
@@ -1671,7 +1850,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:35.550912+00:00",
+      "last_success": "2026-12-03T06:09:10.354684+00:00",
       "error": ""
     },
     {
@@ -1680,7 +1859,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:39.708224+00:00",
+      "last_success": "2026-12-03T06:09:15.163152+00:00",
       "error": ""
     },
     {
@@ -1689,7 +1868,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:34.309139+00:00",
+      "last_success": "2026-12-03T06:09:09.093255+00:00",
       "error": ""
     },
     {
@@ -1698,7 +1877,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:39.248353+00:00",
+      "last_success": "2026-12-03T06:09:14.792202+00:00",
       "error": ""
     },
     {
@@ -1707,7 +1886,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:38.742706+00:00",
+      "last_success": "2026-12-03T06:09:14.375818+00:00",
       "error": ""
     },
     {
@@ -1716,7 +1895,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:40.980323+00:00",
+      "last_success": "2026-12-03T06:09:16.760832+00:00",
       "error": ""
     },
     {
@@ -1725,7 +1904,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:40.874754+00:00",
+      "last_success": "2026-12-03T06:09:16.654120+00:00",
       "error": ""
     },
     {
@@ -1734,7 +1913,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:36.141192+00:00",
+      "last_success": "2026-12-03T06:09:11.416653+00:00",
       "error": ""
     },
     {
@@ -1743,7 +1922,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:44.680805+00:00",
+      "last_success": "2026-12-03T06:09:20.772874+00:00",
       "error": ""
     },
     {
@@ -1752,7 +1931,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:34.499473+00:00",
+      "last_success": "2026-12-03T06:09:09.334302+00:00",
       "error": ""
     },
     {
@@ -1761,7 +1940,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:41.312794+00:00",
+      "last_success": "2026-12-03T06:09:17.226421+00:00",
       "error": ""
     },
     {
@@ -1770,7 +1949,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:39.708203+00:00",
+      "last_success": "2026-12-03T06:09:15.163144+00:00",
       "error": ""
     },
     {
@@ -1779,7 +1958,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:38.164639+00:00",
+      "last_success": "2026-12-03T06:09:13.784993+00:00",
       "error": ""
     },
     {
@@ -1788,7 +1967,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:34.781681+00:00",
+      "last_success": "2026-12-03T06:09:09.780409+00:00",
       "error": ""
     },
     {
@@ -1797,7 +1976,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:48.146779+00:00",
+      "last_success": "2026-12-03T06:09:24.174264+00:00",
       "error": ""
     },
     {
@@ -1806,7 +1985,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:37.479436+00:00",
+      "last_success": "2026-12-03T06:09:13.073705+00:00",
       "error": ""
     },
     {
@@ -1815,7 +1994,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:35.254665+00:00",
+      "last_success": "2026-12-03T06:09:10.159692+00:00",
       "error": ""
     },
     {
@@ -1824,7 +2003,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:40.445158+00:00",
+      "last_success": "2026-12-03T06:09:16.446393+00:00",
       "error": ""
     },
     {
@@ -1833,7 +2012,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:34.373554+00:00",
+      "last_success": "2026-12-03T06:09:09.218080+00:00",
       "error": ""
     },
     {
@@ -1842,7 +2021,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:35.038901+00:00",
+      "last_success": "2026-12-03T06:09:09.978517+00:00",
       "error": ""
     },
     {
@@ -1851,7 +2030,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:37.829363+00:00",
+      "last_success": "2026-12-03T06:09:13.455115+00:00",
       "error": ""
     },
     {
@@ -1860,7 +2039,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:40.360912+00:00",
+      "last_success": "2026-12-03T06:09:16.265090+00:00",
       "error": ""
     },
     {
@@ -1869,7 +2048,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:39.707307+00:00",
+      "last_success": "2026-12-03T06:09:15.162402+00:00",
       "error": ""
     },
     {
@@ -1878,7 +2057,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:34.718380+00:00",
+      "last_success": "2026-12-03T06:09:09.653227+00:00",
       "error": ""
     },
     {
@@ -1887,7 +2066,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-03T01:10:38.443888+00:00",
+      "last_success": "2026-12-03T06:09:14.083010+00:00",
       "error": ""
     },
     {
@@ -1895,18 +2074,18 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 21,
+      "failures": 22,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
-      "error": "No RSS/Atom entries found (check source endpoint)"
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
     {
       "source": "arXiv Systems and Control",
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 21,
+      "failures": 22,
       "last_success": "2026-11-26T17:28:54.004441+00:00",
-      "error": "No RSS/Atom entries found (check source endpoint)"
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
     {
       "source": "AGBI",
@@ -1945,7 +2124,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (3), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-03",
     "stories": [
