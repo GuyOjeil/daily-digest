@@ -6,9 +6,9 @@ Failures are recorded; failing sources do not stop the digest. Check Actions log
 
 | Source | Type | Failed runs | Error |
 |---|---|---:|---|
-| arXiv Signal Processing | feed | 25 | 403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP |
-| arXiv Systems and Control | feed | 25 | 403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY |
-| SolarQuarter Middle East | feed | 2 | 403 Client Error: Forbidden for url: https://solarquarter.com/tag/middle-east/feed/ |
+| arXiv Signal Processing | feed | 26 | 403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP |
+| arXiv Systems and Control | feed | 26 | 403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY |
+| SolarQuarter Middle East | feed | 3 | 403 Client Error: Forbidden for url: https://solarquarter.com/tag/middle-east/feed/ |
 | AGBI | feed | 1 | 405 Client Error: Not Allowed for url: https://agbi.com/feed/ |
 | L'Orient Today | feed | 1 | 404 Client Error: Not Found for url: https://today.lorientlejour.com/rss |
 | Mercom MENA | feed | 1 | 404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed |
