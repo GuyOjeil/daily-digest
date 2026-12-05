@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-05T15:10:02.665835+00:00  
+**Generated:** 2026-12-05T22:08:06.002716+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 17 · **High-signal candidates:** 0 · **Sources reporting:** 8
+**Distinct events:** 14 · **High-signal candidates:** 0 · **Sources reporting:** 4
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (1), Energy Storage (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Energy Storage (2), Lebanon and Middle East (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -40,11 +40,11 @@ The 700 MW Celtic Interconnector project is targeting full commercial operations
 
 New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is designed to operate with both standalone BESS systems and hybrid installations that combine storage and ren
 
-### [Duke Energy Indiana seeks $431M rate hike for coal plant investments](https://www.power-eng.com/coal/duke-energy-indiana-coal-generation)
+### [More battery-powered locomotives headed to Union Pacific yards in 2027](https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027)
 
-**Power Systems · Other developments · Score 9 · Power Engineering**
+**Energy Storage · Other developments · Score 8 · Electrek**
 
-Duke Energy Indiana is seeking to invest $730 million in three coal facilities as escalating natural gas plant construction costs and shifting environmental regulations reshape its generation strategy.
+Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…
 
 ### [Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries](https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/)
 
@@ -80,25 +80,9 @@ Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany
 
 In its latest column for pv magazine , Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics. It argues that grid infrastructure, energy storage, access to affordable financi
 
-## Power Systems — 2 distinct findings, 0 high-signal
+## Renewable Energy — 9 distinct findings, 0 high-signal
 
-2 distinct power systems developments appeared in this time window. Highest-ranked topics: Duke Energy Indiana seeks $431M rate hike for coal plant investments; RWE Breaks Ground on 800-MW Gas Turbine Plant to Balance Renewables in Germany. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Duke Energy Indiana seeks $431M rate hike for coal plant investments](https://www.power-eng.com/coal/duke-energy-indiana-coal-generation)
-
-**Power Systems · Other developments · Score 9 · Power Engineering**
-
-Duke Energy Indiana is seeking to invest $730 million in three coal facilities as escalating natural gas plant construction costs and shifting environmental regulations reshape its generation strategy.
-
-### [RWE Breaks Ground on 800-MW Gas Turbine Plant to Balance Renewables in Germany](https://www.powermag.com/rwe-breaks-ground-on-800-mw-gas-turbine-plant-to-balance-renewables-in-germany/)
-
-**Power Systems · Other developments · Score 5 · POWER Magazine**
-
-German-based power generator RWE is expanding its growing global fleet of gas-fired capacity by building closer to home this time, breaking ground on a new combined-cycle gas turbine plant in Weisweiler, the company announced this week. Only four weeks after securing the contract for long-duration p
-
-## Renewable Energy — 10 distinct findings, 0 high-signal
-
-10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [France seeks to terminate feed-in tariff contracts for 3.7 GW of solar](https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar)
 
@@ -120,7 +104,7 @@ New Greening presents Enflexa, a platform specializing in price forecasting, BES
 
 ## Energy Storage — 3 distinct findings, 0 high-signal
 
-3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Colorado’s largest solar farm is now online; Samsung SDI ships its first US-made LFP batteries from its Stellantis plant; Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Colorado’s largest solar farm is now online; More battery-powered locomotives headed to Union Pacific yards in 2027; Samsung SDI ships its first US-made LFP batteries from its Stellantis plant. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Colorado’s largest solar farm is now online](https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online)
 
@@ -128,17 +112,17 @@ New Greening presents Enflexa, a platform specializing in price forecasting, BES
 
 Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…
 
+### [More battery-powered locomotives headed to Union Pacific yards in 2027](https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027)
+
+**Energy Storage · Other developments · Score 8 · Electrek**
+
+Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…
+
 ### [Samsung SDI ships its first US-made LFP batteries from its Stellantis plant](https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant)
 
 **Energy Storage · Other developments · Score 6 · Electrek**
 
 Samsung SDI has shipped its first battery energy storage systems (BESS) using lithium iron phosphate (LFP) cells made in Indiana. They’re coming out of the Kokomo factory that Samsung SDI and Stellantis originally planned to use to make EV batteries. more…
-
-### [Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory](https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory)
-
-**Energy Storage · Other developments · Score 6 · Energy Storage News**
-
-US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.
 
 ## Electronics — 1 distinct findings, 0 high-signal
 

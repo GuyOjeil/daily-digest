@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-05T15:10:02.665835+00:00",
+  "generated": "2026-12-05T22:08:06.002716+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-04T15:10:02.665835+00:00",
+  "window_start": "2026-12-04T22:08:06.002716+00:00",
   "stats": {
-    "events": 17,
+    "events": 14,
     "high": 0,
-    "sources_reporting": 8,
-    "categories": 5,
-    "records_inserted": 4,
+    "sources_reporting": 4,
+    "categories": 4,
+    "records_inserted": 3,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -95,16 +95,18 @@
       "coverage": []
     },
     {
-      "title": "Duke Energy Indiana seeks $431M rate hike for coal plant investments",
-      "url": "https://www.power-eng.com/coal/duke-energy-indiana-coal-generation",
-      "source": "Power Engineering",
-      "category": "Power Systems",
-      "published": "2026-12-04T16:33:04+00:00",
-      "summary": "Duke Energy Indiana is seeking to invest $730 million in three coal facilities as escalating natural gas plant construction costs and shifting environmental regulations reshape its generation strategy.",
-      "score": 9,
+      "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
+      "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027",
+      "source": "Electrek",
+      "category": "Energy Storage",
+      "published": "2026-12-05T15:14:36+00:00",
+      "summary": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…",
+      "score": 8,
       "priority": "Other developments",
-      "interests": [],
-      "event_id": "3bb0e9a2fc73",
+      "interests": [
+        "Energy Storage"
+      ],
+      "event_id": "8dbccb13b865",
       "coverage": []
     },
     {
@@ -218,74 +220,8 @@
       "narrative": "1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Emerging solar markets are being built from the rooftop down. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
-      "name": "Power Systems",
-      "count": 2,
-      "high": 0,
-      "top": [
-        {
-          "title": "Duke Energy Indiana seeks $431M rate hike for coal plant investments",
-          "url": "https://www.power-eng.com/coal/duke-energy-indiana-coal-generation",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-04T16:33:04+00:00",
-          "summary": "Duke Energy Indiana is seeking to invest $730 million in three coal facilities as escalating natural gas plant construction costs and shifting environmental regulations reshape its generation strategy.",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "3bb0e9a2fc73",
-          "coverage": []
-        },
-        {
-          "title": "RWE Breaks Ground on 800-MW Gas Turbine Plant to Balance Renewables in Germany",
-          "url": "https://www.powermag.com/rwe-breaks-ground-on-800-mw-gas-turbine-plant-to-balance-renewables-in-germany/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-04T16:55:43+00:00",
-          "summary": "German-based power generator RWE is expanding its growing global fleet of gas-fired capacity by building closer to home this time, breaking ground on a new combined-cycle gas turbine plant in Weisweiler, the company announced this week. Only four weeks after securing the contract for long-duration power in the North Rhine-Westphalia state industrial region of Germany, […] The post RWE Breaks Ground on 800-MW Gas Turbine Plant to Balance Renewables in Germany appeared first on POWER Magazine .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bc1bff39eb66",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Duke Energy Indiana seeks $431M rate hike for coal plant investments",
-          "url": "https://www.power-eng.com/coal/duke-energy-indiana-coal-generation",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-04T16:33:04+00:00",
-          "summary": "Duke Energy Indiana is seeking to invest $730 million in three coal facilities as escalating natural gas plant construction costs and shifting environmental regulations reshape its generation strategy.",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "3bb0e9a2fc73",
-          "coverage": []
-        },
-        {
-          "title": "RWE Breaks Ground on 800-MW Gas Turbine Plant to Balance Renewables in Germany",
-          "url": "https://www.powermag.com/rwe-breaks-ground-on-800-mw-gas-turbine-plant-to-balance-renewables-in-germany/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-04T16:55:43+00:00",
-          "summary": "German-based power generator RWE is expanding its growing global fleet of gas-fired capacity by building closer to home this time, breaking ground on a new combined-cycle gas turbine plant in Weisweiler, the company announced this week. Only four weeks after securing the contract for long-duration power in the North Rhine-Westphalia state industrial region of Germany, […] The post RWE Breaks Ground on 800-MW Gas Turbine Plant to Balance Renewables in Germany appeared first on POWER Magazine .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bc1bff39eb66",
-          "coverage": []
-        }
-      ],
-      "narrative": "2 distinct power systems developments appeared in this time window. Highest-ranked topics: Duke Energy Indiana seeks $431M rate hike for coal plant investments; RWE Breaks Ground on 800-MW Gas Turbine Plant to Balance Renewables in Germany. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
       "name": "Renewable Energy",
-      "count": 10,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -479,22 +415,9 @@
           ],
           "event_id": "f9483071eaff",
           "coverage": []
-        },
-        {
-          "title": "What would a post-BAAJA America look like? — This Week in Cleantech",
-          "url": "https://www.renewableenergyworld.com/podcasts/what-would-a-post-baaja-america-look-like-this-week-in-cleantech",
-          "source": "Renewable Energy World",
-          "category": "Renewable Energy",
-          "published": "2026-12-04T16:45:13+00:00",
-          "summary": "On this episode of the This Week in Cleantech podcast, Rachel Frazin from the Hill discusses the landmark permitting reform bill, the Bipartisan American Affordability and Jobs Act, which the House passed this week.",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "83659542d5db",
-          "coverage": []
         }
       ],
-      "narrative": "10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -518,6 +441,21 @@
           "coverage": []
         },
         {
+          "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
+          "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-05T15:14:36+00:00",
+          "summary": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "8dbccb13b865",
+          "coverage": []
+        },
+        {
           "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
           "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant",
           "source": "Electrek",
@@ -530,22 +468,6 @@
             "Energy Storage"
           ],
           "event_id": "39f79d0483c1",
-          "coverage": []
-        },
-        {
-          "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
-          "url": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-04T16:01:05+00:00",
-          "summary": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "2f966f07a873",
           "coverage": []
         }
       ],
@@ -567,6 +489,21 @@
           "coverage": []
         },
         {
+          "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
+          "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-05T15:14:36+00:00",
+          "summary": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "8dbccb13b865",
+          "coverage": []
+        },
+        {
           "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
           "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant",
           "source": "Electrek",
@@ -580,25 +517,9 @@
           ],
           "event_id": "39f79d0483c1",
           "coverage": []
-        },
-        {
-          "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
-          "url": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-04T16:01:05+00:00",
-          "summary": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "2f966f07a873",
-          "coverage": []
         }
       ],
-      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Colorado’s largest solar farm is now online; Samsung SDI ships its first US-made LFP batteries from its Stellantis plant; Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Colorado’s largest solar farm is now online; More battery-powered locomotives headed to Union Pacific yards in 2027; Samsung SDI ships its first US-made LFP batteries from its Stellantis plant. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
@@ -648,7 +569,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:10.057672+00:00",
+      "last_success": "2026-12-05T22:08:12.821476+00:00",
       "error": ""
     },
     {
@@ -657,7 +578,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:21.641724+00:00",
+      "last_success": "2026-12-05T22:08:24.663964+00:00",
       "error": ""
     },
     {
@@ -666,7 +587,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:05.127291+00:00",
+      "last_success": "2026-12-05T22:08:08.326423+00:00",
       "error": ""
     },
     {
@@ -675,7 +596,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:05.837591+00:00",
+      "last_success": "2026-12-05T22:08:08.908408+00:00",
       "error": ""
     },
     {
@@ -684,7 +605,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:05.492860+00:00",
+      "last_success": "2026-12-05T22:08:08.637231+00:00",
       "error": ""
     },
     {
@@ -693,7 +614,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:04.744165+00:00",
+      "last_success": "2026-12-05T22:08:08.119541+00:00",
       "error": ""
     },
     {
@@ -702,7 +623,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:04.550309+00:00",
+      "last_success": "2026-12-05T22:08:07.891184+00:00",
       "error": ""
     },
     {
@@ -711,7 +632,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:09.320088+00:00",
+      "last_success": "2026-12-05T22:08:12.192419+00:00",
       "error": ""
     },
     {
@@ -720,7 +641,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:03.042951+00:00",
+      "last_success": "2026-12-05T22:08:06.400659+00:00",
       "error": ""
     },
     {
@@ -729,7 +650,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:08.985659+00:00",
+      "last_success": "2026-12-05T22:08:11.844248+00:00",
       "error": ""
     },
     {
@@ -738,7 +659,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:08.488477+00:00",
+      "last_success": "2026-12-05T22:08:11.376969+00:00",
       "error": ""
     },
     {
@@ -747,7 +668,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:10.914541+00:00",
+      "last_success": "2026-12-05T22:08:13.766533+00:00",
       "error": ""
     },
     {
@@ -756,7 +677,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:10.823551+00:00",
+      "last_success": "2026-12-05T22:08:13.693100+00:00",
       "error": ""
     },
     {
@@ -765,7 +686,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:05.326213+00:00",
+      "last_success": "2026-12-05T22:08:08.518413+00:00",
       "error": ""
     },
     {
@@ -774,7 +695,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:14.763437+00:00",
+      "last_success": "2026-12-05T22:08:17.649808+00:00",
       "error": ""
     },
     {
@@ -783,7 +704,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:03.290454+00:00",
+      "last_success": "2026-12-05T22:08:06.655431+00:00",
       "error": ""
     },
     {
@@ -792,7 +713,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:11.378475+00:00",
+      "last_success": "2026-12-05T22:08:14.160766+00:00",
       "error": ""
     },
     {
@@ -801,7 +722,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:09.320072+00:00",
+      "last_success": "2026-12-05T22:08:12.192399+00:00",
       "error": ""
     },
     {
@@ -810,7 +731,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:07.769124+00:00",
+      "last_success": "2026-12-05T22:08:10.740323+00:00",
       "error": ""
     },
     {
@@ -819,7 +740,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:03.760962+00:00",
+      "last_success": "2026-12-05T22:08:07.073181+00:00",
       "error": ""
     },
     {
@@ -828,7 +749,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:18.158238+00:00",
+      "last_success": "2026-12-05T22:08:21.087511+00:00",
       "error": ""
     },
     {
@@ -837,7 +758,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:06.985992+00:00",
+      "last_success": "2026-12-05T22:08:10.113043+00:00",
       "error": ""
     },
     {
@@ -846,7 +767,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:04.129679+00:00",
+      "last_success": "2026-12-05T22:08:07.591326+00:00",
       "error": ""
     },
     {
@@ -855,7 +776,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:10.611705+00:00",
+      "last_success": "2026-12-05T22:08:13.394139+00:00",
       "error": ""
     },
     {
@@ -864,7 +785,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:03.145261+00:00",
+      "last_success": "2026-12-05T22:08:06.520025+00:00",
       "error": ""
     },
     {
@@ -873,7 +794,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:03.908537+00:00",
+      "last_success": "2026-12-05T22:08:07.280438+00:00",
       "error": ""
     },
     {
@@ -882,7 +803,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:07.422715+00:00",
+      "last_success": "2026-12-05T22:08:10.447801+00:00",
       "error": ""
     },
     {
@@ -891,7 +812,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:10.519067+00:00",
+      "last_success": "2026-12-05T22:08:13.274829+00:00",
       "error": ""
     },
     {
@@ -900,7 +821,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:09.319202+00:00",
+      "last_success": "2026-12-05T22:08:12.191508+00:00",
       "error": ""
     },
     {
@@ -909,7 +830,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:03.617310+00:00",
+      "last_success": "2026-12-05T22:08:07.006143+00:00",
       "error": ""
     },
     {
@@ -918,7 +839,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-05T15:10:08.079617+00:00",
+      "last_success": "2026-12-05T22:08:11.032772+00:00",
       "error": ""
     },
     {
@@ -926,7 +847,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 30,
+      "failures": 31,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -935,7 +856,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 30,
+      "failures": 31,
       "last_success": "2026-11-26T17:28:54.004441+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -976,7 +897,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (1), Energy Storage (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Energy Storage (2), Lebanon and Middle East (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-05",
     "stories": [
