@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-04T22:17:47.963782+00:00  
+**Generated:** 2026-12-05T02:12:10.202477+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 46 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 46 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Energy Storage (1), Semiconductors (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Energy Storage (2), Semiconductors (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [Colorado’s largest solar farm is now online](https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online)
+
+**Energy Storage · Worth watching · Score 11 · Electrek**
+
+Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…
 
 ### [Tariffs, FEOC and interconnection delays compound for US BESS developers, says OCI Energy president](https://www.energy-storage.news/tariffs-feoc-and-interconnection-delays-compound-for-us-bess-developers-says-oci-energy-president)
 
@@ -58,17 +64,11 @@ In other news, Orica and HD Hydrogen have secured financing, and Azerbaijan coul
 
 Research from Greece developed a new solar forecasting model that achieved 15% to 30% lower day-ahead forecasting errors than established approaches across 26 stations spanning polar, temperate, desert, subtropical and tropical climates. The post Researchers use historical cloud patterns to improve 
 
-### [From Solar EBOS to Rapidly Deployable Power: Voltage Energy Addresses Evolving Infrastructure Challenges](https://cleantechnica.com/2026/12/03/from-solar-ebos-to-rapidly-deployable-power-voltage-energy-addresses-evolving-infrastructure-challenges/)
+### [Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries](https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/)
 
-**Renewable Energy · Other developments · Score 9 · CleanTechnica**
+**Renewable Energy · Other developments · Score 8 · CleanTechnica**
 
-After debuting three new solutions at RE+ 2026, Voltage Energy is expanding its power solutions portfolio to help customers deploy power faster, simplify electrical infrastructure, and improve project economics across utility-scale solar and emerging mission-critical applications. TIMBERLAKE, N.C. —
-
-### [The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners](https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/)
-
-**Renewable Energy · Other developments · Score 9 · CleanTechnica**
-
-With utility rates continuing to rise, finding reliable ways to lower household expenses is more important than ever. Through The Solstice Project, powered by All Energy Solar, qualified local homeowners have the opportunity to reduce monthly electricity bills while powering their homes with renewab
+Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their perfor
 
 ## Power Systems — 5 distinct findings, 0 high-signal
 
@@ -92,9 +92,9 @@ Energy Dome’s CO2 Battery project in Ottana, Sardinia, Italy, was a finalist f
 
 When Puget Sound Energy’s (PSE’s) 115-kV Eastside transmission system was built in the 1960s, the area had about 50,000 residents. By 2017, PSE said in its integrated resource plan that the Eastside’s population had grown to nearly 400,000. That growth helps explain why PSE felt compelled to upgrade
 
-## Renewable Energy — 21 distinct findings, 0 high-signal
+## Renewable Energy — 19 distinct findings, 0 high-signal
 
-21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: South Korea to fund grid storage and solar in 2027 climate budget; China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant; The Hydrogen Stream: HydrogenPro files for bankruptcy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+19 distinct renewable energy developments appeared in this time window. Highest-ranked topics: South Korea to fund grid storage and solar in 2027 climate budget; China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant; The Hydrogen Stream: HydrogenPro files for bankruptcy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [South Korea to fund grid storage and solar in 2027 climate budget](https://www.pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget)
 
@@ -114,9 +114,15 @@ The project combines four-hour energy storage with grid-forming capabilities and
 
 In other news, Orica and HD Hydrogen have secured financing, and Azerbaijan could start exporting green hydrogen in 2036. Researchers have identified potential underground hydrogen storage capacity in Sicily, while construction has begun on MadoquaPower2X’s 500 MW hydrogen and ammonia project in Por
 
-## Energy Storage — 5 distinct findings, 0 high-signal
+## Energy Storage — 6 distinct findings, 0 high-signal
 
-5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Tariffs, FEOC and interconnection delays compound for US BESS developers, says OCI Energy president; ‘Multi-day’ energy storage startup Noon Energy deploys first commercial-scale ESS in California pilot; Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Colorado’s largest solar farm is now online; Tariffs, FEOC and interconnection delays compound for US BESS developers, says OCI Energy president; ‘Multi-day’ energy storage startup Noon Energy deploys first commercial-scale ESS in California pilot. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Colorado’s largest solar farm is now online](https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online)
+
+**Energy Storage · Worth watching · Score 11 · Electrek**
+
+Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…
 
 ### [Tariffs, FEOC and interconnection delays compound for US BESS developers, says OCI Energy president](https://www.energy-storage.news/tariffs-feoc-and-interconnection-delays-compound-for-us-bess-developers-says-oci-energy-president)
 
@@ -129,12 +135,6 @@ Energy-Storage.news Premium hears from Sabah Bayatli, president of OCI Energy, a
 **Energy Storage · Other developments · Score 7 · Energy Storage News**
 
 US long-duration energy storage (LDES) startup Noon Energy has deployed its first commercial-scale energy storage system (ESS) as part of a pilot project in East Palo Alto, California, US.
-
-### [Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory](https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory)
-
-**Energy Storage · Other developments · Score 6 · Energy Storage News**
-
-US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.
 
 ## Power Electronics — 3 distinct findings, 0 high-signal
 
@@ -158,9 +158,15 @@ TDK adds two buck-boost converters to its i1C series, offering up to 300W output
 
 Onsemi discuss EliteSiC M4, the company's first trench-based SiC platform, and its roadmap for EV traction inverters and AI data centers. The post Electronica 2026: Onsemi Takes on Trench For SiC appeared first on Power Electronics News .
 
-## Electronics — 11 distinct findings, 0 high-signal
+## Electronics — 12 distinct findings, 0 high-signal
 
-11 distinct electronics developments appeared in this time window. Highest-ranked topics: Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI; An enhanced electrical AC tester; Listen2Future advances acoustic sensors for healthcare and industry. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+12 distinct electronics developments appeared in this time window. Highest-ranked topics: Teaching Robots to Read the Room; Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI; An enhanced electrical AC tester. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Teaching Robots to Read the Room](https://www.eetimes.com/teaching-robots-to-read-the-room)
+
+**Electronics · Other developments · Score 8 · EE Times**
+
+From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times .
 
 ### [Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI](https://www.eenewseurope.com/en/chips-act-2-0-semi-europe-interview/)
 
@@ -173,12 +179,6 @@ The European Commission’s Chips Act 2.0 proposal extends the scope of European
 **Electronics · Other developments · Score 7 · EDN**
 
 Conventional outlet testers are a "dime a dozen". This one ups its game by adding wireless status transmission. The post An enhanced electrical AC tester appeared first on EDN .
-
-### [Listen2Future advances acoustic sensors for healthcare and industry](https://www.eenewseurope.com/en/listen2future-advances-acoustic-sensors-for-healthcare-and-industry/)
-
-**Electronics · Other developments · Score 7 · eeNews Europe**
-
-The European research project Listen2Future has concluded after more than three years of research into compact and intelligent acoustic sensors. Led by Infineon Technologies Austria, the €30 million project brought together 27 partners from seven European countries and produced 14 demonstrators for 
 
 ## Semiconductors — 1 distinct findings, 0 high-signal
 
