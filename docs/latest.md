@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-06T15:10:19.917333+00:00  
+**Generated:** 2026-12-06T22:14:22.605721+00:00  
 **Window: last 48 hours (UTC, rolling)**  
-**Distinct events:** 20 · **High-signal candidates:** 0 · **Sources reporting:** 9
+**Distinct events:** 16 · **High-signal candidates:** 0 · **Sources reporting:** 5
 
 ## Executive brief
 
-The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (4), Energy Storage (2), Power Systems (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (5), Energy Storage (2), Lebanon and Middle East (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -40,12 +40,6 @@ The 700 MW Celtic Interconnector project is targeting full commercial operations
 
 New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is designed to operate with both standalone BESS systems and hybrid installations that combine storage and ren
 
-### [Duke Energy Indiana seeks $431M rate hike for coal plant investments](https://www.power-eng.com/coal/duke-energy-indiana-coal-generation)
-
-**Power Systems · Other developments · Score 9 · Power Engineering**
-
-Duke Energy Indiana is seeking to invest $730 million in three coal facilities as escalating natural gas plant construction costs and shifting environmental regulations reshape its generation strategy.
-
 ### [More battery-powered locomotives headed to Union Pacific yards in 2027](https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027)
 
 **Energy Storage · Other developments · Score 8 · Electrek**
@@ -70,6 +64,12 @@ From recognizing gestures to mastering conversation, researchers are giving robo
 
 This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.
 
+### [‘Standalone PV is pretty much dead in Germany’](https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany)
+
+**Renewable Energy · Other developments · Score 7 · pv magazine**
+
+Industry experts speaking at pv magazine Week Europe 2026 warned that falling solar capture prices, rising financing costs and regulatory uncertainty are fundamentally reshaping Europe’s PV market. Hybrid power purchase agreements, battery storage, financial discipline and diversified business model
+
 ## Lebanon and Middle East — 1 distinct findings, 0 high-signal
 
 1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Emerging solar markets are being built from the rooftop down. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
@@ -80,15 +80,9 @@ This podcast explores practical strategies for building a more resilient, flexib
 
 In its latest column for pv magazine , Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics. It argues that grid infrastructure, energy storage, access to affordable financi
 
-## Power Systems — 3 distinct findings, 0 high-signal
+## Power Systems — 1 distinct findings, 0 high-signal
 
-3 distinct power systems developments appeared in this time window. Highest-ranked topics: Duke Energy Indiana seeks $431M rate hike for coal plant investments; [Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today; RWE Breaks Ground on 800-MW Gas Turbine Plant to Balance Renewables in Germany. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Duke Energy Indiana seeks $431M rate hike for coal plant investments](https://www.power-eng.com/coal/duke-energy-indiana-coal-generation)
-
-**Power Systems · Other developments · Score 9 · Power Engineering**
-
-Duke Energy Indiana is seeking to invest $730 million in three coal facilities as escalating natural gas plant construction costs and shifting environmental regulations reshape its generation strategy.
+1 distinct power systems developments appeared in this time window. Highest-ranked topics: [Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [\[Podcast\] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today](https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650)
 
@@ -96,15 +90,9 @@ Duke Energy Indiana is seeking to invest $730 million in three coal facilities a
 
 This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.
 
-### [RWE Breaks Ground on 800-MW Gas Turbine Plant to Balance Renewables in Germany](https://www.powermag.com/rwe-breaks-ground-on-800-mw-gas-turbine-plant-to-balance-renewables-in-germany/)
+## Renewable Energy — 9 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 5 · POWER Magazine**
-
-German-based power generator RWE is expanding its growing global fleet of gas-fired capacity by building closer to home this time, breaking ground on a new combined-cycle gas turbine plant in Weisweiler, the company announced this week. Only four weeks after securing the contract for long-duration p
-
-## Renewable Energy — 10 distinct findings, 0 high-signal
-
-10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [France seeks to terminate feed-in tariff contracts for 3.7 GW of solar](https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar)
 
@@ -124,9 +112,9 @@ The 700 MW Celtic Interconnector project is targeting full commercial operations
 
 New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is designed to operate with both standalone BESS systems and hybrid installations that combine storage and ren
 
-## Energy Storage — 5 distinct findings, 0 high-signal
+## Energy Storage — 4 distinct findings, 0 high-signal
 
-5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Colorado’s largest solar farm is now online; More battery-powered locomotives headed to Union Pacific yards in 2027; Why I’d rather have a 45 lb e-bike than a 100-mile e-bike. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Colorado’s largest solar farm is now online; More battery-powered locomotives headed to Union Pacific yards in 2027; Why I’d rather have a 45 lb e-bike than a 100-mile e-bike. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Colorado’s largest solar farm is now online](https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online)
 
