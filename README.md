@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-05T22:08:06.002716+00:00  
+**Generated:** 2026-12-06T01:24:29.551829+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 14 · **High-signal candidates:** 0 · **Sources reporting:** 4
+**Distinct events:** 10 · **High-signal candidates:** 0 · **Sources reporting:** 2
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Energy Storage (2), Lebanon and Middle East (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Lebanon and Middle East (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -15,12 +15,6 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 **Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
 
 In its latest column for pv magazine , Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics. It argues that grid infrastructure, energy storage, access to affordable financi
-
-### [Colorado’s largest solar farm is now online](https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online)
-
-**Energy Storage · Worth watching · Score 11 · Electrek**
-
-Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…
 
 ### [France seeks to terminate feed-in tariff contracts for 3.7 GW of solar](https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar)
 
@@ -45,18 +39,6 @@ New Greening presents Enflexa, a platform specializing in price forecasting, BES
 **Energy Storage · Other developments · Score 8 · Electrek**
 
 Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…
-
-### [Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries](https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/)
-
-**Renewable Energy · Other developments · Score 8 · CleanTechnica**
-
-Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their perfor
-
-### [Teaching Robots to Read the Room](https://www.eetimes.com/teaching-robots-to-read-the-room)
-
-**Electronics · Other developments · Score 8 · EE Times**
-
-From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times .
 
 ### [‘Standalone PV is pretty much dead in Germany’](https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany)
 
@@ -70,6 +52,24 @@ Industry experts speaking at pv magazine Week Europe 2026 warned that falling so
 
 Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes. The post Fraunhofer ISE says 2 GW of batteries could curb Ger
 
+### [‘We can prevent a solar Chernobyl’](https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl)
+
+**Renewable Energy · Other developments · Score 6 · pv magazine**
+
+Cybersecurity experts speaking at pv magazine Week Europe 2026 warned that AI-driven cyberattacks, ransomware and geopolitical tensions could increasingly threaten solar assets in 2027. They called for stronger cybersecurity standards, tighter control of remote access and greater investment in prote
+
+### [Chile to supply Japan with synthetic gasoline produced from green hydrogen](https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen)
+
+**Renewable Energy · Other developments · Score 6 · pv magazine**
+
+HIF Chile and Idemitsu Kosan have signed an agreement to supply synthetic gasoline produced at the Haru Oni demonstration plant in Chile’s Magallanes region. The facility features a 1.2 MW electrolyzer and a 3.4 MW wind turbine. The post Chile to supply Japan with synthetic gasoline produced from gr
+
+### [Putting two and two together](https://www.pv-magazine.com/2026/12/05/putting-two-and-two-together)
+
+**Renewable Energy · Other developments · Score 6 · pv magazine**
+
+Every major PV manufacturer has invested in perovskite tandems in one form or another, and while the technology is widely seen as having a role to play in the future of PV, widespread commercial application seems to remain perpetually just out of reach. Adopting a "four terminal" approach, depositin
+
 ## Lebanon and Middle East — 1 distinct findings, 0 high-signal
 
 1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Emerging solar markets are being built from the rooftop down. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
@@ -80,9 +80,9 @@ Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany
 
 In its latest column for pv magazine , Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics. It argues that grid infrastructure, energy storage, access to affordable financi
 
-## Renewable Energy — 9 distinct findings, 0 high-signal
+## Renewable Energy — 8 distinct findings, 0 high-signal
 
-9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [France seeks to terminate feed-in tariff contracts for 3.7 GW of solar](https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar)
 
@@ -102,37 +102,15 @@ The 700 MW Celtic Interconnector project is targeting full commercial operations
 
 New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is designed to operate with both standalone BESS systems and hybrid installations that combine storage and ren
 
-## Energy Storage — 3 distinct findings, 0 high-signal
+## Energy Storage — 1 distinct findings, 0 high-signal
 
-3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Colorado’s largest solar farm is now online; More battery-powered locomotives headed to Union Pacific yards in 2027; Samsung SDI ships its first US-made LFP batteries from its Stellantis plant. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Colorado’s largest solar farm is now online](https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online)
-
-**Energy Storage · Worth watching · Score 11 · Electrek**
-
-Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…
+1 distinct energy storage developments appeared in this time window. Highest-ranked topics: More battery-powered locomotives headed to Union Pacific yards in 2027. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [More battery-powered locomotives headed to Union Pacific yards in 2027](https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027)
 
 **Energy Storage · Other developments · Score 8 · Electrek**
 
 Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…
-
-### [Samsung SDI ships its first US-made LFP batteries from its Stellantis plant](https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant)
-
-**Energy Storage · Other developments · Score 6 · Electrek**
-
-Samsung SDI has shipped its first battery energy storage systems (BESS) using lithium iron phosphate (LFP) cells made in Indiana. They’re coming out of the Kokomo factory that Samsung SDI and Stellantis originally planned to use to make EV batteries. more…
-
-## Electronics — 1 distinct findings, 0 high-signal
-
-1 distinct electronics developments appeared in this time window. Highest-ranked topics: Teaching Robots to Read the Room. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Teaching Robots to Read the Room](https://www.eetimes.com/teaching-robots-to-read-the-room)
-
-**Electronics · Other developments · Score 8 · EE Times**
-
-From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times .
 
 ---
 
