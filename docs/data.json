@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-06T22:14:22.605721+00:00",
+  "generated": "2026-12-07T01:41:18.375854+00:00",
   "window_hours": 48,
-  "window_start": "2026-12-04T22:14:22.605721+00:00",
+  "window_start": "2026-12-05T01:41:18.375854+00:00",
   "stats": {
-    "events": 16,
+    "events": 14,
     "high": 0,
-    "sources_reporting": 5,
-    "categories": 5,
+    "sources_reporting": 4,
+    "categories": 4,
     "records_inserted": 5,
     "fetched": 360,
     "sources_failed": 6,
@@ -28,22 +28,6 @@
         "Energy Storage"
       ],
       "event_id": "b770b6594281",
-      "coverage": []
-    },
-    {
-      "title": "Colorado’s largest solar farm is now online",
-      "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-12-04T22:34:56+00:00",
-      "summary": "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "72e4e6468abc",
       "coverage": []
     },
     {
@@ -110,35 +94,20 @@
       "coverage": []
     },
     {
-      "title": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
-      "url": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
-      "source": "CleanTechnica",
+      "title": "The energy storage system surge",
+      "url": "https://www.solarpowerworldonline.com/2026/12/the-energy-storage-system-surge",
+      "source": "Solar Power World",
       "category": "Renewable Energy",
-      "published": "2026-12-05T00:02:00+00:00",
-      "summary": "Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their performance. In doing so, they   ... [continued] The post Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries appeared first on CleanTechnica .",
-      "score": 8,
+      "published": "2026-12-06T22:34:15+00:00",
+      "summary": "The need for affordable, reliable power is a central growth catalyst for the energy storage systems market through 2034. Solar and wind generation create a fundamental challenge for electricity systems: production does not always coincide with consumption. Storage allows utilities to absorb excess generation and release energy during periods of stronger demand. And demand is… The post The energy storage system surge appeared first on Solar Power World .",
+      "score": 7,
       "priority": "Other developments",
       "interests": [
-        "Energy Storage",
-        "Electronics",
-        "Semiconductors"
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
       ],
-      "event_id": "88662d2bf6e7",
-      "coverage": []
-    },
-    {
-      "title": "Teaching Robots to Read the Room",
-      "url": "https://www.eetimes.com/teaching-robots-to-read-the-room",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-04T23:00:00+00:00",
-      "summary": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Research"
-      ],
-      "event_id": "a76a1d006fd7",
+      "event_id": "34e74117253d",
       "coverage": []
     },
     {
@@ -170,6 +139,37 @@
         "Energy Storage"
       ],
       "event_id": "4707fbc522eb",
+      "coverage": []
+    },
+    {
+      "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+      "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-05T09:00:00+00:00",
+      "summary": "Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes. The post Fraunhofer ISE says 2 GW of batteries could curb German power price spikes appeared first on pv magazine Global .",
+      "score": 7,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "31d18cc4c863",
+      "coverage": []
+    },
+    {
+      "title": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
+      "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike",
+      "source": "Electrek",
+      "category": "Energy Storage",
+      "published": "2026-12-06T14:56:06+00:00",
+      "summary": "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything. And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by enormous batteries capable of taking riders farther than most will ever need to go. more…",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [
+        "Energy Storage"
+      ],
+      "event_id": "13e4b3dd901a",
       "coverage": []
     }
   ],
@@ -260,7 +260,7 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 9,
+      "count": 10,
       "high": 0,
       "top": [
         {
@@ -362,20 +362,20 @@
           "coverage": []
         },
         {
-          "title": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
-          "url": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
-          "source": "CleanTechnica",
+          "title": "The energy storage system surge",
+          "url": "https://www.solarpowerworldonline.com/2026/12/the-energy-storage-system-surge",
+          "source": "Solar Power World",
           "category": "Renewable Energy",
-          "published": "2026-12-05T00:02:00+00:00",
-          "summary": "Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their performance. In doing so, they   ... [continued] The post Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries appeared first on CleanTechnica .",
-          "score": 8,
+          "published": "2026-12-06T22:34:15+00:00",
+          "summary": "The need for affordable, reliable power is a central growth catalyst for the energy storage systems market through 2034. Solar and wind generation create a fundamental challenge for electricity systems: production does not always coincide with consumption. Storage allows utilities to absorb excess generation and release energy during periods of stronger demand. And demand is… The post The energy storage system surge appeared first on Solar Power World .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Energy Storage",
-            "Electronics",
-            "Semiconductors"
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
           ],
-          "event_id": "88662d2bf6e7",
+          "event_id": "34e74117253d",
           "coverage": []
         },
         {
@@ -454,31 +454,30 @@
           ],
           "event_id": "f9483071eaff",
           "coverage": []
+        },
+        {
+          "title": "FranklinWH connects Massachusetts homeowners to residential VPP",
+          "url": "https://www.solarpowerworldonline.com/2026/12/franklinwh-connects-massachusetts-homeowners-to-residential-vpp",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T00:27:34+00:00",
+          "summary": "Some Massachusetts homeowners with FranklinWH systems may now enroll in the Connected Homes program, a residential virtual power plant (VPP) offered by the Massachusetts Municipal Wholesale Electric Company (MMWEC). Connected Homes is part of MMWEC’s NextZero initiative, a program for customers of participating municipal utilities that rewards homeowners for helping local utilities meet peak electricity… The post FranklinWH connects Massachusetts homeowners to residential VPP appeared first on Solar Power World .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "0bda8ebaea38",
+          "coverage": []
         }
       ],
-      "narrative": "9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 4,
+      "count": 2,
       "high": 0,
       "top": [
-        {
-          "title": "Colorado’s largest solar farm is now online",
-          "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-04T22:34:56+00:00",
-          "summary": "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "72e4e6468abc",
-          "coverage": []
-        },
         {
           "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
           "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027",
@@ -512,22 +511,6 @@
       ],
       "items": [
         {
-          "title": "Colorado’s largest solar farm is now online",
-          "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-04T22:34:56+00:00",
-          "summary": "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "72e4e6468abc",
-          "coverage": []
-        },
-        {
           "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
           "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027",
           "source": "Electrek",
@@ -556,64 +539,9 @@
           ],
           "event_id": "13e4b3dd901a",
           "coverage": []
-        },
-        {
-          "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
-          "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-04T23:34:18+00:00",
-          "summary": "Samsung SDI has shipped its first battery energy storage systems (BESS) using lithium iron phosphate (LFP) cells made in Indiana. They’re coming out of the Kokomo factory that Samsung SDI and Stellantis originally planned to use to make EV batteries. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "39f79d0483c1",
-          "coverage": []
         }
       ],
-      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Colorado’s largest solar farm is now online; More battery-powered locomotives headed to Union Pacific yards in 2027; Why I’d rather have a 45 lb e-bike than a 100-mile e-bike. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Electronics",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "Teaching Robots to Read the Room",
-          "url": "https://www.eetimes.com/teaching-robots-to-read-the-room",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-04T23:00:00+00:00",
-          "summary": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Research"
-          ],
-          "event_id": "a76a1d006fd7",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Teaching Robots to Read the Room",
-          "url": "https://www.eetimes.com/teaching-robots-to-read-the-room",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-04T23:00:00+00:00",
-          "summary": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Research"
-          ],
-          "event_id": "a76a1d006fd7",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct electronics developments appeared in this time window. Highest-ranked topics: Teaching Robots to Read the Room. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct energy storage developments appeared in this time window. Highest-ranked topics: More battery-powered locomotives headed to Union Pacific yards in 2027; Why I’d rather have a 45 lb e-bike than a 100-mile e-bike. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -623,7 +551,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:29.209228+00:00",
+      "last_success": "2026-12-07T01:41:25.171806+00:00",
       "error": ""
     },
     {
@@ -632,7 +560,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:40.649339+00:00",
+      "last_success": "2026-12-07T01:41:37.761406+00:00",
       "error": ""
     },
     {
@@ -641,7 +569,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:24.923043+00:00",
+      "last_success": "2026-12-07T01:41:20.565363+00:00",
       "error": ""
     },
     {
@@ -650,7 +578,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:25.583718+00:00",
+      "last_success": "2026-12-07T01:41:21.468796+00:00",
       "error": ""
     },
     {
@@ -659,7 +587,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:25.370377+00:00",
+      "last_success": "2026-12-07T01:41:21.143958+00:00",
       "error": ""
     },
     {
@@ -668,7 +596,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:24.653570+00:00",
+      "last_success": "2026-12-07T01:41:20.289174+00:00",
       "error": ""
     },
     {
@@ -677,7 +605,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:24.422491+00:00",
+      "last_success": "2026-12-07T01:41:20.098077+00:00",
       "error": ""
     },
     {
@@ -686,7 +614,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:28.796590+00:00",
+      "last_success": "2026-12-07T01:41:24.482354+00:00",
       "error": ""
     },
     {
@@ -695,7 +623,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:23.048237+00:00",
+      "last_success": "2026-12-07T01:41:18.710221+00:00",
       "error": ""
     },
     {
@@ -704,7 +632,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:28.501804+00:00",
+      "last_success": "2026-12-07T01:41:24.099212+00:00",
       "error": ""
     },
     {
@@ -713,7 +641,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:28.057866+00:00",
+      "last_success": "2026-12-07T01:41:23.694023+00:00",
       "error": ""
     },
     {
@@ -722,7 +650,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:29.860227+00:00",
+      "last_success": "2026-12-07T01:41:27.533745+00:00",
       "error": ""
     },
     {
@@ -731,7 +659,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:29.773565+00:00",
+      "last_success": "2026-12-07T01:41:27.456639+00:00",
       "error": ""
     },
     {
@@ -740,7 +668,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:25.140059+00:00",
+      "last_success": "2026-12-07T01:41:20.801765+00:00",
       "error": ""
     },
     {
@@ -749,7 +677,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:33.899316+00:00",
+      "last_success": "2026-12-07T01:41:31.177879+00:00",
       "error": ""
     },
     {
@@ -758,7 +686,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:23.239109+00:00",
+      "last_success": "2026-12-07T01:41:18.938315+00:00",
       "error": ""
     },
     {
@@ -767,7 +695,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:30.217012+00:00",
+      "last_success": "2026-12-07T01:41:27.845703+00:00",
       "error": ""
     },
     {
@@ -776,7 +704,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:28.796569+00:00",
+      "last_success": "2026-12-07T01:41:24.482330+00:00",
       "error": ""
     },
     {
@@ -785,7 +713,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:27.526808+00:00",
+      "last_success": "2026-12-07T01:41:23.081429+00:00",
       "error": ""
     },
     {
@@ -794,7 +722,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:23.787435+00:00",
+      "last_success": "2026-12-07T01:41:19.268011+00:00",
       "error": ""
     },
     {
@@ -803,7 +731,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:37.293018+00:00",
+      "last_success": "2026-12-07T01:41:34.487603+00:00",
       "error": ""
     },
     {
@@ -812,7 +740,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:26.896641+00:00",
+      "last_success": "2026-12-07T01:41:22.475710+00:00",
       "error": ""
     },
     {
@@ -821,7 +749,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:24.059929+00:00",
+      "last_success": "2026-12-07T01:41:19.560621+00:00",
       "error": ""
     },
     {
@@ -830,7 +758,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:29.570431+00:00",
+      "last_success": "2026-12-07T01:41:27.055591+00:00",
       "error": ""
     },
     {
@@ -839,7 +767,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:23.121474+00:00",
+      "last_success": "2026-12-07T01:41:18.832052+00:00",
       "error": ""
     },
     {
@@ -848,7 +776,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:23.912336+00:00",
+      "last_success": "2026-12-07T01:41:19.425295+00:00",
       "error": ""
     },
     {
@@ -857,7 +785,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:27.197204+00:00",
+      "last_success": "2026-12-07T01:41:22.799136+00:00",
       "error": ""
     },
     {
@@ -866,7 +794,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:29.496015+00:00",
+      "last_success": "2026-12-07T01:41:25.525552+00:00",
       "error": ""
     },
     {
@@ -875,7 +803,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:28.795589+00:00",
+      "last_success": "2026-12-07T01:41:24.481403+00:00",
       "error": ""
     },
     {
@@ -884,7 +812,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:23.698562+00:00",
+      "last_success": "2026-12-07T01:41:19.187849+00:00",
       "error": ""
     },
     {
@@ -893,7 +821,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-06T22:14:27.773989+00:00",
+      "last_success": "2026-12-07T01:41:23.400835+00:00",
       "error": ""
     },
     {
@@ -901,7 +829,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 35,
+      "failures": 36,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -910,7 +838,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 35,
+      "failures": 36,
       "last_success": "2026-11-26T17:28:54.004441+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -951,44 +879,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (5), Energy Storage (2), Lebanon and Middle East (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (6), Energy Storage (2), Lebanon and Middle East (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "stories": [
       {
-        "title": "Emerging solar markets are being built from the rooftop down",
-        "url": "https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down",
-        "source": "pv magazine",
-        "category": "Lebanon and Middle East",
-        "published": "2026-12-05T07:00:00+00:00"
+        "title": "The energy storage system surge",
+        "url": "https://www.solarpowerworldonline.com/2026/12/the-energy-storage-system-surge",
+        "source": "Solar Power World",
+        "category": "Renewable Energy",
+        "published": "2026-12-06T22:34:15+00:00"
       },
       {
-        "title": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar",
-        "url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar",
+        "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today",
+        "url": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650",
+        "source": "Utility Dive",
+        "category": "Power Systems",
+        "published": "2026-12-06T11:10:41+00:00"
+      },
+      {
+        "title": "‘Standalone PV is pretty much dead in Germany’",
+        "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-05T08:00:00+00:00"
+        "published": "2026-12-05T10:00:00+00:00"
       },
       {
-        "title": "French-Irish interconnector reaches milestone as converter station goes online",
-        "url": "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online",
+        "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+        "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-05T07:30:00+00:00"
+        "published": "2026-12-05T09:00:00+00:00"
       },
       {
-        "title": "New platform to predict prices and optimize BESS systems",
-        "url": "https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-05T06:00:00+00:00"
-      },
-      {
-        "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
-        "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027",
+        "title": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
+        "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike",
         "source": "Electrek",
         "category": "Energy Storage",
-        "published": "2026-12-05T15:14:36+00:00"
+        "published": "2026-12-06T14:56:06+00:00"
       }
     ]
   }
