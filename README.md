@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-07T12:15:20.349650+00:00  
+**Generated:** 2026-12-07T18:21:52.296513+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 24 · **High-signal candidates:** 0 · **Sources reporting:** 10
+**Distinct events:** 54 · **High-signal candidates:** 0 · **Sources reporting:** 12
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Electronics (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -16,6 +16,12 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 OneHo’s Solar Arc P8000 Max and Neo series feature lithium iron phosphate (LFP) batteries based on 314 Ah cells and three maximum power point trackers (MPPTs). The systems offer IP66-rated protection, a claimed lifetime of 10,000 cycles, and a 10-year warranty. The post OneHo launches home batteries
 
+### [China unveils new rules to streamline grid access for renewables](https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/)
+
+**Renewable Energy · Worth watching · Score 11 · PV Tech**
+
+China's National Energy Administration has published new rules standardising how power projects, including solar, connect to the national grid, as rapid renewable capacity growth continues to strain grid infrastructure.
+
 ### [Panama plans 100 MW renewable energy auction with mandatory storage](https://www.pv-magazine.com/2026/12/07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
@@ -27,6 +33,24 @@ Panama’s National Energy Secretariat has instructed state-owned grid operator 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
 Australia registered 3.47 GW of small-scale solar capacity from January to November, 39% more than during the same period in 2025, while home battery installations also reached their highest monthly total since April. The post Australia’s rooftop solar market sets record with 3.47 GW in 2026 appeare
+
+### [Founder Group plans US$100 million investment in 100MW Malaysian solar PV portfolio](https://www.pv-tech.org/founder-group-us100-million-100mw-malaysian-solar-pv-portfolio/)
+
+**Renewable Energy · Worth watching · Score 10 · PV Tech**
+
+Founder Group plans to invest up to US$100 million in Malaysian solar assets, targeting 100MWac capacity over three years.
+
+### [JA, GCL launch silicon and perovskite solar modules to space](https://www.pv-tech.org/ja-gcl-perovskite-launch-solar-pv-modules-space/)
+
+**Renewable Energy · Worth watching · Score 10 · PV Tech**
+
+Chinese solar PV manufacturers JA and GCL Perovskite have launched solar PV modules to space last week inside the Kuaizhou-11 rocket.
+
+### [Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar](https://www.energy-storage.news/utility-ameren-missouri-files-request-for-675mw-of-bess-and-550mw-of-solar)
+
+**Energy Storage · Worth watching · Score 10 · Energy Storage News**
+
+Utility Ameren Missouri has filed a request with the Missouri Public Service Commission (MoPSC) to develop four battery energy storage system (BESS) projects and two solar generation projects across the US state.
 
 ### [Five Chinese solar companies launch perovskite PV products into orbit for long-term testing](https://www.pv-magazine.com/2026/12/07/five-chinese-solar-companies-launch-perovskite-pv-products-into-orbit-for-long-term-testing)
 
@@ -34,61 +58,46 @@ Australia registered 3.47 GW of small-scale solar capacity from January to Novem
 
 The mission encompasses single-junction and tandem solar cells, lightweight encapsulation technologies and spacecraft-integrated power generation. The post Five Chinese solar companies launch perovskite PV products into orbit for long-term testing appeared first on pv magazine Global .
 
-### [Scientists rank thermal-chemical PV recycling above seven rival methods](https://www.pv-magazine.com/2026/12/07/scientists-rank-thermal-chemical-pv-recycling-above-seven-rival-methods)
+### [China imposes stricter grid connection deadlines for renewables](https://www.pv-magazine.com/2026/12/07/china-imposes-stricter-grid-connection-deadlines-for-renewables)
 
-**Renewable Energy · Other developments · Score 8 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-An international research team has found that pairing heat-based separation with wet-chemical processing gets the most material back from old solar panels at the lowest environmental cost, ahead of seven alternative recycling methods. The post Scientists rank thermal-chemical PV recycling above seve
+China has introduced stricter grid access regulations for renewable energy and energy storage projects, establishing mandatory connection deadlines and stronger enforcement mechanisms. The rules, effective Jan. 1, 2027, also require grid operators to finance connection infrastructure and ensure nond
 
-### [Italy grants positive environmental assessments to 355 MW of solar](https://www.pv-magazine.com/2026/12/07/italy-grants-positive-environmental-assessments-to-355-mw-of-solar)
+### [Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids](https://arxiv.org/abs/2503.04908)
 
-**Renewable Energy · Other developments · Score 8 · pv magazine**
+**Power Systems · Other developments · Score 9 · arXiv Systems and Control**
 
-The Italian government has approved five solar projects totaling 223.9 MW and two further projects totaling 130.6 MW through Cabinet resolutions, while rejecting three projects with a combined capacity of 143.2 MW. The post Italy grants positive environmental assessments to 355 MW of solar appeared 
+arXiv:2503.04908v5 Announce Type: replace 
+Abstract: Distributed generators (DGs) in DC microgrids (MGs) must jointly regulate bus voltages and share the load current, typically coordinated over a communication network. Most existing distributed solutions either rely on droop mechanisms with trial-a
 
-### [All solar cell efficiencies at a glance – updated](https://www.pv-magazine.com/2026/12/07/all-solar-cell-efficiencies-at-a-glance-updated-6)
+## Power Systems — 12 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 8 · pv magazine**
+12 distinct power systems developments appeared in this time window. Highest-ranked topics: Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids; Delay-aware data center investments under flexible interconnections; PPL utilities disclose 19% cost increase for Kentucky gas-fired power project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-The research group led by Professor Martin Green has published Version 69 of the solar cell efficiency tables. There are 21 new results reported in the new version. The post All solar cell efficiencies at a glance – updated appeared first on pv magazine Global .
+### [Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids](https://arxiv.org/abs/2503.04908)
 
-### [The year in semiconductors](https://www.eenewseurope.com/en/the-year-in-semiconductors/)
+**Power Systems · Other developments · Score 9 · arXiv Systems and Control**
 
-**Electronics · Other developments · Score 8 · eeNews Europe**
+arXiv:2503.04908v5 Announce Type: replace 
+Abstract: Distributed generators (DGs) in DC microgrids (MGs) must jointly regulate bus voltages and share the load current, typically coordinated over a communication network. Most existing distributed solutions either rely on droop mechanisms with trial-a
 
-2026 has seen an unprecedented doubling of the global semiconductor market. After 25% growth in 2025 to $795 billion, the latest World Semiconductor Trade Statistics (WSTS) see 130% growth to $1.8 trillion driven by the AI boom. While AI chips are seen as the driver, it is actually the memory requir
+### [Delay-aware data center investments under flexible interconnections](https://arxiv.org/abs/2612.07601)
 
-### [Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia](https://www.energy-storage.news/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia)
+**Power Systems · Other developments · Score 9 · arXiv Systems and Control**
 
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
+arXiv:2612.07601v1 Announce Type: new 
+Abstract: Data center construction often outpaces the transmission reinforcement required for grid interconnection. Flexible connections and on-site generation can accelerate deployment, but their value depends on delivery uncertainty, reliability, and unserved
 
-Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia.
+### [PPL utilities disclose 19% cost increase for Kentucky gas-fired power project](https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540)
 
-### [Automotive radar transceiver: From ADAS anchor to zonal intelligence](https://www.edn.com/automotive-radar-transceiver-from-adas-anchor-to-zonal-intelligence)
+**Power Systems · Other developments · Score 8 · Utility Dive**
 
-**Electronics · Other developments · Score 7 · EDN**
+LG&E and KU now put the estimated price of a 645-MW, gas-fired unit at $1.68 billion, citing market “volatility” and competition for equipment and contractors. Analysts said the price increase could trigger regulatory scrutiny.
 
-Automotive radar has earned its place as the anchor of ADAS design by delivering what no other sensor design can. The post Automotive radar transceiver: From ADAS anchor to zonal intelligence appeared first on EDN .
+## Renewable Energy — 25 distinct findings, 0 high-signal
 
-## Power Systems — 2 distinct findings, 0 high-signal
-
-2 distinct power systems developments appeared in this time window. Highest-ranked topics: For DERMS to succeed, plan for how it fails; Speed to plan: how utilities can accelerate planning without losing confidence in the results. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [For DERMS to succeed, plan for how it fails](https://www.utilitydive.com/spons/for-derms-to-succeed-plan-for-how-it-fails/875809)
-
-**Power Systems · Other developments · Score 6 · Utility Dive**
-
-Grid resilience starts with planning for failure. Discover how DERMS fail-safes protect the grid.
-
-### [Speed to plan: how utilities can accelerate planning without losing confidence in the results](https://www.utilitydive.com/spons/speed-to-plan-how-utilities-can-accelerate-planning-without-losing-confide/875950)
-
-**Power Systems · Other developments · Score 6 · Utility Dive**
-
-Speed to power has emerged as shorthand to describe one of the most pressing challenges facing utilities today. How can utilities accelerate planning responsibly?
-
-## Renewable Energy — 14 distinct findings, 0 high-signal
-
-14 distinct renewable energy developments appeared in this time window. Highest-ranked topics: OneHo launches home batteries with up to 24 kWh storage, 12 kW solar input; Panama plans 100 MW renewable energy auction with mandatory storage; Australia’s rooftop solar market sets record with 3.47 GW in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: OneHo launches home batteries with up to 24 kWh storage, 12 kW solar input; China unveils new rules to streamline grid access for renewables; Panama plans 100 MW renewable energy auction with mandatory storage. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [OneHo launches home batteries with up to 24 kWh storage, 12 kW solar input](https://www.pv-magazine.com/2026/12/07/oneho-launches-home-batteries-with-up-to-24-kwh-storage-12-kw-solar-input)
 
@@ -96,21 +105,27 @@ Speed to power has emerged as shorthand to describe one of the most pressing cha
 
 OneHo’s Solar Arc P8000 Max and Neo series feature lithium iron phosphate (LFP) batteries based on 314 Ah cells and three maximum power point trackers (MPPTs). The systems offer IP66-rated protection, a claimed lifetime of 10,000 cycles, and a 10-year warranty. The post OneHo launches home batteries
 
+### [China unveils new rules to streamline grid access for renewables](https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/)
+
+**Renewable Energy · Worth watching · Score 11 · PV Tech**
+
+China's National Energy Administration has published new rules standardising how power projects, including solar, connect to the national grid, as rapid renewable capacity growth continues to strain grid infrastructure.
+
 ### [Panama plans 100 MW renewable energy auction with mandatory storage](https://www.pv-magazine.com/2026/12/07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
 Panama’s National Energy Secretariat has instructed state-owned grid operator ETESA to prepare an auction for renewable energy projects paired with four- to six-hour battery energy storage systems (BESS), with supply scheduled to begin in January 2031. The post Panama plans 100 MW renewable energy a
 
-### [Australia’s rooftop solar market sets record with 3.47 GW in 2026](https://www.pv-magazine.com/2026/12/07/australias-rooftop-solar-market-sets-record-with-3-47-gw-in-2026)
+## Energy Storage — 4 distinct findings, 0 high-signal
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar; Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia; Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Australia registered 3.47 GW of small-scale solar capacity from January to November, 39% more than during the same period in 2025, while home battery installations also reached their highest monthly total since April. The post Australia’s rooftop solar market sets record with 3.47 GW in 2026 appeare
+### [Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar](https://www.energy-storage.news/utility-ameren-missouri-files-request-for-675mw-of-bess-and-550mw-of-solar)
 
-## Energy Storage — 3 distinct findings, 0 high-signal
+**Energy Storage · Worth watching · Score 10 · Energy Storage News**
 
-3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia; Why I’d rather have a 45 lb e-bike than a 100-mile e-bike; Cyberattack on LG Energy Solution triggers immediate global production halt. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+Utility Ameren Missouri has filed a request with the Missouri Public Service Commission (MoPSC) to develop four battery energy storage system (BESS) projects and two solar generation projects across the US state.
 
 ### [Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia](https://www.energy-storage.news/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia)
 
@@ -118,39 +133,55 @@ Australia registered 3.47 GW of small-scale solar capacity from January to Novem
 
 Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia.
 
-### [Why I’d rather have a 45 lb e-bike than a 100-mile e-bike](https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike)
+### [Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations](https://arxiv.org/abs/2612.07160)
 
-**Energy Storage · Other developments · Score 6 · Electrek**
+**Energy Storage · Other developments · Score 5 · arXiv Systems and Control**
 
-If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything. And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by en
+arXiv:2612.07160v1 Announce Type: new 
+Abstract: Battery energy storage systems (BESSs) can reduce electric vehicle (EV) fast-charging peaks, but conventional discharge-side sizing does not certify that the same feeder can restore the discharged energy before the next peak. This paper introduces cyc
 
-### [Cyberattack on LG Energy Solution triggers immediate global production halt](https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt)
+## Control and Automation — 1 distinct findings, 0 high-signal
 
-**Energy Storage · Other developments · Score 4 · Energy Storage News**
+1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today, following a cyberattack.
+### [Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics](https://arxiv.org/abs/2612.06517)
 
-## Electronics — 3 distinct findings, 0 high-signal
+**Control and Automation · Other developments · Score 5 · arXiv Systems and Control**
 
-3 distinct electronics developments appeared in this time window. Highest-ranked topics: The year in semiconductors; Automotive radar transceiver: From ADAS anchor to zonal intelligence; Why SK Hynix Shelved Plan to Build NAND Fab in New York. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+arXiv:2612.06517v1 Announce Type: cross 
+Abstract: Model predictive control (MPC) solves a constrained optimization online at every step, a computational cost that limits its implementation on embedded and low-power platforms. Neuromorphic computing is a natural fit for this iterative and dynamic co
+
+## Power Electronics — 1 distinct findings, 0 high-signal
+
+1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture](https://www.powerelectronicsnews.com/onsemi-elitesic-m4-moves-to-trench-sic-mosfet-architecture)
+
+**Power Electronics · Other developments · Score 6 · Power Electronics News**
+
+Onsemi's EliteSiC M4 shifts from planar to trench SiC MOSFETs, raising trade-offs among channel density, switching capacitance, and gate oxide reliability. The post Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture appeared first on Power Electronics News .
+
+## Electronics — 9 distinct findings, 0 high-signal
+
+9 distinct electronics developments appeared in this time window. Highest-ranked topics: Opto-TRIAC Operation and Design Guide; Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff; The year in semiconductors. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Opto-TRIAC Operation and Design Guide](https://www.eetimes.com/opto-triac-operation-and-design-guide)
+
+**Electronics · Other developments · Score 8 · EE Times**
+
+Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, 
+
+### [Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff](https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff)
+
+**Electronics · Other developments · Score 8 · EE Times**
+
+Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project 
 
 ### [The year in semiconductors](https://www.eenewseurope.com/en/the-year-in-semiconductors/)
 
 **Electronics · Other developments · Score 8 · eeNews Europe**
 
 2026 has seen an unprecedented doubling of the global semiconductor market. After 25% growth in 2025 to $795 billion, the latest World Semiconductor Trade Statistics (WSTS) see 130% growth to $1.8 trillion driven by the AI boom. While AI chips are seen as the driver, it is actually the memory requir
-
-### [Automotive radar transceiver: From ADAS anchor to zonal intelligence](https://www.edn.com/automotive-radar-transceiver-from-adas-anchor-to-zonal-intelligence)
-
-**Electronics · Other developments · Score 7 · EDN**
-
-Automotive radar has earned its place as the anchor of ADAS design by delivering what no other sensor design can. The post Automotive radar transceiver: From ADAS anchor to zonal intelligence appeared first on EDN .
-
-### [Why SK Hynix Shelved Plan to Build NAND Fab in New York](https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york)
-
-**Electronics · Other developments · Score 7 · EE Times**
-
-Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Why SK Hynix Shelved Plan to Build NAND Fab in New York appeared first on EE Times .
 
 ## Semiconductors — 2 distinct findings, 0 high-signal
 

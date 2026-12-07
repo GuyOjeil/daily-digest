@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-07T12:15:20.349650+00:00",
+  "generated": "2026-12-07T18:21:52.296513+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-06T12:15:20.349650+00:00",
+  "window_start": "2026-12-06T18:21:52.296513+00:00",
   "stats": {
-    "events": 24,
+    "events": 54,
     "high": 0,
-    "sources_reporting": 10,
-    "categories": 5,
-    "records_inserted": 32,
-    "fetched": 350,
-    "sources_failed": 8,
+    "sources_reporting": 12,
+    "categories": 7,
+    "records_inserted": 69,
+    "fetched": 395,
+    "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
@@ -27,6 +27,22 @@
         "Energy Storage"
       ],
       "event_id": "3cdd7c041c14",
+      "coverage": []
+    },
+    {
+      "title": "China unveils new rules to streamline grid access for renewables",
+      "url": "https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/",
+      "source": "PV Tech",
+      "category": "Renewable Energy",
+      "published": "2026-12-07T16:22:36+00:00",
+      "summary": "China's National Energy Administration has published new rules standardising how power projects, including solar, connect to the national grid, as rapid renewable capacity growth continues to strain grid infrastructure.",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy"
+      ],
+      "event_id": "fa77bf4fe1cf",
       "coverage": []
     },
     {
@@ -63,6 +79,53 @@
       "coverage": []
     },
     {
+      "title": "Founder Group plans US$100 million investment in 100MW Malaysian solar PV portfolio",
+      "url": "https://www.pv-tech.org/founder-group-us100-million-100mw-malaysian-solar-pv-portfolio/",
+      "source": "PV Tech",
+      "category": "Renewable Energy",
+      "published": "2026-12-07T15:05:30+00:00",
+      "summary": "Founder Group plans to invest up to US$100 million in Malaysian solar assets, targeting 100MWac capacity over three years.",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "630b41b564fa",
+      "coverage": []
+    },
+    {
+      "title": "JA, GCL launch silicon and perovskite solar modules to space",
+      "url": "https://www.pv-tech.org/ja-gcl-perovskite-launch-solar-pv-modules-space/",
+      "source": "PV Tech",
+      "category": "Renewable Energy",
+      "published": "2026-12-07T15:01:39+00:00",
+      "summary": "Chinese solar PV manufacturers JA and GCL Perovskite have launched solar PV modules to space last week inside the Kuaizhou-11 rocket.",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "8a02d603003a",
+      "coverage": []
+    },
+    {
+      "title": "Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar",
+      "url": "https://www.energy-storage.news/utility-ameren-missouri-files-request-for-675mw-of-bess-and-550mw-of-solar",
+      "source": "Energy Storage News",
+      "category": "Energy Storage",
+      "published": "2026-12-07T12:57:58+00:00",
+      "summary": "Utility Ameren Missouri has filed a request with the Missouri Public Service Commission (MoPSC) to develop four battery energy storage system (BESS) projects and two solar generation projects across the US state.",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "b421456aeb30",
+      "coverage": []
+    },
+    {
       "title": "Five Chinese solar companies launch perovskite PV products into orbit for long-term testing",
       "url": "https://www.pv-magazine.com/2026/12/07/five-chinese-solar-companies-launch-perovskite-pv-products-into-orbit-for-long-term-testing",
       "source": "pv magazine",
@@ -78,135 +141,215 @@
       "coverage": []
     },
     {
-      "title": "Scientists rank thermal-chemical PV recycling above seven rival methods",
-      "url": "https://www.pv-magazine.com/2026/12/07/scientists-rank-thermal-chemical-pv-recycling-above-seven-rival-methods",
+      "title": "China imposes stricter grid connection deadlines for renewables",
+      "url": "https://www.pv-magazine.com/2026/12/07/china-imposes-stricter-grid-connection-deadlines-for-renewables",
       "source": "pv magazine",
       "category": "Renewable Energy",
-      "published": "2026-12-07T11:01:00+00:00",
-      "summary": "An international research team has found that pairing heat-based separation with wet-chemical processing gets the most material back from old solar panels at the lowest environmental cost, ahead of seven alternative recycling methods. The post Scientists rank thermal-chemical PV recycling above seven rival methods appeared first on pv magazine Global .",
-      "score": 8,
+      "published": "2026-12-07T12:54:02+00:00",
+      "summary": "China has introduced stricter grid access regulations for renewable energy and energy storage projects, establishing mandatory connection deadlines and stronger enforcement mechanisms. The rules, effective Jan. 1, 2027, also require grid operators to finance connection infrastructure and ensure nondiscriminatory access. The post China imposes stricter grid connection deadlines for renewables appeared first on pv magazine Global .",
+      "score": 9,
       "priority": "Other developments",
       "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "09e9485ff03e",
-      "coverage": []
-    },
-    {
-      "title": "Italy grants positive environmental assessments to 355 MW of solar",
-      "url": "https://www.pv-magazine.com/2026/12/07/italy-grants-positive-environmental-assessments-to-355-mw-of-solar",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-07T08:30:00+00:00",
-      "summary": "The Italian government has approved five solar projects totaling 223.9 MW and two further projects totaling 130.6 MW through Cabinet resolutions, while rejecting three projects with a combined capacity of 143.2 MW. The post Italy grants positive environmental assessments to 355 MW of solar appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "9d51603e2d98",
-      "coverage": []
-    },
-    {
-      "title": "All solar cell efficiencies at a glance – updated",
-      "url": "https://www.pv-magazine.com/2026/12/07/all-solar-cell-efficiencies-at-a-glance-updated-6",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-07T07:40:36+00:00",
-      "summary": "The research group led by Professor Martin Green has published Version 69 of the solar cell efficiency tables. There are 21 new results reported in the new version. The post All solar cell efficiencies at a glance – updated appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "8fb2083a3fb2",
-      "coverage": []
-    },
-    {
-      "title": "The year in semiconductors",
-      "url": "https://www.eenewseurope.com/en/the-year-in-semiconductors/",
-      "source": "eeNews Europe",
-      "category": "Electronics",
-      "published": "2026-12-07T07:00:00+00:00",
-      "summary": "2026 has seen an unprecedented doubling of the global semiconductor market. After 25% growth in 2025 to $795 billion, the latest World Semiconductor Trade Statistics (WSTS) see 130% growth to $1.8 trillion driven by the AI boom. While AI chips are seen as the driver, it is actually the memory requirements that are driving the […] The post The year in semiconductors appeared first on eeNews Europe .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Semiconductors"
-      ],
-      "event_id": "31e752d34924",
-      "coverage": []
-    },
-    {
-      "title": "Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia",
-      "url": "https://www.energy-storage.news/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia",
-      "source": "Energy Storage News",
-      "category": "Energy Storage",
-      "published": "2026-12-07T06:54:50+00:00",
-      "summary": "Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia.",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
+        "Power Systems",
+        "Renewable Energy",
         "Energy Storage"
       ],
-      "event_id": "da6d38095ac4",
+      "event_id": "3c44cf142f19",
       "coverage": []
     },
     {
-      "title": "Automotive radar transceiver: From ADAS anchor to zonal intelligence",
-      "url": "https://www.edn.com/automotive-radar-transceiver-from-adas-anchor-to-zonal-intelligence",
-      "source": "EDN",
-      "category": "Electronics",
-      "published": "2026-12-07T11:28:52+00:00",
-      "summary": "Automotive radar has earned its place as the anchor of ADAS design by delivering what no other sensor design can. The post Automotive radar transceiver: From ADAS anchor to zonal intelligence appeared first on EDN .",
-      "score": 7,
+      "title": "Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids",
+      "url": "https://arxiv.org/abs/2503.04908",
+      "source": "arXiv Systems and Control",
+      "category": "Power Systems",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2503.04908v5 Announce Type: replace \nAbstract: Distributed generators (DGs) in DC microgrids (MGs) must jointly regulate bus voltages and share the load current, typically coordinated over a communication network. Most existing distributed solutions either rely on droop mechanisms with trial-and-error gain tuning or treat the communication topology as fixed and designed separately from the controller, which can lead to suboptimal performance. We propose a dissipativity-based distributed droop-free control and communication topology co-design framework for DC MGs. The optimal operating point (the reference voltages and the current-sharing index) is obtained from a convex optimization problem, whose bound-relaxed form is solved in a distributed manner between physical neighbors, and is applied through steady-state controllers, which set the proportional current sharing at the operating point. Local controllers regulate the DG voltages, and distributed global controllers, acting thr",
+      "score": 9,
       "priority": "Other developments",
       "interests": [
+        "Power Systems",
         "Electronics"
       ],
-      "event_id": "86ea1bd58973",
+      "event_id": "cb289fa5f49d",
       "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 2,
+      "count": 12,
       "high": 0,
       "top": [
         {
-          "title": "For DERMS to succeed, plan for how it fails",
-          "url": "https://www.utilitydive.com/spons/for-derms-to-succeed-plan-for-how-it-fails/875809",
-          "source": "Utility Dive",
+          "title": "Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids",
+          "url": "https://arxiv.org/abs/2503.04908",
+          "source": "arXiv Systems and Control",
           "category": "Power Systems",
-          "published": "2026-12-07T10:00:00+00:00",
-          "summary": "Grid resilience starts with planning for failure. Discover how DERMS fail-safes protect the grid.",
-          "score": 6,
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2503.04908v5 Announce Type: replace \nAbstract: Distributed generators (DGs) in DC microgrids (MGs) must jointly regulate bus voltages and share the load current, typically coordinated over a communication network. Most existing distributed solutions either rely on droop mechanisms with trial-and-error gain tuning or treat the communication topology as fixed and designed separately from the controller, which can lead to suboptimal performance. We propose a dissipativity-based distributed droop-free control and communication topology co-design framework for DC MGs. The optimal operating point (the reference voltages and the current-sharing index) is obtained from a convex optimization problem, whose bound-relaxed form is solved in a distributed manner between physical neighbors, and is applied through steady-state controllers, which set the proportional current sharing at the operating point. Local controllers regulate the DG voltages, and distributed global controllers, acting thr",
+          "score": 9,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
+            "Power Systems",
+            "Electronics"
           ],
-          "event_id": "bd34f71f60d5",
+          "event_id": "cb289fa5f49d",
           "coverage": []
         },
         {
-          "title": "Speed to plan: how utilities can accelerate planning without losing confidence in the results",
-          "url": "https://www.utilitydive.com/spons/speed-to-plan-how-utilities-can-accelerate-planning-without-losing-confide/875950",
-          "source": "Utility Dive",
+          "title": "Delay-aware data center investments under flexible interconnections",
+          "url": "https://arxiv.org/abs/2612.07601",
+          "source": "arXiv Systems and Control",
           "category": "Power Systems",
-          "published": "2026-12-07T10:00:00+00:00",
-          "summary": "Speed to power has emerged as shorthand to describe one of the most pressing challenges facing utilities today. How can utilities accelerate planning responsibly?",
-          "score": 6,
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2612.07601v1 Announce Type: new \nAbstract: Data center construction often outpaces the transmission reinforcement required for grid interconnection. Flexible connections and on-site generation can accelerate deployment, but their value depends on delivery uncertainty, reliability, and unserved-compute costs. We develop a framework for developers to select co-located generation, backup, and conditional-firm grid access while anticipating transmission upgrades determined by the serving utility. A two-stage formulation couples investments with multi-period DC security-constrained optimal power flow recourse under normal, peak, and contingency conditions. Crucially, an explicit opportunity cost for delayed energization captures the economic value of earlier power access. Empirical lead-time quantiles and progressive transmission availability encode the developer's planning conservatism regarding upgrade completion. The problem is solved using Benders decomposition. A 500 MW IEEE 118-",
+          "score": 9,
           "priority": "Other developments",
           "interests": [
             "Power Systems"
           ],
-          "event_id": "5cce744f03ab",
+          "event_id": "57fe274fbf75",
+          "coverage": []
+        },
+        {
+          "title": "PPL utilities disclose 19% cost increase for Kentucky gas-fired power project",
+          "url": "https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-07T14:40:40+00:00",
+          "summary": "LG&E and KU now put the estimated price of a 645-MW, gas-fired unit at $1.68 billion, citing market “volatility” and competition for equipment and contractors. Analysts said the price increase could trigger regulatory scrutiny.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "0e0f7e40468b",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids",
+          "url": "https://arxiv.org/abs/2503.04908",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2503.04908v5 Announce Type: replace \nAbstract: Distributed generators (DGs) in DC microgrids (MGs) must jointly regulate bus voltages and share the load current, typically coordinated over a communication network. Most existing distributed solutions either rely on droop mechanisms with trial-and-error gain tuning or treat the communication topology as fixed and designed separately from the controller, which can lead to suboptimal performance. We propose a dissipativity-based distributed droop-free control and communication topology co-design framework for DC MGs. The optimal operating point (the reference voltages and the current-sharing index) is obtained from a convex optimization problem, whose bound-relaxed form is solved in a distributed manner between physical neighbors, and is applied through steady-state controllers, which set the proportional current sharing at the operating point. Local controllers regulate the DG voltages, and distributed global controllers, acting thr",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Electronics"
+          ],
+          "event_id": "cb289fa5f49d",
+          "coverage": []
+        },
+        {
+          "title": "Delay-aware data center investments under flexible interconnections",
+          "url": "https://arxiv.org/abs/2612.07601",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2612.07601v1 Announce Type: new \nAbstract: Data center construction often outpaces the transmission reinforcement required for grid interconnection. Flexible connections and on-site generation can accelerate deployment, but their value depends on delivery uncertainty, reliability, and unserved-compute costs. We develop a framework for developers to select co-located generation, backup, and conditional-firm grid access while anticipating transmission upgrades determined by the serving utility. A two-stage formulation couples investments with multi-period DC security-constrained optimal power flow recourse under normal, peak, and contingency conditions. Crucially, an explicit opportunity cost for delayed energization captures the economic value of earlier power access. Empirical lead-time quantiles and progressive transmission availability encode the developer's planning conservatism regarding upgrade completion. The problem is solved using Benders decomposition. A 500 MW IEEE 118-",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "57fe274fbf75",
+          "coverage": []
+        },
+        {
+          "title": "PPL utilities disclose 19% cost increase for Kentucky gas-fired power project",
+          "url": "https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-07T14:40:40+00:00",
+          "summary": "LG&E and KU now put the estimated price of a 645-MW, gas-fired unit at $1.68 billion, citing market “volatility” and competition for equipment and contractors. Analysts said the price increase could trigger regulatory scrutiny.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "0e0f7e40468b",
+          "coverage": []
+        },
+        {
+          "title": "China Group Brings ‘Zero-Power’ Grid Connection Project Online",
+          "url": "https://www.powermag.com/china-group-brings-zero-power-grid-connection-project-online/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-07T17:45:50+00:00",
+          "summary": "A Chinese power generation company said it has brought what it calls a “zero-power” grid connection project into commercial operation. The Datang Wangtan Power Generation Co., part of China Datang Corp., said the facility began operating December 5 in Tangshan, in Hebei Province in the northern part of China. The company said a “zero-power” grid […] The post China Group Brings ‘Zero-Power’ Grid Connection Project Online appeared first on POWER Magazine .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "37c039a4a10a",
+          "coverage": []
+        },
+        {
+          "title": "Data Center Power Under BAAJA: Queue Position Is Only the Beginning",
+          "url": "https://www.powermag.com/data-center-power-under-baaja-queue-position-is-only-the-beginning/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-07T16:47:50+00:00",
+          "summary": "An early place in a utility’s queue does not guarantee power. For a data center developer, what the project brings to the system may matter more: new generation, financial backing, or the ability to reduce demand when capacity is scarce. Where states allocate service competitively, those commitments could outweigh the application date. COMMENTARY That is […] The post Data Center Power Under BAAJA: Queue Position Is Only the Beginning appeared first on POWER Magazine .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "528313323030",
+          "coverage": []
+        },
+        {
+          "title": "Priority-Aware Firm and Flexible Capacity Quantification for Large-Load Interconnection",
+          "url": "https://arxiv.org/abs/2611.13673",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2611.13673v2 Announce Type: replace \nAbstract: We study how to unlock existing transmission capacity to accelerate large-load interconnection under differentiated quality-of-service (QoS) requirements. We establish an efficient framework to quantify firm and flexible hosting capacities and assess marginal values of grid upgrades. Specifically, we define multiple flexible capacity tiers with differentiated QoS limits and design a two-layer priority rule to allocate curtailment among tiers. We then formulate a mixed-integer chance-constrained model to jointly quantify firm and flexible capacities under QoS and priority constraints. To improve computational efficiency, we derive an equivalent aggregate formulation that eliminates individual curtailment variables and priority binaries without changing the feasible capacity set. Numerical results show the computational advantage of aggregation. Multi-tier flexible capacity increases total admitted capacity by 45.0\\% over the firm-only",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "59c1a190ea97",
+          "coverage": []
+        },
+        {
+          "title": "Risk-Aware Allocation of Transmission Capacity for Large Loads",
+          "url": "https://arxiv.org/abs/2604.08854",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2604.08854v4 Announce Type: replace \nAbstract: Rapid growth in large loads is straining transmission grid interconnection processes. This paper develops a framework to quantify firm transmission grid capacity and additional risk-aware flexible capacity that can be unlocked when large loads accept a predefined level of interruption risk. We design a normalized unmet-request objective to serve large load requests. We prove that, in radial networks, every minimizer of this objective also maximizes aggregate load-hosting capacity, and we show numerically that this property nearly holds on meshed networks. To allocate the firm and flexible transmission capacities among competing large loads, we use a simultaneous ascending auction (SAA) over products differentiated by {\\em capacity, risk level}, and {\\em bus}. When large loads have additive, symmetric concave, unit-demand, and $K_b$-demand valuations of the firm and flexible capacity products, the gross substitutes property holds, sup",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "c6cbf7a93cfa",
+          "coverage": []
+        },
+        {
+          "title": "U.S. energy utilities in crosshairs of Iran-linked hackers",
+          "url": "https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-07T14:00:00+00:00",
+          "summary": "The group CyberAv3ngers, which experts say was behind earlier attacks on U.S. water utilities, is growing bolder and more destructive as it launches a new campaign targeting the energy sector, Palo Alto Networks said.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "b50b5e96d0ec",
+          "coverage": []
+        },
+        {
           "title": "For DERMS to succeed, plan for how it fails",
           "url": "https://www.utilitydive.com/spons/for-derms-to-succeed-plan-for-how-it-fails/875809",
           "source": "Utility Dive",
@@ -235,13 +378,42 @@
           ],
           "event_id": "5cce744f03ab",
           "coverage": []
+        },
+        {
+          "title": "Texas has a plan to commercialize advanced nuclear",
+          "url": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-07T16:15:05+00:00",
+          "summary": "The Texas Advanced Nuclear Energy Office received applications requesting a total of $1.66 billion for advanced nuclear development, it said — far beyond its initial $350 million grant funding.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "39a33b4681ab",
+          "coverage": []
+        },
+        {
+          "title": "Grid-Aware Scheduling of Data Center Cooling and On-Site Batteries Using an Electro-Thermal Model",
+          "url": "https://arxiv.org/abs/2612.06812",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2612.06812v1 Announce Type: new \nAbstract: As data center demand outpaces distribution grid upgrades, maintaining reliable power delivery to all customers is becoming increasingly challenging. Cooling accounts for a substantial share of data center demand, while behind-the-meter batteries provide additional flexibility to dynamically shift electricity consumption. Together, cooling setpoint adjustments and battery scheduling offer opportunities to adapt data center demand to grid conditions, but exploiting this flexibility requires models that capture the coupled grid, electrical, and thermal dynamics and operating constraints. This paper presents a unified electro-thermal framework that captures interactions between the distribution grid, data center cooling systems, and behind-the-meter batteries. A dynamic thermal model of data center cooling and workload behavior is coupled with a quasi-steady-state three-phase distribution grid model, jointly solving feeder voltages, data ce",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "5350b0531839",
+          "coverage": []
         }
       ],
-      "narrative": "2 distinct power systems developments appeared in this time window. Highest-ranked topics: For DERMS to succeed, plan for how it fails; Speed to plan: how utilities can accelerate planning without losing confidence in the results. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "12 distinct power systems developments appeared in this time window. Highest-ranked topics: Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids; Delay-aware data center investments under flexible interconnections; PPL utilities disclose 19% cost increase for Kentucky gas-fired power project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 14,
+      "count": 25,
       "high": 0,
       "top": [
         {
@@ -261,6 +433,22 @@
           "coverage": []
         },
         {
+          "title": "China unveils new rules to streamline grid access for renewables",
+          "url": "https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T16:22:36+00:00",
+          "summary": "China's National Energy Administration has published new rules standardising how power projects, including solar, connect to the national grid, as rapid renewable capacity growth continues to strain grid infrastructure.",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "fa77bf4fe1cf",
+          "coverage": []
+        },
+        {
           "title": "Panama plans 100 MW renewable energy auction with mandatory storage",
           "url": "https://www.pv-magazine.com/2026/12/07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage",
           "source": "pv magazine",
@@ -275,22 +463,6 @@
             "Energy Storage"
           ],
           "event_id": "0593914b77b0",
-          "coverage": []
-        },
-        {
-          "title": "Australia’s rooftop solar market sets record with 3.47 GW in 2026",
-          "url": "https://www.pv-magazine.com/2026/12/07/australias-rooftop-solar-market-sets-record-with-3-47-gw-in-2026",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-07T07:45:00+00:00",
-          "summary": "Australia registered 3.47 GW of small-scale solar capacity from January to November, 39% more than during the same period in 2025, while home battery installations also reached their highest monthly total since April. The post Australia’s rooftop solar market sets record with 3.47 GW in 2026 appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "ac68fc823ad3",
           "coverage": []
         }
       ],
@@ -312,6 +484,22 @@
           "coverage": []
         },
         {
+          "title": "China unveils new rules to streamline grid access for renewables",
+          "url": "https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T16:22:36+00:00",
+          "summary": "China's National Energy Administration has published new rules standardising how power projects, including solar, connect to the national grid, as rapid renewable capacity growth continues to strain grid infrastructure.",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "fa77bf4fe1cf",
+          "coverage": []
+        },
+        {
           "title": "Panama plans 100 MW renewable energy auction with mandatory storage",
           "url": "https://www.pv-magazine.com/2026/12/07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage",
           "source": "pv magazine",
@@ -342,6 +530,36 @@
             "Energy Storage"
           ],
           "event_id": "ac68fc823ad3",
+          "coverage": []
+        },
+        {
+          "title": "Founder Group plans US$100 million investment in 100MW Malaysian solar PV portfolio",
+          "url": "https://www.pv-tech.org/founder-group-us100-million-100mw-malaysian-solar-pv-portfolio/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T15:05:30+00:00",
+          "summary": "Founder Group plans to invest up to US$100 million in Malaysian solar assets, targeting 100MWac capacity over three years.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "630b41b564fa",
+          "coverage": []
+        },
+        {
+          "title": "JA, GCL launch silicon and perovskite solar modules to space",
+          "url": "https://www.pv-tech.org/ja-gcl-perovskite-launch-solar-pv-modules-space/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T15:01:39+00:00",
+          "summary": "Chinese solar PV manufacturers JA and GCL Perovskite have launched solar PV modules to space last week inside the Kuaizhou-11 rocket.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "8a02d603003a",
           "coverage": []
         },
         {
@@ -357,6 +575,38 @@
             "Renewable Energy"
           ],
           "event_id": "9aaf1422b2d9",
+          "coverage": []
+        },
+        {
+          "title": "China imposes stricter grid connection deadlines for renewables",
+          "url": "https://www.pv-magazine.com/2026/12/07/china-imposes-stricter-grid-connection-deadlines-for-renewables",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T12:54:02+00:00",
+          "summary": "China has introduced stricter grid access regulations for renewable energy and energy storage projects, establishing mandatory connection deadlines and stronger enforcement mechanisms. The rules, effective Jan. 1, 2027, also require grid operators to finance connection infrastructure and ensure nondiscriminatory access. The post China imposes stricter grid connection deadlines for renewables appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "3c44cf142f19",
+          "coverage": []
+        },
+        {
+          "title": "Agrivoltaics could generate 32.8 TW using 1% of global agricultural land",
+          "url": "https://www.pv-magazine.com/2026/12/07/agrivoltaics-could-generate-32-8-tw-using-1-of-global-agricultural-land",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T12:17:22+00:00",
+          "summary": "A Global Solar Council position paper says agrivoltaics, which currently account for up to 7% of global installed PV capacity, could scale up to a theoretical 32.8 TW, with Africa offering the greatest regional potential. The post Agrivoltaics could generate 32.8 TW using 1% of global agricultural land appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "c2d63da7df13",
           "coverage": []
         },
         {
@@ -422,6 +672,68 @@
           "coverage": []
         },
         {
+          "title": "Inverters: Stepping up to solid-state",
+          "url": "https://www.pv-magazine.com/2026/12/07/inverters-stepping-up-to-solid-state",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T17:00:00+00:00",
+          "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category, and today it's time for Inverters. Keep an eye out for the other categories being shared this week. The post Inverters: Stepping up to solid-state appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Power Electronics"
+          ],
+          "event_id": "4113f3241d94",
+          "coverage": []
+        },
+        {
+          "title": "NEM Data Spotlight: Utility-scale solar jumps 19% in November as combined output hits 5,462GWh",
+          "url": "https://www.pv-tech.org/nem-utility-scale-solar-jumps-19-percent-november-combined-output-hits-5462gwh/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T12:49:30+00:00",
+          "summary": "Utility-scale solar generation in Australia's NEM rose 19.4% to 2,085GWh in November 2026, its highest monthly total since January.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "429b6f9babe1",
+          "coverage": []
+        },
+        {
+          "title": "Key takeaways from Sustainable Solutions 2026 in Düsseldorf, Germany",
+          "url": "https://www.pv-magazine.com/2026/12/07/key-takeaways-from-sustainable-solutions-2026-in-dusseldorf-germany",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T12:47:00+00:00",
+          "summary": "Germany’s Sustainable Solutions Düsseldorf 2026 trade show, a rebrand from the former Solar Solutions, took place this week, bringing installers and trades from the DACH and Benelux region to 200 exhibitors. The post Key takeaways from Sustainable Solutions 2026 in Düsseldorf, Germany appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "03de9f154699",
+          "coverage": []
+        },
+        {
+          "title": "French Senate rejects terminating legacy solar PV contracts",
+          "url": "https://www.pv-tech.org/french-senate-rejects-terminating-solar-pv-contracts/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T12:42:25+00:00",
+          "summary": "The French Senate has unanimously rejected the early termination of 3.5GW of legacy solar PV contracts established in 2006 and 2010, and dubbed “S6/S10”.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "fb7d3493bff4",
+          "coverage": []
+        },
+        {
           "title": "Germany on track for 18.5GW of solar additions in 2026",
           "url": "https://www.pv-tech.org/germany-on-track-for-18-5gw-of-solar-additions-in-2026/",
           "source": "PV Tech",
@@ -483,6 +795,36 @@
           "coverage": []
         },
         {
+          "title": "Global Solar Council calls for legislative unity over 33TW agrivoltaics ‘opportunity’",
+          "url": "https://www.pv-tech.org/global-solar-council-urges-legislative-unity-33tw-agrivoltaics-opportunity/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T16:52:19+00:00",
+          "summary": "“Millions” of farmers worldwide could benefit from greater revenues and financial stability by incorporating agrivoltaics on their land, according to a new paper from the Global Solar Council (GSC).",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "fa1e09ea29b6",
+          "coverage": []
+        },
+        {
+          "title": "Brazil’s storage auctions secure 3 GW of capacity, confirm competitiveness of local content",
+          "url": "https://www.pv-magazine.com/2026/12/07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T12:42:46+00:00",
+          "summary": "Brazil’s first two battery storage auctions secured 3 GW of power capacity at prices around 67% below those of thermal power plants contracted in March. Systems with local content accounted for 72.5% of the contracted capacity, highlighting the competitiveness of domestic manufacturing supported by preferential financing conditions. The post Brazil’s storage auctions secure 3 GW of capacity, confirm competitiveness of local content appeared first on pv magazine Global .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "3f745dbbfd3e",
+          "coverage": []
+        },
+        {
           "title": "RJ Corp invests US$150.8 million in 2.14GW solar cell plant in India",
           "url": "https://www.pv-tech.org/rj-corp-invests-us150million-in-2gw-solar-cell-plant-india/",
           "source": "PV Tech",
@@ -513,13 +855,30 @@
           "coverage": []
         }
       ],
-      "narrative": "14 distinct renewable energy developments appeared in this time window. Highest-ranked topics: OneHo launches home batteries with up to 24 kWh storage, 12 kW solar input; Panama plans 100 MW renewable energy auction with mandatory storage; Australia’s rooftop solar market sets record with 3.47 GW in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: OneHo launches home batteries with up to 24 kWh storage, 12 kW solar input; China unveils new rules to streamline grid access for renewables; Panama plans 100 MW renewable energy auction with mandatory storage. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 3,
+      "count": 4,
       "high": 0,
       "top": [
+        {
+          "title": "Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar",
+          "url": "https://www.energy-storage.news/utility-ameren-missouri-files-request-for-675mw-of-bess-and-550mw-of-solar",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-07T12:57:58+00:00",
+          "summary": "Utility Ameren Missouri has filed a request with the Missouri Public Service Commission (MoPSC) to develop four battery energy storage system (BESS) projects and two solar generation projects across the US state.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "b421456aeb30",
+          "coverage": []
+        },
         {
           "title": "Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia",
           "url": "https://www.energy-storage.news/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia",
@@ -536,36 +895,40 @@
           "coverage": []
         },
         {
-          "title": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
-          "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike",
-          "source": "Electrek",
+          "title": "Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations",
+          "url": "https://arxiv.org/abs/2612.07160",
+          "source": "arXiv Systems and Control",
           "category": "Energy Storage",
-          "published": "2026-12-06T14:56:06+00:00",
-          "summary": "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything. And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by enormous batteries capable of taking riders farther than most will ever need to go. more…",
-          "score": 6,
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2612.07160v1 Announce Type: new \nAbstract: Battery energy storage systems (BESSs) can reduce electric vehicle (EV) fast-charging peaks, but conventional discharge-side sizing does not certify that the same feeder can restore the discharged energy before the next peak. This paper introduces cyclic storage absorption capacity (CSAC), the maximum energy that a radial feeder can restore to a BESS at a candidate bus over a prescribed recovery window while satisfying voltage, branch, transformer, and converter limits. Under lossless LinDistFlow assumptions, the hourly admissible charging interval is obtained in closed form over the full monitored bus set, yielding a background-feasibility gate and a duty-conditioned recovery certificate. On the IEEE 33-bus feeder, identical 0.5-MW hardware yields CSAC values from 3.800 to 2.660 MWh depending on electrical location. A 2.821-MWh station-driven duty is recoverable at charger-limited and transition buses but infeasible at a voltage-limited",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Energy Storage"
           ],
-          "event_id": "13e4b3dd901a",
-          "coverage": []
-        },
-        {
-          "title": "Cyberattack on LG Energy Solution triggers immediate global production halt",
-          "url": "https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-07T08:29:02+00:00",
-          "summary": "LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today, following a cyberattack.",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "18db9470d1c9",
+          "event_id": "fbabf3addc77",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar",
+          "url": "https://www.energy-storage.news/utility-ameren-missouri-files-request-for-675mw-of-bess-and-550mw-of-solar",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-07T12:57:58+00:00",
+          "summary": "Utility Ameren Missouri has filed a request with the Missouri Public Service Commission (MoPSC) to develop four battery energy storage system (BESS) projects and two solar generation projects across the US state.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "b421456aeb30",
+          "coverage": []
+        },
+        {
           "title": "Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia",
           "url": "https://www.energy-storage.news/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia",
           "source": "Energy Storage News",
@@ -581,18 +944,18 @@
           "coverage": []
         },
         {
-          "title": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
-          "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike",
-          "source": "Electrek",
+          "title": "Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations",
+          "url": "https://arxiv.org/abs/2612.07160",
+          "source": "arXiv Systems and Control",
           "category": "Energy Storage",
-          "published": "2026-12-06T14:56:06+00:00",
-          "summary": "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything. And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by enormous batteries capable of taking riders farther than most will ever need to go. more…",
-          "score": 6,
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2612.07160v1 Announce Type: new \nAbstract: Battery energy storage systems (BESSs) can reduce electric vehicle (EV) fast-charging peaks, but conventional discharge-side sizing does not certify that the same feeder can restore the discharged energy before the next peak. This paper introduces cyclic storage absorption capacity (CSAC), the maximum energy that a radial feeder can restore to a BESS at a candidate bus over a prescribed recovery window while satisfying voltage, branch, transformer, and converter limits. Under lossless LinDistFlow assumptions, the hourly admissible charging interval is obtained in closed form over the full monitored bus set, yielding a background-feasibility gate and a duty-conditioned recovery certificate. On the IEEE 33-bus feeder, identical 0.5-MW hardware yields CSAC values from 3.800 to 2.660 MWh depending on electrical location. A 2.821-MWh station-driven duty is recoverable at charger-limited and transition buses but infeasible at a voltage-limited",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Energy Storage"
           ],
-          "event_id": "13e4b3dd901a",
+          "event_id": "fbabf3addc77",
           "coverage": []
         },
         {
@@ -609,13 +972,123 @@
           "coverage": []
         }
       ],
-      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia; Why I’d rather have a 45 lb e-bike than a 100-mile e-bike; Cyberattack on LG Energy Solution triggers immediate global production halt. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar; Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia; Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Control and Automation",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics",
+          "url": "https://arxiv.org/abs/2612.06517",
+          "source": "arXiv Systems and Control",
+          "category": "Control and Automation",
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2612.06517v1 Announce Type: cross \nAbstract: Model predictive control (MPC) solves a constrained optimization online at every step, a computational cost that limits its implementation on embedded and low-power platforms. Neuromorphic computing is a natural fit for this iterative and dynamic computation; however, existing neuromorphic MPC still offloads the optimization to a conventional processor. We present a fully spiking MPC in which the constrained quadratic program is solved entirely by the network's own dynamics. The control trajectory is parameterized in the shifted Legendre basis, compressing the optimization to a reduced set of coefficients. The resulting problem is solved through primal-dual flow realized fully in spiking neurons through the Neural Engineering Framework. We prove the ideal flow converges to the constrained optimum, and derive an ultimate bound relating the steady-state error to the neuron count. On both a mass-spring-damper and 3-DOF hover system, we de",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "fe76b9a6ed48",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics",
+          "url": "https://arxiv.org/abs/2612.06517",
+          "source": "arXiv Systems and Control",
+          "category": "Control and Automation",
+          "published": "2026-12-07T05:00:00+00:00",
+          "summary": "arXiv:2612.06517v1 Announce Type: cross \nAbstract: Model predictive control (MPC) solves a constrained optimization online at every step, a computational cost that limits its implementation on embedded and low-power platforms. Neuromorphic computing is a natural fit for this iterative and dynamic computation; however, existing neuromorphic MPC still offloads the optimization to a conventional processor. We present a fully spiking MPC in which the constrained quadratic program is solved entirely by the network's own dynamics. The control trajectory is parameterized in the shifted Legendre basis, compressing the optimization to a reduced set of coefficients. The resulting problem is solved through primal-dual flow realized fully in spiking neurons through the Neural Engineering Framework. We prove the ideal flow converges to the constrained optimum, and derive an ultimate bound relating the steady-state error to the neuron count. On both a mass-spring-damper and 3-DOF hover system, we de",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "fe76b9a6ed48",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Power Electronics",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture",
+          "url": "https://www.powerelectronicsnews.com/onsemi-elitesic-m4-moves-to-trench-sic-mosfet-architecture",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-07T14:49:11+00:00",
+          "summary": "Onsemi's EliteSiC M4 shifts from planar to trench SiC MOSFETs, raising trade-offs among channel density, switching capacitance, and gate oxide reliability. The post Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture appeared first on Power Electronics News .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "98d78f0fd698",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture",
+          "url": "https://www.powerelectronicsnews.com/onsemi-elitesic-m4-moves-to-trench-sic-mosfet-architecture",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-07T14:49:11+00:00",
+          "summary": "Onsemi's EliteSiC M4 shifts from planar to trench SiC MOSFETs, raising trade-offs among channel density, switching capacitance, and gate oxide reliability. The post Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture appeared first on Power Electronics News .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "98d78f0fd698",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 3,
+      "count": 9,
       "high": 0,
       "top": [
+        {
+          "title": "Opto-TRIAC Operation and Design Guide",
+          "url": "https://www.eetimes.com/opto-triac-operation-and-design-guide",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-07T15:00:00+00:00",
+          "summary": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, lamps or AC motors in home appliances, HVAC systems as well as […] The post Opto-TRIAC Operation and Design Guide appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "8d6460a96476",
+          "coverage": []
+        },
+        {
+          "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
+          "url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-07T15:00:00+00:00",
+          "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project database and stackup data so every downstream result […] The post Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "5cd98d6a17ea",
+          "coverage": []
+        },
         {
           "title": "The year in semiconductors",
           "url": "https://www.eenewseurope.com/en/the-year-in-semiconductors/",
@@ -629,39 +1102,41 @@
             "Semiconductors"
           ],
           "event_id": "31e752d34924",
-          "coverage": []
-        },
-        {
-          "title": "Automotive radar transceiver: From ADAS anchor to zonal intelligence",
-          "url": "https://www.edn.com/automotive-radar-transceiver-from-adas-anchor-to-zonal-intelligence",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-07T11:28:52+00:00",
-          "summary": "Automotive radar has earned its place as the anchor of ADAS design by delivering what no other sensor design can. The post Automotive radar transceiver: From ADAS anchor to zonal intelligence appeared first on EDN .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "86ea1bd58973",
-          "coverage": []
-        },
-        {
-          "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
-          "url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-07T08:52:07+00:00",
-          "summary": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Why SK Hynix Shelved Plan to Build NAND Fab in New York appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "689e235fb6b4",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Opto-TRIAC Operation and Design Guide",
+          "url": "https://www.eetimes.com/opto-triac-operation-and-design-guide",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-07T15:00:00+00:00",
+          "summary": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, lamps or AC motors in home appliances, HVAC systems as well as […] The post Opto-TRIAC Operation and Design Guide appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "8d6460a96476",
+          "coverage": []
+        },
+        {
+          "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
+          "url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-07T15:00:00+00:00",
+          "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project database and stackup data so every downstream result […] The post Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "5cd98d6a17ea",
+          "coverage": []
+        },
+        {
           "title": "The year in semiconductors",
           "url": "https://www.eenewseurope.com/en/the-year-in-semiconductors/",
           "source": "eeNews Europe",
@@ -674,6 +1149,19 @@
             "Semiconductors"
           ],
           "event_id": "31e752d34924",
+          "coverage": []
+        },
+        {
+          "title": "More Power, Less Current: Why Automakers Are Exploring 48V Architectures",
+          "url": "https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-07T13:32:48+00:00",
+          "summary": "Automakers are testing 48V systems to cut current, wiring weight, and losses while keeping 12V for smaller loads. The post More Power, Less Current: Why Automakers Are Exploring 48V Architectures appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "6ff00bfa4d10",
           "coverage": []
         },
         {
@@ -703,9 +1191,50 @@
           "interests": [],
           "event_id": "689e235fb6b4",
           "coverage": []
+        },
+        {
+          "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
+          "url": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-07T14:00:00+00:00",
+          "summary": "Explore five semiconductor predictions for 2027, as Arteris CEO Charles Janac examines AI economics, chiplets, data movement, security and human ingenuity. The post 2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "b43a972d2397",
+          "coverage": []
+        },
+        {
+          "title": "IBM Calls for Immediate Action on Post-Quantum Security",
+          "url": "https://www.eenewseurope.com/en/ibm-calls-for-immediate-action-on-post-quantum-security/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-07T13:00:26+00:00",
+          "summary": "The transition to post-quantum security is becoming increasingly urgent as quantum computing and artificial intelligence advance. IBM is calling on businesses and governments to accelerate their migration to quantum-safe cryptography. In a statement released on December 3, IBM expressed its support for the US National Security Agency’s (NSA) directive to accelerate this transition. The company […] The post IBM Calls for Immediate Action on Post-Quantum Security appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "c06518178aac",
+          "coverage": []
+        },
+        {
+          "title": "Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1)",
+          "url": "https://www.edn.com/inspecting-a-docsis-3-1-cable-modems-internals-part-2-and-version-1",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-07T13:00:21+00:00",
+          "summary": "The differences between this cable modem and its successor are slight but still telling: power consumption, cost, and security failings. The post Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1) appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "a8f683c59cf1",
+          "coverage": []
         }
       ],
-      "narrative": "3 distinct electronics developments appeared in this time window. Highest-ranked topics: The year in semiconductors; Automotive radar transceiver: From ADAS anchor to zonal intelligence; Why SK Hynix Shelved Plan to Build NAND Fab in New York. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Opto-TRIAC Operation and Design Guide; Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff; The year in semiconductors. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -785,7 +1314,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:26.904979+00:00",
+      "last_success": "2026-12-07T18:22:00.074557+00:00",
       "error": ""
     },
     {
@@ -794,7 +1323,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:38.645436+00:00",
+      "last_success": "2026-12-07T18:22:19.928710+00:00",
       "error": ""
     },
     {
@@ -803,7 +1332,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:23.116476+00:00",
+      "last_success": "2026-12-07T18:21:56.160629+00:00",
       "error": ""
     },
     {
@@ -812,7 +1341,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:22.902614+00:00",
+      "last_success": "2026-12-07T18:21:55.901117+00:00",
       "error": ""
     },
     {
@@ -821,7 +1350,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:22.378246+00:00",
+      "last_success": "2026-12-07T18:21:55.150468+00:00",
       "error": ""
     },
     {
@@ -830,7 +1359,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:22.181521+00:00",
+      "last_success": "2026-12-07T18:21:54.915744+00:00",
       "error": ""
     },
     {
@@ -839,7 +1368,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:26.294409+00:00",
+      "last_success": "2026-12-07T18:21:59.555468+00:00",
       "error": ""
     },
     {
@@ -848,7 +1377,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:20.747547+00:00",
+      "last_success": "2026-12-07T18:21:52.662129+00:00",
       "error": ""
     },
     {
@@ -857,7 +1386,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:25.908786+00:00",
+      "last_success": "2026-12-07T18:21:59.220669+00:00",
       "error": ""
     },
     {
@@ -866,7 +1395,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:25.424640+00:00",
+      "last_success": "2026-12-07T18:21:58.676632+00:00",
       "error": ""
     },
     {
@@ -875,7 +1404,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:28.033982+00:00",
+      "last_success": "2026-12-07T18:22:01.198391+00:00",
       "error": ""
     },
     {
@@ -884,7 +1413,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:27.954968+00:00",
+      "last_success": "2026-12-07T18:22:01.101236+00:00",
       "error": ""
     },
     {
@@ -893,7 +1422,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:22.711993+00:00",
+      "last_success": "2026-12-07T18:21:55.620974+00:00",
       "error": ""
     },
     {
@@ -902,7 +1431,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:31.770532+00:00",
+      "last_success": "2026-12-07T18:22:13.121056+00:00",
       "error": ""
     },
     {
@@ -911,7 +1440,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:20.946668+00:00",
+      "last_success": "2026-12-07T18:21:52.983221+00:00",
       "error": ""
     },
     {
@@ -920,7 +1449,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:28.437393+00:00",
+      "last_success": "2026-12-07T18:22:08.579064+00:00",
       "error": ""
     },
     {
@@ -929,7 +1458,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:26.294385+00:00",
+      "last_success": "2026-12-07T18:21:59.555456+00:00",
       "error": ""
     },
     {
@@ -938,7 +1467,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:24.830157+00:00",
+      "last_success": "2026-12-07T18:21:58.020533+00:00",
       "error": ""
     },
     {
@@ -947,7 +1476,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:21.267233+00:00",
+      "last_success": "2026-12-07T18:21:53.606461+00:00",
       "error": ""
     },
     {
@@ -956,7 +1485,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:35.335331+00:00",
+      "last_success": "2026-12-07T18:22:16.480974+00:00",
       "error": ""
     },
     {
@@ -965,7 +1494,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:24.143390+00:00",
+      "last_success": "2026-12-07T18:21:57.322844+00:00",
       "error": ""
     },
     {
@@ -974,7 +1503,16 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:21.516999+00:00",
+      "last_success": "2026-12-07T18:21:54.446336+00:00",
+      "error": ""
+    },
+    {
+      "source": "SolarQuarter Middle East",
+      "kind": "feed",
+      "status": "ok",
+      "count": 10,
+      "failures": 0,
+      "last_success": "2026-12-07T18:22:00.611820+00:00",
       "error": ""
     },
     {
@@ -983,7 +1521,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:20.838420+00:00",
+      "last_success": "2026-12-07T18:21:52.780602+00:00",
       "error": ""
     },
     {
@@ -992,7 +1530,16 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:21.370014+00:00",
+      "last_success": "2026-12-07T18:21:54.109760+00:00",
+      "error": ""
+    },
+    {
+      "source": "arXiv Systems and Control",
+      "kind": "feed",
+      "status": "ok",
+      "count": 35,
+      "failures": 0,
+      "last_success": "2026-12-07T18:21:59.733717+00:00",
       "error": ""
     },
     {
@@ -1001,7 +1548,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:24.531392+00:00",
+      "last_success": "2026-12-07T18:21:57.721043+00:00",
       "error": ""
     },
     {
@@ -1010,7 +1557,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:27.510636+00:00",
+      "last_success": "2026-12-07T18:22:00.467088+00:00",
       "error": ""
     },
     {
@@ -1019,7 +1566,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:26.293288+00:00",
+      "last_success": "2026-12-07T18:21:59.554529+00:00",
       "error": ""
     },
     {
@@ -1028,7 +1575,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:21.177560+00:00",
+      "last_success": "2026-12-07T18:21:53.455155+00:00",
       "error": ""
     },
     {
@@ -1037,7 +1584,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T12:15:25.110683+00:00",
+      "last_success": "2026-12-07T18:21:58.361567+00:00",
       "error": ""
     },
     {
@@ -1045,18 +1592,18 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 37,
+      "failures": 38,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
     {
-      "source": "arXiv Systems and Control",
+      "source": "Control Engineering",
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 37,
-      "last_success": "2026-11-26T17:28:54.004441+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
+      "failures": 2,
+      "last_success": "2026-12-07T01:41:20.565363+00:00",
+      "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
     {
       "source": "AGBI",
@@ -1066,15 +1613,6 @@
       "failures": 1,
       "last_success": null,
       "error": "405 Client Error: Not Allowed for url: https://agbi.com/feed/"
-    },
-    {
-      "source": "Control Engineering",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-07T01:41:20.565363+00:00",
-      "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
     {
       "source": "L'Orient Today",
@@ -1095,15 +1633,6 @@
       "error": "404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed"
     },
     {
-      "source": "SolarQuarter Middle East",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-07T01:41:27.055591+00:00",
-      "error": "403 Client Error: Forbidden for url: https://solarquarter.com/tag/middle-east/feed/"
-    },
-    {
       "source": "T&D World",
       "kind": "feed",
       "status": "error",
@@ -1113,7 +1642,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Electronics (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-07",
     "stories": [
