@@ -1,68 +1,122 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-07T01:41:18.375854+00:00  
-**Window: last 48 hours (UTC, rolling)**  
-**Distinct events:** 14 · **High-signal candidates:** 0 · **Sources reporting:** 4
+**Generated:** 2026-12-07T12:15:20.349650+00:00  
+**Window: last 24 hours (UTC, rolling)**  
+**Distinct events:** 24 · **High-signal candidates:** 0 · **Sources reporting:** 10
 
 ## Executive brief
 
-The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (6), Energy Storage (2), Lebanon and Middle East (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Electronics (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
-### [Emerging solar markets are being built from the rooftop down](https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down)
+### [OneHo launches home batteries with up to 24 kWh storage, 12 kW solar input](https://www.pv-magazine.com/2026/12/07/oneho-launches-home-batteries-with-up-to-24-kwh-storage-12-kw-solar-input)
 
-**Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
+**Renewable Energy · Worth watching · Score 12 · pv magazine**
 
-In its latest column for pv magazine , Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics. It argues that grid infrastructure, energy storage, access to affordable financi
+OneHo’s Solar Arc P8000 Max and Neo series feature lithium iron phosphate (LFP) batteries based on 314 Ah cells and three maximum power point trackers (MPPTs). The systems offer IP66-rated protection, a claimed lifetime of 10,000 cycles, and a 10-year warranty. The post OneHo launches home batteries
 
-### [France seeks to terminate feed-in tariff contracts for 3.7 GW of solar](https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar)
+### [Panama plans 100 MW renewable energy auction with mandatory storage](https://www.pv-magazine.com/2026/12/07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Panama’s National Energy Secretariat has instructed state-owned grid operator ETESA to prepare an auction for renewable energy projects paired with four- to six-hour battery energy storage systems (BESS), with supply scheduled to begin in January 2031. The post Panama plans 100 MW renewable energy a
+
+### [Australia’s rooftop solar market sets record with 3.47 GW in 2026](https://www.pv-magazine.com/2026/12/07/australias-rooftop-solar-market-sets-record-with-3-47-gw-in-2026)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Australia registered 3.47 GW of small-scale solar capacity from January to November, 39% more than during the same period in 2025, while home battery installations also reached their highest monthly total since April. The post Australia’s rooftop solar market sets record with 3.47 GW in 2026 appeare
+
+### [Five Chinese solar companies launch perovskite PV products into orbit for long-term testing](https://www.pv-magazine.com/2026/12/07/five-chinese-solar-companies-launch-perovskite-pv-products-into-orbit-for-long-term-testing)
 
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-The French government plans to prematurely terminate 20-year solar feed-in tariff contracts awarded under its 2006 and 2010 incentive schemes. The measure could affect 225,000 PV installations, including residential systems, with renewable energy associations warning of bankruptcies and higher finan
+The mission encompasses single-junction and tandem solar cells, lightweight encapsulation technologies and spacecraft-integrated power generation. The post Five Chinese solar companies launch perovskite PV products into orbit for long-term testing appeared first on pv magazine Global .
 
-### [French-Irish interconnector reaches milestone as converter station goes online](https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online)
+### [Scientists rank thermal-chemical PV recycling above seven rival methods](https://www.pv-magazine.com/2026/12/07/scientists-rank-thermal-chemical-pv-recycling-above-seven-rival-methods)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Renewable Energy · Other developments · Score 8 · pv magazine**
 
-The 700 MW Celtic Interconnector project is targeting full commercial operations in Q4 2028 when it will provide enough power for 450,000 homes. The post French-Irish interconnector reaches milestone as converter station goes online appeared first on pv magazine Global .
+An international research team has found that pairing heat-based separation with wet-chemical processing gets the most material back from old solar panels at the lowest environmental cost, ahead of seven alternative recycling methods. The post Scientists rank thermal-chemical PV recycling above seve
 
-### [New platform to predict prices and optimize BESS systems](https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems)
+### [Italy grants positive environmental assessments to 355 MW of solar](https://www.pv-magazine.com/2026/12/07/italy-grants-positive-environmental-assessments-to-355-mw-of-solar)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Renewable Energy · Other developments · Score 8 · pv magazine**
 
-New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is designed to operate with both standalone BESS systems and hybrid installations that combine storage and ren
+The Italian government has approved five solar projects totaling 223.9 MW and two further projects totaling 130.6 MW through Cabinet resolutions, while rejecting three projects with a combined capacity of 143.2 MW. The post Italy grants positive environmental assessments to 355 MW of solar appeared 
 
-### [More battery-powered locomotives headed to Union Pacific yards in 2027](https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027)
+### [All solar cell efficiencies at a glance – updated](https://www.pv-magazine.com/2026/12/07/all-solar-cell-efficiencies-at-a-glance-updated-6)
 
-**Energy Storage · Other developments · Score 8 · Electrek**
+**Renewable Energy · Other developments · Score 8 · pv magazine**
 
-Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…
+The research group led by Professor Martin Green has published Version 69 of the solar cell efficiency tables. There are 21 new results reported in the new version. The post All solar cell efficiencies at a glance – updated appeared first on pv magazine Global .
 
-### [The energy storage system surge](https://www.solarpowerworldonline.com/2026/12/the-energy-storage-system-surge)
+### [The year in semiconductors](https://www.eenewseurope.com/en/the-year-in-semiconductors/)
 
-**Renewable Energy · Other developments · Score 7 · Solar Power World**
+**Electronics · Other developments · Score 8 · eeNews Europe**
 
-The need for affordable, reliable power is a central growth catalyst for the energy storage systems market through 2034. Solar and wind generation create a fundamental challenge for electricity systems: production does not always coincide with consumption. Storage allows utilities to absorb excess g
+2026 has seen an unprecedented doubling of the global semiconductor market. After 25% growth in 2025 to $795 billion, the latest World Semiconductor Trade Statistics (WSTS) see 130% growth to $1.8 trillion driven by the AI boom. While AI chips are seen as the driver, it is actually the memory requir
 
-### [\[Podcast\] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today](https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650)
+### [Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia](https://www.energy-storage.news/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia)
 
-**Power Systems · Other developments · Score 7 · Utility Dive**
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
 
-This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.
+Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia.
 
-### [‘Standalone PV is pretty much dead in Germany’](https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany)
+### [Automotive radar transceiver: From ADAS anchor to zonal intelligence](https://www.edn.com/automotive-radar-transceiver-from-adas-anchor-to-zonal-intelligence)
 
-**Renewable Energy · Other developments · Score 7 · pv magazine**
+**Electronics · Other developments · Score 7 · EDN**
 
-Industry experts speaking at pv magazine Week Europe 2026 warned that falling solar capture prices, rising financing costs and regulatory uncertainty are fundamentally reshaping Europe’s PV market. Hybrid power purchase agreements, battery storage, financial discipline and diversified business model
+Automotive radar has earned its place as the anchor of ADAS design by delivering what no other sensor design can. The post Automotive radar transceiver: From ADAS anchor to zonal intelligence appeared first on EDN .
 
-### [Fraunhofer ISE says 2 GW of batteries could curb German power price spikes](https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes)
+## Power Systems — 2 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 7 · pv magazine**
+2 distinct power systems developments appeared in this time window. Highest-ranked topics: For DERMS to succeed, plan for how it fails; Speed to plan: how utilities can accelerate planning without losing confidence in the results. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes. The post Fraunhofer ISE says 2 GW of batteries could curb Ger
+### [For DERMS to succeed, plan for how it fails](https://www.utilitydive.com/spons/for-derms-to-succeed-plan-for-how-it-fails/875809)
+
+**Power Systems · Other developments · Score 6 · Utility Dive**
+
+Grid resilience starts with planning for failure. Discover how DERMS fail-safes protect the grid.
+
+### [Speed to plan: how utilities can accelerate planning without losing confidence in the results](https://www.utilitydive.com/spons/speed-to-plan-how-utilities-can-accelerate-planning-without-losing-confide/875950)
+
+**Power Systems · Other developments · Score 6 · Utility Dive**
+
+Speed to power has emerged as shorthand to describe one of the most pressing challenges facing utilities today. How can utilities accelerate planning responsibly?
+
+## Renewable Energy — 14 distinct findings, 0 high-signal
+
+14 distinct renewable energy developments appeared in this time window. Highest-ranked topics: OneHo launches home batteries with up to 24 kWh storage, 12 kW solar input; Panama plans 100 MW renewable energy auction with mandatory storage; Australia’s rooftop solar market sets record with 3.47 GW in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [OneHo launches home batteries with up to 24 kWh storage, 12 kW solar input](https://www.pv-magazine.com/2026/12/07/oneho-launches-home-batteries-with-up-to-24-kwh-storage-12-kw-solar-input)
+
+**Renewable Energy · Worth watching · Score 12 · pv magazine**
+
+OneHo’s Solar Arc P8000 Max and Neo series feature lithium iron phosphate (LFP) batteries based on 314 Ah cells and three maximum power point trackers (MPPTs). The systems offer IP66-rated protection, a claimed lifetime of 10,000 cycles, and a 10-year warranty. The post OneHo launches home batteries
+
+### [Panama plans 100 MW renewable energy auction with mandatory storage](https://www.pv-magazine.com/2026/12/07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Panama’s National Energy Secretariat has instructed state-owned grid operator ETESA to prepare an auction for renewable energy projects paired with four- to six-hour battery energy storage systems (BESS), with supply scheduled to begin in January 2031. The post Panama plans 100 MW renewable energy a
+
+### [Australia’s rooftop solar market sets record with 3.47 GW in 2026](https://www.pv-magazine.com/2026/12/07/australias-rooftop-solar-market-sets-record-with-3-47-gw-in-2026)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Australia registered 3.47 GW of small-scale solar capacity from January to November, 39% more than during the same period in 2025, while home battery installations also reached their highest monthly total since April. The post Australia’s rooftop solar market sets record with 3.47 GW in 2026 appeare
+
+## Energy Storage — 3 distinct findings, 0 high-signal
+
+3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia; Why I’d rather have a 45 lb e-bike than a 100-mile e-bike; Cyberattack on LG Energy Solution triggers immediate global production halt. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia](https://www.energy-storage.news/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia)
+
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
+
+Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia.
 
 ### [Why I’d rather have a 45 lb e-bike than a 100-mile e-bike](https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike)
 
@@ -70,63 +124,49 @@ Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany
 
 If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything. And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by en
 
-## Lebanon and Middle East — 1 distinct findings, 0 high-signal
+### [Cyberattack on LG Energy Solution triggers immediate global production halt](https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt)
 
-1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Emerging solar markets are being built from the rooftop down. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Energy Storage · Other developments · Score 4 · Energy Storage News**
 
-### [Emerging solar markets are being built from the rooftop down](https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down)
+LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today, following a cyberattack.
 
-**Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
+## Electronics — 3 distinct findings, 0 high-signal
 
-In its latest column for pv magazine , Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics. It argues that grid infrastructure, energy storage, access to affordable financi
+3 distinct electronics developments appeared in this time window. Highest-ranked topics: The year in semiconductors; Automotive radar transceiver: From ADAS anchor to zonal intelligence; Why SK Hynix Shelved Plan to Build NAND Fab in New York. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-## Power Systems — 1 distinct findings, 0 high-signal
+### [The year in semiconductors](https://www.eenewseurope.com/en/the-year-in-semiconductors/)
 
-1 distinct power systems developments appeared in this time window. Highest-ranked topics: [Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Electronics · Other developments · Score 8 · eeNews Europe**
 
-### [\[Podcast\] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today](https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650)
+2026 has seen an unprecedented doubling of the global semiconductor market. After 25% growth in 2025 to $795 billion, the latest World Semiconductor Trade Statistics (WSTS) see 130% growth to $1.8 trillion driven by the AI boom. While AI chips are seen as the driver, it is actually the memory requir
 
-**Power Systems · Other developments · Score 7 · Utility Dive**
+### [Automotive radar transceiver: From ADAS anchor to zonal intelligence](https://www.edn.com/automotive-radar-transceiver-from-adas-anchor-to-zonal-intelligence)
 
-This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.
+**Electronics · Other developments · Score 7 · EDN**
 
-## Renewable Energy — 10 distinct findings, 0 high-signal
+Automotive radar has earned its place as the anchor of ADAS design by delivering what no other sensor design can. The post Automotive radar transceiver: From ADAS anchor to zonal intelligence appeared first on EDN .
 
-10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France seeks to terminate feed-in tariff contracts for 3.7 GW of solar; French-Irish interconnector reaches milestone as converter station goes online; New platform to predict prices and optimize BESS systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+### [Why SK Hynix Shelved Plan to Build NAND Fab in New York](https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york)
 
-### [France seeks to terminate feed-in tariff contracts for 3.7 GW of solar](https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar)
+**Electronics · Other developments · Score 7 · EE Times**
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Why SK Hynix Shelved Plan to Build NAND Fab in New York appeared first on EE Times .
 
-The French government plans to prematurely terminate 20-year solar feed-in tariff contracts awarded under its 2006 and 2010 incentive schemes. The measure could affect 225,000 PV installations, including residential systems, with renewable energy associations warning of bankruptcies and higher finan
+## Semiconductors — 2 distinct findings, 0 high-signal
 
-### [French-Irish interconnector reaches milestone as converter station goes online](https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online)
+2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Speculative Decoding In AI Chips; What Happened To High-Level Synthesis?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+### [Speculative Decoding In AI Chips](https://semiengineering.com/speculative-decoding-in-ai-chips)
 
-The 700 MW Celtic Interconnector project is targeting full commercial operations in Q4 2028 when it will provide enough power for 450,000 homes. The post French-Irish interconnector reaches milestone as converter station goes online appeared first on pv magazine Global .
+**Semiconductors · Other developments · Score 7 · Semiconductor Engineering**
 
-### [New platform to predict prices and optimize BESS systems](https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems)
+Maximizing throughput and efficiency in AI ICs. The post Speculative Decoding In AI Chips appeared first on Semiconductor Engineering .
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+### [What Happened To High-Level Synthesis?](https://semiengineering.com/what-happened-to-high-level-synthesis)
 
-New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is designed to operate with both standalone BESS systems and hybrid installations that combine storage and ren
+**Semiconductors · Other developments · Score 6 · Semiconductor Engineering**
 
-## Energy Storage — 2 distinct findings, 0 high-signal
-
-2 distinct energy storage developments appeared in this time window. Highest-ranked topics: More battery-powered locomotives headed to Union Pacific yards in 2027; Why I’d rather have a 45 lb e-bike than a 100-mile e-bike. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [More battery-powered locomotives headed to Union Pacific yards in 2027](https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027)
-
-**Energy Storage · Other developments · Score 8 · Electrek**
-
-Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…
-
-### [Why I’d rather have a 45 lb e-bike than a 100-mile e-bike](https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike)
-
-**Energy Storage · Other developments · Score 6 · Electrek**
-
-If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything. And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by en
+Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the first? The post What Happened To High-Level Synthesis? appeared first on Semiconductor Engineering .
 
 ---
 
