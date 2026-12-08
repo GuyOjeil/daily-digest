@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-08T13:44:03.732901+00:00",
+  "generated": "2026-12-08T17:36:48.941744+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-07T13:44:03.732901+00:00",
+  "window_start": "2026-12-07T17:36:48.941744+00:00",
   "stats": {
-    "events": 57,
+    "events": 52,
     "high": 0,
     "sources_reporting": 14,
-    "categories": 7,
-    "records_inserted": 38,
+    "categories": 6,
+    "records_inserted": 14,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -30,19 +30,18 @@
       "coverage": []
     },
     {
-      "title": "China unveils new rules to streamline grid access for renewables",
-      "url": "https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/",
-      "source": "PV Tech",
-      "category": "Renewable Energy",
-      "published": "2026-12-07T16:22:36+00:00",
-      "summary": "China's National Energy Administration has published new rules standardising how power projects, including solar, connect to the national grid, as rapid renewable capacity growth continues to strain grid infrastructure.",
-      "score": 11,
+      "title": "Maine launches first competitive energy storage solicitation for 360MW of BESS",
+      "url": "https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess",
+      "source": "Energy Storage News",
+      "category": "Energy Storage",
+      "published": "2026-12-08T14:44:32+00:00",
+      "summary": "The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state.",
+      "score": 10,
       "priority": "Worth watching",
       "interests": [
-        "Power Systems",
-        "Renewable Energy"
+        "Energy Storage"
       ],
-      "event_id": "fa77bf4fe1cf",
+      "event_id": "8b4ccfef144f",
       "coverage": []
     },
     {
@@ -125,36 +124,6 @@
       "coverage": []
     },
     {
-      "title": "Founder Group plans US$100 million investment in 100MW Malaysian solar PV portfolio",
-      "url": "https://www.pv-tech.org/founder-group-us100-million-100mw-malaysian-solar-pv-portfolio/",
-      "source": "PV Tech",
-      "category": "Renewable Energy",
-      "published": "2026-12-07T15:05:30+00:00",
-      "summary": "Founder Group plans to invest up to US$100 million in Malaysian solar assets, targeting 100MWac capacity over three years.",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "630b41b564fa",
-      "coverage": []
-    },
-    {
-      "title": "JA, GCL launch silicon and perovskite solar modules to space",
-      "url": "https://www.pv-tech.org/ja-gcl-perovskite-launch-solar-pv-modules-space/",
-      "source": "PV Tech",
-      "category": "Renewable Energy",
-      "published": "2026-12-07T15:01:39+00:00",
-      "summary": "Chinese solar PV manufacturers JA and GCL Perovskite have launched solar PV modules to space last week inside the Kuaizhou-11 rocket.",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "8a02d603003a",
-      "coverage": []
-    },
-    {
       "title": "Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage",
       "url": "https://www.pv-magazine.com/2026/12/08/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage",
       "source": "pv magazine",
@@ -169,27 +138,59 @@
       ],
       "event_id": "0fd0bcd4283f",
       "coverage": []
+    },
+    {
+      "title": "Fraunhofer researchers advance PEM electrolyzers towards mass production",
+      "url": "https://www.pv-magazine.com/2026/12/08/fraunhofer-researchers-advance-pem-electrolyzers-towards-mass-production",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-08T11:29:36+00:00",
+      "summary": "Research under Fraunhofer ISE's H2Giga initiative has focused on improving stack manufacturing and accelerating materials testing in proton exchange membrane electrolyzers. The post Fraunhofer researchers advance PEM electrolyzers towards mass production appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Research"
+      ],
+      "event_id": "4cd1651c1b42",
+      "coverage": []
+    },
+    {
+      "title": "Liberia to tender 200 MW of solar, 200 MWh of storage",
+      "url": "https://www.pv-magazine.com/2026/12/08/liberia-to-tender-200-mw-of-solar-200-mwh-of-storage",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-08T09:15:08+00:00",
+      "summary": "Liberia is preparing an international tender for two solar-plus-storage projects, each comprising 100 MW of solar connected to a 25 MW/100 MWh battery storage system. The post Liberia to tender 200 MW of solar, 200 MWh of storage appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "05adc89b7bed",
+      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 6,
+      "count": 4,
       "high": 0,
       "top": [
         {
-          "title": "PPL utilities disclose 19% cost increase for Kentucky gas-fired power project",
-          "url": "https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540",
+          "title": "Enhanced geothermal: too risky to finance, too important not to",
+          "url": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585",
           "source": "Utility Dive",
           "category": "Power Systems",
-          "published": "2026-12-07T14:40:40+00:00",
-          "summary": "LG&E and KU now put the estimated price of a 645-MW, gas-fired unit at $1.68 billion, citing market “volatility” and competition for equipment and contractors. Analysts said the price increase could trigger regulatory scrutiny.",
-          "score": 8,
+          "published": "2026-12-08T15:59:59+00:00",
+          "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes Abigail Kaufman at CleanCapital.",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
+            "Renewable Energy"
           ],
-          "event_id": "0e0f7e40468b",
+          "event_id": "9a120079e344",
           "coverage": []
         },
         {
@@ -225,18 +226,18 @@
       ],
       "items": [
         {
-          "title": "PPL utilities disclose 19% cost increase for Kentucky gas-fired power project",
-          "url": "https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540",
+          "title": "Enhanced geothermal: too risky to finance, too important not to",
+          "url": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585",
           "source": "Utility Dive",
           "category": "Power Systems",
-          "published": "2026-12-07T14:40:40+00:00",
-          "summary": "LG&E and KU now put the estimated price of a 645-MW, gas-fired unit at $1.68 billion, citing market “volatility” and competition for equipment and contractors. Analysts said the price increase could trigger regulatory scrutiny.",
-          "score": 8,
+          "published": "2026-12-08T15:59:59+00:00",
+          "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes Abigail Kaufman at CleanCapital.",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
+            "Renewable Energy"
           ],
-          "event_id": "0e0f7e40468b",
+          "event_id": "9a120079e344",
           "coverage": []
         },
         {
@@ -270,54 +271,24 @@
           "coverage": []
         },
         {
-          "title": "Data Center Power Under BAAJA: Queue Position Is Only the Beginning",
-          "url": "https://www.powermag.com/data-center-power-under-baaja-queue-position-is-only-the-beginning/",
-          "source": "POWER Magazine",
+          "title": "Finland Looks to Stake a Claim in Small Modular Reactors",
+          "url": "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors",
+          "source": "IEEE Spectrum Energy",
           "category": "Power Systems",
-          "published": "2026-12-07T16:47:50+00:00",
-          "summary": "An early place in a utility’s queue does not guarantee power. For a data center developer, what the project brings to the system may matter more: new generation, financial backing, or the ability to reduce demand when capacity is scarce. Where states allocate service competitively, those commitments could outweigh the application date. COMMENTARY That is […] The post Data Center Power Under BAAJA: Queue Position Is Only the Beginning appeared first on POWER Magazine .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "528313323030",
-          "coverage": []
-        },
-        {
-          "title": "U.S. energy utilities in crosshairs of Iran-linked hackers",
-          "url": "https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-07T14:00:00+00:00",
-          "summary": "The group CyberAv3ngers, which experts say was behind earlier attacks on U.S. water utilities, is growing bolder and more destructive as it launches a new campaign targeting the energy sector, Palo Alto Networks said.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "b50b5e96d0ec",
-          "coverage": []
-        },
-        {
-          "title": "Texas has a plan to commercialize advanced nuclear",
-          "url": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-07T16:15:05+00:00",
-          "summary": "The Texas Advanced Nuclear Energy Office received applications requesting a total of $1.66 billion for advanced nuclear development, it said — far beyond its initial $350 million grant funding.",
+          "published": "2026-12-08T14:00:01+00:00",
+          "summary": "The Finnish government recently opened public comment on environmental impact studies on three shortlisted sites for a small modular reactor (or set of reactors) to be built in or near the city limits of Helsinki. One eye-catching option would create a series of small reactors like oversized boilers connected to a citywide hot-water network, delivering nuclear-driven heat to the capital. Overall, Helsinki wants to be rid of all combustible power sources, including fossil fuels, in its energy mix by 2040. By doing so, Finland—a mid-size economy with a smallish population and robust power demand—may break new ground in the deployment of small modular reactors. The technology is also being developed by Canada, China, Sweden, Russia, and the United States, among other countries. Helsinki’s Small Modular Reactor Plans Pekka Tolonen sits in a Helsinki boardroom. The 53-year-old is the chief ex",
           "score": 5,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "39a33b4681ab",
+          "event_id": "8a6d84d7cf02",
           "coverage": []
         }
       ],
-      "narrative": "6 distinct power systems developments appeared in this time window. Highest-ranked topics: PPL utilities disclose 19% cost increase for Kentucky gas-fired power project; Ameresco, Kodiak Electric Overhauling Electrical Infrastructure at US Coast Guard Base in Alaska; China Group Brings ‘Zero-Power’ Grid Connection Project Online. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct power systems developments appeared in this time window. Highest-ranked topics: Enhanced geothermal: too risky to finance, too important not to; Ameresco, Kodiak Electric Overhauling Electrical Infrastructure at US Coast Guard Base in Alaska; China Group Brings ‘Zero-Power’ Grid Connection Project Online. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 25,
+      "count": 23,
       "high": 0,
       "top": [
         {
@@ -334,22 +305,6 @@
             "Energy Storage"
           ],
           "event_id": "11842b81a0db",
-          "coverage": []
-        },
-        {
-          "title": "China unveils new rules to streamline grid access for renewables",
-          "url": "https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-07T16:22:36+00:00",
-          "summary": "China's National Energy Administration has published new rules standardising how power projects, including solar, connect to the national grid, as rapid renewable capacity growth continues to strain grid infrastructure.",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "fa77bf4fe1cf",
           "coverage": []
         },
         {
@@ -367,6 +322,22 @@
           ],
           "event_id": "6147e867970d",
           "coverage": []
+        },
+        {
+          "title": "What it takes to build bankable solar-plus-storage projects in Europe",
+          "url": "https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-08T10:30:00+00:00",
+          "summary": "Experts speaking at pv magazine Week Europe 2026 highlighted the growing importance of co-located solar and storage projects in European electricity markets. Grid connection constraints, contractual complexity, technical design choices and increasingly demanding financing requirements are shaping the development of hybrid projects in Germany, Great Britain and Spain. The post What it takes to build bankable solar-plus-storage projects in Europe appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "287c0d61ece0",
+          "coverage": []
         }
       ],
       "items": [
@@ -384,22 +355,6 @@
             "Energy Storage"
           ],
           "event_id": "11842b81a0db",
-          "coverage": []
-        },
-        {
-          "title": "China unveils new rules to streamline grid access for renewables",
-          "url": "https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-07T16:22:36+00:00",
-          "summary": "China's National Energy Administration has published new rules standardising how power projects, including solar, connect to the national grid, as rapid renewable capacity growth continues to strain grid infrastructure.",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "fa77bf4fe1cf",
           "coverage": []
         },
         {
@@ -466,36 +421,6 @@
           "coverage": []
         },
         {
-          "title": "Founder Group plans US$100 million investment in 100MW Malaysian solar PV portfolio",
-          "url": "https://www.pv-tech.org/founder-group-us100-million-100mw-malaysian-solar-pv-portfolio/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-07T15:05:30+00:00",
-          "summary": "Founder Group plans to invest up to US$100 million in Malaysian solar assets, targeting 100MWac capacity over three years.",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "630b41b564fa",
-          "coverage": []
-        },
-        {
-          "title": "JA, GCL launch silicon and perovskite solar modules to space",
-          "url": "https://www.pv-tech.org/ja-gcl-perovskite-launch-solar-pv-modules-space/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-07T15:01:39+00:00",
-          "summary": "Chinese solar PV manufacturers JA and GCL Perovskite have launched solar PV modules to space last week inside the Kuaizhou-11 rocket.",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "8a02d603003a",
-          "coverage": []
-        },
-        {
           "title": "Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage",
           "url": "https://www.pv-magazine.com/2026/12/08/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage",
           "source": "pv magazine",
@@ -541,6 +466,37 @@
             "Energy Storage"
           ],
           "event_id": "05adc89b7bed",
+          "coverage": []
+        },
+        {
+          "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
+          "url": "https://www.pv-magazine.com/2026/12/08/us-solar-capacity-tops-300-gw-as-developers-secure-250-gw-pipeline",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-08T15:12:18+00:00",
+          "summary": "US solar installations hit 10.4 GW in the third quarter of 2026, lifting cumulative capacity to 310 GW, while developers secured a 250 GW pipeline of projects eligible for federal tax credits. The post US solar capacity tops 300 GW as developers secure 250 GW pipeline appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "bbb48fa9b43f",
+          "coverage": []
+        },
+        {
+          "title": "PROJECT ROUND-UP: Statkraft, Eurowind & Energix advance solar, energy storage in Eastern Europe",
+          "url": "https://www.pv-tech.org/project-round-up-statkraft-eurowind-energix-advance-solar-energy-storage-in-eastern-europe/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-08T14:15:22+00:00",
+          "summary": "A roundup of solar and energy storage project news from Eastern Europe, with developments from Statkraft, Eurowind and Energix.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "a73cbe252946",
           "coverage": []
         },
         {
@@ -701,19 +657,18 @@
           "coverage": []
         },
         {
-          "title": "Inverters: Stepping up to solid-state",
-          "url": "https://www.pv-magazine.com/2026/12/07/inverters-stepping-up-to-solid-state",
+          "title": "Sustainability: Promising potential",
+          "url": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-07T17:00:00+00:00",
-          "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category, and today it's time for Inverters. Keep an eye out for the other categories being shared this week. The post Inverters: Stepping up to solid-state appeared first on pv magazine Global .",
-          "score": 6,
+          "published": "2026-12-08T17:00:00+00:00",
+          "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for Sustainability. Keep an eye out for the other categories being shared this week. The post Sustainability: Promising potential appeared first on pv magazine Global .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Power Electronics"
+            "Renewable Energy"
           ],
-          "event_id": "4113f3241d94",
+          "event_id": "435886cf1164",
           "coverage": []
         },
         {
@@ -732,21 +687,6 @@
           "coverage": []
         },
         {
-          "title": "Global Solar Council calls for legislative unity over 33TW agrivoltaics ‘opportunity’",
-          "url": "https://www.pv-tech.org/global-solar-council-urges-legislative-unity-33tw-agrivoltaics-opportunity/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-07T16:52:19+00:00",
-          "summary": "“Millions” of farmers worldwide could benefit from greater revenues and financial stability by incorporating agrivoltaics on their land, according to a new paper from the Global Solar Council (GSC).",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "fa1e09ea29b6",
-          "coverage": []
-        },
-        {
           "title": "Lawsuit challenges new Colorado River rules over dangers to threatened Grand Canyon fish",
           "url": "https://www.renewableenergyworld.com/hydro-power/lawsuit-challenges-new-colorado-river-rules-over-dangers-to-threatened-grand-canyon-fish",
           "source": "Renewable Energy World",
@@ -760,13 +700,28 @@
           "coverage": []
         }
       ],
-      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australia’s rooftop solar installations hit record 3.47 GW through November; China unveils new rules to streamline grid access for renewables; Chile to combine solar, batteries, green hydrogen for data center backup. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "23 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australia’s rooftop solar installations hit record 3.47 GW through November; Chile to combine solar, batteries, green hydrogen for data center backup; What it takes to build bankable solar-plus-storage projects in Europe. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 6,
+      "count": 8,
       "high": 0,
       "top": [
+        {
+          "title": "Maine launches first competitive energy storage solicitation for 360MW of BESS",
+          "url": "https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-08T14:44:32+00:00",
+          "summary": "The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "8b4ccfef144f",
+          "coverage": []
+        },
         {
           "title": "Britain backs 12 big batteries and a pumped hydro comeback",
           "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback",
@@ -798,25 +753,24 @@
           ],
           "event_id": "468eb888066b",
           "coverage": []
-        },
-        {
-          "title": "Brazil’s government awards 3GW of battery storage power in first-ever auctions",
-          "url": "https://www.energy-storage.news/brazils-government-awards-3gw-of-battery-storage-power-in-first-ever-auctions",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-08T11:13:18+00:00",
-          "summary": "Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "9828f984611a",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Maine launches first competitive energy storage solicitation for 360MW of BESS",
+          "url": "https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-08T14:44:32+00:00",
+          "summary": "The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "8b4ccfef144f",
+          "coverage": []
+        },
         {
           "title": "Britain backs 12 big batteries and a pumped hydro comeback",
           "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback",
@@ -910,56 +864,29 @@
           ],
           "event_id": "d0cc3d387b46",
           "coverage": []
+        },
+        {
+          "title": "Sonnen USA CEO: German insolvency ‘quite tragic’ but US business is ‘stronger than ever’",
+          "url": "https://www.energy-storage.news/sonnen-usa-ceo-german-insolvency-quite-tragic-but-us-business-is-stronger-than-ever",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-08T14:54:14+00:00",
+          "summary": "Blake Richetta, chairman and CEO of sonnen Inc. USA, describes the insolvency filing by sonnen GmbH in Germany as \"quite tragic\" but insists the company's US operations remain completely independent of the restructuring and are performing well.",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "4e1e2cb33d4c",
+          "coverage": []
         }
       ],
-      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Britain backs 12 big batteries and a pumped hydro comeback; The rise of sodium-ion for BESS applications: technology, market and bankability outlook; Brazil’s government awards 3GW of battery storage power in first-ever auctions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maine launches first competitive energy storage solicitation for 360MW of BESS; Britain backs 12 big batteries and a pumped hydro comeback; The rise of sodium-ion for BESS applications: technology, market and bankability outlook. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
-      "name": "Control and Automation",
+      "name": "Power Electronics",
       "count": 1,
       "high": 0,
       "top": [
         {
-          "title": "Memory-Augmented MPC for Human-Following robot in Cluttered Environments",
-          "url": "https://arxiv.org/abs/2612.11313v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-07T15:33:26+00:00",
-          "summary": "This study introduces Memory-Augmented Model Predictive Controller (MAMPC), which enhances safe naviga- tion in cluttered environments during human-following scenario by utilizing a buffer of previous optimal control inputs and their associated costs. By strategically reusing partial solutions and refining critical segments of the prediction horizon in real time, MAMPC demonstrates superior obstacle anticipation and collision avoidance compared to traditional Model Predictive Controllers across various complex scenes.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "e8e507b4a37d",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Memory-Augmented MPC for Human-Following robot in Cluttered Environments",
-          "url": "https://arxiv.org/abs/2612.11313v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-07T15:33:26+00:00",
-          "summary": "This study introduces Memory-Augmented Model Predictive Controller (MAMPC), which enhances safe naviga- tion in cluttered environments during human-following scenario by utilizing a buffer of previous optimal control inputs and their associated costs. By strategically reusing partial solutions and refining critical segments of the prediction horizon in real time, MAMPC demonstrates superior obstacle anticipation and collision avoidance compared to traditional Model Predictive Controllers across various complex scenes.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "e8e507b4a37d",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Memory-Augmented MPC for Human-Following robot in Cluttered Environments. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Power Electronics",
-      "count": 2,
-      "high": 0,
-      "top": [
-        {
           "title": "Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications",
           "url": "https://www.powerelectronicsnews.com/improved-short-circuit-performance-for-gan-git-hemts-in-motor-drive-applications",
           "source": "Power Electronics News",
@@ -973,21 +900,6 @@
             "Electronics"
           ],
           "event_id": "2b5b39559d44",
-          "coverage": []
-        },
-        {
-          "title": "Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture",
-          "url": "https://www.powerelectronicsnews.com/onsemi-elitesic-m4-moves-to-trench-sic-mosfet-architecture",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-07T14:49:11+00:00",
-          "summary": "Onsemi's EliteSiC M4 shifts from planar to trench SiC MOSFETs, raising trade-offs among channel density, switching capacitance, and gate oxide reliability. The post Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture appeared first on Power Electronics News .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "98d78f0fd698",
           "coverage": []
         }
       ],
@@ -1007,58 +919,28 @@
           ],
           "event_id": "2b5b39559d44",
           "coverage": []
-        },
-        {
-          "title": "Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture",
-          "url": "https://www.powerelectronicsnews.com/onsemi-elitesic-m4-moves-to-trench-sic-mosfet-architecture",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-07T14:49:11+00:00",
-          "summary": "Onsemi's EliteSiC M4 shifts from planar to trench SiC MOSFETs, raising trade-offs among channel density, switching capacitance, and gate oxide reliability. The post Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture appeared first on Power Electronics News .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "98d78f0fd698",
-          "coverage": []
         }
       ],
-      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications; Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 10,
+      "count": 9,
       "high": 0,
       "top": [
         {
-          "title": "Opto-TRIAC Operation and Design Guide",
-          "url": "https://www.eetimes.com/opto-triac-operation-and-design-guide",
+          "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
+          "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-07T15:00:00+00:00",
-          "summary": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, lamps or AC motors in home appliances, HVAC systems as well as […] The post Opto-TRIAC Operation and Design Guide appeared first on EE Times .",
+          "published": "2026-12-08T14:00:00+00:00",
+          "summary": "South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry Use the Answers? appeared first on EE Times .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Electronics"
+            "Research"
           ],
-          "event_id": "8d6460a96476",
-          "coverage": []
-        },
-        {
-          "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
-          "url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-07T15:00:00+00:00",
-          "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project database and stackup data so every downstream result […] The post Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "5cd98d6a17ea",
+          "event_id": "859d3f1faab5",
           "coverage": []
         },
         {
@@ -1073,37 +955,35 @@
           "interests": [],
           "event_id": "66711669fde9",
           "coverage": []
+        },
+        {
+          "title": "AMD acquires Robotec.ai to boost physical AI development",
+          "url": "https://www.eenewseurope.com/en/amd-acquires-robotec-ai-to-boost-physical-ai-development/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-08T10:07:08+00:00",
+          "summary": "AMD has acquired Polish robotics simulation specialist Robotec.ai, strengthening its position in the emerging physical AI market. The acquisition brings together Robotec.ai’s simulation technology and AMD’s computing portfolio to accelerate the development, testing, and deployment of robots and autonomous systems. For eeNews Europe readers working in embedded computing, robotics, and industrial automation, the acquisition highlights […] The post AMD acquires Robotec.ai to boost physical AI development appeared first on eeNews Europe .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "c106492d4d2f",
+          "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Opto-TRIAC Operation and Design Guide",
-          "url": "https://www.eetimes.com/opto-triac-operation-and-design-guide",
+          "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
+          "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-07T15:00:00+00:00",
-          "summary": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, lamps or AC motors in home appliances, HVAC systems as well as […] The post Opto-TRIAC Operation and Design Guide appeared first on EE Times .",
+          "published": "2026-12-08T14:00:00+00:00",
+          "summary": "South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry Use the Answers? appeared first on EE Times .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Electronics"
+            "Research"
           ],
-          "event_id": "8d6460a96476",
-          "coverage": []
-        },
-        {
-          "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
-          "url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-07T15:00:00+00:00",
-          "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project database and stackup data so every downstream result […] The post Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "5cd98d6a17ea",
+          "event_id": "859d3f1faab5",
           "coverage": []
         },
         {
@@ -1148,18 +1028,18 @@
           "coverage": []
         },
         {
-          "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
-          "url": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity",
-          "source": "EE Times",
+          "title": "Bringing optics to the chip: Near- and co-packaged optics in the AI data center",
+          "url": "https://www.edn.com/bringing-optics-to-the-chip-near-and-co-packaged-optics-in-the-ai-data-center",
+          "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-07T14:00:00+00:00",
-          "summary": "Explore five semiconductor predictions for 2027, as Arteris CEO Charles Janac examines AI economics, chiplets, data movement, security and human ingenuity. The post 2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity appeared first on EE Times .",
-          "score": 6,
+          "published": "2026-12-08T16:22:10+00:00",
+          "summary": "While NPO brings the electrical run down to centimeters, CPO can reduce it to millimeters with lower-power electrical I/O within the package. The post Bringing optics to the chip: Near- and co-packaged optics in the AI data center appeared first on EDN .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "b43a972d2397",
+          "event_id": "bf8201aa0319",
           "coverage": []
         },
         {
@@ -1215,7 +1095,7 @@
           "coverage": []
         }
       ],
-      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: Opto-TRIAC Operation and Design Guide; Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff; Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Quantum Computers Solve Weird Problems. Can Industry Use the Answers?; Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026; AMD acquires Robotec.ai to boost physical AI development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1385,7 +1265,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:09.737260+00:00",
+      "last_success": "2026-12-08T17:36:57.004392+00:00",
       "error": ""
     },
     {
@@ -1394,7 +1274,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:21.346793+00:00",
+      "last_success": "2026-12-08T17:37:09.204177+00:00",
       "error": ""
     },
     {
@@ -1403,7 +1283,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:05.904629+00:00",
+      "last_success": "2026-12-08T17:36:52.101100+00:00",
       "error": ""
     },
     {
@@ -1412,7 +1292,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:05.736355+00:00",
+      "last_success": "2026-12-08T17:36:51.861459+00:00",
       "error": ""
     },
     {
@@ -1421,7 +1301,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:05.355236+00:00",
+      "last_success": "2026-12-08T17:36:51.245826+00:00",
       "error": ""
     },
     {
@@ -1430,7 +1310,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:05.194672+00:00",
+      "last_success": "2026-12-08T17:36:51.018022+00:00",
       "error": ""
     },
     {
@@ -1439,7 +1319,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:09.175224+00:00",
+      "last_success": "2026-12-08T17:36:56.259628+00:00",
       "error": ""
     },
     {
@@ -1448,7 +1328,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:04.071689+00:00",
+      "last_success": "2026-12-08T17:36:49.339575+00:00",
       "error": ""
     },
     {
@@ -1457,7 +1337,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:08.839066+00:00",
+      "last_success": "2026-12-08T17:36:55.811891+00:00",
       "error": ""
     },
     {
@@ -1466,7 +1346,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:08.337327+00:00",
+      "last_success": "2026-12-08T17:36:55.267703+00:00",
       "error": ""
     },
     {
@@ -1475,7 +1355,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:10.636513+00:00",
+      "last_success": "2026-12-08T17:36:58.382111+00:00",
       "error": ""
     },
     {
@@ -1484,7 +1364,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:10.543094+00:00",
+      "last_success": "2026-12-08T17:36:58.296968+00:00",
       "error": ""
     },
     {
@@ -1493,7 +1373,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:05.588984+00:00",
+      "last_success": "2026-12-08T17:36:51.696036+00:00",
       "error": ""
     },
     {
@@ -1502,7 +1382,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:14.577812+00:00",
+      "last_success": "2026-12-08T17:37:02.330339+00:00",
       "error": ""
     },
     {
@@ -1511,7 +1391,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:04.282318+00:00",
+      "last_success": "2026-12-08T17:36:49.723885+00:00",
       "error": ""
     },
     {
@@ -1520,7 +1400,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:11.040161+00:00",
+      "last_success": "2026-12-08T17:36:58.766920+00:00",
       "error": ""
     },
     {
@@ -1529,7 +1409,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:09.175210+00:00",
+      "last_success": "2026-12-08T17:36:56.259603+00:00",
       "error": ""
     },
     {
@@ -1538,7 +1418,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:07.656457+00:00",
+      "last_success": "2026-12-08T17:36:54.514628+00:00",
       "error": ""
     },
     {
@@ -1547,7 +1427,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:04.629914+00:00",
+      "last_success": "2026-12-08T17:36:50.276212+00:00",
       "error": ""
     },
     {
@@ -1556,7 +1436,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:17.970209+00:00",
+      "last_success": "2026-12-08T17:37:05.761102+00:00",
       "error": ""
     },
     {
@@ -1565,7 +1445,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:06.994674+00:00",
+      "last_success": "2026-12-08T17:36:53.638170+00:00",
       "error": ""
     },
     {
@@ -1574,7 +1454,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:04.977549+00:00",
+      "last_success": "2026-12-08T17:36:50.707704+00:00",
       "error": ""
     },
     {
@@ -1583,7 +1463,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:10.129331+00:00",
+      "last_success": "2026-12-08T17:36:57.455366+00:00",
       "error": ""
     },
     {
@@ -1592,7 +1472,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:04.155541+00:00",
+      "last_success": "2026-12-08T17:36:49.502858+00:00",
       "error": ""
     },
     {
@@ -1601,7 +1481,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:04.802208+00:00",
+      "last_success": "2026-12-08T17:36:50.484609+00:00",
       "error": ""
     },
     {
@@ -1610,7 +1490,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:07.319232+00:00",
+      "last_success": "2026-12-08T17:36:54.179996+00:00",
       "error": ""
     },
     {
@@ -1619,7 +1499,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:10.055168+00:00",
+      "last_success": "2026-12-08T17:36:57.331401+00:00",
       "error": ""
     },
     {
@@ -1628,7 +1508,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:09.174359+00:00",
+      "last_success": "2026-12-08T17:36:56.258650+00:00",
       "error": ""
     },
     {
@@ -1637,7 +1517,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:04.520933+00:00",
+      "last_success": "2026-12-08T17:36:50.084012+00:00",
       "error": ""
     },
     {
@@ -1646,7 +1526,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-08T13:44:07.961314+00:00",
+      "last_success": "2026-12-08T17:36:54.930262+00:00",
       "error": ""
     },
     {
@@ -1654,7 +1534,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 41,
+      "failures": 42,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1663,7 +1543,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 5,
+      "failures": 6,
       "last_success": "2026-12-07T01:41:20.565363+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -1672,7 +1552,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 2,
+      "failures": 3,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1713,7 +1593,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (9), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-08",
     "stories": [

@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-08T13:44:03.732901+00:00  
+**Generated:** 2026-12-08T17:36:48.941744+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 57 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 52 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (9), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -16,11 +16,11 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 Australia registered 3.47 GW of new small-scale solar capacity in the first 11 months of 2026, 39% more than at the same point in 2025, while home battery installations also recorded their strongest month since April. The post Australia’s rooftop solar installations hit record 3.47 GW through Novemb
 
-### [China unveils new rules to streamline grid access for renewables](https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/)
+### [Maine launches first competitive energy storage solicitation for 360MW of BESS](https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess)
 
-**Renewable Energy · Worth watching · Score 11 · PV Tech**
+**Energy Storage · Worth watching · Score 10 · Energy Storage News**
 
-China's National Energy Administration has published new rules standardising how power projects, including solar, connect to the national grid, as rapid renewable capacity growth continues to strain grid infrastructure.
+The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state.
 
 ### [Chile to combine solar, batteries, green hydrogen for data center backup](https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup)
 
@@ -52,33 +52,33 @@ Cumulative US solar installations have reached 310GW in the third quarter of 202
 
 Britain is backing its first new pumped hydro storage projects since 1984, along with a dozen big batteries and a project to store compressed air in underground salt caverns. Together, the 16 projects could deliver up to 7.6 gigawatts (GW) of power when the grid needs it. more…
 
-### [Founder Group plans US$100 million investment in 100MW Malaysian solar PV portfolio](https://www.pv-tech.org/founder-group-us100-million-100mw-malaysian-solar-pv-portfolio/)
-
-**Renewable Energy · Worth watching · Score 10 · PV Tech**
-
-Founder Group plans to invest up to US$100 million in Malaysian solar assets, targeting 100MWac capacity over three years.
-
-### [JA, GCL launch silicon and perovskite solar modules to space](https://www.pv-tech.org/ja-gcl-perovskite-launch-solar-pv-modules-space/)
-
-**Renewable Energy · Worth watching · Score 10 · PV Tech**
-
-Chinese solar PV manufacturers JA and GCL Perovskite have launched solar PV modules to space last week inside the Kuaizhou-11 rocket.
-
 ### [Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage](https://www.pv-magazine.com/2026/12/08/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
 8SOL plans to combine a 512 MWp solar plant, a 57.6 MW/228.6 MWh battery system, goat farming and 70 hectares of crops in a $293.5 million project in Colombia. The post Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage appeared first on pv magazine Global .
 
-## Power Systems — 6 distinct findings, 0 high-signal
+### [Fraunhofer researchers advance PEM electrolyzers towards mass production](https://www.pv-magazine.com/2026/12/08/fraunhofer-researchers-advance-pem-electrolyzers-towards-mass-production)
 
-6 distinct power systems developments appeared in this time window. Highest-ranked topics: PPL utilities disclose 19% cost increase for Kentucky gas-fired power project; Ameresco, Kodiak Electric Overhauling Electrical Infrastructure at US Coast Guard Base in Alaska; China Group Brings ‘Zero-Power’ Grid Connection Project Online. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-### [PPL utilities disclose 19% cost increase for Kentucky gas-fired power project](https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540)
+Research under Fraunhofer ISE's H2Giga initiative has focused on improving stack manufacturing and accelerating materials testing in proton exchange membrane electrolyzers. The post Fraunhofer researchers advance PEM electrolyzers towards mass production appeared first on pv magazine Global .
 
-**Power Systems · Other developments · Score 8 · Utility Dive**
+### [Liberia to tender 200 MW of solar, 200 MWh of storage](https://www.pv-magazine.com/2026/12/08/liberia-to-tender-200-mw-of-solar-200-mwh-of-storage)
 
-LG&E and KU now put the estimated price of a 645-MW, gas-fired unit at $1.68 billion, citing market “volatility” and competition for equipment and contractors. Analysts said the price increase could trigger regulatory scrutiny.
+**Renewable Energy · Other developments · Score 9 · pv magazine**
+
+Liberia is preparing an international tender for two solar-plus-storage projects, each comprising 100 MW of solar connected to a 25 MW/100 MWh battery storage system. The post Liberia to tender 200 MW of solar, 200 MWh of storage appeared first on pv magazine Global .
+
+## Power Systems — 4 distinct findings, 0 high-signal
+
+4 distinct power systems developments appeared in this time window. Highest-ranked topics: Enhanced geothermal: too risky to finance, too important not to; Ameresco, Kodiak Electric Overhauling Electrical Infrastructure at US Coast Guard Base in Alaska; China Group Brings ‘Zero-Power’ Grid Connection Project Online. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Enhanced geothermal: too risky to finance, too important not to](https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585)
+
+**Power Systems · Other developments · Score 7 · Utility Dive**
+
+Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes Abigail Kaufman at CleanCapital.
 
 ### [Ameresco, Kodiak Electric Overhauling Electrical Infrastructure at US Coast Guard Base in Alaska](https://www.powermag.com/ameresco-kodiak-electric-overhauling-electrical-infrastructure-at-us-coast-guard-base-in-alaska/)
 
@@ -92,9 +92,9 @@ The U.S. Coast Guard is investing far and wide in upgrading its electrical syste
 
 A Chinese power generation company said it has brought what it calls a “zero-power” grid connection project into commercial operation. The Datang Wangtan Power Generation Co., part of China Datang Corp., said the facility began operating December 5 in Tangshan, in Hebei Province in the northern part
 
-## Renewable Energy — 25 distinct findings, 0 high-signal
+## Renewable Energy — 23 distinct findings, 0 high-signal
 
-25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australia’s rooftop solar installations hit record 3.47 GW through November; China unveils new rules to streamline grid access for renewables; Chile to combine solar, batteries, green hydrogen for data center backup. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+23 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australia’s rooftop solar installations hit record 3.47 GW through November; Chile to combine solar, batteries, green hydrogen for data center backup; What it takes to build bankable solar-plus-storage projects in Europe. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Australia’s rooftop solar installations hit record 3.47 GW through November](https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november)
 
@@ -102,21 +102,27 @@ A Chinese power generation company said it has brought what it calls a “zero-p
 
 Australia registered 3.47 GW of new small-scale solar capacity in the first 11 months of 2026, 39% more than at the same point in 2025, while home battery installations also recorded their strongest month since April. The post Australia’s rooftop solar installations hit record 3.47 GW through Novemb
 
-### [China unveils new rules to streamline grid access for renewables](https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/)
-
-**Renewable Energy · Worth watching · Score 11 · PV Tech**
-
-China's National Energy Administration has published new rules standardising how power projects, including solar, connect to the national grid, as rapid renewable capacity growth continues to strain grid infrastructure.
-
 ### [Chile to combine solar, batteries, green hydrogen for data center backup](https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup)
 
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
 
 German-funded H2Datacenter project will test solar, battery storage, green hydrogen production and fuel cells at a data center in Chile's Los Lagos region, assessing their potential to replace diesel generators and provide backup power. The post Chile to combine solar, batteries, green hydrogen for 
 
-## Energy Storage — 6 distinct findings, 0 high-signal
+### [What it takes to build bankable solar-plus-storage projects in Europe](https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe)
 
-6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Britain backs 12 big batteries and a pumped hydro comeback; The rise of sodium-ion for BESS applications: technology, market and bankability outlook; Brazil’s government awards 3GW of battery storage power in first-ever auctions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+Experts speaking at pv magazine Week Europe 2026 highlighted the growing importance of co-located solar and storage projects in European electricity markets. Grid connection constraints, contractual complexity, technical design choices and increasingly demanding financing requirements are shaping th
+
+## Energy Storage — 8 distinct findings, 0 high-signal
+
+8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maine launches first competitive energy storage solicitation for 360MW of BESS; Britain backs 12 big batteries and a pumped hydro comeback; The rise of sodium-ion for BESS applications: technology, market and bankability outlook. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Maine launches first competitive energy storage solicitation for 360MW of BESS](https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess)
+
+**Energy Storage · Worth watching · Score 10 · Energy Storage News**
+
+The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state.
 
 ### [Britain backs 12 big batteries and a pumped hydro comeback](https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback)
 
@@ -130,25 +136,9 @@ Britain is backing its first new pumped hydro storage projects since 1984, along
 
 Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.
 
-### [Brazil’s government awards 3GW of battery storage power in first-ever auctions](https://www.energy-storage.news/brazils-government-awards-3gw-of-battery-storage-power-in-first-ever-auctions)
+## Power Electronics — 1 distinct findings, 0 high-signal
 
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
-
-Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects.
-
-## Control and Automation — 1 distinct findings, 0 high-signal
-
-1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Memory-Augmented MPC for Human-Following robot in Cluttered Environments. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Memory-Augmented MPC for Human-Following robot in Cluttered Environments](https://arxiv.org/abs/2612.11313v1)
-
-**Control and Automation · Other developments · Score 7 · arXiv Search: Control**
-
-This study introduces Memory-Augmented Model Predictive Controller (MAMPC), which enhances safe naviga- tion in cluttered environments during human-following scenario by utilizing a buffer of previous optimal control inputs and their associated costs. By strategically reusing partial solutions and r
-
-## Power Electronics — 2 distinct findings, 0 high-signal
-
-2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications; Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications](https://www.powerelectronicsnews.com/improved-short-circuit-performance-for-gan-git-hemts-in-motor-drive-applications)
 
@@ -156,33 +146,27 @@ This study introduces Memory-Augmented Model Predictive Controller (MAMPC), whic
 
 The gate driver and sense scheme described in this article improves the SC performance of the GIT version of the GaN HEMT device. The post Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications appeared first on Power Electronics News .
 
-### [Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture](https://www.powerelectronicsnews.com/onsemi-elitesic-m4-moves-to-trench-sic-mosfet-architecture)
+## Electronics — 9 distinct findings, 0 high-signal
 
-**Power Electronics · Other developments · Score 6 · Power Electronics News**
+9 distinct electronics developments appeared in this time window. Highest-ranked topics: Quantum Computers Solve Weird Problems. Can Industry Use the Answers?; Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026; AMD acquires Robotec.ai to boost physical AI development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Onsemi's EliteSiC M4 shifts from planar to trench SiC MOSFETs, raising trade-offs among channel density, switching capacitance, and gate oxide reliability. The post Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture appeared first on Power Electronics News .
-
-## Electronics — 10 distinct findings, 0 high-signal
-
-10 distinct electronics developments appeared in this time window. Highest-ranked topics: Opto-TRIAC Operation and Design Guide; Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff; Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Opto-TRIAC Operation and Design Guide](https://www.eetimes.com/opto-triac-operation-and-design-guide)
+### [Quantum Computers Solve Weird Problems. Can Industry Use the Answers?](https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers)
 
 **Electronics · Other developments · Score 8 · EE Times**
 
-Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, 
-
-### [Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff](https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff)
-
-**Electronics · Other developments · Score 8 · EE Times**
-
-Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project 
+South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry Use the Answers? appeared first on EE Times .
 
 ### [Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026](https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026)
 
 **Electronics · Other developments · Score 7 · EE Times**
 
 See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared first on EE Times .
+
+### [AMD acquires Robotec.ai to boost physical AI development](https://www.eenewseurope.com/en/amd-acquires-robotec-ai-to-boost-physical-ai-development/)
+
+**Electronics · Other developments · Score 6 · eeNews Europe**
+
+AMD has acquired Polish robotics simulation specialist Robotec.ai, strengthening its position in the emerging physical AI market. The acquisition brings together Robotec.ai’s simulation technology and AMD’s computing portfolio to accelerate the development, testing, and deployment of robots and auto
 
 ## Semiconductors — 7 distinct findings, 0 high-signal
 
