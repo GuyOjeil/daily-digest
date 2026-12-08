@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-07T18:21:52.296513+00:00  
+**Generated:** 2026-12-08T03:57:50.968634+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 54 · **High-signal candidates:** 0 · **Sources reporting:** 12
+**Distinct events:** 58 · **High-signal candidates:** 0 · **Sources reporting:** 13
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -33,6 +33,12 @@ Panama’s National Energy Secretariat has instructed state-owned grid operator 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
 Australia registered 3.47 GW of small-scale solar capacity from January to November, 39% more than during the same period in 2025, while home battery installations also reached their highest monthly total since April. The post Australia’s rooftop solar market sets record with 3.47 GW in 2026 appeare
+
+### [Britain backs 12 big batteries and a pumped hydro comeback](https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback)
+
+**Energy Storage · Worth watching · Score 10 · Electrek**
+
+Britain is backing its first new pumped hydro storage projects since 1984, along with a dozen big batteries and a project to store compressed air in underground salt caverns. Together, the 16 projects could deliver up to 7.6 gigawatts (GW) of power when the grid needs it. more…
 
 ### [Founder Group plans US$100 million investment in 100MW Malaysian solar PV portfolio](https://www.pv-tech.org/founder-group-us100-million-100mw-malaysian-solar-pv-portfolio/)
 
@@ -64,16 +70,9 @@ The mission encompasses single-junction and tandem solar cells, lightweight enca
 
 China has introduced stricter grid access regulations for renewable energy and energy storage projects, establishing mandatory connection deadlines and stronger enforcement mechanisms. The rules, effective Jan. 1, 2027, also require grid operators to finance connection infrastructure and ensure nond
 
-### [Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids](https://arxiv.org/abs/2503.04908)
+## Power Systems — 13 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 9 · arXiv Systems and Control**
-
-arXiv:2503.04908v5 Announce Type: replace 
-Abstract: Distributed generators (DGs) in DC microgrids (MGs) must jointly regulate bus voltages and share the load current, typically coordinated over a communication network. Most existing distributed solutions either rely on droop mechanisms with trial-a
-
-## Power Systems — 12 distinct findings, 0 high-signal
-
-12 distinct power systems developments appeared in this time window. Highest-ranked topics: Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids; Delay-aware data center investments under flexible interconnections; PPL utilities disclose 19% cost increase for Kentucky gas-fired power project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+13 distinct power systems developments appeared in this time window. Highest-ranked topics: Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids; Delay-aware data center investments under flexible interconnections; PPL utilities disclose 19% cost increase for Kentucky gas-fired power project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids](https://arxiv.org/abs/2503.04908)
 
@@ -117,9 +116,15 @@ China's National Energy Administration has published new rules standardising how
 
 Panama’s National Energy Secretariat has instructed state-owned grid operator ETESA to prepare an auction for renewable energy projects paired with four- to six-hour battery energy storage systems (BESS), with supply scheduled to begin in January 2031. The post Panama plans 100 MW renewable energy a
 
-## Energy Storage — 4 distinct findings, 0 high-signal
+## Energy Storage — 5 distinct findings, 0 high-signal
 
-4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar; Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia; Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Britain backs 12 big batteries and a pumped hydro comeback; Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar; Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Britain backs 12 big batteries and a pumped hydro comeback](https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback)
+
+**Energy Storage · Worth watching · Score 10 · Electrek**
+
+Britain is backing its first new pumped hydro storage projects since 1984, along with a dozen big batteries and a project to store compressed air in underground salt caverns. Together, the 16 projects could deliver up to 7.6 gigawatts (GW) of power when the grid needs it. more…
 
 ### [Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar](https://www.energy-storage.news/utility-ameren-missouri-files-request-for-675mw-of-bess-and-550mw-of-solar)
 
@@ -132,13 +137,6 @@ Utility Ameren Missouri has filed a request with the Missouri Public Service Com
 **Energy Storage · Other developments · Score 8 · Energy Storage News**
 
 Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia.
-
-### [Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations](https://arxiv.org/abs/2612.07160)
-
-**Energy Storage · Other developments · Score 5 · arXiv Systems and Control**
-
-arXiv:2612.07160v1 Announce Type: new 
-Abstract: Battery energy storage systems (BESSs) can reduce electric vehicle (EV) fast-charging peaks, but conventional discharge-side sizing does not certify that the same feeder can restore the discharged energy before the next peak. This paper introduces cyc
 
 ## Control and Automation — 1 distinct findings, 0 high-signal
 
@@ -161,9 +159,9 @@ Abstract: Model predictive control (MPC) solves a constrained optimization onlin
 
 Onsemi's EliteSiC M4 shifts from planar to trench SiC MOSFETs, raising trade-offs among channel density, switching capacitance, and gate oxide reliability. The post Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture appeared first on Power Electronics News .
 
-## Electronics — 9 distinct findings, 0 high-signal
+## Electronics — 11 distinct findings, 0 high-signal
 
-9 distinct electronics developments appeared in this time window. Highest-ranked topics: Opto-TRIAC Operation and Design Guide; Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff; The year in semiconductors. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct electronics developments appeared in this time window. Highest-ranked topics: Opto-TRIAC Operation and Design Guide; Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff; The year in semiconductors. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Opto-TRIAC Operation and Design Guide](https://www.eetimes.com/opto-triac-operation-and-design-guide)
 

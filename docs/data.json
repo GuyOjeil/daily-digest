@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-07T18:21:52.296513+00:00",
+  "generated": "2026-12-08T03:57:50.968634+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-06T18:21:52.296513+00:00",
+  "window_start": "2026-12-07T03:57:50.968634+00:00",
   "stats": {
-    "events": 54,
+    "events": 58,
     "high": 0,
-    "sources_reporting": 12,
+    "sources_reporting": 13,
     "categories": 7,
-    "records_inserted": 69,
+    "records_inserted": 21,
     "fetched": 395,
     "sources_failed": 6,
     "source_checks": 37
@@ -76,6 +76,22 @@
         "Energy Storage"
       ],
       "event_id": "ac68fc823ad3",
+      "coverage": []
+    },
+    {
+      "title": "Britain backs 12 big batteries and a pumped hydro comeback",
+      "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback",
+      "source": "Electrek",
+      "category": "Energy Storage",
+      "published": "2026-12-07T23:35:49+00:00",
+      "summary": "Britain is backing its first new pumped hydro storage projects since 1984, along with a dozen big batteries and a project to store compressed air in underground salt caverns. Together, the 16 projects could deliver up to 7.6 gigawatts (GW) of power when the grid needs it. more…",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Energy Storage"
+      ],
+      "event_id": "5223766ca604",
       "coverage": []
     },
     {
@@ -156,28 +172,12 @@
       ],
       "event_id": "3c44cf142f19",
       "coverage": []
-    },
-    {
-      "title": "Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids",
-      "url": "https://arxiv.org/abs/2503.04908",
-      "source": "arXiv Systems and Control",
-      "category": "Power Systems",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2503.04908v5 Announce Type: replace \nAbstract: Distributed generators (DGs) in DC microgrids (MGs) must jointly regulate bus voltages and share the load current, typically coordinated over a communication network. Most existing distributed solutions either rely on droop mechanisms with trial-and-error gain tuning or treat the communication topology as fixed and designed separately from the controller, which can lead to suboptimal performance. We propose a dissipativity-based distributed droop-free control and communication topology co-design framework for DC MGs. The optimal operating point (the reference voltages and the current-sharing index) is obtained from a convex optimization problem, whose bound-relaxed form is solved in a distributed manner between physical neighbors, and is applied through steady-state controllers, which set the proportional current sharing at the operating point. Local controllers regulate the DG voltages, and distributed global controllers, acting thr",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Electronics"
-      ],
-      "event_id": "cb289fa5f49d",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 12,
+      "count": 13,
       "high": 0,
       "top": [
         {
@@ -272,6 +272,21 @@
             "Power Systems"
           ],
           "event_id": "0e0f7e40468b",
+          "coverage": []
+        },
+        {
+          "title": "Ameresco, Kodiak Electric Overhauling Electrical Infrastructure at US Coast Guard Base in Alaska",
+          "url": "https://www.powermag.com/ameresco-kodiak-electric-overhauling-electrical-infrastructure-at-us-coast-guard-base-in-alaska/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-07T20:53:17+00:00",
+          "summary": "The U.S. Coast Guard is investing far and wide in upgrading its electrical systems into the 21st century. The latest work almost reaches the Arctic Ocean. Energy infrastructure and microgrid developer Ameresco and Alaska’s Kodiak Electric Association will partner to modernize the electrical infrastructure at Coast Guard Base Kodiak. The $15 million project is the […] The post Ameresco, Kodiak Electric Overhauling Electrical Infrastructure at US Coast Guard Base in Alaska appeared first on POWER Magazine .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "1e13102f0582",
           "coverage": []
         },
         {
@@ -409,7 +424,7 @@
           "coverage": []
         }
       ],
-      "narrative": "12 distinct power systems developments appeared in this time window. Highest-ranked topics: Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids; Delay-aware data center investments under flexible interconnections; PPL utilities disclose 19% cost increase for Kentucky gas-fired power project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "13 distinct power systems developments appeared in this time window. Highest-ranked topics: Dissipativity-Based Droop-Free Control and Communication Topology Co-Design for Voltage Regulation and Current Sharing in DC Microgrids; Delay-aware data center investments under flexible interconnections; PPL utilities disclose 19% cost increase for Kentucky gas-fired power project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
@@ -595,6 +610,22 @@
           "coverage": []
         },
         {
+          "title": "Fate of landmark hydropower project, beset by years of delay, lands in federal court",
+          "url": "https://www.renewableenergyworld.com/hydro-power/fate-of-landmark-hydropower-project-beset-by-years-of-delay-lands-in-federal-court",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-07T20:07:00+00:00",
+          "summary": "Eversource, National Grid, and Unitil are in federal court against Hydro-Québec over $40 million related to power delivery issues in Massachusetts.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "b032082e49f8",
+          "coverage": []
+        },
+        {
           "title": "Agrivoltaics could generate 32.8 TW using 1% of global agricultural land",
           "url": "https://www.pv-magazine.com/2026/12/07/agrivoltaics-could-generate-32-8-tw-using-1-of-global-agricultural-land",
           "source": "pv magazine",
@@ -652,23 +683,6 @@
             "Renewable Energy"
           ],
           "event_id": "8fb2083a3fb2",
-          "coverage": []
-        },
-        {
-          "title": "The energy storage system surge",
-          "url": "https://www.solarpowerworldonline.com/2026/12/the-energy-storage-system-surge",
-          "source": "Solar Power World",
-          "category": "Renewable Energy",
-          "published": "2026-12-06T22:34:15+00:00",
-          "summary": "The need for affordable, reliable power is a central growth catalyst for the energy storage systems market through 2034. Solar and wind generation create a fundamental challenge for electricity systems: production does not always coincide with consumption. Storage allows utilities to absorb excess generation and release energy during periods of stronger demand. And demand is… The post The energy storage system surge appeared first on Solar Power World .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "34e74117253d",
           "coverage": []
         },
         {
@@ -840,18 +854,16 @@
           "coverage": []
         },
         {
-          "title": "FranklinWH connects Massachusetts homeowners to residential VPP",
-          "url": "https://www.solarpowerworldonline.com/2026/12/franklinwh-connects-massachusetts-homeowners-to-residential-vpp",
-          "source": "Solar Power World",
+          "title": "Lawsuit challenges new Colorado River rules over dangers to threatened Grand Canyon fish",
+          "url": "https://www.renewableenergyworld.com/hydro-power/lawsuit-challenges-new-colorado-river-rules-over-dangers-to-threatened-grand-canyon-fish",
+          "source": "Renewable Energy World",
           "category": "Renewable Energy",
-          "published": "2026-12-07T00:27:34+00:00",
-          "summary": "Some Massachusetts homeowners with FranklinWH systems may now enroll in the Connected Homes program, a residential virtual power plant (VPP) offered by the Massachusetts Municipal Wholesale Electric Company (MMWEC). Connected Homes is part of MMWEC’s NextZero initiative, a program for customers of participating municipal utilities that rewards homeowners for helping local utilities meet peak electricity… The post FranklinWH connects Massachusetts homeowners to residential VPP appeared first on Solar Power World .",
-          "score": 5,
+          "published": "2026-12-07T21:24:37+00:00",
+          "summary": "An environmental nonprofit sued the Bureau of Reclamation and the U.S. Fish and Wildlife Service in Las Vegas, claiming new Colorado River rules threaten fish in the Grand Canyon.",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "0bda8ebaea38",
+          "interests": [],
+          "event_id": "2bcb1d1ec00b",
           "coverage": []
         }
       ],
@@ -859,9 +871,25 @@
     },
     {
       "name": "Energy Storage",
-      "count": 4,
+      "count": 5,
       "high": 0,
       "top": [
+        {
+          "title": "Britain backs 12 big batteries and a pumped hydro comeback",
+          "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-07T23:35:49+00:00",
+          "summary": "Britain is backing its first new pumped hydro storage projects since 1984, along with a dozen big batteries and a project to store compressed air in underground salt caverns. Together, the 16 projects could deliver up to 7.6 gigawatts (GW) of power when the grid needs it. more…",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "5223766ca604",
+          "coverage": []
+        },
         {
           "title": "Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar",
           "url": "https://www.energy-storage.news/utility-ameren-missouri-files-request-for-675mw-of-bess-and-550mw-of-solar",
@@ -893,24 +921,25 @@
           ],
           "event_id": "da6d38095ac4",
           "coverage": []
-        },
-        {
-          "title": "Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations",
-          "url": "https://arxiv.org/abs/2612.07160",
-          "source": "arXiv Systems and Control",
-          "category": "Energy Storage",
-          "published": "2026-12-07T05:00:00+00:00",
-          "summary": "arXiv:2612.07160v1 Announce Type: new \nAbstract: Battery energy storage systems (BESSs) can reduce electric vehicle (EV) fast-charging peaks, but conventional discharge-side sizing does not certify that the same feeder can restore the discharged energy before the next peak. This paper introduces cyclic storage absorption capacity (CSAC), the maximum energy that a radial feeder can restore to a BESS at a candidate bus over a prescribed recovery window while satisfying voltage, branch, transformer, and converter limits. Under lossless LinDistFlow assumptions, the hourly admissible charging interval is obtained in closed form over the full monitored bus set, yielding a background-feasibility gate and a duty-conditioned recovery certificate. On the IEEE 33-bus feeder, identical 0.5-MW hardware yields CSAC values from 3.800 to 2.660 MWh depending on electrical location. A 2.821-MWh station-driven duty is recoverable at charger-limited and transition buses but infeasible at a voltage-limited",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "fbabf3addc77",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Britain backs 12 big batteries and a pumped hydro comeback",
+          "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-07T23:35:49+00:00",
+          "summary": "Britain is backing its first new pumped hydro storage projects since 1984, along with a dozen big batteries and a project to store compressed air in underground salt caverns. Together, the 16 projects could deliver up to 7.6 gigawatts (GW) of power when the grid needs it. more…",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "5223766ca604",
+          "coverage": []
+        },
         {
           "title": "Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar",
           "url": "https://www.energy-storage.news/utility-ameren-missouri-files-request-for-675mw-of-bess-and-550mw-of-solar",
@@ -972,7 +1001,7 @@
           "coverage": []
         }
       ],
-      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar; Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia; Cyclic Storage Absorption Capacity Bounds for Feeder-Constrained BESS Sizing in EV Fast-Charging Stations. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Britain backs 12 big batteries and a pumped hydro comeback; Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar; Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Control and Automation",
@@ -1056,7 +1085,7 @@
     },
     {
       "name": "Electronics",
-      "count": 9,
+      "count": 11,
       "high": 0,
       "top": [
         {
@@ -1152,6 +1181,19 @@
           "coverage": []
         },
         {
+          "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+          "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-07T20:30:22+00:00",
+          "summary": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "66711669fde9",
+          "coverage": []
+        },
+        {
           "title": "More Power, Less Current: Why Automakers Are Exploring 48V Architectures",
           "url": "https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures",
           "source": "EE Times",
@@ -1208,6 +1250,19 @@
           "coverage": []
         },
         {
+          "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
+          "url": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-07T19:00:00+00:00",
+          "summary": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "7230af963945",
+          "coverage": []
+        },
+        {
           "title": "IBM Calls for Immediate Action on Post-Quantum Security",
           "url": "https://www.eenewseurope.com/en/ibm-calls-for-immediate-action-on-post-quantum-security/",
           "source": "eeNews Europe",
@@ -1234,7 +1289,7 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Opto-TRIAC Operation and Design Guide; Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff; The year in semiconductors. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Opto-TRIAC Operation and Design Guide; Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff; The year in semiconductors. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1314,7 +1369,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-07T18:22:00.074557+00:00",
+      "last_success": "2026-12-08T03:57:57.420525+00:00",
       "error": ""
     },
     {
@@ -1323,7 +1378,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-07T18:22:19.928710+00:00",
+      "last_success": "2026-12-08T03:58:09.257320+00:00",
       "error": ""
     },
     {
@@ -1332,7 +1387,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:56.160629+00:00",
+      "last_success": "2026-12-08T03:57:53.971291+00:00",
       "error": ""
     },
     {
@@ -1341,7 +1396,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:55.901117+00:00",
+      "last_success": "2026-12-08T03:57:53.751266+00:00",
       "error": ""
     },
     {
@@ -1350,7 +1405,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:55.150468+00:00",
+      "last_success": "2026-12-08T03:57:53.068706+00:00",
       "error": ""
     },
     {
@@ -1359,7 +1414,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:54.915744+00:00",
+      "last_success": "2026-12-08T03:57:52.767764+00:00",
       "error": ""
     },
     {
@@ -1368,7 +1423,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:59.555468+00:00",
+      "last_success": "2026-12-08T03:57:56.931429+00:00",
       "error": ""
     },
     {
@@ -1377,7 +1432,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:52.662129+00:00",
+      "last_success": "2026-12-08T03:57:51.309348+00:00",
       "error": ""
     },
     {
@@ -1386,7 +1441,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:59.220669+00:00",
+      "last_success": "2026-12-08T03:57:56.628063+00:00",
       "error": ""
     },
     {
@@ -1395,7 +1450,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:58.676632+00:00",
+      "last_success": "2026-12-08T03:57:56.179679+00:00",
       "error": ""
     },
     {
@@ -1404,7 +1459,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:22:01.198391+00:00",
+      "last_success": "2026-12-08T03:57:58.760180+00:00",
       "error": ""
     },
     {
@@ -1413,7 +1468,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-07T18:22:01.101236+00:00",
+      "last_success": "2026-12-08T03:57:58.659117+00:00",
       "error": ""
     },
     {
@@ -1422,7 +1477,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:55.620974+00:00",
+      "last_success": "2026-12-08T03:57:53.473144+00:00",
       "error": ""
     },
     {
@@ -1431,7 +1486,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-07T18:22:13.121056+00:00",
+      "last_success": "2026-12-08T03:58:02.535693+00:00",
       "error": ""
     },
     {
@@ -1440,7 +1495,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:52.983221+00:00",
+      "last_success": "2026-12-08T03:57:51.519313+00:00",
       "error": ""
     },
     {
@@ -1449,7 +1504,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-07T18:22:08.579064+00:00",
+      "last_success": "2026-12-08T03:57:59.208754+00:00",
       "error": ""
     },
     {
@@ -1458,7 +1513,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:59.555456+00:00",
+      "last_success": "2026-12-08T03:57:56.931411+00:00",
       "error": ""
     },
     {
@@ -1467,7 +1522,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:58.020533+00:00",
+      "last_success": "2026-12-08T03:57:55.621445+00:00",
       "error": ""
     },
     {
@@ -1476,7 +1531,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:53.606461+00:00",
+      "last_success": "2026-12-08T03:57:51.905367+00:00",
       "error": ""
     },
     {
@@ -1485,7 +1540,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-07T18:22:16.480974+00:00",
+      "last_success": "2026-12-08T03:58:05.906256+00:00",
       "error": ""
     },
     {
@@ -1494,7 +1549,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:57.322844+00:00",
+      "last_success": "2026-12-08T03:57:55.089795+00:00",
       "error": ""
     },
     {
@@ -1503,7 +1558,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:54.446336+00:00",
+      "last_success": "2026-12-08T03:57:52.340347+00:00",
       "error": ""
     },
     {
@@ -1512,7 +1567,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:22:00.611820+00:00",
+      "last_success": "2026-12-08T03:57:58.458153+00:00",
       "error": ""
     },
     {
@@ -1521,7 +1576,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:52.780602+00:00",
+      "last_success": "2026-12-08T03:57:51.393439+00:00",
       "error": ""
     },
     {
@@ -1530,7 +1585,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:54.109760+00:00",
+      "last_success": "2026-12-08T03:57:52.136700+00:00",
       "error": ""
     },
     {
@@ -1539,7 +1594,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:59.733717+00:00",
+      "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": ""
     },
     {
@@ -1548,7 +1603,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:57.721043+00:00",
+      "last_success": "2026-12-08T03:57:55.352495+00:00",
       "error": ""
     },
     {
@@ -1557,7 +1612,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:22:00.467088+00:00",
+      "last_success": "2026-12-08T03:57:58.279746+00:00",
       "error": ""
     },
     {
@@ -1566,7 +1621,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:59.554529+00:00",
+      "last_success": "2026-12-08T03:57:56.930481+00:00",
       "error": ""
     },
     {
@@ -1575,7 +1630,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:53.455155+00:00",
+      "last_success": "2026-12-08T03:57:51.798231+00:00",
       "error": ""
     },
     {
@@ -1584,7 +1639,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-07T18:21:58.361567+00:00",
+      "last_success": "2026-12-08T03:57:55.887613+00:00",
       "error": ""
     },
     {
@@ -1592,7 +1647,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 38,
+      "failures": 39,
       "last_success": "2026-11-26T17:28:54.020412+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1601,7 +1656,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 2,
+      "failures": 3,
       "last_success": "2026-12-07T01:41:20.565363+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -1642,44 +1697,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "stories": [
       {
-        "title": "The energy storage system surge",
-        "url": "https://www.solarpowerworldonline.com/2026/12/the-energy-storage-system-surge",
-        "source": "Solar Power World",
-        "category": "Renewable Energy",
-        "published": "2026-12-06T22:34:15+00:00"
-      },
-      {
-        "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today",
-        "url": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650",
-        "source": "Utility Dive",
-        "category": "Power Systems",
-        "published": "2026-12-06T11:10:41+00:00"
-      },
-      {
-        "title": "‘Standalone PV is pretty much dead in Germany’",
-        "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany",
+        "title": "OneHo launches home batteries with up to 24 kWh storage, 12 kW solar input",
+        "url": "https://www.pv-magazine.com/2026/12/07/oneho-launches-home-batteries-with-up-to-24-kwh-storage-12-kw-solar-input",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-05T10:00:00+00:00"
+        "published": "2026-12-07T08:22:43+00:00"
       },
       {
-        "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
-        "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes",
+        "title": "China unveils new rules to streamline grid access for renewables",
+        "url": "https://www.pv-tech.org/china-nea-rules-standardise-grid-connections-renewables-solar/",
+        "source": "PV Tech",
+        "category": "Renewable Energy",
+        "published": "2026-12-07T16:22:36+00:00"
+      },
+      {
+        "title": "Panama plans 100 MW renewable energy auction with mandatory storage",
+        "url": "https://www.pv-magazine.com/2026/12/07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-05T09:00:00+00:00"
+        "published": "2026-12-07T10:03:04+00:00"
       },
       {
-        "title": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
-        "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike",
+        "title": "Australia’s rooftop solar market sets record with 3.47 GW in 2026",
+        "url": "https://www.pv-magazine.com/2026/12/07/australias-rooftop-solar-market-sets-record-with-3-47-gw-in-2026",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-07T07:45:00+00:00"
+      },
+      {
+        "title": "Britain backs 12 big batteries and a pumped hydro comeback",
+        "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback",
         "source": "Electrek",
         "category": "Energy Storage",
-        "published": "2026-12-06T14:56:06+00:00"
+        "published": "2026-12-07T23:35:49+00:00"
       }
     ]
   }
