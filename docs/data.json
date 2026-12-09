@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-09T01:07:53.878631+00:00",
+  "generated": "2026-12-09T04:30:36.153559+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-08T01:07:53.878631+00:00",
+  "window_start": "2026-12-08T04:30:36.153559+00:00",
   "stats": {
-    "events": 56,
+    "events": 72,
     "high": 1,
-    "sources_reporting": 14,
-    "categories": 6,
-    "records_inserted": 22,
-    "fetched": 360,
-    "sources_failed": 6,
+    "sources_reporting": 19,
+    "categories": 7,
+    "records_inserted": 52,
+    "fetched": 395,
+    "sources_failed": 5,
     "source_checks": 37
   },
   "top": [
@@ -42,6 +42,22 @@
         "Energy Storage"
       ],
       "event_id": "11842b81a0db",
+      "coverage": []
+    },
+    {
+      "title": "Maybe GM Is Right About Those Manganese-Rich EV Batteries After All",
+      "url": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
+      "source": "CleanTechnica",
+      "category": "Renewable Energy",
+      "published": "2026-12-09T01:39:39+00:00",
+      "summary": "Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About Those Manganese-Rich EV Batteries After All appeared first on CleanTechnica .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Energy Storage",
+        "Research"
+      ],
+      "event_id": "8a4e51f97ba8",
       "coverage": []
     },
     {
@@ -123,6 +139,22 @@
       "coverage": []
     },
     {
+      "title": "New solar certification options emerge for the U.S. market",
+      "url": "https://www.solarpowerworldonline.com/2026/12/new-solar-certification-options-emerge-for-the-u-s-market",
+      "source": "Solar Power World",
+      "category": "Renewable Energy",
+      "published": "2026-12-09T01:47:47+00:00",
+      "summary": "The Renewable Energy Test Center (RETC) is expanding its role in the solar industry’s product certification landscape, offering manufacturers a new pathway to demonstrate product safety compliance and bring technologies to the U.S. market. The Fremont, California-based testing laboratory, part of the VDE Group, recently expanded its certification capabilities after receiving recognition from the Occupational… The post New solar certification options emerge for the U.S. market appeared first on Solar Power World .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Research"
+      ],
+      "event_id": "504e677ee75e",
+      "coverage": []
+    },
+    {
       "title": "REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions",
       "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
       "source": "CleanTechnica",
@@ -137,43 +169,12 @@
       ],
       "event_id": "a1334cf1876d",
       "coverage": []
-    },
-    {
-      "title": "JA launches European sales of 25.5% efficient back-contact modules",
-      "url": "https://www.pv-tech.org/ja-back-contact-pv-module-hypergen-european-launch/",
-      "source": "PV Tech",
-      "category": "Renewable Energy",
-      "published": "2026-12-08T17:49:01+00:00",
-      "summary": "Chinese PV manufacturer JA has opened European sales of its ‘HyperGen Pro’ back-contact module series, the company's first major commercial offering using BC technology.",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "063f3e32b047",
-      "coverage": []
-    },
-    {
-      "title": "Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage",
-      "url": "https://www.pv-magazine.com/2026/12/08/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-08T13:00:00+00:00",
-      "summary": "8SOL plans to combine a 512 MWp solar plant, a 57.6 MW/228.6 MWh battery system, goat farming and 70 hectares of crops in a $293.5 million project in Colombia. The post Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "0fd0bcd4283f",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 7,
+      "count": 13,
       "high": 1,
       "top": [
         {
@@ -284,6 +285,68 @@
           "coverage": []
         },
         {
+          "title": "The Northeast is well-prepared for expected winter electricity demand, NPCC finds",
+          "url": "https://www.power-eng.com/gas/the-northeast-is-well-prepared-for-expected-winter-electricity-demand-npcc-finds",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-09T01:15:00+00:00",
+          "summary": "The Northeast Power Coordinating Council (NPCC) forecasts sufficient electricity supply for winter 2026-2027 across New York, New England, and Canada, despite potential demand spikes.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "7f7ab8f2fe15",
+          "coverage": []
+        },
+        {
+          "title": "GE Vernova’s new aeroderivative packages for Canadian utility will support retirement of oil-fired plant",
+          "url": "https://www.power-eng.com/gas/turbines/ge-vernovas-new-aeroderivative-packages-for-canadian-utility-will-support-retirement-of-oil-fired-plant",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-09T01:00:00+00:00",
+          "summary": "GE Vernova secured a contract with Newfoundland and Labrador Hydro to supply three LM6000VELOX units for a new power plant in Newfoundland, adding 150 MW of backup power by 2029.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "f80aae5662af",
+          "coverage": []
+        },
+        {
+          "title": "Identification of stability prone electric power system conditions with a dynamic security assessment tool",
+          "url": "https://arxiv.org/abs/2612.12773v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-08T09:07:08+00:00",
+          "summary": "System operators play a key role in maintaining the secure and reliable operation of modern power systems. However, increasing electricity demand, the integration of renewable energy sources, and changes in electricity market structures have gradually reduced system resilience to contingencies. As a result, the need for online monitoring of dynamic stability has increased, since conventional offline studies based on assumed worst case scenarios may fail to identify the actual most critical operating states. This paper presents a new tool for dynamic security assessment of the Slovenian power system. The tool is based on a dynamic model comprising a detailed representation of the Slovenian high voltage network and a simplified equivalent of neighboring countries. For online application, the model is automatically initialized using data from the energy management system, while steady-state accuracy is verified against field measurements. Once validated, automated simulations are performe",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "1357137e5b55",
+          "coverage": []
+        },
+        {
+          "title": "Dynamic Security Assessment of the Slovenian Electric Power System",
+          "url": "https://arxiv.org/abs/2612.12768v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-08T09:06:08+00:00",
+          "summary": "The increasing penetration of dispersed and often unpredictable renewable energy sources, combined with the stochastic behaviour of electricity markets, poses daily challenges to the stability of modern electric power systems. This paper addresses this issue by presenting a dynamic security assessment of the Slovenian electric power system, with a focus on its dynamic stability properties. The proposed tool gathers information about arbitrary, including real-time, operational states of the power system and feeds this data into a specially developed model. The model's structure and the steps required to ensure an accurate representation of the real network are outlined. Using this model, key indices relevant for transient, frequency, and small signal stability are calculated. These indices provide a comprehensive assessment of the system's ability to maintain stability under various operating conditions and disturbances. Results are displayed in an intuitive graphic, giving system opera",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "da0ec2f31629",
+          "coverage": []
+        },
+        {
           "title": "GE Vernova Will Supply Aeroderivative Units for New Canadian Power Plant",
           "url": "https://www.powermag.com/ge-vernova-will-supply-aeroderivative-units-for-new-canadian-power-plant/",
           "source": "POWER Magazine",
@@ -312,6 +375,38 @@
           "coverage": []
         },
         {
+          "title": "Outage Analysis of Multiuser FAS--NOMA With Spatially Correlated Ports and Practical Impairments",
+          "url": "https://arxiv.org/abs/2612.11245",
+          "source": "arXiv Signal Processing",
+          "category": "Power Systems",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "arXiv:2612.11245v1 Announce Type: new \nAbstract: Fluid antenna systems (FASs) improve link reliability by selecting a favorable port within a compact spatial region using a single radio-frequency chain. This paper analyzes the outage performance of multiuser downlink non-orthogonal multiple access (NOMA) in which each user employs an FAS with spatially correlated Rayleigh-fading ports. We first consider ideal operation with perfect port selection and successive interference cancellation (SIC). We derive an exact multidimensional integral for the cumulative distribution function (CDF) of the selected port gain and develop a calibrated Gaussian-copula approximation. The outage analysis accounts for every decoding stage required by each user and establishes the corresponding feasibility conditions. At high signal-to-noise ratios, the diversity order equals the number of ports when the spatial covariance matrix is nonsingular, and spatial correlation affects the asymptotic outage coefficie",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Electronics"
+          ],
+          "event_id": "2cd49c781e9d",
+          "coverage": []
+        },
+        {
+          "title": "Morphing-Triggered Two-Timescale Hybrid Beamforming for Flexible Intelligent Metasurfaces",
+          "url": "https://arxiv.org/abs/2612.09690",
+          "source": "arXiv Signal Processing",
+          "category": "Power Systems",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "arXiv:2612.09690v1 Announce Type: new \nAbstract: Shape changes in flexible intelligent metasurfaces (FIMs) consume transmission time, so the geometry with the highest gross rate may not maximize the delivered rate. We propose a causal two-timescale hybrid-beamforming controller that combines a shape-conditioned radio-frequency (RF) library, fast digital precoding, and an overhead-aware trigger with a relative (dimensionless) margin. Each transition costs its mechanical delay plus the effective channel state information (CSI) reacquisition time. Against a fixed-period schedule that is likewise given one validation-selected parameter, the scheme gains 0.164 bit/s/Hz at 20 km/h over 3,000 paired trajectories (95% confidence interval: [0.150, 0.178]). Omitting the overhead term instead costs 0.621 bit/s/Hz at high latency, delimiting the regime where a periodic schedule is preferable.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Electronics"
+          ],
+          "event_id": "6c7d459bde44",
+          "coverage": []
+        },
+        {
           "title": "Securing Uranium Supply to Support Future Nuclear Power",
           "url": "https://www.powermag.com/securing-uranium-supply-to-support-future-nuclear-power/",
           "source": "POWER Magazine",
@@ -325,11 +420,11 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct power systems developments appeared in this time window. Highest-ranked topics: DC Circuit rejects DOE bid to overturn Campbell coal plant decision; TXU Energy taps Enphase for battery-based retail choice plan; Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "13 distinct power systems developments appeared in this time window. Highest-ranked topics: DC Circuit rejects DOE bid to overturn Campbell coal plant decision; TXU Energy taps Enphase for battery-based retail choice plan; Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 24,
+      "count": 28,
       "high": 0,
       "top": [
         {
@@ -349,6 +444,22 @@
           "coverage": []
         },
         {
+          "title": "Maybe GM Is Right About Those Manganese-Rich EV Batteries After All",
+          "url": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-09T01:39:39+00:00",
+          "summary": "Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About Those Manganese-Rich EV Batteries After All appeared first on CleanTechnica .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage",
+            "Research"
+          ],
+          "event_id": "8a4e51f97ba8",
+          "coverage": []
+        },
+        {
           "title": "Chile to combine solar, batteries, green hydrogen for data center backup",
           "url": "https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup",
           "source": "pv magazine",
@@ -362,22 +473,6 @@
             "Energy Storage"
           ],
           "event_id": "6147e867970d",
-          "coverage": []
-        },
-        {
-          "title": "What it takes to build bankable solar-plus-storage projects in Europe",
-          "url": "https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-08T10:30:00+00:00",
-          "summary": "Experts speaking at pv magazine Week Europe 2026 highlighted the growing importance of co-located solar and storage projects in European electricity markets. Grid connection constraints, contractual complexity, technical design choices and increasingly demanding financing requirements are shaping the development of hybrid projects in Germany, Great Britain and Spain. The post What it takes to build bankable solar-plus-storage projects in Europe appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "287c0d61ece0",
           "coverage": []
         }
       ],
@@ -396,6 +491,22 @@
             "Energy Storage"
           ],
           "event_id": "11842b81a0db",
+          "coverage": []
+        },
+        {
+          "title": "Maybe GM Is Right About Those Manganese-Rich EV Batteries After All",
+          "url": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-09T01:39:39+00:00",
+          "summary": "Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About Those Manganese-Rich EV Batteries After All appeared first on CleanTechnica .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage",
+            "Research"
+          ],
+          "event_id": "8a4e51f97ba8",
           "coverage": []
         },
         {
@@ -459,6 +570,22 @@
             "Renewable Energy"
           ],
           "event_id": "abe453267e5b",
+          "coverage": []
+        },
+        {
+          "title": "New solar certification options emerge for the U.S. market",
+          "url": "https://www.solarpowerworldonline.com/2026/12/new-solar-certification-options-emerge-for-the-u-s-market",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-12-09T01:47:47+00:00",
+          "summary": "The Renewable Energy Test Center (RETC) is expanding its role in the solar industry’s product certification landscape, offering manufacturers a new pathway to demonstrate product safety compliance and bring technologies to the U.S. market. The Fremont, California-based testing laboratory, part of the VDE Group, recently expanded its certification capabilities after receiving recognition from the Occupational… The post New solar certification options emerge for the U.S. market appeared first on Solar Power World .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "504e677ee75e",
           "coverage": []
         },
         {
@@ -619,6 +746,22 @@
           "coverage": []
         },
         {
+          "title": "Atmospheric graph for wind power forecasting",
+          "url": "https://arxiv.org/abs/2612.13395v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Renewable Energy",
+          "published": "2026-12-08T15:47:45+00:00",
+          "summary": "Graph neural networks (GNNs) have emerged as a powerful approach for wind power forecasting, with state-of-the-art methods typically representing the wind farm as a graph. However, these approaches generally require turbine-level sensing, where each turbine is equipped with dedicated sensors to capture local atmospheric conditions. In this study, we propose an atmospheric graph constructed from weather sensors shared across the wind farm, without the need for turbine- specific instrumentation. The proposed technique is best suited for relatively small wind farms and predicts power generation at hourly resolution for horizons of up to 36 hours.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Electronics"
+          ],
+          "event_id": "0612a395669c",
+          "coverage": []
+        },
+        {
           "title": "Brazil and China extend solar industry cooperation agreement for five years",
           "url": "https://www.pv-magazine.com/2026/12/08/brazil-and-china-extend-solar-industry-cooperation-agreement-for-five-years",
           "source": "pv magazine",
@@ -744,6 +887,22 @@
           "coverage": []
         },
         {
+          "title": "Doping-controlled bulk photovoltaic effect in noncentrosymmetric two-dimensional semiconductors",
+          "url": "https://arxiv.org/abs/2612.13149v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Renewable Energy",
+          "published": "2026-12-08T13:17:44+00:00",
+          "summary": "Chemical substitution provides a promising route to engineer nonlinear photocurrents in noncentrosymmetric materials, yet its influence on the distinct microscopic mechanisms governing shift and injection currents remains insufficiently understood. Here, we systematically investigate the bulk photovoltaic responses of two-dimensional Cu$_{2-x}$Ag$_x$Bi$_2$S$_4$ using first-principles calculations. We demonstrate that isovalent Ag substitution substantially modifies both shift and circular injection currents, accompanied by pronounced redshifts of their spectral peaks. At $x=0.4$, the shift current conductivity reaches $778.3~μ\\mathrm{A}/\\mathrm{V}^2$ at $0.17~\\mathrm{eV}$, representing an $86.4\\%$ enhancement over the pristine monolayer, while the injection current increases by $33.1\\%$ to $60.1\\times10^9~\\mathrm{A}\\,\\mathrm{V}^{-2}\\,\\mathrm{s}^{-1}$. Momentum-resolved analyses reveal that both enhancements originate predominantly from strengthened positive contributions near the Brill",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors"
+          ],
+          "event_id": "12ac8dd9ede1",
+          "coverage": []
+        },
+        {
           "title": "SSI joins ResponsibleGlass amid growing demand for robust solar module recycling",
           "url": "https://www.pv-tech.org/ssi-joins-responsibleglass-growind-demand-robust-solar-module-recycling/",
           "source": "PV Tech",
@@ -759,11 +918,11 @@
           "coverage": []
         }
       ],
-      "narrative": "24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australia’s rooftop solar installations hit record 3.47 GW through November; Chile to combine solar, batteries, green hydrogen for data center backup; What it takes to build bankable solar-plus-storage projects in Europe. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "28 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australia’s rooftop solar installations hit record 3.47 GW through November; Maybe GM Is Right About Those Manganese-Rich EV Batteries After All; Chile to combine solar, batteries, green hydrogen for data center backup. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 8,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -924,6 +1083,22 @@
           "coverage": []
         },
         {
+          "title": "Cyber-Physical Resilience Planning of EV Fast Charging Feeders with Distributed BESS Adequacy under Control Latency and Readiness Requirements",
+          "url": "https://arxiv.org/abs/2612.13447v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Energy Storage",
+          "published": "2026-12-08T16:14:56+00:00",
+          "summary": "When fast charging load is large and network constrained, the time needed to restore trusted corrective control becomes a resource planning parameter. Until control is restored, a degraded charging command acts on the feeder as a demand deviation that installed resources must absorb, and those resources must then be replenished before the next event. Grid aware charging studies assume corrective flexibility is available, cyber resilience studies optimize detection, mitigation or control restoration and storage supported charging studies dispatch a resource of given size, so none sizes storage for this interval. A two stage robust planning model is formulated in which bounded control layer deviations, a finite corrective control latency and a post event readiness requirement determine site specific battery power and energy under feeder voltage, thermal and substation limits. Installed power stops responding to latency once the instantaneous support requirement is set, whereas installed ",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "1608a73b19b4",
+          "coverage": []
+        },
+        {
           "title": "Sonnen USA CEO: German insolvency ‘quite tragic’ but US business is ‘stronger than ever’",
           "url": "https://www.energy-storage.news/sonnen-usa-ceo-german-insolvency-quite-tragic-but-us-business-is-stronger-than-ever",
           "source": "Energy Storage News",
@@ -937,7 +1112,47 @@
           "coverage": []
         }
       ],
-      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maine launches first competitive energy storage solicitation for 360MW of BESS; The rise of sodium-ion for BESS applications: technology, market and bankability outlook; Brazil’s government awards 3GW of battery storage power in first-ever auctions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maine launches first competitive energy storage solicitation for 360MW of BESS; The rise of sodium-ion for BESS applications: technology, market and bankability outlook; Brazil’s government awards 3GW of battery storage power in first-ever auctions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Control and Automation",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "Robust Heterogeneous Multi-Kernel Maximum Correntropy Unscented Kalman Filter for Nonlinear Control Systems under Non-Gaussian Noises",
+          "url": "https://arxiv.org/abs/2612.09763",
+          "source": "arXiv Signal Processing",
+          "category": "Control and Automation",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "arXiv:2612.09763v1 Announce Type: new \nAbstract: While multi-kernel correntropy, as a powerful local similarity measure, has demonstrated superior robustness against non-Gaussian noise and outliers, existing approaches are limited by their reliance on homogeneous kernels and suboptimal treatment of free coefficients. To address this gap, this paper introduces the concept of heterogeneous multi-kernel correntropy (HMKC), which employs a mixture of two Gaussian-Versoria functions with flexible, non-zero mean values as its kernel. Building on this criterion, we propose a unified unscented Kalman filter (UKF) framework, the robust heterogeneous multi-kernel maximum correntropy UKF (R-HMKMC-UKF), designed to enhance both estimation performance and numerical stability, thereby providing reliable state estimates for state-feedback control. The framework incorporates an enhanced particle swarm optimization algorithm to calculate and select free coefficients automatically. Simultaneously, to en",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "d8dcb40a20af",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Robust Heterogeneous Multi-Kernel Maximum Correntropy Unscented Kalman Filter for Nonlinear Control Systems under Non-Gaussian Noises",
+          "url": "https://arxiv.org/abs/2612.09763",
+          "source": "arXiv Signal Processing",
+          "category": "Control and Automation",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "arXiv:2612.09763v1 Announce Type: new \nAbstract: While multi-kernel correntropy, as a powerful local similarity measure, has demonstrated superior robustness against non-Gaussian noise and outliers, existing approaches are limited by their reliance on homogeneous kernels and suboptimal treatment of free coefficients. To address this gap, this paper introduces the concept of heterogeneous multi-kernel correntropy (HMKC), which employs a mixture of two Gaussian-Versoria functions with flexible, non-zero mean values as its kernel. Building on this criterion, we propose a unified unscented Kalman filter (UKF) framework, the robust heterogeneous multi-kernel maximum correntropy UKF (R-HMKMC-UKF), designed to enhance both estimation performance and numerical stability, thereby providing reliable state estimates for state-feedback control. The framework incorporates an enhanced particle swarm optimization algorithm to calculate and select free coefficients automatically. Simultaneously, to en",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "d8dcb40a20af",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Robust Heterogeneous Multi-Kernel Maximum Correntropy Unscented Kalman Filter for Nonlinear Control Systems under Non-Gaussian Noises. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -983,7 +1198,7 @@
     },
     {
       "name": "Electronics",
-      "count": 9,
+      "count": 13,
       "high": 0,
       "top": [
         {
@@ -1105,6 +1320,66 @@
           "coverage": []
         },
         {
+          "title": "A Wideband Fully-Analog Multi-Antenna Transmitter",
+          "url": "https://arxiv.org/abs/2612.10839",
+          "source": "arXiv Signal Processing",
+          "category": "Electronics",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "arXiv:2612.10839v1 Announce Type: new \nAbstract: We present a wideband fully-analog $N$-antenna transmitter which, in the idealized case, completely emulates the functionality of the idealized wideband fully-digital transmitter employing orthogonal frequency-division multiplexing (OFDM). Hence, in the idealized case, from the receivers' point of view, the two transmitters are indistinguishable. The proposed fully-analog transmitter does not utilize any radio-frequency (RF) chains. Instead, a single-tone source, via a single power amplifier (PA), feeds a tunable passive network composed of one tunable reactance and one phase shifter per antenna branch, and a single tunable susceptance for the entire network. The data in the proposed transmitter enter through its settings: the amplitude of the single-tone source, the $N$ reactances, the $N$ phase shifts, and the single susceptance; in total $2N+2$ settings, which are all held fixed during one hold interval, i.e., one OFDM sample interval",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "22b1ff067c03",
+          "coverage": []
+        },
+        {
+          "title": "VORTEX: VLSI Architectures for Efficient FPGA Realization of Optimized DPD Recurrent Units",
+          "url": "https://arxiv.org/abs/2612.10835",
+          "source": "arXiv Signal Processing",
+          "category": "Electronics",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "arXiv:2612.10835v1 Announce Type: new \nAbstract: Power amplifiers (PAs) must run near saturationto be power-efficient, but this causes nonlinear distortion that degrades signal quality and leaks energy into adjacent chan?nels. Digital predistortion (DPD) compensates for it, yet neural network-based DPD on resource-constrained hardware must balance linearization performance against computational cost. To meet this requirement, this paper presents the VORTEX framework, which maps two optimized recurrent units for DPD, the modulated recurrent unit (MRU) and the circulant recurrent unit (CRU), onto fixed-point VLSI architectures for efficient implementation. Both units operate on phase-normalized inputs and hidden states augmented with real-valued envelope states. The MRU uses a dynamic sigmoid gate for input-adaptive update modulation together with a lightweight static memory component. The CRU replaces the dense input projection with a block-circulant parametrization followed by a dense ",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "03df808ace8a",
+          "coverage": []
+        },
+        {
+          "title": "Constant-Modulus Phase-Quantized MUSIC for Direction-of-Arrival Estimation",
+          "url": "https://arxiv.org/abs/2612.09644",
+          "source": "arXiv Signal Processing",
+          "category": "Electronics",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "arXiv:2612.09644v1 Announce Type: new \nAbstract: Direction-of-Arrival (DoA) estimation is a fundamental topic in array signal processing with wide applications. Recent advances in large-scale antenna arrays enable increasingly high angular resolution, but its fully digital implementation suffers from excessive hardware and power costs. Phased arrays with low-resolution phase shifters offer a power-efficient solution but impose constant-modulus and coarse phase-quantized constraints, introducing nonlinear distortion that breaks the linear subspace assumption of conventional DoA estimation methods like multiple signal classification (MUSIC). This paper presents a phase-quantized MUSIC (PQ-MUSIC) algorithm under few-bit phase quantization and derives a performance analysis. Using the Bussgang theorem and a classical series expansion for Gaussian signals through memoryless nonlinearities, we characterize the nonlinear distortion covariance matrix and reveal an asymptotic subspace decomposi",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "ac04c2b7475e",
+          "coverage": []
+        },
+        {
+          "title": "MiLAC Precoding with Multi-Level Power Constraints and Circuit Awareness",
+          "url": "https://arxiv.org/abs/2612.08721",
+          "source": "arXiv Signal Processing",
+          "category": "Electronics",
+          "published": "2026-12-08T05:00:00+00:00",
+          "summary": "arXiv:2612.08721v1 Announce Type: new \nAbstract: Microwave linear analog computers (MiLACs) have emerged as a promising approach for analog-domain signal processing and are attractive for multiuser communication precoding. Unlike conventional wireless systems that realize analog precoding using radio-frequency phase shifters or switches, MiLACs can potentially provide more flexible analog processing through reconfigurable multiport microwave networks. Nevertheless, their capabilities and limitations under realistic hardware constraints remain underexplored. To address this gap, this paper studies a MiLAC-based multiuser communication system under practical per-radio frequency chain and per-antenna power constraints while considering the circuit realizability of the underlying MiLAC components. We first develop two optimization algorithms for designing the MiLAC precoder under these constraints for both fully connected and partially connected architectures. Next, based on a series-paral",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "48e033152aa7",
+          "coverage": []
+        },
+        {
           "title": "US blacklists Megaspeed and six other Asian companies",
           "url": "https://www.eenewseurope.com/en/us-blacklists-megaspeed/",
           "source": "eeNews Europe",
@@ -1157,7 +1432,7 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Quantum Computers Solve Weird Problems. Can Industry Use the Answers?; OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips; AMD acquires Robotec.ai to boost physical AI development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "13 distinct electronics developments appeared in this time window. Highest-ranked topics: Quantum Computers Solve Weird Problems. Can Industry Use the Answers?; OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips; AMD acquires Robotec.ai to boost physical AI development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1327,7 +1602,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:01.080878+00:00",
+      "last_success": "2026-12-09T04:30:43.463850+00:00",
       "error": ""
     },
     {
@@ -1336,7 +1611,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:38.595553+00:00",
+      "last_success": "2026-12-09T04:30:57.159324+00:00",
       "error": ""
     },
     {
@@ -1345,7 +1620,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:56.275595+00:00",
+      "last_success": "2026-12-09T04:30:38.679909+00:00",
       "error": ""
     },
     {
@@ -1354,7 +1629,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:56.882431+00:00",
+      "last_success": "2026-12-09T04:30:39.407395+00:00",
       "error": ""
     },
     {
@@ -1363,7 +1638,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:56.643130+00:00",
+      "last_success": "2026-12-09T04:30:39.167107+00:00",
       "error": ""
     },
     {
@@ -1372,7 +1647,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:56.037703+00:00",
+      "last_success": "2026-12-09T04:30:38.302670+00:00",
       "error": ""
     },
     {
@@ -1381,7 +1656,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:55.803523+00:00",
+      "last_success": "2026-12-09T04:30:38.065588+00:00",
       "error": ""
     },
     {
@@ -1390,7 +1665,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:00.462444+00:00",
+      "last_success": "2026-12-09T04:30:42.951580+00:00",
       "error": ""
     },
     {
@@ -1399,7 +1674,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:54.279748+00:00",
+      "last_success": "2026-12-09T04:30:36.574117+00:00",
       "error": ""
     },
     {
@@ -1408,7 +1683,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:00.072637+00:00",
+      "last_success": "2026-12-09T04:30:42.596923+00:00",
       "error": ""
     },
     {
@@ -1417,7 +1692,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:59.527739+00:00",
+      "last_success": "2026-12-09T04:30:42.076658+00:00",
       "error": ""
     },
     {
@@ -1426,7 +1701,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:02.040499+00:00",
+      "last_success": "2026-12-09T04:30:44.607683+00:00",
       "error": ""
     },
     {
@@ -1435,7 +1710,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:01.945145+00:00",
+      "last_success": "2026-12-09T04:30:44.502804+00:00",
       "error": ""
     },
     {
@@ -1444,7 +1719,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:56.490980+00:00",
+      "last_success": "2026-12-09T04:30:38.940253+00:00",
       "error": ""
     },
     {
@@ -1453,7 +1728,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:25.957825+00:00",
+      "last_success": "2026-12-09T04:30:49.082261+00:00",
       "error": ""
     },
     {
@@ -1462,7 +1737,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:54.498392+00:00",
+      "last_success": "2026-12-09T04:30:36.887112+00:00",
       "error": ""
     },
     {
@@ -1471,7 +1746,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:13.805375+00:00",
+      "last_success": "2026-12-09T04:30:45.463649+00:00",
       "error": ""
     },
     {
@@ -1480,7 +1755,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:00.462424+00:00",
+      "last_success": "2026-12-09T04:30:42.951565+00:00",
       "error": ""
     },
     {
@@ -1489,7 +1764,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:58.793892+00:00",
+      "last_success": "2026-12-09T04:30:41.392186+00:00",
       "error": ""
     },
     {
@@ -1498,7 +1773,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:54.939842+00:00",
+      "last_success": "2026-12-09T04:30:37.232701+00:00",
       "error": ""
     },
     {
@@ -1507,7 +1782,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:33.478701+00:00",
+      "last_success": "2026-12-09T04:30:53.626162+00:00",
       "error": ""
     },
     {
@@ -1516,7 +1791,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:57.923493+00:00",
+      "last_success": "2026-12-09T04:30:40.640298+00:00",
       "error": ""
     },
     {
@@ -1525,7 +1800,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:55.495070+00:00",
+      "last_success": "2026-12-09T04:30:37.715753+00:00",
       "error": ""
     },
     {
@@ -1534,7 +1809,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:01.676372+00:00",
+      "last_success": "2026-12-09T04:30:44.249317+00:00",
       "error": ""
     },
     {
@@ -1543,7 +1818,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:54.386762+00:00",
+      "last_success": "2026-12-09T04:30:36.733018+00:00",
       "error": ""
     },
     {
@@ -1552,7 +1827,16 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:55.157466+00:00",
+      "last_success": "2026-12-09T04:30:37.514200+00:00",
+      "error": ""
+    },
+    {
+      "source": "arXiv Signal Processing",
+      "kind": "feed",
+      "status": "ok",
+      "count": 35,
+      "failures": 0,
+      "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": ""
     },
     {
@@ -1561,7 +1845,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:58.282114+00:00",
+      "last_success": "2026-12-09T04:30:41.080399+00:00",
       "error": ""
     },
     {
@@ -1570,7 +1854,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:01.568210+00:00",
+      "last_success": "2026-12-09T04:30:44.106992+00:00",
       "error": ""
     },
     {
@@ -1579,7 +1863,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T01:08:00.461562+00:00",
+      "last_success": "2026-12-09T04:30:42.950638+00:00",
       "error": ""
     },
     {
@@ -1588,7 +1872,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:54.843974+00:00",
+      "last_success": "2026-12-09T04:30:37.134005+00:00",
       "error": ""
     },
     {
@@ -1597,24 +1881,15 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T01:07:59.113754+00:00",
+      "last_success": "2026-12-09T04:30:41.753251+00:00",
       "error": ""
-    },
-    {
-      "source": "arXiv Signal Processing",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 43,
-      "last_success": "2026-11-26T17:28:54.020412+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
     {
       "source": "arXiv Systems and Control",
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 4,
+      "failures": 5,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
