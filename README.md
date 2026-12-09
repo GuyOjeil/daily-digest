@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-08T17:36:48.941744+00:00  
+**Generated:** 2026-12-09T01:07:53.878631+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 52 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 56 · **High-signal candidates:** 1 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Energy Storage (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [DC Circuit rejects DOE bid to overturn Campbell coal plant decision](https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665)
+
+**Power Systems · High signal · Score 14 · Utility Dive**
+
+The appeals court’s decision affects the Department of Energy practice of issuing “emergency” orders to keep seven power plants from retiring as scheduled.
 
 ### [Australia’s rooftop solar installations hit record 3.47 GW through November](https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november)
 
@@ -46,11 +52,17 @@ Island Green Power secures GBP 476.3 million for utility-scale project, with con
 
 Cumulative US solar installations have reached 310GW in the third quarter of 2026, according to recent data from Wood Mackenzie and the Solar Energy Industries Association (SEIA).
 
-### [Britain backs 12 big batteries and a pumped hydro comeback](https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback)
+### [REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions](https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/)
 
-**Energy Storage · Worth watching · Score 10 · Electrek**
+**Renewable Energy · Other developments · Score 9 · CleanTechnica**
 
-Britain is backing its first new pumped hydro storage projects since 1984, along with a dozen big batteries and a project to store compressed air in underground salt caverns. Together, the 16 projects could deliver up to 7.6 gigawatts (GW) of power when the grid needs it. more…
+Recently passed bipartisan permitting reform will reduce development delays, put downward pressure on electricity prices and accelerate deployment WASHINGTON, D.C. — The United States surpassed 300 gigawatts direct current (GWdc) of cumulative solar capacity in Q3 2026, marking a major milestone for
+
+### [JA launches European sales of 25.5% efficient back-contact modules](https://www.pv-tech.org/ja-back-contact-pv-module-hypergen-european-launch/)
+
+**Renewable Energy · Other developments · Score 9 · PV Tech**
+
+Chinese PV manufacturer JA has opened European sales of its ‘HyperGen Pro’ back-contact module series, the company's first major commercial offering using BC technology.
 
 ### [Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage](https://www.pv-magazine.com/2026/12/08/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage)
 
@@ -58,43 +70,31 @@ Britain is backing its first new pumped hydro storage projects since 1984, along
 
 8SOL plans to combine a 512 MWp solar plant, a 57.6 MW/228.6 MWh battery system, goat farming and 70 hectares of crops in a $293.5 million project in Colombia. The post Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage appeared first on pv magazine Global .
 
-### [Fraunhofer researchers advance PEM electrolyzers towards mass production](https://www.pv-magazine.com/2026/12/08/fraunhofer-researchers-advance-pem-electrolyzers-towards-mass-production)
+## Power Systems — 7 distinct findings, 1 high-signal
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+7 distinct power systems developments appeared in this time window. Highest-ranked topics: DC Circuit rejects DOE bid to overturn Campbell coal plant decision; TXU Energy taps Enphase for battery-based retail choice plan; Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Research under Fraunhofer ISE's H2Giga initiative has focused on improving stack manufacturing and accelerating materials testing in proton exchange membrane electrolyzers. The post Fraunhofer researchers advance PEM electrolyzers towards mass production appeared first on pv magazine Global .
+### [DC Circuit rejects DOE bid to overturn Campbell coal plant decision](https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665)
 
-### [Liberia to tender 200 MW of solar, 200 MWh of storage](https://www.pv-magazine.com/2026/12/08/liberia-to-tender-200-mw-of-solar-200-mwh-of-storage)
+**Power Systems · High signal · Score 14 · Utility Dive**
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+The appeals court’s decision affects the Department of Energy practice of issuing “emergency” orders to keep seven power plants from retiring as scheduled.
 
-Liberia is preparing an international tender for two solar-plus-storage projects, each comprising 100 MW of solar connected to a 25 MW/100 MWh battery storage system. The post Liberia to tender 200 MW of solar, 200 MWh of storage appeared first on pv magazine Global .
+### [TXU Energy taps Enphase for battery-based retail choice plan](https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714)
 
-## Power Systems — 4 distinct findings, 0 high-signal
+**Power Systems · Other developments · Score 8 · Utility Dive**
 
-4 distinct power systems developments appeared in this time window. Highest-ranked topics: Enhanced geothermal: too risky to finance, too important not to; Ameresco, Kodiak Electric Overhauling Electrical Infrastructure at US Coast Guard Base in Alaska; China Group Brings ‘Zero-Power’ Grid Connection Project Online. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity.
 
-### [Enhanced geothermal: too risky to finance, too important not to](https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585)
-
-**Power Systems · Other developments · Score 7 · Utility Dive**
-
-Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes Abigail Kaufman at CleanCapital.
-
-### [Ameresco, Kodiak Electric Overhauling Electrical Infrastructure at US Coast Guard Base in Alaska](https://www.powermag.com/ameresco-kodiak-electric-overhauling-electrical-infrastructure-at-us-coast-guard-base-in-alaska/)
+### [Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3](https://www.powermag.com/report-u-s-tops-300-gw-of-solar-power-capacity-industry-adds-10-4-gw-in-q3/)
 
 **Power Systems · Other developments · Score 7 · POWER Magazine**
 
-The U.S. Coast Guard is investing far and wide in upgrading its electrical systems into the 21st century. The latest work almost reaches the Arctic Ocean. Energy infrastructure and microgrid developer Ameresco and Alaska’s Kodiak Electric Association will partner to modernize the electrical infrastr
+A solar energy industry group has published a new report that says the U.S. now has more than 300 GW of cumulative direct current solar power capacity. The U.S. Solar Market Insight report, released December 8 by the Solar Energy Industries Association (SEIA) and Wood Mackenzie, said solar power con
 
-### [China Group Brings ‘Zero-Power’ Grid Connection Project Online](https://www.powermag.com/china-group-brings-zero-power-grid-connection-project-online/)
+## Renewable Energy — 24 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 7 · POWER Magazine**
-
-A Chinese power generation company said it has brought what it calls a “zero-power” grid connection project into commercial operation. The Datang Wangtan Power Generation Co., part of China Datang Corp., said the facility began operating December 5 in Tangshan, in Hebei Province in the northern part
-
-## Renewable Energy — 23 distinct findings, 0 high-signal
-
-23 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australia’s rooftop solar installations hit record 3.47 GW through November; Chile to combine solar, batteries, green hydrogen for data center backup; What it takes to build bankable solar-plus-storage projects in Europe. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australia’s rooftop solar installations hit record 3.47 GW through November; Chile to combine solar, batteries, green hydrogen for data center backup; What it takes to build bankable solar-plus-storage projects in Europe. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Australia’s rooftop solar installations hit record 3.47 GW through November](https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november)
 
@@ -116,7 +116,7 @@ Experts speaking at pv magazine Week Europe 2026 highlighted the growing importa
 
 ## Energy Storage — 8 distinct findings, 0 high-signal
 
-8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maine launches first competitive energy storage solicitation for 360MW of BESS; Britain backs 12 big batteries and a pumped hydro comeback; The rise of sodium-ion for BESS applications: technology, market and bankability outlook. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maine launches first competitive energy storage solicitation for 360MW of BESS; The rise of sodium-ion for BESS applications: technology, market and bankability outlook; Brazil’s government awards 3GW of battery storage power in first-ever auctions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Maine launches first competitive energy storage solicitation for 360MW of BESS](https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess)
 
@@ -124,17 +124,17 @@ Experts speaking at pv magazine Week Europe 2026 highlighted the growing importa
 
 The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state.
 
-### [Britain backs 12 big batteries and a pumped hydro comeback](https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback)
-
-**Energy Storage · Worth watching · Score 10 · Electrek**
-
-Britain is backing its first new pumped hydro storage projects since 1984, along with a dozen big batteries and a project to store compressed air in underground salt caverns. Together, the 16 projects could deliver up to 7.6 gigawatts (GW) of power when the grid needs it. more…
-
 ### [The rise of sodium-ion for BESS applications: technology, market and bankability outlook](https://www.energy-storage.news/the-rise-of-sodium-ion-for-bess-applications-technology-market-and-bankability-outlook)
 
 **Energy Storage · Other developments · Score 9 · Energy Storage News**
 
 Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.
+
+### [Brazil’s government awards 3GW of battery storage power in first-ever auctions](https://www.energy-storage.news/brazils-government-awards-3gw-of-battery-storage-power-in-first-ever-auctions)
+
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
+
+Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects.
 
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
@@ -148,7 +148,7 @@ The gate driver and sense scheme described in this article improves the SC perfo
 
 ## Electronics — 9 distinct findings, 0 high-signal
 
-9 distinct electronics developments appeared in this time window. Highest-ranked topics: Quantum Computers Solve Weird Problems. Can Industry Use the Answers?; Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026; AMD acquires Robotec.ai to boost physical AI development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct electronics developments appeared in this time window. Highest-ranked topics: Quantum Computers Solve Weird Problems. Can Industry Use the Answers?; OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips; AMD acquires Robotec.ai to boost physical AI development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Quantum Computers Solve Weird Problems. Can Industry Use the Answers?](https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers)
 
@@ -156,11 +156,11 @@ The gate driver and sense scheme described in this article improves the SC perfo
 
 South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry Use the Answers? appeared first on EE Times .
 
-### [Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026](https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026)
+### [OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips](https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips)
 
-**Electronics · Other developments · Score 7 · EE Times**
+**Electronics · Other developments · Score 6 · EE Times**
 
-See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared first on EE Times .
+The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times .
 
 ### [AMD acquires Robotec.ai to boost physical AI development](https://www.eenewseurope.com/en/amd-acquires-robotec-ai-to-boost-physical-ai-development/)
 
