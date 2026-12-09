@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-09T15:37:39.944287+00:00",
+  "generated": "2026-12-09T19:55:54.919102+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-08T15:37:39.944287+00:00",
+  "window_start": "2026-12-08T19:55:54.919102+00:00",
   "stats": {
-    "events": 62,
+    "events": 65,
     "high": 0,
-    "sources_reporting": 18,
+    "sources_reporting": 16,
     "categories": 7,
-    "records_inserted": 51,
-    "fetched": 359,
+    "records_inserted": 21,
+    "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
@@ -43,6 +43,21 @@
         "Semiconductors"
       ],
       "event_id": "704f48ad5765",
+      "coverage": []
+    },
+    {
+      "title": "Egypt launches 1GW industrial rooftop solar programme",
+      "url": "https://www.pv-tech.org/egypt-launches-1gw-industrial-rooftop-solar-programme/",
+      "source": "PV Tech",
+      "category": "Lebanon and Middle East",
+      "published": "2026-12-09T16:11:50+00:00",
+      "summary": "Egypt’s government is planning to finance 7,000 rooftop solar power plants on factory buildings across the country.",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "817eadddd462",
       "coverage": []
     },
     {
@@ -126,6 +141,22 @@
       "coverage": []
     },
     {
+      "title": "New York plans to add 3.2GW of new solar PV, 2.8GW of batteries in latest plan",
+      "url": "https://www.pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries/",
+      "source": "PV Tech",
+      "category": "Renewable Energy",
+      "published": "2026-12-09T16:53:28+00:00",
+      "summary": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "07b1745ebeba",
+      "coverage": []
+    },
+    {
       "title": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
       "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery",
       "source": "Electrek",
@@ -140,45 +171,12 @@
       ],
       "event_id": "e377bc441c8a",
       "coverage": []
-    },
-    {
-      "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
-      "url": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-09T14:59:26+00:00",
-      "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Power Electronics",
-        "Semiconductors"
-      ],
-      "event_id": "3c1a1de0828f",
-      "coverage": []
-    },
-    {
-      "title": "South Korean utility rewards households for using power in solar hours",
-      "url": "https://www.pv-magazine.com/2026/12/09/south-korean-utility-rewards-households-for-using-power-in-solar-hours",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-09T13:45:00+00:00",
-      "summary": "Korea Electric Power Corp. (Kepco) says it will extend its midday appliance-cashback pilot into spring 2027, after launching a tariff that halves Jeju island's power prices during renewable surpluses. The post South Korean utility rewards households for using power in solar hours appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "eb4b4182aed3",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Lebanon and Middle East",
-      "count": 1,
+      "count": 2,
       "high": 0,
       "top": [
         {
@@ -194,6 +192,21 @@
             "Renewable Energy"
           ],
           "event_id": "135ca2f72490",
+          "coverage": []
+        },
+        {
+          "title": "Egypt launches 1GW industrial rooftop solar programme",
+          "url": "https://www.pv-tech.org/egypt-launches-1gw-industrial-rooftop-solar-programme/",
+          "source": "PV Tech",
+          "category": "Lebanon and Middle East",
+          "published": "2026-12-09T16:11:50+00:00",
+          "summary": "Egypt’s government is planning to finance 7,000 rooftop solar power plants on factory buildings across the country.",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "817eadddd462",
           "coverage": []
         }
       ],
@@ -212,28 +225,44 @@
           ],
           "event_id": "135ca2f72490",
           "coverage": []
+        },
+        {
+          "title": "Egypt launches 1GW industrial rooftop solar programme",
+          "url": "https://www.pv-tech.org/egypt-launches-1gw-industrial-rooftop-solar-programme/",
+          "source": "PV Tech",
+          "category": "Lebanon and Middle East",
+          "published": "2026-12-09T16:11:50+00:00",
+          "summary": "Egypt’s government is planning to finance 7,000 rooftop solar power plants on factory buildings across the country.",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "817eadddd462",
+          "coverage": []
         }
       ],
-      "narrative": "1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories; Egypt launches 1GW industrial rooftop solar programme. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Systems",
-      "count": 10,
+      "count": 11,
       "high": 0,
       "top": [
         {
-          "title": "TXU Energy taps Enphase for battery-based retail choice plan",
-          "url": "https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714",
+          "title": "Massachusetts municipal VPP adds another battery option",
+          "url": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824",
           "source": "Utility Dive",
           "category": "Power Systems",
-          "published": "2026-12-08T17:57:28+00:00",
-          "summary": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity.",
-          "score": 8,
+          "published": "2026-12-09T15:59:39+00:00",
+          "summary": "Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
+            "Power Systems",
             "Energy Storage"
           ],
-          "event_id": "16e057e534c5",
+          "event_id": "8f7908c0a347",
           "coverage": []
         },
         {
@@ -249,83 +278,6 @@
             "Power Systems"
           ],
           "event_id": "93dd2e8fc7ed",
-          "coverage": []
-        },
-        {
-          "title": "Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3",
-          "url": "https://www.powermag.com/report-u-s-tops-300-gw-of-solar-power-capacity-industry-adds-10-4-gw-in-q3/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-08T17:50:14+00:00",
-          "summary": "A solar energy industry group has published a new report that says the U.S. now has more than 300 GW of cumulative direct current solar power capacity. The U.S. Solar Market Insight report, released December 8 by the Solar Energy Industries Association (SEIA) and Wood Mackenzie, said solar power continues to be the nation’s fastest-growing […] The post Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3 appeared first on POWER Magazine .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "d830bf8cbc3d",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "TXU Energy taps Enphase for battery-based retail choice plan",
-          "url": "https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-08T17:57:28+00:00",
-          "summary": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "16e057e534c5",
-          "coverage": []
-        },
-        {
-          "title": "New Data Center Demos an Energy-Saving Mode",
-          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-09T14:00:01+00:00",
-          "summary": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained. And it will do so in a novel way: not by switching to on-site backup power but rather by slowing down, pausing, and delaying its compute workloads. The strategy represents an about-face from every other AI data center in the world. These facilities exist to generate as many AI tokens per second as possible using however much electricity it takes to make that happen. Slowing down typically isn’t a commercially viable option, so data centers are fast becoming the grid’s largest and most inflexible electricity loads. But the developers of the new fa",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "93dd2e8fc7ed",
-          "coverage": []
-        },
-        {
-          "title": "Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3",
-          "url": "https://www.powermag.com/report-u-s-tops-300-gw-of-solar-power-capacity-industry-adds-10-4-gw-in-q3/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-08T17:50:14+00:00",
-          "summary": "A solar energy industry group has published a new report that says the U.S. now has more than 300 GW of cumulative direct current solar power capacity. The U.S. Solar Market Insight report, released December 8 by the Solar Energy Industries Association (SEIA) and Wood Mackenzie, said solar power continues to be the nation’s fastest-growing […] The post Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3 appeared first on POWER Magazine .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "d830bf8cbc3d",
-          "coverage": []
-        },
-        {
-          "title": "Enhanced geothermal: too risky to finance, too important not to",
-          "url": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-08T15:59:59+00:00",
-          "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes Abigail Kaufman at CleanCapital.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "9a120079e344",
           "coverage": []
         },
         {
@@ -339,6 +291,67 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "aaad873e7065",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Massachusetts municipal VPP adds another battery option",
+          "url": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-09T15:59:39+00:00",
+          "summary": "Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "8f7908c0a347",
+          "coverage": []
+        },
+        {
+          "title": "New Data Center Demos an Energy-Saving Mode",
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "source": "IEEE Spectrum Energy",
+          "category": "Power Systems",
+          "published": "2026-12-09T14:00:01+00:00",
+          "summary": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained. And it will do so in a novel way: not by switching to on-site backup power but rather by slowing down, pausing, and delaying its compute workloads. The strategy represents an about-face from every other AI data center in the world. These facilities exist to generate as many AI tokens per second as possible using however much electricity it takes to make that happen. Slowing down typically isn’t a commercially viable option, so data centers are fast becoming the grid’s largest and most inflexible electricity loads. But the developers of the new fa",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "93dd2e8fc7ed",
+          "coverage": []
+        },
+        {
+          "title": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction",
+          "url": "https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-09T14:18:54+00:00",
+          "summary": "Low Carbon Infrastructure (LCI) and its backer, global infrastructure investor I Squared Capital, have reached a final investment decision (FID) on Broadwing Energy, a 400-MW natural gas–fired cogeneration project in Decatur, Illinois, that could become the first U.S. commercial-scale gas power plant to integrate carbon capture and permanent geologic storage. The multibillion-dollar project has secured […] The post Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "aaad873e7065",
+          "coverage": []
+        },
+        {
+          "title": "Competition could save Texas ratepayers up to $22B on transmission",
+          "url": "https://www.utilitydive.com/news/heres-a-plan-to-save-texas-ratepayers-up-to-22-billion-in-transmission-co/876650",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-09T13:26:24+00:00",
+          "summary": "Texans deserve an answer to a simple question: Are we getting the best price for new infrastructure? Under current law, we never ask, says former PUCT chair Barry Smitherman.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "76a91a994740",
           "coverage": []
         },
         {
@@ -369,6 +382,34 @@
             "Power Systems"
           ],
           "event_id": "f80aae5662af",
+          "coverage": []
+        },
+        {
+          "title": "South Dakota Group Files Application for 145-MW Gas-Fired Plant Near Minnesota Border",
+          "url": "https://www.powermag.com/south-dakota-group-files-application-for-145-mw-gas-fired-plant-near-minnesota-border/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-09T16:37:31+00:00",
+          "summary": "A South Dakota-based community-owned public power provider has asked regulators to approve its plan for a 145-MW natural gas-fired power plant that would serve several municipal utilities in a rural part of that state. Missouri River Energy Services (MRES), a not-for-profit group, on December 7 said it had filed a Conditional Use Permit application with […] The post South Dakota Group Files Application for 145-MW Gas-Fired Plant Near Minnesota Border appeared first on POWER Magazine .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "e7edcc09a5ec",
+          "coverage": []
+        },
+        {
+          "title": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
+          "url": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-09T14:57:14+00:00",
+          "summary": "The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the merger by the end of January.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "6ebdb0cd8725",
           "coverage": []
         },
         {
@@ -413,11 +454,11 @@
           "coverage": []
         }
       ],
-      "narrative": "10 distinct power systems developments appeared in this time window. Highest-ranked topics: TXU Energy taps Enphase for battery-based retail choice plan; New Data Center Demos an Energy-Saving Mode; Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: Massachusetts municipal VPP adds another battery option; New Data Center Demos an Energy-Saving Mode; Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 24,
+      "count": 22,
       "high": 0,
       "top": [
         {
@@ -551,6 +592,22 @@
           "coverage": []
         },
         {
+          "title": "New York plans to add 3.2GW of new solar PV, 2.8GW of batteries in latest plan",
+          "url": "https://www.pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-09T16:53:28+00:00",
+          "summary": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "07b1745ebeba",
+          "coverage": []
+        },
+        {
           "title": "South Korean utility rewards households for using power in solar hours",
           "url": "https://www.pv-magazine.com/2026/12/09/south-korean-utility-rewards-households-for-using-power-in-solar-hours",
           "source": "pv magazine",
@@ -612,21 +669,6 @@
             "Renewable Energy"
           ],
           "event_id": "a1334cf1876d",
-          "coverage": []
-        },
-        {
-          "title": "JA launches European sales of 25.5% efficient back-contact modules",
-          "url": "https://www.pv-tech.org/ja-back-contact-pv-module-hypergen-european-launch/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-08T17:49:01+00:00",
-          "summary": "Chinese PV manufacturer JA has opened European sales of its ‘HyperGen Pro’ back-contact module series, the company's first major commercial offering using BC technology.",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "063f3e32b047",
           "coverage": []
         },
         {
@@ -702,22 +744,6 @@
             "Renewable Energy"
           ],
           "event_id": "271824a08fae",
-          "coverage": []
-        },
-        {
-          "title": "Atmospheric graph for wind power forecasting",
-          "url": "https://arxiv.org/abs/2612.13395v1",
-          "source": "arXiv Search: Renewables and Storage",
-          "category": "Renewable Energy",
-          "published": "2026-12-08T15:47:45+00:00",
-          "summary": "Graph neural networks (GNNs) have emerged as a powerful approach for wind power forecasting, with state-of-the-art methods typically representing the wind farm as a graph. However, these approaches generally require turbine-level sensing, where each turbine is equipped with dedicated sensors to capture local atmospheric conditions. In this study, we propose an atmospheric graph constructed from weather sensors shared across the wind farm, without the need for turbine- specific instrumentation. The proposed technique is best suited for relatively small wind farms and predicts power generation at hourly resolution for horizons of up to 36 hours.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Electronics"
-          ],
-          "event_id": "0612a395669c",
           "coverage": []
         },
         {
@@ -812,42 +838,26 @@
           "coverage": []
         },
         {
-          "title": "Accelerating the deployment of utility-scale solar with AI-powered construction robots",
-          "url": "https://www.renewableenergyworld.com/solar/utility-scale/accelerating-the-deployment-of-utility-scale-solar-with-ai-powered-construction-robots",
-          "source": "Renewable Energy World",
-          "category": "Renewable Energy",
-          "published": "2026-12-08T17:29:19+00:00",
-          "summary": "In this episode of the Factor This podcast, Burns & McDonnell discusses its partnership with AI robotics company Gritt, which is accelerating infrastructure development by leveraging cutting-edge construction technology that helps humans work safer, faster, and smarter.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "36068981968d",
-          "coverage": []
-        },
-        {
-          "title": "Sustainability: Promising potential",
-          "url": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential",
+          "title": "BoS: Optimizing costs",
+          "url": "https://www.pv-magazine.com/2026/12/09/bos-optimizing-costs",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-08T17:00:00+00:00",
-          "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for Sustainability. Keep an eye out for the other categories being shared this week. The post Sustainability: Promising potential appeared first on pv magazine Global .",
+          "published": "2026-12-09T17:00:00+00:00",
+          "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for BoS. Keep an eye out for the other categories being shared this week. The post BoS: Optimizing costs appeared first on pv magazine Global .",
           "score": 5,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "435886cf1164",
+          "event_id": "cda2e0ecbe2a",
           "coverage": []
         }
       ],
-      "narrative": "24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing; Voltec unveils framed solar module weighing just 7.5 kg. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing; Voltec unveils framed solar module weighing just 7.5 kg. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 9,
+      "count": 8,
       "high": 0,
       "top": [
         {
@@ -1026,25 +1036,9 @@
           ],
           "event_id": "528472a6f815",
           "coverage": []
-        },
-        {
-          "title": "Cyber-Physical Resilience Planning of EV Fast Charging Feeders with Distributed BESS Adequacy under Control Latency and Readiness Requirements",
-          "url": "https://arxiv.org/abs/2612.13447v1",
-          "source": "arXiv Search: Power Systems",
-          "category": "Energy Storage",
-          "published": "2026-12-08T16:14:56+00:00",
-          "summary": "When fast charging load is large and network constrained, the time needed to restore trusted corrective control becomes a resource planning parameter. Until control is restored, a degraded charging command acts on the feeder as a demand deviation that installed resources must absorb, and those resources must then be replenished before the next event. Grid aware charging studies assume corrective flexibility is available, cyber resilience studies optimize detection, mitigation or control restoration and storage supported charging studies dispatch a resource of given size, so none sizes storage for this interval. A two stage robust planning model is formulated in which bounded control layer deviations, a finite corrective control latency and a post event readiness requirement determine site specific battery power and energy under feeder voltage, thermal and substation limits. Installed power stops responding to latency once the instantaneous support requirement is set, whereas installed ",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "1608a73b19b4",
-          "coverage": []
         }
       ],
-      "narrative": "9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul; Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul; Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1090,7 +1084,7 @@
     },
     {
       "name": "Electronics",
-      "count": 9,
+      "count": 13,
       "high": 0,
       "top": [
         {
@@ -1196,6 +1190,34 @@
           "coverage": []
         },
         {
+          "title": "The vital issue of die-monitoring IP in IC design",
+          "url": "https://www.edn.com/the-vital-issue-of-die-monitoring-ip-in-ic-design",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-09T18:04:08+00:00",
+          "summary": "Monitor IP measures and acts on three categories of physical quantities: device performance, die temperature, and supply voltage. The post The vital issue of die-monitoring IP in IC design appeared first on EDN .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "ccddd9c8d5ae",
+          "coverage": []
+        },
+        {
+          "title": "OKW adds flexibility to electronic enclosure design",
+          "url": "https://www.edn.com/okw-adds-flexibility-to-electronic-enclosure-design",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-09T17:56:07+00:00",
+          "summary": "ART-CASE plastic enclosures from OKW feature four designs for mobile, desktop, wall-mount, and ceiling-mount electronics. The post OKW adds flexibility to electronic enclosure design appeared first on EDN .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "348e19adee6a",
+          "coverage": []
+        },
+        {
           "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
           "url": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection",
           "source": "EE Times",
@@ -1211,18 +1233,48 @@
           "coverage": []
         },
         {
-          "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
-          "url": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips",
-          "source": "EE Times",
+          "title": "Security chip brings PQC to smart devices",
+          "url": "https://www.edn.com/security-chip-brings-pqc-to-smart-devices",
+          "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-08T19:00:00+00:00",
-          "summary": "The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times .",
-          "score": 6,
+          "published": "2026-12-09T17:58:45+00:00",
+          "summary": "The Goodix GSE30 security chip combines classical cryptography capabilities with hardware-accelerated post-quantum cryptography (PQC). The post Security chip brings PQC to smart devices appeared first on EDN .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "f83253920904",
+          "event_id": "a71c23be633b",
+          "coverage": []
+        },
+        {
+          "title": "DC/DC converter packs 1.1 kW into half-brick size",
+          "url": "https://www.edn.com/dc-dc-converter-packs-1-1-kw-into-half-brick-size",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-09T17:57:49+00:00",
+          "summary": "Advanced Energy’s ADH1100 half-brick DC/DC converter delivers 1.1 kW of continuous output power with peak efficiency exceeding 96.9%. The post DC/DC converter packs 1.1 kW into half-brick size appeared first on EDN .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "72996bf22cfe",
+          "coverage": []
+        },
+        {
+          "title": "Software brings AI-assisted coding to oscilloscopes",
+          "url": "https://www.edn.com/software-brings-ai-assisted-coding-to-oscilloscopes",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-09T17:57:07+00:00",
+          "summary": "PicoBridge is a free software tool from Pico Technology that connects PicoScope USB oscilloscopes to AI coding assistants. The post Software brings AI-assisted coding to oscilloscopes appeared first on EDN .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "7a4dabf208bd",
           "coverage": []
         },
         {
@@ -1239,18 +1291,16 @@
           "coverage": []
         },
         {
-          "title": "Bringing optics to the chip: Near- and co-packaged optics in the AI data center",
-          "url": "https://www.edn.com/bringing-optics-to-the-chip-near-and-co-packaged-optics-in-the-ai-data-center",
+          "title": "LED driver scales animated exterior lighting",
+          "url": "https://www.edn.com/led-driver-scales-animated-exterior-lighting",
           "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-08T16:22:10+00:00",
-          "summary": "While NPO brings the electrical run down to centimeters, CPO can reduce it to millimeters with lower-power electrical I/O within the package. The post Bringing optics to the chip: Near- and co-packaged optics in the AI data center appeared first on EDN .",
-          "score": 5,
+          "published": "2026-12-09T17:58:15+00:00",
+          "summary": "With 24 low-side constant-current LED drivers, the Melexis MLX81134 enables high-pixel-count animated exterior automotive lighting. The post LED driver scales animated exterior lighting appeared first on EDN .",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "bf8201aa0319",
+          "interests": [],
+          "event_id": "c9c8fbcac175",
           "coverage": []
         },
         {
@@ -1280,7 +1330,7 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency; Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications; Three-phase AC fault detector with invisible power supply. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "13 distinct electronics developments appeared in this time window. Highest-ranked topics: Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency; Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications; Three-phase AC fault detector with invisible power supply. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1463,9 +1513,9 @@
       "source": "CleanTechnica",
       "kind": "feed",
       "status": "ok",
-      "count": 34,
+      "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:48.650597+00:00",
+      "last_success": "2026-12-09T19:56:02.550592+00:00",
       "error": ""
     },
     {
@@ -1474,7 +1524,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T15:38:01.253614+00:00",
+      "last_success": "2026-12-09T19:56:14.185528+00:00",
       "error": ""
     },
     {
@@ -1483,7 +1533,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:43.336570+00:00",
+      "last_success": "2026-12-09T19:55:57.383769+00:00",
       "error": ""
     },
     {
@@ -1492,7 +1542,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:44.087562+00:00",
+      "last_success": "2026-12-09T19:55:58.030397+00:00",
       "error": ""
     },
     {
@@ -1501,7 +1551,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:43.820412+00:00",
+      "last_success": "2026-12-09T19:55:57.822341+00:00",
       "error": ""
     },
     {
@@ -1510,7 +1560,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:42.889279+00:00",
+      "last_success": "2026-12-09T19:55:56.972139+00:00",
       "error": ""
     },
     {
@@ -1519,7 +1569,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:42.586992+00:00",
+      "last_success": "2026-12-09T19:55:56.775872+00:00",
       "error": ""
     },
     {
@@ -1528,7 +1578,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:48.024871+00:00",
+      "last_success": "2026-12-09T19:56:01.809983+00:00",
       "error": ""
     },
     {
@@ -1537,7 +1587,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:40.413733+00:00",
+      "last_success": "2026-12-09T19:55:55.338205+00:00",
       "error": ""
     },
     {
@@ -1546,7 +1596,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:47.661964+00:00",
+      "last_success": "2026-12-09T19:56:01.369482+00:00",
       "error": ""
     },
     {
@@ -1555,7 +1605,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:47.120137+00:00",
+      "last_success": "2026-12-09T19:56:00.684861+00:00",
       "error": ""
     },
     {
@@ -1564,7 +1614,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:49.831665+00:00",
+      "last_success": "2026-12-09T19:56:03.590941+00:00",
       "error": ""
     },
     {
@@ -1573,7 +1623,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:49.663354+00:00",
+      "last_success": "2026-12-09T19:56:03.452151+00:00",
       "error": ""
     },
     {
@@ -1582,7 +1632,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:43.616300+00:00",
+      "last_success": "2026-12-09T19:55:57.589461+00:00",
       "error": ""
     },
     {
@@ -1591,7 +1641,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:53.966260+00:00",
+      "last_success": "2026-12-09T19:56:07.424402+00:00",
       "error": ""
     },
     {
@@ -1600,7 +1650,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:40.721107+00:00",
+      "last_success": "2026-12-09T19:55:55.551114+00:00",
       "error": ""
     },
     {
@@ -1609,7 +1659,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:50.357140+00:00",
+      "last_success": "2026-12-09T19:56:04.017749+00:00",
       "error": ""
     },
     {
@@ -1618,7 +1668,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:48.024850+00:00",
+      "last_success": "2026-12-09T19:56:01.809967+00:00",
       "error": ""
     },
     {
@@ -1627,7 +1677,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:46.216357+00:00",
+      "last_success": "2026-12-09T19:55:59.923124+00:00",
       "error": ""
     },
     {
@@ -1636,7 +1686,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:41.247519+00:00",
+      "last_success": "2026-12-09T19:55:56.051397+00:00",
       "error": ""
     },
     {
@@ -1645,7 +1695,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:57.441746+00:00",
+      "last_success": "2026-12-09T19:56:10.795292+00:00",
       "error": ""
     },
     {
@@ -1654,7 +1704,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:45.398533+00:00",
+      "last_success": "2026-12-09T19:55:59.061037+00:00",
       "error": ""
     },
     {
@@ -1663,7 +1713,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:41.827407+00:00",
+      "last_success": "2026-12-09T19:55:56.449500+00:00",
       "error": ""
     },
     {
@@ -1672,7 +1722,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:49.231545+00:00",
+      "last_success": "2026-12-09T19:56:03.184639+00:00",
       "error": ""
     },
     {
@@ -1681,7 +1731,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:40.512102+00:00",
+      "last_success": "2026-12-09T19:55:55.417215+00:00",
       "error": ""
     },
     {
@@ -1690,7 +1740,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:41.573118+00:00",
+      "last_success": "2026-12-09T19:55:56.230483+00:00",
       "error": ""
     },
     {
@@ -1699,7 +1749,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:45.842759+00:00",
+      "last_success": "2026-12-09T19:55:59.526846+00:00",
       "error": ""
     },
     {
@@ -1708,7 +1758,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:49.117141+00:00",
+      "last_success": "2026-12-09T19:56:03.098868+00:00",
       "error": ""
     },
     {
@@ -1717,7 +1767,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:48.023987+00:00",
+      "last_success": "2026-12-09T19:56:01.809110+00:00",
       "error": ""
     },
     {
@@ -1726,7 +1776,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:41.073420+00:00",
+      "last_success": "2026-12-09T19:55:55.925502+00:00",
       "error": ""
     },
     {
@@ -1735,7 +1785,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T15:37:46.568128+00:00",
+      "last_success": "2026-12-09T19:56:00.250281+00:00",
       "error": ""
     },
     {
@@ -1743,9 +1793,18 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 6,
+      "failures": 7,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
+    },
+    {
+      "source": "arXiv Signal Processing",
+      "kind": "feed",
+      "status": "error",
+      "count": 0,
+      "failures": 2,
+      "last_success": "2026-12-09T04:30:43.332919+00:00",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
     {
       "source": "AGBI",
@@ -1782,18 +1841,9 @@
       "failures": 1,
       "last_success": null,
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
-    },
-    {
-      "source": "arXiv Signal Processing",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-09T04:30:43.332919+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Electronics (2), Lebanon and Middle East (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-09",
     "stories": [

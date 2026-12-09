@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-09T15:37:39.944287+00:00  
+**Generated:** 2026-12-09T19:55:54.919102+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 62 · **High-signal candidates:** 0 · **Sources reporting:** 18
+**Distinct events:** 65 · **High-signal candidates:** 0 · **Sources reporting:** 16
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Electronics (2), Lebanon and Middle East (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -21,6 +21,12 @@ Egypt’s new five-year financing initiative for rooftop solar at factories offe
 **Electronics · Worth watching · Score 12 · EE Times**
 
 Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more func
+
+### [Egypt launches 1GW industrial rooftop solar programme](https://www.pv-tech.org/egypt-launches-1gw-industrial-rooftop-solar-programme/)
+
+**Lebanon and Middle East · Worth watching · Score 11 · PV Tech**
+
+Egypt’s government is planning to finance 7,000 rooftop solar power plants on factory buildings across the country.
 
 ### [Peru unveils $11.1 billion power and grid investment pipeline](https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline)
 
@@ -52,27 +58,21 @@ Eurowind Energy and Enevo have started construction of a 262 MW solar project to
 
 Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About Those Manganese-Rich EV Batteries After All appeared first on CleanTechnica .
 
+### [New York plans to add 3.2GW of new solar PV, 2.8GW of batteries in latest plan](https://www.pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries/)
+
+**Renewable Energy · Other developments · Score 9 · PV Tech**
+
+The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.
+
 ### [Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery](https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery)
 
 **Energy Storage · Other developments · Score 9 · Electrek**
 
 The Netherlands’ biggest grid battery is taking shape in the port of Vlissingen, and it runs on 372 Tesla Megapacks. Project Mufasa is rated at 350 MW / 1.4 GWh and should come online in 2027. And Tesla isn’t only shipping batteries. It’s running the whole job, from engineering to construction, at a
 
-### [Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications](https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications)
+## Lebanon and Middle East — 2 distinct findings, 0 high-signal
 
-**Electronics · Other developments · Score 9 · EE Times**
-
-Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .
-
-### [South Korean utility rewards households for using power in solar hours](https://www.pv-magazine.com/2026/12/09/south-korean-utility-rewards-households-for-using-power-in-solar-hours)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-Korea Electric Power Corp. (Kepco) says it will extend its midday appliance-cashback pilot into spring 2027, after launching a tariff that halves Jeju island's power prices during renewable surpluses. The post South Korean utility rewards households for using power in solar hours appeared first on p
-
-## Lebanon and Middle East — 1 distinct findings, 0 high-signal
-
-1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories; Egypt launches 1GW industrial rooftop solar programme. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories](https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories)
 
@@ -80,15 +80,21 @@ Korea Electric Power Corp. (Kepco) says it will extend its midday appliance-cash
 
 Egypt’s new five-year financing initiative for rooftop solar at factories offers subsidized loans and a 20-year power purchase agreement option through qualified energy developers. The post Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories appeared first on pv magazine Global .
 
-## Power Systems — 10 distinct findings, 0 high-signal
+### [Egypt launches 1GW industrial rooftop solar programme](https://www.pv-tech.org/egypt-launches-1gw-industrial-rooftop-solar-programme/)
 
-10 distinct power systems developments appeared in this time window. Highest-ranked topics: TXU Energy taps Enphase for battery-based retail choice plan; New Data Center Demos an Energy-Saving Mode; Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Lebanon and Middle East · Worth watching · Score 11 · PV Tech**
 
-### [TXU Energy taps Enphase for battery-based retail choice plan](https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714)
+Egypt’s government is planning to finance 7,000 rooftop solar power plants on factory buildings across the country.
 
-**Power Systems · Other developments · Score 8 · Utility Dive**
+## Power Systems — 11 distinct findings, 0 high-signal
 
-The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity.
+11 distinct power systems developments appeared in this time window. Highest-ranked topics: Massachusetts municipal VPP adds another battery option; New Data Center Demos an Energy-Saving Mode; Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Massachusetts municipal VPP adds another battery option](https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824)
+
+**Power Systems · Other developments · Score 7 · Utility Dive**
+
+Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.
 
 ### [New Data Center Demos an Energy-Saving Mode](https://spectrum.ieee.org/aurora-energy-flexible-data-center)
 
@@ -96,15 +102,15 @@ The pilot-scale partnership could expand to other retail choice states, the comp
 
 As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when
 
-### [Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3](https://www.powermag.com/report-u-s-tops-300-gw-of-solar-power-capacity-industry-adds-10-4-gw-in-q3/)
+### [Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction](https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/)
 
-**Power Systems · Other developments · Score 7 · POWER Magazine**
+**Power Systems · Other developments · Score 6 · POWER Magazine**
 
-A solar energy industry group has published a new report that says the U.S. now has more than 300 GW of cumulative direct current solar power capacity. The U.S. Solar Market Insight report, released December 8 by the Solar Energy Industries Association (SEIA) and Wood Mackenzie, said solar power con
+Low Carbon Infrastructure (LCI) and its backer, global infrastructure investor I Squared Capital, have reached a final investment decision (FID) on Broadwing Energy, a 400-MW natural gas–fired cogeneration project in Decatur, Illinois, that could become the first U.S. commercial-scale gas power plan
 
-## Renewable Energy — 24 distinct findings, 0 high-signal
+## Renewable Energy — 22 distinct findings, 0 high-signal
 
-24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing; Voltec unveils framed solar module weighing just 7.5 kg. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing; Voltec unveils framed solar module weighing just 7.5 kg. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Peru unveils $11.1 billion power and grid investment pipeline](https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline)
 
@@ -124,9 +130,9 @@ The Chinese manufacturer’s new Avocado series features hybrid inverters with p
 
 Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled aluminum frame, and offers a power output of 160 W to 170 W. It measures 1,970 mm x 405 mm, features 36 G12R monocrystalline half-cut cells, and is available with RG4 or RG5 hail resistance ratings. The post Voltec unveils 
 
-## Energy Storage — 9 distinct findings, 0 high-signal
+## Energy Storage — 8 distinct findings, 0 high-signal
 
-9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul; Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul; Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery](https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery)
 
@@ -156,9 +162,9 @@ Italian independent energy storage operator PLT energia has announced financial 
 
 QSPICE simulations show how an SCR latches on with a gate pulse and turns off in DC circuits, using a push-button lamp circuit as an example. The post Power Electronics Course with QSPICE (Episode 21): SCRs appeared first on Power Electronics News .
 
-## Electronics — 9 distinct findings, 0 high-signal
+## Electronics — 13 distinct findings, 0 high-signal
 
-9 distinct electronics developments appeared in this time window. Highest-ranked topics: Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency; Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications; Three-phase AC fault detector with invisible power supply. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+13 distinct electronics developments appeared in this time window. Highest-ranked topics: Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency; Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications; Three-phase AC fault detector with invisible power supply. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency](https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency)
 
