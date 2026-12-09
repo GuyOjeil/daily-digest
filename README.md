@@ -1,26 +1,50 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-09T04:30:36.153559+00:00  
+**Generated:** 2026-12-09T15:37:39.944287+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 72 · **High-signal candidates:** 1 · **Sources reporting:** 19
+**Distinct events:** 62 · **High-signal candidates:** 0 · **Sources reporting:** 18
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Electronics (2), Lebanon and Middle East (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
-### [DC Circuit rejects DOE bid to overturn Campbell coal plant decision](https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665)
+### [Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories](https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories)
 
-**Power Systems · High signal · Score 14 · Utility Dive**
+**Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
 
-The appeals court’s decision affects the Department of Energy practice of issuing “emergency” orders to keep seven power plants from retiring as scheduled.
+Egypt’s new five-year financing initiative for rooftop solar at factories offers subsidized loans and a 20-year power purchase agreement option through qualified energy developers. The post Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories appeared first on pv magazine Global .
 
-### [Australia’s rooftop solar installations hit record 3.47 GW through November](https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november)
+### [Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency](https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency)
+
+**Electronics · Worth watching · Score 12 · EE Times**
+
+Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more func
+
+### [Peru unveils $11.1 billion power and grid investment pipeline](https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
-Australia registered 3.47 GW of new small-scale solar capacity in the first 11 months of 2026, 39% more than at the same point in 2025, while home battery installations also recorded their strongest month since April. The post Australia’s rooftop solar installations hit record 3.47 GW through Novemb
+Peru's Ministry of Energy and Mines has presented an investment pipeline worth $11.083 billion, including 11 solar plants, five wind farms and 115 additional solar and wind projects with approved pre-operational studies. The post Peru unveils $11.1 billion power and grid investment pipeline appeared
+
+### [Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing](https://www.pv-magazine.com/2026/12/09/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+The Chinese manufacturer’s new Avocado series features hybrid inverters with power outputs ranging from 5 kW to 10 kW and battery storage capacities of 10.24 kWh and 14.9 kWh. The systems support parallel operation, enabling a maximum storage capacity of 178.8 kWh, and offer a depth of discharge of 
+
+### [Voltec unveils framed solar module weighing just 7.5 kg](https://www.pv-magazine.com/2026/12/09/voltec-unveils-framed-solar-module-weighing-just-7-5-kg)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled aluminum frame, and offers a power output of 160 W to 170 W. It measures 1,970 mm x 405 mm, features 36 G12R monocrystalline half-cut cells, and is available with RG4 or RG5 hail resistance ratings. The post Voltec unveils 
+
+### [Work underway on 262 MW solar-plus-storage project in Romania](https://www.pv-magazine.com/2026/12/09/work-underway-on-262-mw-solar-plus-storage-project-in-romania)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+Eurowind Energy and Enevo have started construction of a 262 MW solar project to be paired with a 110 MW/440 MWh battery energy storage system in southern Romania. The post Work underway on 262 MW solar-plus-storage project in Romania appeared first on pv magazine Global .
 
 ### [Maybe GM Is Right About Those Manganese-Rich EV Batteries After All](https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/)
 
@@ -28,57 +52,37 @@ Australia registered 3.47 GW of new small-scale solar capacity in the first 11 m
 
 Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About Those Manganese-Rich EV Batteries After All appeared first on CleanTechnica .
 
-### [Maine launches first competitive energy storage solicitation for 360MW of BESS](https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess)
+### [Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery](https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery)
 
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
+**Energy Storage · Other developments · Score 9 · Electrek**
 
-The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state.
+The Netherlands’ biggest grid battery is taking shape in the port of Vlissingen, and it runs on 372 Tesla Megapacks. Project Mufasa is rated at 350 MW / 1.4 GWh and should come online in 2027. And Tesla isn’t only shipping batteries. It’s running the whole job, from engineering to construction, at a
 
-### [Chile to combine solar, batteries, green hydrogen for data center backup](https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup)
+### [Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications](https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Electronics · Other developments · Score 9 · EE Times**
 
-German-funded H2Datacenter project will test solar, battery storage, green hydrogen production and fuel cells at a data center in Chile's Los Lagos region, assessing their potential to replace diesel generators and provide backup power. The post Chile to combine solar, batteries, green hydrogen for 
+Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .
 
-### [What it takes to build bankable solar-plus-storage projects in Europe](https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe)
+### [South Korean utility rewards households for using power in solar hours](https://www.pv-magazine.com/2026/12/09/south-korean-utility-rewards-households-for-using-power-in-solar-hours)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Experts speaking at pv magazine Week Europe 2026 highlighted the growing importance of co-located solar and storage projects in European electricity markets. Grid connection constraints, contractual complexity, technical design choices and increasingly demanding financing requirements are shaping th
+Korea Electric Power Corp. (Kepco) says it will extend its midday appliance-cashback pilot into spring 2027, after launching a tariff that halves Jeju island's power prices during renewable surpluses. The post South Korean utility rewards households for using power in solar hours appeared first on p
 
-### [UK developer reaches financial close on 593 MW solar-plus-storage project in eastern England](https://www.pv-magazine.com/2026/12/08/uk-developer-reaches-financial-close-on-593-mw-solar-plus-storage-project-in-eastern-england)
+## Lebanon and Middle East — 1 distinct findings, 0 high-signal
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Island Green Power secures GBP 476.3 million for utility-scale project, with construction planned to start in 2027. The transmission connected project is expected to be the largest operational UK solar plant to date when commissioned. The post UK developer reaches financial close on 593 MW solar-plu
+### [Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories](https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories)
 
-### [US installed solar PV surpasses 300GW milestone as it adds 10.4GW in Q3](https://www.pv-tech.org/us-solar-installations-reach-300gw-q3-2026/)
+**Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
 
-**Renewable Energy · Worth watching · Score 10 · PV Tech**
+Egypt’s new five-year financing initiative for rooftop solar at factories offers subsidized loans and a 20-year power purchase agreement option through qualified energy developers. The post Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories appeared first on pv magazine Global .
 
-Cumulative US solar installations have reached 310GW in the third quarter of 2026, according to recent data from Wood Mackenzie and the Solar Energy Industries Association (SEIA).
+## Power Systems — 10 distinct findings, 0 high-signal
 
-### [New solar certification options emerge for the U.S. market](https://www.solarpowerworldonline.com/2026/12/new-solar-certification-options-emerge-for-the-u-s-market)
-
-**Renewable Energy · Other developments · Score 9 · Solar Power World**
-
-The Renewable Energy Test Center (RETC) is expanding its role in the solar industry’s product certification landscape, offering manufacturers a new pathway to demonstrate product safety compliance and bring technologies to the U.S. market. The Fremont, California-based testing laboratory, part of th
-
-### [REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions](https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/)
-
-**Renewable Energy · Other developments · Score 9 · CleanTechnica**
-
-Recently passed bipartisan permitting reform will reduce development delays, put downward pressure on electricity prices and accelerate deployment WASHINGTON, D.C. — The United States surpassed 300 gigawatts direct current (GWdc) of cumulative solar capacity in Q3 2026, marking a major milestone for
-
-## Power Systems — 13 distinct findings, 1 high-signal
-
-13 distinct power systems developments appeared in this time window. Highest-ranked topics: DC Circuit rejects DOE bid to overturn Campbell coal plant decision; TXU Energy taps Enphase for battery-based retail choice plan; Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [DC Circuit rejects DOE bid to overturn Campbell coal plant decision](https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665)
-
-**Power Systems · High signal · Score 14 · Utility Dive**
-
-The appeals court’s decision affects the Department of Energy practice of issuing “emergency” orders to keep seven power plants from retiring as scheduled.
+10 distinct power systems developments appeared in this time window. Highest-ranked topics: TXU Energy taps Enphase for battery-based retail choice plan; New Data Center Demos an Energy-Saving Mode; Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [TXU Energy taps Enphase for battery-based retail choice plan](https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714)
 
@@ -86,120 +90,115 @@ The appeals court’s decision affects the Department of Energy practice of issu
 
 The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity.
 
+### [New Data Center Demos an Energy-Saving Mode](https://spectrum.ieee.org/aurora-energy-flexible-data-center)
+
+**Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
+
+As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when
+
 ### [Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3](https://www.powermag.com/report-u-s-tops-300-gw-of-solar-power-capacity-industry-adds-10-4-gw-in-q3/)
 
 **Power Systems · Other developments · Score 7 · POWER Magazine**
 
 A solar energy industry group has published a new report that says the U.S. now has more than 300 GW of cumulative direct current solar power capacity. The U.S. Solar Market Insight report, released December 8 by the Solar Energy Industries Association (SEIA) and Wood Mackenzie, said solar power con
 
-## Renewable Energy — 28 distinct findings, 0 high-signal
+## Renewable Energy — 24 distinct findings, 0 high-signal
 
-28 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australia’s rooftop solar installations hit record 3.47 GW through November; Maybe GM Is Right About Those Manganese-Rich EV Batteries After All; Chile to combine solar, batteries, green hydrogen for data center backup. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing; Voltec unveils framed solar module weighing just 7.5 kg. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Australia’s rooftop solar installations hit record 3.47 GW through November](https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november)
+### [Peru unveils $11.1 billion power and grid investment pipeline](https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
-Australia registered 3.47 GW of new small-scale solar capacity in the first 11 months of 2026, 39% more than at the same point in 2025, while home battery installations also recorded their strongest month since April. The post Australia’s rooftop solar installations hit record 3.47 GW through Novemb
+Peru's Ministry of Energy and Mines has presented an investment pipeline worth $11.083 billion, including 11 solar plants, five wind farms and 115 additional solar and wind projects with approved pre-operational studies. The post Peru unveils $11.1 billion power and grid investment pipeline appeared
 
-### [Maybe GM Is Right About Those Manganese-Rich EV Batteries After All](https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/)
+### [Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing](https://www.pv-magazine.com/2026/12/09/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing)
 
-**Renewable Energy · Worth watching · Score 10 · CleanTechnica**
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
 
-Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About Those Manganese-Rich EV Batteries After All appeared first on CleanTechnica .
+The Chinese manufacturer’s new Avocado series features hybrid inverters with power outputs ranging from 5 kW to 10 kW and battery storage capacities of 10.24 kWh and 14.9 kWh. The systems support parallel operation, enabling a maximum storage capacity of 178.8 kWh, and offer a depth of discharge of 
 
-### [Chile to combine solar, batteries, green hydrogen for data center backup](https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup)
+### [Voltec unveils framed solar module weighing just 7.5 kg](https://www.pv-magazine.com/2026/12/09/voltec-unveils-framed-solar-module-weighing-just-7-5-kg)
 
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-German-funded H2Datacenter project will test solar, battery storage, green hydrogen production and fuel cells at a data center in Chile's Los Lagos region, assessing their potential to replace diesel generators and provide backup power. The post Chile to combine solar, batteries, green hydrogen for 
+Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled aluminum frame, and offers a power output of 160 W to 170 W. It measures 1,970 mm x 405 mm, features 36 G12R monocrystalline half-cut cells, and is available with RG4 or RG5 hail resistance ratings. The post Voltec unveils 
 
 ## Energy Storage — 9 distinct findings, 0 high-signal
 
-9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Maine launches first competitive energy storage solicitation for 360MW of BESS; The rise of sodium-ion for BESS applications: technology, market and bankability outlook; Brazil’s government awards 3GW of battery storage power in first-ever auctions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul; Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Maine launches first competitive energy storage solicitation for 360MW of BESS](https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess)
+### [Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery](https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery)
 
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
+**Energy Storage · Other developments · Score 9 · Electrek**
 
-The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state.
+The Netherlands’ biggest grid battery is taking shape in the port of Vlissingen, and it runs on 372 Tesla Megapacks. Project Mufasa is rated at 350 MW / 1.4 GWh and should come online in 2027. And Tesla isn’t only shipping batteries. It’s running the whole job, from engineering to construction, at a
 
-### [The rise of sodium-ion for BESS applications: technology, market and bankability outlook](https://www.energy-storage.news/the-rise-of-sodium-ion-for-bess-applications-technology-market-and-bankability-outlook)
+### [Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul](https://www.energy-storage.news/germany-leag-sungrow-agree-4gwh-project-tsos-complete-first-grid-connection-overhaul)
 
 **Energy Storage · Other developments · Score 9 · Energy Storage News**
 
-Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.
+Power firm LEAG has agreed a deal with inverter and BESS firm Sungrow for a 1GW/4GWh project in Germany, shortly after the country’s TSOs offered new grid connections following a new project maturity assessment process.
 
-### [Brazil’s government awards 3GW of battery storage power in first-ever auctions](https://www.energy-storage.news/brazils-government-awards-3gw-of-battery-storage-power-in-first-ever-auctions)
+### [Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project](https://www.energy-storage.news/italy-based-bess-operator-plt-energia-reaches-financial-close-on-480mwh-texas-project)
 
 **Energy Storage · Other developments · Score 8 · Energy Storage News**
 
-Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects.
-
-## Control and Automation — 1 distinct findings, 0 high-signal
-
-1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Robust Heterogeneous Multi-Kernel Maximum Correntropy Unscented Kalman Filter for Nonlinear Control Systems under Non-Gaussian Noises. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Robust Heterogeneous Multi-Kernel Maximum Correntropy Unscented Kalman Filter for Nonlinear Control Systems under Non-Gaussian Noises](https://arxiv.org/abs/2612.09763)
-
-**Control and Automation · Other developments · Score 5 · arXiv Signal Processing**
-
-arXiv:2612.09763v1 Announce Type: new 
-Abstract: While multi-kernel correntropy, as a powerful local similarity measure, has demonstrated superior robustness against non-Gaussian noise and outliers, existing approaches are limited by their reliance on homogeneous kernels and suboptimal treatment of 
+Italian independent energy storage operator PLT energia has announced financial close of a 240MW/480MWh energy storage project in Fisher County, Texas, US.
 
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
-1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Power Electronics Course with QSPICE (Episode 21): SCRs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications](https://www.powerelectronicsnews.com/improved-short-circuit-performance-for-gan-git-hemts-in-motor-drive-applications)
+### [Power Electronics Course with QSPICE (Episode 21): SCRs](https://www.powerelectronicsnews.com/power-electronics-course-with-qspice-episode-21-scrs)
 
-**Power Electronics · Other developments · Score 7 · Power Electronics News**
+**Power Electronics · Other developments · Score 6 · Power Electronics News**
 
-The gate driver and sense scheme described in this article improves the SC performance of the GIT version of the GaN HEMT device. The post Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications appeared first on Power Electronics News .
+QSPICE simulations show how an SCR latches on with a gate pulse and turns off in DC circuits, using a push-button lamp circuit as an example. The post Power Electronics Course with QSPICE (Episode 21): SCRs appeared first on Power Electronics News .
 
-## Electronics — 13 distinct findings, 0 high-signal
+## Electronics — 9 distinct findings, 0 high-signal
 
-13 distinct electronics developments appeared in this time window. Highest-ranked topics: Quantum Computers Solve Weird Problems. Can Industry Use the Answers?; OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips; AMD acquires Robotec.ai to boost physical AI development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct electronics developments appeared in this time window. Highest-ranked topics: Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency; Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications; Three-phase AC fault detector with invisible power supply. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Quantum Computers Solve Weird Problems. Can Industry Use the Answers?](https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers)
+### [Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency](https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency)
 
-**Electronics · Other developments · Score 8 · EE Times**
+**Electronics · Worth watching · Score 12 · EE Times**
 
-South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry Use the Answers? appeared first on EE Times .
+Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more func
 
-### [OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips](https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips)
+### [Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications](https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications)
 
-**Electronics · Other developments · Score 6 · EE Times**
+**Electronics · Other developments · Score 9 · EE Times**
 
-The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times .
+Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .
 
-### [AMD acquires Robotec.ai to boost physical AI development](https://www.eenewseurope.com/en/amd-acquires-robotec-ai-to-boost-physical-ai-development/)
+### [Three-phase AC fault detector with invisible power supply](https://www.edn.com/three-phase-ac-fault-detector-with-invisible-power-supply)
 
-**Electronics · Other developments · Score 6 · eeNews Europe**
+**Electronics · Other developments · Score 8 · EDN**
 
-AMD has acquired Polish robotics simulation specialist Robotec.ai, strengthening its position in the emerging physical AI market. The acquisition brings together Robotec.ai’s simulation technology and AMD’s computing portfolio to accelerate the development, testing, and deployment of robots and auto
+The Design Ideas Collaborative Kitchen cooks up another cooperative (and mighty tasty, I might add!) circuit. The post Three-phase AC fault detector with invisible power supply appeared first on EDN .
 
-## Semiconductors — 7 distinct findings, 0 high-signal
+## Semiconductors — 8 distinct findings, 0 high-signal
 
-7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology; Photonics Qualification Faces High-Volume Test; New Frontiers In Multimodal Analytics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Rethinking Humanoid Control; Blog Review: Dec. 9; Optimize AI Data Center Compute From Chip to Rack. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology](https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Accommodate changing materials and designs by bringing together precise handling, imaging hardware, automation, analytical software, and radiation-dose control. The post Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology appeared first on Semiconductor Engineering .
-
-### [Photonics Qualification Faces High-Volume Test](https://semiengineering.com/photonics-qualification-faces-high-volume-test)
+### [Rethinking Humanoid Control](https://semiengineering.com/rethinking-humanoid-control)
 
 **Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-Shifts in optical performance after assembly are forcing manufacturers to rethink how and when optical engines should be qualified. The post Photonics Qualification Faces High-Volume Test appeared first on Semiconductor Engineering .
+Learn how Menlo Research runs humanoid robot control and AI inference on one Arm Linux system, coordinating 25 motors within a clear 5 ms control budget The post Rethinking Humanoid Control appeared first on Semiconductor Engineering .
 
-### [New Frontiers In Multimodal Analytics](https://semiengineering.com/new-frontiers-in-multimodal-analytics)
+### [Blog Review: Dec. 9](https://semiengineering.com/blog-review-dec-9-3)
 
 **Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-Machine learning analytics enables better outlier detection and data connections in test insertions and in the field. The post New Frontiers In Multimodal Analytics appeared first on Semiconductor Engineering .
+Startup success; confidential computing; production part approval; post-quantum cryptography; testing Wi-Fi 8. The post Blog Review: Dec. 9 appeared first on Semiconductor Engineering .
+
+### [Optimize AI Data Center Compute From Chip to Rack](https://semiengineering.com/optimize-ai-data-center-compute-from-chip-to-rack)
+
+**Semiconductors · Other developments · Score 7 · Semiconductor Engineering**
+
+Maximizing performance per watt while managing power, thermal, memory, and interconnect constraints from chip to rack. The post Optimize AI Data Center Compute From Chip to Rack appeared first on Semiconductor Engineering .
 
 ---
 
