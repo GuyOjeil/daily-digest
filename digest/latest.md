@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-10T08:42:38.995757+00:00  
+**Generated:** 2026-12-10T17:23:05.575220+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 78 · **High-signal candidates:** 0 · **Sources reporting:** 15
+**Distinct events:** 70 · **High-signal candidates:** 1 · **Sources reporting:** 15
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project](https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project)
+
+**Lebanon and Middle East · High signal · Score 14 · pv magazine**
+
+The seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park will combine 3.2 GW of solar capacity with a 1.6 GW battery energy storage system. The post Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project appeared first on pv magazine Global .
 
 ### [Australian researchers report bismuth semiconductor materials breakthrough](https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough)
 
@@ -16,41 +22,23 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 Researchers from RMIT University Melbourne have made a breakthrough experimenting with a new class of advanced semiconductors known as chalcohalides, by controlling its two-dimensional crystal structures using water-based chemistry. The post Australian researchers report bismuth semiconductor materi
 
-### [Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories](https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories)
-
-**Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
-
-Egypt’s new five-year financing initiative for rooftop solar at factories offers subsidized loans and a 20-year power purchase agreement option through qualified energy developers. The post Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories appeared first on pv magazine Global .
-
-### [Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency](https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency)
-
-**Electronics · Worth watching · Score 12 · EE Times**
-
-Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more func
-
 ### [New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders](https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders)
 
 **Energy Storage · Worth watching · Score 11 · Energy Storage News**
 
 New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.
 
-### [Egypt launches 1GW industrial rooftop solar programme](https://www.pv-tech.org/egypt-launches-1gw-industrial-rooftop-solar-programme/)
+### [The whole-house generator: A good investment for the power-outage hater](https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater)
 
-**Lebanon and Middle East · Worth watching · Score 11 · PV Tech**
+**Electronics · Worth watching · Score 10 · EDN**
 
-Egypt’s government is planning to finance 7,000 rooftop solar power plants on factory buildings across the country.
+Utility-fed electricity down? Thanks to a hefty hunk of equipment, you need not worry, as long as natural gas is still flowing, alternatively. The post The whole-house generator: A good investment for the power-outage hater appeared first on EDN .
 
-### [Peru unveils $11.1 billion power and grid investment pipeline](https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline)
+### [German study puts co-located battery revenues within 4% of standalone](https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-Peru's Ministry of Energy and Mines has presented an investment pipeline worth $11.083 billion, including 11 solar plants, five wind farms and 115 additional solar and wind projects with approved pre-operational studies. The post Peru unveils $11.1 billion power and grid investment pipeline appeared
-
-### [Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing](https://www.pv-magazine.com/2026/12/09/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing)
-
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
-
-The Chinese manufacturer’s new Avocado series features hybrid inverters with power outputs ranging from 5 kW to 10 kW and battery storage capacities of 10.24 kWh and 14.9 kWh. The systems support parallel operation, enabling a maximum storage capacity of 178.8 kWh, and offer a depth of discharge of 
+German energy marketer Suena Energy found that co-located solar-plus-storage projects generated revenues just 3.9% below those of standalone batteries in the 12 months to June 2026, with real-time generation data helping improve returns. The post German study puts co-located battery revenues within 
 
 ### [South Korea launches final solar tender under RPS scheme with no capacity cap](https://www.pv-magazine.com/2026/12/10/south-korea-launches-final-solar-tender-under-rps-scheme-with-no-capacity-cap)
 
@@ -64,31 +52,43 @@ South Korea has launched its second solar tender of 2026 without a procurement c
 
 US-based Roll-A-Rack's SunChord ground-mount system uses 34% less land than conventional fixed-tilt layouts and captures 95% of rainfall falling on the array, according to the company. The post Roll-A-Rack launches low-profile SunChord solar racking system appeared first on pv magazine Global .
 
-### [Voltec unveils framed solar module weighing just 7.5 kg](https://www.pv-magazine.com/2026/12/09/voltec-unveils-framed-solar-module-weighing-just-7-5-kg)
+### [Australia’s Edify Energy wins 3.8 GWh across state tenders](https://www.pv-magazine.com/2026/12/10/australias-edify-energy-wins-3-8-gwh-across-state-tenders)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled aluminum frame, and offers a power output of 160 W to 170 W. It measures 1,970 mm x 405 mm, features 36 G12R monocrystalline half-cut cells, and is available with RG4 or RG5 hail resistance ratings. The post Voltec unveils 
+Australian renewable energy developer Edify Energy has secured four long-term energy service agreements in New South Wales, covering 540 MW of solar and battery projects with 3,785 MWh of storage capacity. The post Australia’s Edify Energy wins 3.8 GWh across state tenders appeared first on pv magaz
 
-## Lebanon and Middle East — 2 distinct findings, 0 high-signal
+### [AMEA Power closes financing for Egypt’s first standalone battery storage projects](https://www.energy-storage.news/amea-power-closes-financing-for-egypts-first-standalone-battery-storage-projects)
 
-2 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories; Egypt launches 1GW industrial rooftop solar programme. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Lebanon and Middle East · Other developments · Score 9 · Energy Storage News**
 
-### [Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories](https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories)
+Developer AMEA Power has secured US$326 million in financing for two large-scale battery projects in Egypt, the North African country’s first.
 
-**Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
+### [Bangladesh earmarks 6,880 hectares of public land for up to 4 GW of solar](https://www.pv-magazine.com/2026/12/10/bangladesh-earmarks-6880-hectares-of-public-land-for-up-to-4-gw-of-solar)
 
-Egypt’s new five-year financing initiative for rooftop solar at factories offers subsidized loans and a 20-year power purchase agreement option through qualified energy developers. The post Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories appeared first on pv magazine Global .
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-### [Egypt launches 1GW industrial rooftop solar programme](https://www.pv-tech.org/egypt-launches-1gw-industrial-rooftop-solar-programme/)
+The Bangladeshi government plans to develop utility-scale solar-plus-storage projects through public-private partnerships, attracting domestic and international investment. Preliminary feasibility studies and site assessments are underway at 15 shortlisted state-owned sites. The post Bangladesh earm
 
-**Lebanon and Middle East · Worth watching · Score 11 · PV Tech**
+## Lebanon and Middle East — 2 distinct findings, 1 high-signal
 
-Egypt’s government is planning to finance 7,000 rooftop solar power plants on factory buildings across the country.
+2 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project; AMEA Power closes financing for Egypt’s first standalone battery storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-## Power Systems — 10 distinct findings, 0 high-signal
+### [Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project](https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project)
 
-10 distinct power systems developments appeared in this time window. Highest-ranked topics: Ameren Missouri plans over a GW of new battery and solar projects; Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects; Massachusetts municipal VPP adds another battery option. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Lebanon and Middle East · High signal · Score 14 · pv magazine**
+
+The seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park will combine 3.2 GW of solar capacity with a 1.6 GW battery energy storage system. The post Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project appeared first on pv magazine Global .
+
+### [AMEA Power closes financing for Egypt’s first standalone battery storage projects](https://www.energy-storage.news/amea-power-closes-financing-for-egypts-first-standalone-battery-storage-projects)
+
+**Lebanon and Middle East · Other developments · Score 9 · Energy Storage News**
+
+Developer AMEA Power has secured US$326 million in financing for two large-scale battery projects in Egypt, the North African country’s first.
+
+## Power Systems — 8 distinct findings, 0 high-signal
+
+8 distinct power systems developments appeared in this time window. Highest-ranked topics: Ameren Missouri plans over a GW of new battery and solar projects; Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification; Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Ameren Missouri plans over a GW of new battery and solar projects](https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects)
 
@@ -96,21 +96,21 @@ Egypt’s government is planning to finance 7,000 rooftop solar power plants on 
 
 Ameren Missouri has requested approval from the Missouri Public Service Commission to develop battery storage and solar projects statewide, aiming to meet energy needs and support economic growth.
 
+### [Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification](https://www.powermag.com/magnetic-mirror-fusion-energy-group-achieves-milestone-touts-doe-certification/)
+
+**Power Systems · Other developments · Score 8 · POWER Magazine**
+
+A Wisconsin-based fusion energy company said its technology has received U.S. Dept. of Energy (DOE) certification for the company’s technology. Realta Fusion, a magnetic mirror fusion energy group, on December 9 said it achieved average ion energies above 2 kiloelectron volts (keV) in the Wisconsin 
+
 ### [Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects](https://www.power-eng.com/renewables/solar-energy/consumers-energy-takes-an-all-of-the-above-approach-with-three-new-solar-generation-projects)
 
 **Power Systems · Other developments · Score 8 · Power Engineering**
 
 Consumers Energy has announced three solar projects in Michigan's Bay, Jackson, and Barry and Calhoun counties, generating over 220 MW of energy.
 
-### [Massachusetts municipal VPP adds another battery option](https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824)
+## Renewable Energy — 31 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 7 · Utility Dive**
-
-Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.
-
-## Renewable Energy — 33 distinct findings, 0 high-signal
-
-33 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian researchers report bismuth semiconductor materials breakthrough; Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+31 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian researchers report bismuth semiconductor materials breakthrough; German study puts co-located battery revenues within 4% of standalone; South Korea launches final solar tender under RPS scheme with no capacity cap. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Australian researchers report bismuth semiconductor materials breakthrough](https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough)
 
@@ -118,21 +118,21 @@ Participants will be able to opt out of individual events and maintain 20% of th
 
 Researchers from RMIT University Melbourne have made a breakthrough experimenting with a new class of advanced semiconductors known as chalcohalides, by controlling its two-dimensional crystal structures using water-based chemistry. The post Australian researchers report bismuth semiconductor materi
 
-### [Peru unveils $11.1 billion power and grid investment pipeline](https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline)
+### [German study puts co-located battery revenues within 4% of standalone](https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-Peru's Ministry of Energy and Mines has presented an investment pipeline worth $11.083 billion, including 11 solar plants, five wind farms and 115 additional solar and wind projects with approved pre-operational studies. The post Peru unveils $11.1 billion power and grid investment pipeline appeared
+German energy marketer Suena Energy found that co-located solar-plus-storage projects generated revenues just 3.9% below those of standalone batteries in the 12 months to June 2026, with real-time generation data helping improve returns. The post German study puts co-located battery revenues within 
 
-### [Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing](https://www.pv-magazine.com/2026/12/09/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing)
+### [South Korea launches final solar tender under RPS scheme with no capacity cap](https://www.pv-magazine.com/2026/12/10/south-korea-launches-final-solar-tender-under-rps-scheme-with-no-capacity-cap)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-The Chinese manufacturer’s new Avocado series features hybrid inverters with power outputs ranging from 5 kW to 10 kW and battery storage capacities of 10.24 kWh and 14.9 kWh. The systems support parallel operation, enabling a maximum storage capacity of 178.8 kWh, and offer a depth of discharge of 
+South Korea has launched its second solar tender of 2026 without a procurement capacity limit. The government has set a ceiling price of KRW 146.915 ($0.10)/kWh for new installations and will apply higher price ceilings to older operational PV plants to encourage their transition to long-term contra
 
-## Energy Storage — 10 distinct findings, 0 high-signal
+## Energy Storage — 6 distinct findings, 0 high-signal
 
-10 distinct energy storage developments appeared in this time window. Highest-ranked topics: New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders; Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+6 distinct energy storage developments appeared in this time window. Highest-ranked topics: New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders; Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico; Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders](https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders)
 
@@ -140,65 +140,55 @@ The Chinese manufacturer’s new Avocado series features hybrid inverters with p
 
 New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.
 
-### [Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery](https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery)
+### [Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico](https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico)
 
-**Energy Storage · Other developments · Score 9 · Electrek**
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
 
-The Netherlands’ biggest grid battery is taking shape in the port of Vlissingen, and it runs on 372 Tesla Megapacks. Project Mufasa is rated at 350 MW / 1.4 GWh and should come online in 2027. And Tesla isn’t only shipping batteries. It’s running the whole job, from engineering to construction, at a
+The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of Alamogordo, New Mexico, US, both developed by NextEra Energy.
 
-### [Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul](https://www.energy-storage.news/germany-leag-sungrow-agree-4gwh-project-tsos-complete-first-grid-connection-overhaul)
+### [Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland](https://www.energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland)
 
-**Energy Storage · Other developments · Score 9 · Energy Storage News**
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
 
-Power firm LEAG has agreed a deal with inverter and BESS firm Sungrow for a 1GW/4GWh project in Germany, shortly after the country’s TSOs offered new grid connections following a new project maturity assessment process.
+IPPs Kyon Energy and Alight have launched construction on large-scale BESS projects in Germany and Finland.
 
-## Control and Automation — 2 distinct findings, 0 high-signal
+## Power Electronics — 2 distinct findings, 0 high-signal
 
-2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Spatial Horizon LPV-MPC for High Speed Autonomous Trajectory Tracking with Dynamic Load Transfer; A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Power Corner: WeEn Semiconductors Discusses its SiC SST Power Modules; Vishay Adds Axial and Radial MLCCs for Automotive Electronics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Spatial Horizon LPV-MPC for High Speed Autonomous Trajectory Tracking with Dynamic Load Transfer](https://arxiv.org/abs/2612.15086v1)
+### [Power Corner: WeEn Semiconductors Discusses its SiC SST Power Modules](https://www.powerelectronicsnews.com/power-corner-ween-semiconductors-discusses-its-sic-sst-power-modules)
 
-**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+**Power Electronics · Other developments · Score 7 · Power Electronics News**
 
-Autonomous trajectory tracking at the handling limit simultaneously demands model fidelity and real-time capabilities. Kinematic Model Predictive control (KMPC) degrades above 4 m/s, while Nonlinear MPC (NMPC) is too slow for 50 Hz embedded control. We propose a spatial-horizon Linear Parameter-Vary
+WeEn's Thomas Kimmer explains how its 1.2–2.3 kV WMSC SiC modules map to each SST stage. The post Power Corner: WeEn Semiconductors Discusses its SiC SST Power Modules appeared first on Power Electronics News .
 
-### [A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics](https://arxiv.org/abs/2612.14738v1)
+### [Vishay Adds Axial and Radial MLCCs for Automotive Electronics](https://www.powerelectronicsnews.com/vishay-adds-axial-and-radial-mlccs-for-automotive-electronics)
 
-**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+**Power Electronics · Other developments · Score 5 · Power Electronics News**
 
-Tube model predictive control (MPC) based on robust control contraction metrics (RCCMs) offers a convex synthesis of the ancillary feedback and the tube, which is attractive for nonlinear systems. For state-dependent metrics, however, the feedback requires a minimizing geodesic between the nominal a
+The new axial and radial MLCCs offer AEC-Q200 qualification, flexible mounting and reduced susceptibility to mechanical stress. The post Vishay Adds Axial and Radial MLCCs for Automotive Electronics appeared first on Power Electronics News .
 
-## Power Electronics — 1 distinct findings, 0 high-signal
+## Electronics — 13 distinct findings, 0 high-signal
 
-1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Power Electronics Course with QSPICE (Episode 21): SCRs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+13 distinct electronics developments appeared in this time window. Highest-ranked topics: The whole-house generator: A good investment for the power-outage hater; Google to Install Quantum Computer at MIT in 2028; The vital issue of die-monitoring IP in IC design. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Power Electronics Course with QSPICE (Episode 21): SCRs](https://www.powerelectronicsnews.com/power-electronics-course-with-qspice-episode-21-scrs)
+### [The whole-house generator: A good investment for the power-outage hater](https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater)
 
-**Power Electronics · Other developments · Score 6 · Power Electronics News**
+**Electronics · Worth watching · Score 10 · EDN**
 
-QSPICE simulations show how an SCR latches on with a gate pulse and turns off in DC circuits, using a push-button lamp circuit as an example. The post Power Electronics Course with QSPICE (Episode 21): SCRs appeared first on Power Electronics News .
+Utility-fed electricity down? Thanks to a hefty hunk of equipment, you need not worry, as long as natural gas is still flowing, alternatively. The post The whole-house generator: A good investment for the power-outage hater appeared first on EDN .
 
-## Electronics — 12 distinct findings, 0 high-signal
+### [Google to Install Quantum Computer at MIT in 2028](https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028)
 
-12 distinct electronics developments appeared in this time window. Highest-ranked topics: Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency; Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications; Three-phase AC fault detector with invisible power supply. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Electronics · Other developments · Score 7 · EE Times**
 
-### [Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency](https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency)
+Google will install its first university-based quantum computing system in MIT’s new Quantum Systems Laboratory by 2028. The post Google to Install Quantum Computer at MIT in 2028 appeared first on EE Times .
 
-**Electronics · Worth watching · Score 12 · EE Times**
+### [The vital issue of die-monitoring IP in IC design](https://www.edn.com/the-vital-issue-of-die-monitoring-ip-in-ic-design)
 
-Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more func
+**Electronics · Other developments · Score 7 · EDN**
 
-### [Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications](https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications)
-
-**Electronics · Other developments · Score 9 · EE Times**
-
-Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .
-
-### [Three-phase AC fault detector with invisible power supply](https://www.edn.com/three-phase-ac-fault-detector-with-invisible-power-supply)
-
-**Electronics · Other developments · Score 8 · EDN**
-
-The Design Ideas Collaborative Kitchen cooks up another cooperative (and mighty tasty, I might add!) circuit. The post Three-phase AC fault detector with invisible power supply appeared first on EDN .
+Monitor IP measures and acts on three categories of physical quantities: device performance, die temperature, and supply voltage. The post The vital issue of die-monitoring IP in IC design appeared first on EDN .
 
 ## Semiconductors — 8 distinct findings, 0 high-signal
 
