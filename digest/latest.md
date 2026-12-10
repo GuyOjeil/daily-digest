@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-10T17:23:05.575220+00:00  
+**Generated:** 2026-12-10T21:55:33.133841+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 70 · **High-signal candidates:** 1 · **Sources reporting:** 15
+**Distinct events:** 63 · **High-signal candidates:** 1 · **Sources reporting:** 15
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Lebanon and Middle East (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -52,6 +52,12 @@ South Korea has launched its second solar tender of 2026 without a procurement c
 
 US-based Roll-A-Rack's SunChord ground-mount system uses 34% less land than conventional fixed-tilt layouts and captures 95% of rainfall falling on the array, according to the company. The post Roll-A-Rack launches low-profile SunChord solar racking system appeared first on pv magazine Global .
 
+### [Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions](https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/)
+
+**Power Systems · Other developments · Score 9 · POWER Magazine**
+
+Romania’s state-controlled nuclear utility Nuclearelectrica will seek another U.S. small modular reactor (SMR) technology partner for its planned coal-to-nuclear conversion at Doicești after negotiations with NuScale Power failed to yield binding commercial commitments required under the project’s c
+
 ### [Australia’s Edify Energy wins 3.8 GWh across state tenders](https://www.pv-magazine.com/2026/12/10/australias-edify-energy-wins-3-8-gwh-across-state-tenders)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
@@ -63,12 +69,6 @@ Australian renewable energy developer Edify Energy has secured four long-term en
 **Lebanon and Middle East · Other developments · Score 9 · Energy Storage News**
 
 Developer AMEA Power has secured US$326 million in financing for two large-scale battery projects in Egypt, the North African country’s first.
-
-### [Bangladesh earmarks 6,880 hectares of public land for up to 4 GW of solar](https://www.pv-magazine.com/2026/12/10/bangladesh-earmarks-6880-hectares-of-public-land-for-up-to-4-gw-of-solar)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-The Bangladeshi government plans to develop utility-scale solar-plus-storage projects through public-private partnerships, attracting domestic and international investment. Preliminary feasibility studies and site assessments are underway at 15 shortlisted state-owned sites. The post Bangladesh earm
 
 ## Lebanon and Middle East — 2 distinct findings, 1 high-signal
 
@@ -88,13 +88,13 @@ Developer AMEA Power has secured US$326 million in financing for two large-scale
 
 ## Power Systems — 8 distinct findings, 0 high-signal
 
-8 distinct power systems developments appeared in this time window. Highest-ranked topics: Ameren Missouri plans over a GW of new battery and solar projects; Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification; Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct power systems developments appeared in this time window. Highest-ranked topics: Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions; Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification; ‘The most detailed utility data ever made public’ could change everything. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Ameren Missouri plans over a GW of new battery and solar projects](https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects)
+### [Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions](https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/)
 
-**Power Systems · Other developments · Score 9 · Power Engineering**
+**Power Systems · Other developments · Score 9 · POWER Magazine**
 
-Ameren Missouri has requested approval from the Missouri Public Service Commission to develop battery storage and solar projects statewide, aiming to meet energy needs and support economic growth.
+Romania’s state-controlled nuclear utility Nuclearelectrica will seek another U.S. small modular reactor (SMR) technology partner for its planned coal-to-nuclear conversion at Doicești after negotiations with NuScale Power failed to yield binding commercial commitments required under the project’s c
 
 ### [Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification](https://www.powermag.com/magnetic-mirror-fusion-energy-group-achieves-milestone-touts-doe-certification/)
 
@@ -102,15 +102,15 @@ Ameren Missouri has requested approval from the Missouri Public Service Commissi
 
 A Wisconsin-based fusion energy company said its technology has received U.S. Dept. of Energy (DOE) certification for the company’s technology. Realta Fusion, a magnetic mirror fusion energy group, on December 9 said it achieved average ion energies above 2 kiloelectron volts (keV) in the Wisconsin 
 
-### [Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects](https://www.power-eng.com/renewables/solar-energy/consumers-energy-takes-an-all-of-the-above-approach-with-three-new-solar-generation-projects)
+### [‘The most detailed utility data ever made public’ could change everything](https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834)
 
-**Power Systems · Other developments · Score 8 · Power Engineering**
+**Power Systems · Other developments · Score 7 · Utility Dive**
 
-Consumers Energy has announced three solar projects in Michigan's Bay, Jackson, and Barry and Calhoun counties, generating over 220 MW of energy.
+Virginia is the first state to require utilities to report detailed grid utilization data. Publishing such data could inform better decision-making by utilities, experts say, but it’s also a powerful tool of public scrutiny and potentially a threat to their profits.
 
-## Renewable Energy — 31 distinct findings, 0 high-signal
+## Renewable Energy — 30 distinct findings, 0 high-signal
 
-31 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian researchers report bismuth semiconductor materials breakthrough; German study puts co-located battery revenues within 4% of standalone; South Korea launches final solar tender under RPS scheme with no capacity cap. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+30 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian researchers report bismuth semiconductor materials breakthrough; German study puts co-located battery revenues within 4% of standalone; South Korea launches final solar tender under RPS scheme with no capacity cap. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Australian researchers report bismuth semiconductor materials breakthrough](https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough)
 
@@ -168,9 +168,9 @@ WeEn's Thomas Kimmer explains how its 1.2–2.3 kV WMSC SiC modules map to each 
 
 The new axial and radial MLCCs offer AEC-Q200 qualification, flexible mounting and reduced susceptibility to mechanical stress. The post Vishay Adds Axial and Radial MLCCs for Automotive Electronics appeared first on Power Electronics News .
 
-## Electronics — 13 distinct findings, 0 high-signal
+## Electronics — 7 distinct findings, 0 high-signal
 
-13 distinct electronics developments appeared in this time window. Highest-ranked topics: The whole-house generator: A good investment for the power-outage hater; Google to Install Quantum Computer at MIT in 2028; The vital issue of die-monitoring IP in IC design. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct electronics developments appeared in this time window. Highest-ranked topics: The whole-house generator: A good investment for the power-outage hater; Google to Install Quantum Computer at MIT in 2028; Tesla & SpaceX: It Made (Almost) Perfect Sense. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [The whole-house generator: A good investment for the power-outage hater](https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater)
 
@@ -184,11 +184,11 @@ Utility-fed electricity down? Thanks to a hefty hunk of equipment, you need not 
 
 Google will install its first university-based quantum computing system in MIT’s new Quantum Systems Laboratory by 2028. The post Google to Install Quantum Computer at MIT in 2028 appeared first on EE Times .
 
-### [The vital issue of die-monitoring IP in IC design](https://www.edn.com/the-vital-issue-of-die-monitoring-ip-in-ic-design)
+### [Tesla & SpaceX: It Made (Almost) Perfect Sense](https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense)
 
-**Electronics · Other developments · Score 7 · EDN**
+**Electronics · Other developments · Score 6 · EE Times**
 
-Monitor IP measures and acts on three categories of physical quantities: device performance, die temperature, and supply voltage. The post The vital issue of die-monitoring IP in IC design appeared first on EDN .
+SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it would not be the first time that industrial logic lost to other considerations. The post Tesla & SpaceX: It Made (Almost) Perfect Sense appeared first on EE Time
 
 ## Semiconductors — 8 distinct findings, 0 high-signal
 
