@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-09T19:55:54.919102+00:00",
+  "generated": "2026-12-10T05:27:49.028722+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-08T19:55:54.919102+00:00",
+  "window_start": "2026-12-09T05:27:49.028722+00:00",
   "stats": {
-    "events": 65,
+    "events": 69,
     "high": 0,
     "sources_reporting": 16,
-    "categories": 7,
-    "records_inserted": 21,
+    "categories": 8,
+    "records_inserted": 27,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -43,6 +43,22 @@
         "Semiconductors"
       ],
       "event_id": "704f48ad5765",
+      "coverage": []
+    },
+    {
+      "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
+      "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders",
+      "source": "Energy Storage News",
+      "category": "Energy Storage",
+      "published": "2026-12-10T03:49:02+00:00",
+      "summary": "New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "385ff232068f",
       "coverage": []
     },
     {
@@ -125,19 +141,19 @@
       "coverage": []
     },
     {
-      "title": "Maybe GM Is Right About Those Manganese-Rich EV Batteries After All",
-      "url": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
-      "source": "CleanTechnica",
-      "category": "Renewable Energy",
-      "published": "2026-12-09T01:39:39+00:00",
-      "summary": "Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About Those Manganese-Rich EV Batteries After All appeared first on CleanTechnica .",
-      "score": 10,
-      "priority": "Worth watching",
+      "title": "Ameren Missouri plans over a GW of new battery and solar projects",
+      "url": "https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects",
+      "source": "Power Engineering",
+      "category": "Power Systems",
+      "published": "2026-12-09T21:33:53+00:00",
+      "summary": "Ameren Missouri has requested approval from the Missouri Public Service Commission to develop battery storage and solar projects statewide, aiming to meet energy needs and support economic growth.",
+      "score": 9,
+      "priority": "Other developments",
       "interests": [
-        "Energy Storage",
-        "Research"
+        "Renewable Energy",
+        "Energy Storage"
       ],
-      "event_id": "8a4e51f97ba8",
+      "event_id": "b913db031604",
       "coverage": []
     },
     {
@@ -154,22 +170,6 @@
         "Energy Storage"
       ],
       "event_id": "07b1745ebeba",
-      "coverage": []
-    },
-    {
-      "title": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
-      "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-12-09T15:35:20+00:00",
-      "summary": "The Netherlands’ biggest grid battery is taking shape in the port of Vlissingen, and it runs on 372 Tesla Megapacks. Project Mufasa is rated at 350 MW / 1.4 GWh and should come online in 2027. And Tesla isn’t only shipping batteries. It’s running the whole job, from engineering to construction, at a time when Chinese suppliers hold the top three spots in Europe’s storage market. more…",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Energy Storage"
-      ],
-      "event_id": "e377bc441c8a",
       "coverage": []
     }
   ],
@@ -246,9 +246,45 @@
     },
     {
       "name": "Power Systems",
-      "count": 11,
+      "count": 10,
       "high": 0,
       "top": [
+        {
+          "title": "Ameren Missouri plans over a GW of new battery and solar projects",
+          "url": "https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-09T21:33:53+00:00",
+          "summary": "Ameren Missouri has requested approval from the Missouri Public Service Commission to develop battery storage and solar projects statewide, aiming to meet energy needs and support economic growth.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "b913db031604",
+          "coverage": []
+        },
+        {
+          "title": "Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects",
+          "url": "https://www.power-eng.com/renewables/solar-energy/consumers-energy-takes-an-all-of-the-above-approach-with-three-new-solar-generation-projects",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-09T20:49:27+00:00",
+          "summary": "Consumers Energy has announced three solar projects in Michigan's Bay, Jackson, and Barry and Calhoun counties, generating over 220 MW of energy.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "02ebe96fb4bf",
+          "coverage": [
+            {
+              "source": "Renewable Energy World",
+              "url": "https://www.renewableenergyworld.com/solar/community-solar/consumers-energy-takes-an-all-of-the-above-approach-with-three-new-solar-generation-projects"
+            }
+          ]
+        },
         {
           "title": "Massachusetts municipal VPP adds another battery option",
           "url": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824",
@@ -264,37 +300,45 @@
           ],
           "event_id": "8f7908c0a347",
           "coverage": []
-        },
-        {
-          "title": "New Data Center Demos an Energy-Saving Mode",
-          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-09T14:00:01+00:00",
-          "summary": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained. And it will do so in a novel way: not by switching to on-site backup power but rather by slowing down, pausing, and delaying its compute workloads. The strategy represents an about-face from every other AI data center in the world. These facilities exist to generate as many AI tokens per second as possible using however much electricity it takes to make that happen. Slowing down typically isn’t a commercially viable option, so data centers are fast becoming the grid’s largest and most inflexible electricity loads. But the developers of the new fa",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "93dd2e8fc7ed",
-          "coverage": []
-        },
-        {
-          "title": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction",
-          "url": "https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-09T14:18:54+00:00",
-          "summary": "Low Carbon Infrastructure (LCI) and its backer, global infrastructure investor I Squared Capital, have reached a final investment decision (FID) on Broadwing Energy, a 400-MW natural gas–fired cogeneration project in Decatur, Illinois, that could become the first U.S. commercial-scale gas power plant to integrate carbon capture and permanent geologic storage. The multibillion-dollar project has secured […] The post Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "aaad873e7065",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Ameren Missouri plans over a GW of new battery and solar projects",
+          "url": "https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-09T21:33:53+00:00",
+          "summary": "Ameren Missouri has requested approval from the Missouri Public Service Commission to develop battery storage and solar projects statewide, aiming to meet energy needs and support economic growth.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "b913db031604",
+          "coverage": []
+        },
+        {
+          "title": "Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects",
+          "url": "https://www.power-eng.com/renewables/solar-energy/consumers-energy-takes-an-all-of-the-above-approach-with-three-new-solar-generation-projects",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-09T20:49:27+00:00",
+          "summary": "Consumers Energy has announced three solar projects in Michigan's Bay, Jackson, and Barry and Calhoun counties, generating over 220 MW of energy.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "02ebe96fb4bf",
+          "coverage": [
+            {
+              "source": "Renewable Energy World",
+              "url": "https://www.renewableenergyworld.com/solar/community-solar/consumers-energy-takes-an-all-of-the-above-approach-with-three-new-solar-generation-projects"
+            }
+          ]
+        },
         {
           "title": "Massachusetts municipal VPP adds another battery option",
           "url": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824",
@@ -355,33 +399,16 @@
           "coverage": []
         },
         {
-          "title": "The Northeast is well-prepared for expected winter electricity demand, NPCC finds",
-          "url": "https://www.power-eng.com/gas/the-northeast-is-well-prepared-for-expected-winter-electricity-demand-npcc-finds",
+          "title": "Flagship natural gas heat & power plant with carbon capture planned for tech, agriculture in Illinois",
+          "url": "https://www.power-eng.com/environmental-emissions/carbon-capture-storage/flagship-natural-gas-heat-power-plant-with-carbon-capture-planned-for-tech-agriculture-in-illinois",
           "source": "Power Engineering",
           "category": "Power Systems",
-          "published": "2026-12-09T01:15:00+00:00",
-          "summary": "The Northeast Power Coordinating Council (NPCC) forecasts sufficient electricity supply for winter 2026-2027 across New York, New England, and Canada, despite potential demand spikes.",
-          "score": 6,
+          "published": "2026-12-09T21:35:17+00:00",
+          "summary": "Low Carbon Infrastructure, backed by I Squared Capital, has made a final investment decision for Broadwing Energy in Decatur, Illinois, to build a natural gas power plant with carbon capture by 2030.",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "7f7ab8f2fe15",
-          "coverage": []
-        },
-        {
-          "title": "GE Vernova’s new aeroderivative packages for Canadian utility will support retirement of oil-fired plant",
-          "url": "https://www.power-eng.com/gas/turbines/ge-vernovas-new-aeroderivative-packages-for-canadian-utility-will-support-retirement-of-oil-fired-plant",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-09T01:00:00+00:00",
-          "summary": "GE Vernova secured a contract with Newfoundland and Labrador Hydro to supply three LM6000VELOX units for a new power plant in Newfoundland, adding 150 MW of backup power by 2029.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "f80aae5662af",
+          "interests": [],
+          "event_id": "04c6f4e9a682",
           "coverage": []
         },
         {
@@ -413,21 +440,6 @@
           "coverage": []
         },
         {
-          "title": "GE Vernova Will Supply Aeroderivative Units for New Canadian Power Plant",
-          "url": "https://www.powermag.com/ge-vernova-will-supply-aeroderivative-units-for-new-canadian-power-plant/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-08T22:15:02+00:00",
-          "summary": "GE Vernova said it has a contract with Newfoundland and Labrador Hydro (NLH) to supply three LM6000VELOX aeroderivative package units for a new gas-fired power plant. NLH, the electric public utility for the province of Newfoundland and Labrador, said the 150-MW facility will be built on the Avalon Peninsula in Newfoundland and Labrador, Canada. GE […] The post GE Vernova Will Supply Aeroderivative Units for New Canadian Power Plant appeared first on POWER Magazine .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "f47479029e21",
-          "coverage": []
-        },
-        {
           "title": "From Theoretical to Physical: SMR Nuclear Startup Applied Atomics Setting HQ in New Orleans",
           "url": "https://www.powermag.com/from-theoretical-to-physical-smr-nuclear-startup-applied-atomics-setting-hq-in-new-orleans/",
           "source": "POWER Magazine",
@@ -439,26 +451,13 @@
           "interests": [],
           "event_id": "bda3179b2cb9",
           "coverage": []
-        },
-        {
-          "title": "Securing Uranium Supply to Support Future Nuclear Power",
-          "url": "https://www.powermag.com/securing-uranium-supply-to-support-future-nuclear-power/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-08T22:43:50+00:00",
-          "summary": "The global nuclear industry is undergoing a new phase of growth. Elevated demand for substantial volumes of reliable, around-the-clock electricity is largely behind renewed interest in nuclear energy. This momentum is reflected in new reactor builds, life extensions for existing units, and the global commitment to triple nuclear capacity by 2050. These developments alone are […] The post Securing Uranium Supply to Support Future Nuclear Power appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "f3328d3d164d",
-          "coverage": []
         }
       ],
-      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: Massachusetts municipal VPP adds another battery option; New Data Center Demos an Energy-Saving Mode; Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct power systems developments appeared in this time window. Highest-ranked topics: Ameren Missouri plans over a GW of new battery and solar projects; Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects; Massachusetts municipal VPP adds another battery option. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 22,
+      "count": 23,
       "high": 0,
       "top": [
         {
@@ -576,22 +575,6 @@
           "coverage": []
         },
         {
-          "title": "Maybe GM Is Right About Those Manganese-Rich EV Batteries After All",
-          "url": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-09T01:39:39+00:00",
-          "summary": "Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About Those Manganese-Rich EV Batteries After All appeared first on CleanTechnica .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Energy Storage",
-            "Research"
-          ],
-          "event_id": "8a4e51f97ba8",
-          "coverage": []
-        },
-        {
           "title": "New York plans to add 3.2GW of new solar PV, 2.8GW of batteries in latest plan",
           "url": "https://www.pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries/",
           "source": "PV Tech",
@@ -640,35 +623,16 @@
           "coverage": []
         },
         {
-          "title": "New solar certification options emerge for the U.S. market",
-          "url": "https://www.solarpowerworldonline.com/2026/12/new-solar-certification-options-emerge-for-the-u-s-market",
+          "title": "intellirent announces DFW headquarters and service center",
+          "url": "https://www.solarpowerworldonline.com/2026/12/intellirent-announces-dfw-headquarters-and-service-center",
           "source": "Solar Power World",
           "category": "Renewable Energy",
-          "published": "2026-12-09T01:47:47+00:00",
-          "summary": "The Renewable Energy Test Center (RETC) is expanding its role in the solar industry’s product certification landscape, offering manufacturers a new pathway to demonstrate product safety compliance and bring technologies to the U.S. market. The Fremont, California-based testing laboratory, part of the VDE Group, recently expanded its certification capabilities after receiving recognition from the Occupational… The post New solar certification options emerge for the U.S. market appeared first on Solar Power World .",
-          "score": 9,
+          "published": "2026-12-09T20:54:28+00:00",
+          "summary": "intellirent, a provider of electrical test equipment rentals and managed services, announced its new Dallas-Fort Worth headquarters and corporate service center will open January 1st, 2027. The new facility, located at the intersection of Dallas-Fort Worth’s Highway 35W and State Highway 114, features a state-of-the-art warehouse, enhanced production and calibration capabilities, and a dedicated customer… The post intellirent announces DFW headquarters and service center appeared first on Solar Power World .",
+          "score": 8,
           "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "504e677ee75e",
-          "coverage": []
-        },
-        {
-          "title": "REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions",
-          "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-09T00:30:01+00:00",
-          "summary": "Recently passed bipartisan permitting reform will reduce development delays, put downward pressure on electricity prices and accelerate deployment WASHINGTON, D.C. — The United States surpassed 300 gigawatts direct current (GWdc) of cumulative solar capacity in Q3 2026, marking a major milestone for the nation’s fastest-growing source of new electricity generation   ... [continued] The post REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions appeared first on CleanTechnica .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "a1334cf1876d",
+          "interests": [],
+          "event_id": "7011080bab75",
           "coverage": []
         },
         {
@@ -699,6 +663,21 @@
             "Energy Storage"
           ],
           "event_id": "ed1e86752a43",
+          "coverage": []
+        },
+        {
+          "title": "Canada is getting its first multi-utility flexibility market",
+          "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/canada-is-getting-its-first-multi-utility-flexibility-market",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-09T21:30:58+00:00",
+          "summary": "DIGITAL and partners announced two projects totaling $39.6 million to modernize Ontario's energy system, supported by the Government of Canada.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "edacc18c7e33",
           "coverage": []
         },
         {
@@ -744,6 +723,36 @@
             "Renewable Energy"
           ],
           "event_id": "271824a08fae",
+          "coverage": []
+        },
+        {
+          "title": "Martin Solar develops hinged clamp to simplify rooftop solar maintenance",
+          "url": "https://www.pv-magazine.com/2026/12/10/martin-solar-develops-hinged-clamp-to-simplify-rooftop-solar-maintenance",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T05:23:25+00:00",
+          "summary": "Hinged Panel Clamp Assembly lets crews pivot modules for under-array access without full removal. The post Martin Solar develops hinged clamp to simplify rooftop solar maintenance appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "a8441b10288b",
+          "coverage": []
+        },
+        {
+          "title": "From incentives to intelligence: Strategic lessons from Australia’s DERMS experience",
+          "url": "https://www.renewableenergyworld.com/power-grid/distribution/from-incentives-to-intelligence-strategic-lessons-from-australias-derms-experience",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-09T19:08:39+00:00",
+          "summary": "This white paper examines how mPrest’s Distributed Energy Resource Management System, mDERMS, has enabled several of Australia’s major utilities to shift from incentive-driven DER growth to intelligent, scalable grid orchestration.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "634b35f4bafd",
           "coverage": []
         },
         {
@@ -853,13 +862,29 @@
           "coverage": []
         }
       ],
-      "narrative": "22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing; Voltec unveils framed solar module weighing just 7.5 kg. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "23 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing; Voltec unveils framed solar module weighing just 7.5 kg. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 8,
+      "count": 9,
       "high": 0,
       "top": [
+        {
+          "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
+          "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-10T03:49:02+00:00",
+          "summary": "New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "385ff232068f",
+          "coverage": []
+        },
         {
           "title": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
           "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery",
@@ -892,24 +917,25 @@
           ],
           "event_id": "952a2d19f43f",
           "coverage": []
-        },
-        {
-          "title": "Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project",
-          "url": "https://www.energy-storage.news/italy-based-bess-operator-plt-energia-reaches-financial-close-on-480mwh-texas-project",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-09T14:55:54+00:00",
-          "summary": "Italian independent energy storage operator PLT energia has announced financial close of a 240MW/480MWh energy storage project in Fisher County, Texas, US.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "1d29d9c771da",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
+          "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-10T03:49:02+00:00",
+          "summary": "New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "385ff232068f",
+          "coverage": []
+        },
         {
           "title": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
           "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery",
@@ -991,6 +1017,21 @@
           "coverage": []
         },
         {
+          "title": "EVE claims insane 100C battery cell that charges in 36 seconds",
+          "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-09T20:30:05+00:00",
+          "summary": "EVE Energy, the Chinese company making the large cylindrical cells in BMW’s new iX3, has unveiled a racing battery cell it says can charge and discharge at more than 100C. At that rate, a full charge of the cell takes 36 seconds or less. EVE is calling it “a battery that shouldn’t exist.” But the company left out the numbers that would tell us how much energy the cell holds. more…",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "9e760d0bf025",
+          "coverage": []
+        },
+        {
           "title": "Monsson on Romania and CEE BESS market development, supplier dynamics, and building in-house capabilities",
           "url": "https://www.energy-storage.news/monsson-on-romania-and-cee-bess-market-development-supplier-dynamics-and-building-in-house-capabilities",
           "source": "Energy Storage News",
@@ -1021,24 +1062,109 @@
           ],
           "event_id": "e4a394829b24",
           "coverage": []
-        },
+        }
+      ],
+      "narrative": "9 distinct energy storage developments appeared in this time window. Highest-ranked topics: New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders; Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Control and Automation",
+      "count": 3,
+      "high": 0,
+      "top": [
         {
-          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
-          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-09T00:34:13+00:00",
-          "summary": "Tesla has lost the executive in charge of its in-house 4680 battery cells, the same cells the company says it needs more of to build more cars. Bloomberg reported Monday that Bonne Eggleston, Tesla’s vice president of 4680 batteries, quietly left roughly a month ago, citing people familiar with the matter. Neither Eggleston nor Tesla commented on the report. more…",
-          "score": 6,
+          "title": "Spatial Horizon LPV-MPC for High Speed Autonomous Trajectory Tracking with Dynamic Load Transfer",
+          "url": "https://arxiv.org/abs/2612.15086v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-09T14:48:38+00:00",
+          "summary": "Autonomous trajectory tracking at the handling limit simultaneously demands model fidelity and real-time capabilities. Kinematic Model Predictive control (KMPC) degrades above 4 m/s, while Nonlinear MPC (NMPC) is too slow for 50 Hz embedded control. We propose a spatial-horizon Linear Parameter-Varying MPC (LPV-MPC) that schedules load-dependent tyre cornering stiffnesses from measured longitudinal acceleration, preserving a convex QP whilst capturing dynamic tyre forces. The predictive horizon is parameterised in arc-length, eliminating temporal mis-registration and curvature-induced index-jumping. The framework is validated over 14 steady-state laps (97 s) in the F1TENTH Gym simulator, the framework achieves a mean cross-track error of 2.55 cm at a peak speed of 7.73 m/s, a mean SQP-RTI solve time of 0.81 ms (4.1 % of the 20 ms budget), and zero hard-constraint violations.",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
-            "Energy Storage"
+            "Control and Automation"
           ],
-          "event_id": "528472a6f815",
+          "event_id": "663cf4407c94",
+          "coverage": []
+        },
+        {
+          "title": "A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics",
+          "url": "https://arxiv.org/abs/2612.14738v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-09T10:31:30+00:00",
+          "summary": "Tube model predictive control (MPC) based on robust control contraction metrics (RCCMs) offers a convex synthesis of the ancillary feedback and the tube, which is attractive for nonlinear systems. For state-dependent metrics, however, the feedback requires a minimizing geodesic between the nominal and the true state at every time instant, whose computation is a nonconvex optimization problem. This paper presents a discrete-time RCCM-based tube MPC scheme that does not require online computation of geodesics. We show that the robust contraction property and the constraint tightening of discrete-time RCCMs hold along any piecewise continuously differentiable curve, with the same constants as for minimizing geodesics. This result allows for a new initialization in which the nominal initial state is optimized along an admissible curve between the predicted and the measured state. We prove recursive feasibility, constraint satisfaction and input-to-state stability of the true nonlinear syst",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "13ee8c7d16ef",
+          "coverage": []
+        },
+        {
+          "title": "Decision-Sufficient History Attention for Model Predictive Control",
+          "url": "https://arxiv.org/abs/2612.14461v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-09T07:00:45+00:00",
+          "summary": "Real-time budgets limit how much history controllers can process, yet data that improve an estimate need not significantly change the current control decision. This paper develops decision-sufficient history attention for model predictive control (MPC) to determine what history to retrieve and how much is sufficient. The construction gives attention a concrete query--key--value interpretation: local MPC sensitivities define query directions, cache-derived factor influences provide keys, and the original nonlinear factors with their raw data serve as values. Matching queries with keys ranks the historical factors to selectively retrieve their raw values. This yields a deterministic omission certificate for how much the MPC decision could change if the omitted history were restored. Under verifiable conditions, a passing certificate preserves the active set and preferred solution branch, and bounds the first-input deviation from the full-history input on that branch. If the certificate f",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "7bc17fb358db",
           "coverage": []
         }
       ],
-      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul; Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "items": [
+        {
+          "title": "Spatial Horizon LPV-MPC for High Speed Autonomous Trajectory Tracking with Dynamic Load Transfer",
+          "url": "https://arxiv.org/abs/2612.15086v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-09T14:48:38+00:00",
+          "summary": "Autonomous trajectory tracking at the handling limit simultaneously demands model fidelity and real-time capabilities. Kinematic Model Predictive control (KMPC) degrades above 4 m/s, while Nonlinear MPC (NMPC) is too slow for 50 Hz embedded control. We propose a spatial-horizon Linear Parameter-Varying MPC (LPV-MPC) that schedules load-dependent tyre cornering stiffnesses from measured longitudinal acceleration, preserving a convex QP whilst capturing dynamic tyre forces. The predictive horizon is parameterised in arc-length, eliminating temporal mis-registration and curvature-induced index-jumping. The framework is validated over 14 steady-state laps (97 s) in the F1TENTH Gym simulator, the framework achieves a mean cross-track error of 2.55 cm at a peak speed of 7.73 m/s, a mean SQP-RTI solve time of 0.81 ms (4.1 % of the 20 ms budget), and zero hard-constraint violations.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "663cf4407c94",
+          "coverage": []
+        },
+        {
+          "title": "A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics",
+          "url": "https://arxiv.org/abs/2612.14738v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-09T10:31:30+00:00",
+          "summary": "Tube model predictive control (MPC) based on robust control contraction metrics (RCCMs) offers a convex synthesis of the ancillary feedback and the tube, which is attractive for nonlinear systems. For state-dependent metrics, however, the feedback requires a minimizing geodesic between the nominal and the true state at every time instant, whose computation is a nonconvex optimization problem. This paper presents a discrete-time RCCM-based tube MPC scheme that does not require online computation of geodesics. We show that the robust contraction property and the constraint tightening of discrete-time RCCMs hold along any piecewise continuously differentiable curve, with the same constants as for minimizing geodesics. This result allows for a new initialization in which the nominal initial state is optimized along an admissible curve between the predicted and the measured state. We prove recursive feasibility, constraint satisfaction and input-to-state stability of the true nonlinear syst",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "13ee8c7d16ef",
+          "coverage": []
+        },
+        {
+          "title": "Decision-Sufficient History Attention for Model Predictive Control",
+          "url": "https://arxiv.org/abs/2612.14461v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-09T07:00:45+00:00",
+          "summary": "Real-time budgets limit how much history controllers can process, yet data that improve an estimate need not significantly change the current control decision. This paper develops decision-sufficient history attention for model predictive control (MPC) to determine what history to retrieve and how much is sufficient. The construction gives attention a concrete query--key--value interpretation: local MPC sensitivities define query directions, cache-derived factor influences provide keys, and the original nonlinear factors with their raw data serve as values. Matching queries with keys ranks the historical factors to selectively retrieve their raw values. This yields a deterministic omission certificate for how much the MPC decision could change if the omitted history were restored. Under verifiable conditions, a passing certificate preserves the active set and preferred solution branch, and bounds the first-input deviation from the full-history input on that branch. If the certificate f",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "7bc17fb358db",
+          "coverage": []
+        }
+      ],
+      "narrative": "3 distinct control and automation developments appeared in this time window. Highest-ranked topics: Spatial Horizon LPV-MPC for High Speed Autonomous Trajectory Tracking with Dynamic Load Transfer; A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics; Decision-Sufficient History Attention for Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1205,6 +1331,21 @@
           "coverage": []
         },
         {
+          "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
+          "url": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-09T22:00:00+00:00",
+          "summary": "SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it would not be the first time that industrial logic lost to other considerations. The post Tesla & SpaceX: It Made (Almost) Perfect Sense appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "fa8a9f5d48da",
+          "coverage": []
+        },
+        {
           "title": "OKW adds flexibility to electronic enclosure design",
           "url": "https://www.edn.com/okw-adds-flexibility-to-electronic-enclosure-design",
           "source": "EDN",
@@ -1314,19 +1455,6 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "ac4de95a3e25",
-          "coverage": []
-        },
-        {
-          "title": "US blacklists Megaspeed and six other Asian companies",
-          "url": "https://www.eenewseurope.com/en/us-blacklists-megaspeed/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-08T23:00:30+00:00",
-          "summary": "The US has moved to blacklist Megaspeed International and six other companies across Southeast Asia over concerns about the diversion of advanced computing hardware to unauthorised customers. The restrictions extend beyond the supply of artificial intelligence (AI) accelerators to other products subject to US export controls. The Bureau of Industry and Security (BIS), part of […] The post US blacklists Megaspeed and six other Asian companies appeared first on eeNews Europe .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "3626b1384dba",
           "coverage": []
         }
       ],
@@ -1515,7 +1643,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:02.550592+00:00",
+      "last_success": "2026-12-10T05:27:55.799796+00:00",
       "error": ""
     },
     {
@@ -1524,7 +1652,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:14.185528+00:00",
+      "last_success": "2026-12-10T05:28:06.851065+00:00",
       "error": ""
     },
     {
@@ -1533,7 +1661,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:57.383769+00:00",
+      "last_success": "2026-12-10T05:27:51.253101+00:00",
       "error": ""
     },
     {
@@ -1542,7 +1670,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:58.030397+00:00",
+      "last_success": "2026-12-10T05:27:52.006517+00:00",
       "error": ""
     },
     {
@@ -1551,7 +1679,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:57.822341+00:00",
+      "last_success": "2026-12-10T05:27:51.733988+00:00",
       "error": ""
     },
     {
@@ -1560,7 +1688,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:56.972139+00:00",
+      "last_success": "2026-12-10T05:27:50.985682+00:00",
       "error": ""
     },
     {
@@ -1569,7 +1697,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:56.775872+00:00",
+      "last_success": "2026-12-10T05:27:50.790290+00:00",
       "error": ""
     },
     {
@@ -1578,7 +1706,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:01.809983+00:00",
+      "last_success": "2026-12-10T05:27:55.076024+00:00",
       "error": ""
     },
     {
@@ -1587,7 +1715,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:55.338205+00:00",
+      "last_success": "2026-12-10T05:27:49.474607+00:00",
       "error": ""
     },
     {
@@ -1596,7 +1724,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:01.369482+00:00",
+      "last_success": "2026-12-10T05:27:54.783769+00:00",
       "error": ""
     },
     {
@@ -1605,7 +1733,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:00.684861+00:00",
+      "last_success": "2026-12-10T05:27:54.297080+00:00",
       "error": ""
     },
     {
@@ -1614,7 +1742,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:03.590941+00:00",
+      "last_success": "2026-12-10T05:27:56.657549+00:00",
       "error": ""
     },
     {
@@ -1623,7 +1751,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:03.452151+00:00",
+      "last_success": "2026-12-10T05:27:56.606935+00:00",
       "error": ""
     },
     {
@@ -1632,7 +1760,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:57.589461+00:00",
+      "last_success": "2026-12-10T05:27:51.538764+00:00",
       "error": ""
     },
     {
@@ -1641,7 +1769,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:07.424402+00:00",
+      "last_success": "2026-12-10T05:28:00.312276+00:00",
       "error": ""
     },
     {
@@ -1650,7 +1778,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:55.551114+00:00",
+      "last_success": "2026-12-10T05:27:49.663181+00:00",
       "error": ""
     },
     {
@@ -1659,7 +1787,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:04.017749+00:00",
+      "last_success": "2026-12-10T05:27:57.028815+00:00",
       "error": ""
     },
     {
@@ -1668,7 +1796,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:01.809967+00:00",
+      "last_success": "2026-12-10T05:27:55.076005+00:00",
       "error": ""
     },
     {
@@ -1677,7 +1805,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:59.923124+00:00",
+      "last_success": "2026-12-10T05:27:53.816875+00:00",
       "error": ""
     },
     {
@@ -1686,7 +1814,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:56.051397+00:00",
+      "last_success": "2026-12-10T05:27:49.960165+00:00",
       "error": ""
     },
     {
@@ -1695,7 +1823,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:10.795292+00:00",
+      "last_success": "2026-12-10T05:28:03.569078+00:00",
       "error": ""
     },
     {
@@ -1704,7 +1832,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:59.061037+00:00",
+      "last_success": "2026-12-10T05:27:53.065531+00:00",
       "error": ""
     },
     {
@@ -1713,7 +1841,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:56.449500+00:00",
+      "last_success": "2026-12-10T05:27:50.264786+00:00",
       "error": ""
     },
     {
@@ -1722,7 +1850,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:03.184639+00:00",
+      "last_success": "2026-12-10T05:27:56.180181+00:00",
       "error": ""
     },
     {
@@ -1731,7 +1859,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:55.417215+00:00",
+      "last_success": "2026-12-10T05:27:49.554486+00:00",
       "error": ""
     },
     {
@@ -1740,7 +1868,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:56.230483+00:00",
+      "last_success": "2026-12-10T05:27:50.095553+00:00",
       "error": ""
     },
     {
@@ -1749,7 +1877,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:59.526846+00:00",
+      "last_success": "2026-12-10T05:27:53.376824+00:00",
       "error": ""
     },
     {
@@ -1758,7 +1886,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:03.098868+00:00",
+      "last_success": "2026-12-10T05:27:56.099189+00:00",
       "error": ""
     },
     {
@@ -1767,7 +1895,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:01.809110+00:00",
+      "last_success": "2026-12-10T05:27:55.075148+00:00",
       "error": ""
     },
     {
@@ -1776,7 +1904,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-09T19:55:55.925502+00:00",
+      "last_success": "2026-12-10T05:27:49.871180+00:00",
       "error": ""
     },
     {
@@ -1785,7 +1913,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-09T19:56:00.250281+00:00",
+      "last_success": "2026-12-10T05:27:54.082429+00:00",
       "error": ""
     },
     {
@@ -1793,7 +1921,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 7,
+      "failures": 8,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1802,7 +1930,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 2,
+      "failures": 3,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1843,44 +1971,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Lebanon and Middle East (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "stories": [
       {
-        "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
-        "url": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665",
-        "source": "Utility Dive",
-        "category": "Power Systems",
-        "published": "2026-12-08T14:38:58+00:00"
-      },
-      {
-        "title": "Australia’s rooftop solar installations hit record 3.47 GW through November",
-        "url": "https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november",
+        "title": "Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories",
+        "url": "https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories",
         "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-08T10:45:00+00:00"
+        "category": "Lebanon and Middle East",
+        "published": "2026-12-09T13:10:00+00:00"
       },
       {
-        "title": "Maine launches first competitive energy storage solicitation for 360MW of BESS",
-        "url": "https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess",
+        "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
+        "url": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency",
+        "source": "EE Times",
+        "category": "Electronics",
+        "published": "2026-12-09T08:55:56+00:00"
+      },
+      {
+        "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
+        "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders",
         "source": "Energy Storage News",
         "category": "Energy Storage",
-        "published": "2026-12-08T14:44:32+00:00"
+        "published": "2026-12-10T03:49:02+00:00"
       },
       {
-        "title": "Chile to combine solar, batteries, green hydrogen for data center backup",
-        "url": "https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-08T11:30:00+00:00"
+        "title": "Egypt launches 1GW industrial rooftop solar programme",
+        "url": "https://www.pv-tech.org/egypt-launches-1gw-industrial-rooftop-solar-programme/",
+        "source": "PV Tech",
+        "category": "Lebanon and Middle East",
+        "published": "2026-12-09T16:11:50+00:00"
       },
       {
-        "title": "What it takes to build bankable solar-plus-storage projects in Europe",
-        "url": "https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe",
+        "title": "Peru unveils $11.1 billion power and grid investment pipeline",
+        "url": "https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-08T10:30:00+00:00"
+        "published": "2026-12-09T12:27:16+00:00"
       }
     ]
   }

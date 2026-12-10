@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-09T19:55:54.919102+00:00  
+**Generated:** 2026-12-10T05:27:49.028722+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 65 · **High-signal candidates:** 0 · **Sources reporting:** 16
+**Distinct events:** 69 · **High-signal candidates:** 0 · **Sources reporting:** 16
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Lebanon and Middle East (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -21,6 +21,12 @@ Egypt’s new five-year financing initiative for rooftop solar at factories offe
 **Electronics · Worth watching · Score 12 · EE Times**
 
 Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more func
+
+### [New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders](https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders)
+
+**Energy Storage · Worth watching · Score 11 · Energy Storage News**
+
+New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.
 
 ### [Egypt launches 1GW industrial rooftop solar programme](https://www.pv-tech.org/egypt-launches-1gw-industrial-rooftop-solar-programme/)
 
@@ -52,23 +58,17 @@ Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled a
 
 Eurowind Energy and Enevo have started construction of a 262 MW solar project to be paired with a 110 MW/440 MWh battery energy storage system in southern Romania. The post Work underway on 262 MW solar-plus-storage project in Romania appeared first on pv magazine Global .
 
-### [Maybe GM Is Right About Those Manganese-Rich EV Batteries After All](https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/)
+### [Ameren Missouri plans over a GW of new battery and solar projects](https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects)
 
-**Renewable Energy · Worth watching · Score 10 · CleanTechnica**
+**Power Systems · Other developments · Score 9 · Power Engineering**
 
-Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About Those Manganese-Rich EV Batteries After All appeared first on CleanTechnica .
+Ameren Missouri has requested approval from the Missouri Public Service Commission to develop battery storage and solar projects statewide, aiming to meet energy needs and support economic growth.
 
 ### [New York plans to add 3.2GW of new solar PV, 2.8GW of batteries in latest plan](https://www.pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries/)
 
 **Renewable Energy · Other developments · Score 9 · PV Tech**
 
 The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.
-
-### [Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery](https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery)
-
-**Energy Storage · Other developments · Score 9 · Electrek**
-
-The Netherlands’ biggest grid battery is taking shape in the port of Vlissingen, and it runs on 372 Tesla Megapacks. Project Mufasa is rated at 350 MW / 1.4 GWh and should come online in 2027. And Tesla isn’t only shipping batteries. It’s running the whole job, from engineering to construction, at a
 
 ## Lebanon and Middle East — 2 distinct findings, 0 high-signal
 
@@ -86,9 +86,21 @@ Egypt’s new five-year financing initiative for rooftop solar at factories offe
 
 Egypt’s government is planning to finance 7,000 rooftop solar power plants on factory buildings across the country.
 
-## Power Systems — 11 distinct findings, 0 high-signal
+## Power Systems — 10 distinct findings, 0 high-signal
 
-11 distinct power systems developments appeared in this time window. Highest-ranked topics: Massachusetts municipal VPP adds another battery option; New Data Center Demos an Energy-Saving Mode; Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct power systems developments appeared in this time window. Highest-ranked topics: Ameren Missouri plans over a GW of new battery and solar projects; Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects; Massachusetts municipal VPP adds another battery option. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Ameren Missouri plans over a GW of new battery and solar projects](https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects)
+
+**Power Systems · Other developments · Score 9 · Power Engineering**
+
+Ameren Missouri has requested approval from the Missouri Public Service Commission to develop battery storage and solar projects statewide, aiming to meet energy needs and support economic growth.
+
+### [Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects](https://www.power-eng.com/renewables/solar-energy/consumers-energy-takes-an-all-of-the-above-approach-with-three-new-solar-generation-projects)
+
+**Power Systems · Other developments · Score 8 · Power Engineering**
+
+Consumers Energy has announced three solar projects in Michigan's Bay, Jackson, and Barry and Calhoun counties, generating over 220 MW of energy.
 
 ### [Massachusetts municipal VPP adds another battery option](https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824)
 
@@ -96,21 +108,9 @@ Egypt’s government is planning to finance 7,000 rooftop solar power plants on 
 
 Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.
 
-### [New Data Center Demos an Energy-Saving Mode](https://spectrum.ieee.org/aurora-energy-flexible-data-center)
+## Renewable Energy — 23 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
-
-As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when
-
-### [Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction](https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/)
-
-**Power Systems · Other developments · Score 6 · POWER Magazine**
-
-Low Carbon Infrastructure (LCI) and its backer, global infrastructure investor I Squared Capital, have reached a final investment decision (FID) on Broadwing Energy, a 400-MW natural gas–fired cogeneration project in Decatur, Illinois, that could become the first U.S. commercial-scale gas power plan
-
-## Renewable Energy — 22 distinct findings, 0 high-signal
-
-22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing; Voltec unveils framed solar module weighing just 7.5 kg. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+23 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing; Voltec unveils framed solar module weighing just 7.5 kg. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Peru unveils $11.1 billion power and grid investment pipeline](https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline)
 
@@ -130,9 +130,15 @@ The Chinese manufacturer’s new Avocado series features hybrid inverters with p
 
 Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled aluminum frame, and offers a power output of 160 W to 170 W. It measures 1,970 mm x 405 mm, features 36 G12R monocrystalline half-cut cells, and is available with RG4 or RG5 hail resistance ratings. The post Voltec unveils 
 
-## Energy Storage — 8 distinct findings, 0 high-signal
+## Energy Storage — 9 distinct findings, 0 high-signal
 
-8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul; Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct energy storage developments appeared in this time window. Highest-ranked topics: New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders; Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders](https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders)
+
+**Energy Storage · Worth watching · Score 11 · Energy Storage News**
+
+New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.
 
 ### [Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery](https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery)
 
@@ -146,11 +152,27 @@ The Netherlands’ biggest grid battery is taking shape in the port of Vlissinge
 
 Power firm LEAG has agreed a deal with inverter and BESS firm Sungrow for a 1GW/4GWh project in Germany, shortly after the country’s TSOs offered new grid connections following a new project maturity assessment process.
 
-### [Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project](https://www.energy-storage.news/italy-based-bess-operator-plt-energia-reaches-financial-close-on-480mwh-texas-project)
+## Control and Automation — 3 distinct findings, 0 high-signal
 
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
+3 distinct control and automation developments appeared in this time window. Highest-ranked topics: Spatial Horizon LPV-MPC for High Speed Autonomous Trajectory Tracking with Dynamic Load Transfer; A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics; Decision-Sufficient History Attention for Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Italian independent energy storage operator PLT energia has announced financial close of a 240MW/480MWh energy storage project in Fisher County, Texas, US.
+### [Spatial Horizon LPV-MPC for High Speed Autonomous Trajectory Tracking with Dynamic Load Transfer](https://arxiv.org/abs/2612.15086v1)
+
+**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+
+Autonomous trajectory tracking at the handling limit simultaneously demands model fidelity and real-time capabilities. Kinematic Model Predictive control (KMPC) degrades above 4 m/s, while Nonlinear MPC (NMPC) is too slow for 50 Hz embedded control. We propose a spatial-horizon Linear Parameter-Vary
+
+### [A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics](https://arxiv.org/abs/2612.14738v1)
+
+**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+
+Tube model predictive control (MPC) based on robust control contraction metrics (RCCMs) offers a convex synthesis of the ancillary feedback and the tube, which is attractive for nonlinear systems. For state-dependent metrics, however, the feedback requires a minimizing geodesic between the nominal a
+
+### [Decision-Sufficient History Attention for Model Predictive Control](https://arxiv.org/abs/2612.14461v1)
+
+**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+
+Real-time budgets limit how much history controllers can process, yet data that improve an estimate need not significantly change the current control decision. This paper develops decision-sufficient history attention for model predictive control (MPC) to determine what history to retrieve and how m
 
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
