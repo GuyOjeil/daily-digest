@@ -1,18 +1,35 @@
 {
-  "generated": "2026-12-10T05:27:49.028722+00:00",
+  "generated": "2026-12-10T08:42:38.995757+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-09T05:27:49.028722+00:00",
+  "window_start": "2026-12-09T08:42:38.995757+00:00",
   "stats": {
-    "events": 69,
+    "events": 78,
     "high": 0,
-    "sources_reporting": 16,
+    "sources_reporting": 15,
     "categories": 8,
-    "records_inserted": 27,
+    "records_inserted": 20,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "Australian researchers report bismuth semiconductor materials breakthrough",
+      "url": "https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-10T08:17:55+00:00",
+      "summary": "Researchers from RMIT University Melbourne have made a breakthrough experimenting with a new class of advanced semiconductors known as chalcohalides, by controlling its two-dimensional crystal structures using water-based chemistry. The post Australian researchers report bismuth semiconductor materials breakthrough appeared first on pv magazine Global .",
+      "score": 12,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "d60db9524d62",
+      "coverage": []
+    },
     {
       "title": "Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories",
       "url": "https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories",
@@ -110,6 +127,36 @@
       "coverage": []
     },
     {
+      "title": "South Korea launches final solar tender under RPS scheme with no capacity cap",
+      "url": "https://www.pv-magazine.com/2026/12/10/south-korea-launches-final-solar-tender-under-rps-scheme-with-no-capacity-cap",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-10T06:27:38+00:00",
+      "summary": "South Korea has launched its second solar tender of 2026 without a procurement capacity limit. The government has set a ceiling price of KRW 146.915 ($0.10)/kWh for new installations and will apply higher price ceilings to older operational PV plants to encourage their transition to long-term contracts. The post South Korea launches final solar tender under RPS scheme with no capacity cap appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "4a1a54e9af4b",
+      "coverage": []
+    },
+    {
+      "title": "Roll-A-Rack launches low-profile SunChord solar racking system",
+      "url": "https://www.pv-magazine.com/2026/12/10/roll-a-rack-launches-low-profile-sunchord-solar-racking-system",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-10T05:45:00+00:00",
+      "summary": "US-based Roll-A-Rack's SunChord ground-mount system uses 34% less land than conventional fixed-tilt layouts and captures 95% of rainfall falling on the array, according to the company. The post Roll-A-Rack launches low-profile SunChord solar racking system appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "c8f50e30b922",
+      "coverage": []
+    },
+    {
       "title": "Voltec unveils framed solar module weighing just 7.5 kg",
       "url": "https://www.pv-magazine.com/2026/12/09/voltec-unveils-framed-solar-module-weighing-just-7-5-kg",
       "source": "pv magazine",
@@ -122,54 +169,6 @@
         "Renewable Energy"
       ],
       "event_id": "a2530dc95314",
-      "coverage": []
-    },
-    {
-      "title": "Work underway on 262 MW solar-plus-storage project in Romania",
-      "url": "https://www.pv-magazine.com/2026/12/09/work-underway-on-262-mw-solar-plus-storage-project-in-romania",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-09T11:57:39+00:00",
-      "summary": "Eurowind Energy and Enevo have started construction of a 262 MW solar project to be paired with a 110 MW/440 MWh battery energy storage system in southern Romania. The post Work underway on 262 MW solar-plus-storage project in Romania appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "a284f7b1f5f6",
-      "coverage": []
-    },
-    {
-      "title": "Ameren Missouri plans over a GW of new battery and solar projects",
-      "url": "https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects",
-      "source": "Power Engineering",
-      "category": "Power Systems",
-      "published": "2026-12-09T21:33:53+00:00",
-      "summary": "Ameren Missouri has requested approval from the Missouri Public Service Commission to develop battery storage and solar projects statewide, aiming to meet energy needs and support economic growth.",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "b913db031604",
-      "coverage": []
-    },
-    {
-      "title": "New York plans to add 3.2GW of new solar PV, 2.8GW of batteries in latest plan",
-      "url": "https://www.pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries/",
-      "source": "PV Tech",
-      "category": "Renewable Energy",
-      "published": "2026-12-09T16:53:28+00:00",
-      "summary": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "07b1745ebeba",
       "coverage": []
     }
   ],
@@ -457,9 +456,26 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 23,
+      "count": 33,
       "high": 0,
       "top": [
+        {
+          "title": "Australian researchers report bismuth semiconductor materials breakthrough",
+          "url": "https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T08:17:55+00:00",
+          "summary": "Researchers from RMIT University Melbourne have made a breakthrough experimenting with a new class of advanced semiconductors known as chalcohalides, by controlling its two-dimensional crystal structures using water-based chemistry. The post Australian researchers report bismuth semiconductor materials breakthrough appeared first on pv magazine Global .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "d60db9524d62",
+          "coverage": []
+        },
         {
           "title": "Peru unveils $11.1 billion power and grid investment pipeline",
           "url": "https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline",
@@ -491,26 +507,28 @@
             "Power Electronics"
           ],
           "event_id": "6f3860aa271e",
-          "coverage": []
-        },
-        {
-          "title": "Voltec unveils framed solar module weighing just 7.5 kg",
-          "url": "https://www.pv-magazine.com/2026/12/09/voltec-unveils-framed-solar-module-weighing-just-7-5-kg",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-09T14:05:07+00:00",
-          "summary": "Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled aluminum frame, and offers a power output of 160 W to 170 W. It measures 1,970 mm x 405 mm, features 36 G12R monocrystalline half-cut cells, and is available with RG4 or RG5 hail resistance ratings. The post Voltec unveils framed solar module weighing just 7.5 kg appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "a2530dc95314",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Australian researchers report bismuth semiconductor materials breakthrough",
+          "url": "https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T08:17:55+00:00",
+          "summary": "Researchers from RMIT University Melbourne have made a breakthrough experimenting with a new class of advanced semiconductors known as chalcohalides, by controlling its two-dimensional crystal structures using water-based chemistry. The post Australian researchers report bismuth semiconductor materials breakthrough appeared first on pv magazine Global .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "d60db9524d62",
+          "coverage": []
+        },
+        {
           "title": "Peru unveils $11.1 billion power and grid investment pipeline",
           "url": "https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline",
           "source": "pv magazine",
@@ -541,6 +559,36 @@
             "Power Electronics"
           ],
           "event_id": "6f3860aa271e",
+          "coverage": []
+        },
+        {
+          "title": "South Korea launches final solar tender under RPS scheme with no capacity cap",
+          "url": "https://www.pv-magazine.com/2026/12/10/south-korea-launches-final-solar-tender-under-rps-scheme-with-no-capacity-cap",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T06:27:38+00:00",
+          "summary": "South Korea has launched its second solar tender of 2026 without a procurement capacity limit. The government has set a ceiling price of KRW 146.915 ($0.10)/kWh for new installations and will apply higher price ceilings to older operational PV plants to encourage their transition to long-term contracts. The post South Korea launches final solar tender under RPS scheme with no capacity cap appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "4a1a54e9af4b",
+          "coverage": []
+        },
+        {
+          "title": "Roll-A-Rack launches low-profile SunChord solar racking system",
+          "url": "https://www.pv-magazine.com/2026/12/10/roll-a-rack-launches-low-profile-sunchord-solar-racking-system",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T05:45:00+00:00",
+          "summary": "US-based Roll-A-Rack's SunChord ground-mount system uses 34% less land than conventional fixed-tilt layouts and captures 95% of rainfall falling on the array, according to the company. The post Roll-A-Rack launches low-profile SunChord solar racking system appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "c8f50e30b922",
           "coverage": []
         },
         {
@@ -572,6 +620,22 @@
             "Energy Storage"
           ],
           "event_id": "a284f7b1f5f6",
+          "coverage": []
+        },
+        {
+          "title": "Bangladesh earmarks 6,880 hectares of public land for up to 4 GW of solar",
+          "url": "https://www.pv-magazine.com/2026/12/10/bangladesh-earmarks-6880-hectares-of-public-land-for-up-to-4-gw-of-solar",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T06:47:42+00:00",
+          "summary": "The Bangladeshi government plans to develop utility-scale solar-plus-storage projects through public-private partnerships, attracting domestic and international investment. Preliminary feasibility studies and site assessments are underway at 15 shortlisted state-owned sites. The post Bangladesh earmarks 6,880 hectares of public land for up to 4 GW of solar appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "d8c5b9b77a5e",
           "coverage": []
         },
         {
@@ -623,6 +687,37 @@
           "coverage": []
         },
         {
+          "title": "UtmoLight claims 23% higher energy yield for perovskite solar modules than TOPCon panels in one-month field test",
+          "url": "https://www.pv-magazine.com/2026/12/10/utmolight-claims-23-higher-energy-yield-for-perovskite-solar-modules-than-topcon-panels-in-one-month-field-test",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T08:31:14+00:00",
+          "summary": "Chinese manufacturer UtmoLight says its 6.7 MW rooftop perovskite PV installation in Wuxi achieved an average performance ratio of nearly 103%, with no detectable module degradation during the monitoring period. The system also demonstrated strong performance under low-irradiance conditions, the company The post UtmoLight claims 23% higher energy yield for perovskite solar modules than TOPCon panels in one-month field test appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "71df02b896d8",
+          "coverage": []
+        },
+        {
+          "title": "China completes full-load testing of 8 MW high-temperature heat pump with molten salt storage",
+          "url": "https://www.pv-magazine.com/2026/12/10/china-completes-full-load-testing-of-8-mw-high-temperature-heat-pump-with-molten-salt-storage",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T06:04:33+00:00",
+          "summary": "The pilot system upgrades industrial waste heat to temperatures exceeding 400 C, combining flexible electricity consumption with thermal energy storage. The post China completes full-load testing of 8 MW high-temperature heat pump with molten salt storage appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "5d383ec33a60",
+          "coverage": []
+        },
+        {
           "title": "intellirent announces DFW headquarters and service center",
           "url": "https://www.solarpowerworldonline.com/2026/12/intellirent-announces-dfw-headquarters-and-service-center",
           "source": "Solar Power World",
@@ -663,6 +758,54 @@
             "Energy Storage"
           ],
           "event_id": "ed1e86752a43",
+          "coverage": []
+        },
+        {
+          "title": "German parliament set to vote on 2027 renewables law and grid package",
+          "url": "https://www.pv-magazine.com/2026/12/10/german-parliament-set-to-vote-on-2027-renewables-law-and-grid-package",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T07:45:00+00:00",
+          "summary": "Germany's Bundestag is scheduled to vote on amendments to the 2027 Renewable Energy Sources Act and a separate grid-connection package on Dec. 10, following committee approval of the revised bills. The post German parliament set to vote on 2027 renewables law and grid package appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "9dcc837b174a",
+          "coverage": []
+        },
+        {
+          "title": "India’s solar manufacturing ambition needs a quartz and ingot plan first",
+          "url": "https://www.pv-magazine.com/2026/12/10/indias-solar-manufacturing-ambition-needs-a-quartz-and-ingot-plan-first",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T06:31:24+00:00",
+          "summary": "India's ALMM listed solar module capacity has reached more than 230 GW. Its operational ingot and wafer layer was about 2 GW as of April 2026. The next phase of India's solar build-out will be decided upstream, in quartz, crucibles and crystal growth. The post India’s solar manufacturing ambition needs a quartz and ingot plan first appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors"
+          ],
+          "event_id": "27626c8bba23",
+          "coverage": []
+        },
+        {
+          "title": "ES Foundry has shipped over 300 MW of cells containing U.S. polysilicon in 2026",
+          "url": "https://www.pv-magazine.com/2026/12/10/es-foundry-has-shipped-over-300-mw-of-cells-containing-u-s-polysilicon-in-2026",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T06:00:00+00:00",
+          "summary": "The South Carolina-based solar cell manufacturer says it plans to increase the percentage of cells made using domestic polysilicon in the coming year as it works to expand its domestic sourcing for upstream materials. The post ES Foundry has shipped over 300 MW of cells containing U.S. polysilicon in 2026 appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors"
+          ],
+          "event_id": "89275c292466",
           "coverage": []
         },
         {
@@ -723,6 +866,22 @@
             "Renewable Energy"
           ],
           "event_id": "271824a08fae",
+          "coverage": []
+        },
+        {
+          "title": "Chile receives 11 bids in 2.6 TWh annual electricity tender",
+          "url": "https://www.pv-magazine.com/2026/12/10/chile-receives-11-bids-in-2-6-twh-annual-electricity-tender",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T08:30:00+00:00",
+          "summary": "Chile's 2026/01 electricity supply tender seeks 2,625 GWh per year for regulated customers under 15-year contracts starting in 2029 and 2030, with battery storage eligible to back supply obligations. The post Chile receives 11 bids in 2.6 TWh annual electricity tender appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "7988873f6d64",
           "coverage": []
         },
         {
@@ -862,11 +1021,11 @@
           "coverage": []
         }
       ],
-      "narrative": "23 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing; Voltec unveils framed solar module weighing just 7.5 kg. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "33 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian researchers report bismuth semiconductor materials breakthrough; Peru unveils $11.1 billion power and grid investment pipeline; Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 9,
+      "count": 10,
       "high": 0,
       "top": [
         {
@@ -1017,6 +1176,21 @@
           "coverage": []
         },
         {
+          "title": "Global energy storage cost reductions slow sharply in 2026 as lithium-ion prices rise: BNEF",
+          "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-10T06:03:27+00:00",
+          "summary": "Global average prices for turnkey battery energy storage systems (BESS) fell by just 9% year-on-year in 2026.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "62e9daa627be",
+          "coverage": []
+        },
+        {
           "title": "EVE claims insane 100C battery cell that charges in 36 seconds",
           "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge",
           "source": "Electrek",
@@ -1064,11 +1238,11 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct energy storage developments appeared in this time window. Highest-ranked topics: New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders; Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct energy storage developments appeared in this time window. Highest-ranked topics: New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders; Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery; Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Control and Automation",
-      "count": 3,
+      "count": 2,
       "high": 0,
       "top": [
         {
@@ -1099,21 +1273,6 @@
             "Control and Automation"
           ],
           "event_id": "13ee8c7d16ef",
-          "coverage": []
-        },
-        {
-          "title": "Decision-Sufficient History Attention for Model Predictive Control",
-          "url": "https://arxiv.org/abs/2612.14461v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-09T07:00:45+00:00",
-          "summary": "Real-time budgets limit how much history controllers can process, yet data that improve an estimate need not significantly change the current control decision. This paper develops decision-sufficient history attention for model predictive control (MPC) to determine what history to retrieve and how much is sufficient. The construction gives attention a concrete query--key--value interpretation: local MPC sensitivities define query directions, cache-derived factor influences provide keys, and the original nonlinear factors with their raw data serve as values. Matching queries with keys ranks the historical factors to selectively retrieve their raw values. This yields a deterministic omission certificate for how much the MPC decision could change if the omitted history were restored. Under verifiable conditions, a passing certificate preserves the active set and preferred solution branch, and bounds the first-input deviation from the full-history input on that branch. If the certificate f",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "7bc17fb358db",
           "coverage": []
         }
       ],
@@ -1147,24 +1306,9 @@
           ],
           "event_id": "13ee8c7d16ef",
           "coverage": []
-        },
-        {
-          "title": "Decision-Sufficient History Attention for Model Predictive Control",
-          "url": "https://arxiv.org/abs/2612.14461v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-09T07:00:45+00:00",
-          "summary": "Real-time budgets limit how much history controllers can process, yet data that improve an estimate need not significantly change the current control decision. This paper develops decision-sufficient history attention for model predictive control (MPC) to determine what history to retrieve and how much is sufficient. The construction gives attention a concrete query--key--value interpretation: local MPC sensitivities define query directions, cache-derived factor influences provide keys, and the original nonlinear factors with their raw data serve as values. Matching queries with keys ranks the historical factors to selectively retrieve their raw values. This yields a deterministic omission certificate for how much the MPC decision could change if the omitted history were restored. Under verifiable conditions, a passing certificate preserves the active set and preferred solution branch, and bounds the first-input deviation from the full-history input on that branch. If the certificate f",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "7bc17fb358db",
-          "coverage": []
         }
       ],
-      "narrative": "3 distinct control and automation developments appeared in this time window. Highest-ranked topics: Spatial Horizon LPV-MPC for High Speed Autonomous Trajectory Tracking with Dynamic Load Transfer; A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics; Decision-Sufficient History Attention for Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Spatial Horizon LPV-MPC for High Speed Autonomous Trajectory Tracking with Dynamic Load Transfer; A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1210,7 +1354,7 @@
     },
     {
       "name": "Electronics",
-      "count": 13,
+      "count": 12,
       "high": 0,
       "top": [
         {
@@ -1359,18 +1503,18 @@
           "coverage": []
         },
         {
-          "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
-          "url": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection",
-          "source": "EE Times",
+          "title": "Resistors: 10 interview questions for engineers seeking analog jobs",
+          "url": "https://www.edn.com/resistors-10-interview-questions-for-engineers-seeking-analog-jobs",
+          "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-09T08:40:04+00:00",
-          "summary": "BMO Financial Group reports quantum utility in machine learning, requiring up to 100× fewer samples than classical methods. The post BMO Demonstrates Quantum Utility in Machine Learning Feature Selection appeared first on EE Times .",
-          "score": 6,
+          "published": "2026-12-10T08:22:16+00:00",
+          "summary": "What does a resistor actually do? This simple, basic passive component has many roles in analog (and digital) circuitry. The post Resistors: 10 interview questions for engineers seeking analog jobs appeared first on EDN .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
+            "Electronics"
           ],
-          "event_id": "9dd2d1cbcf3e",
+          "event_id": "76793d1e843e",
           "coverage": []
         },
         {
@@ -1443,22 +1587,9 @@
           "interests": [],
           "event_id": "c9c8fbcac175",
           "coverage": []
-        },
-        {
-          "title": "How a Smart Pet Tracker Reached the Edge of Space",
-          "url": "https://www.eenewseurope.com/en/smart-pet-tracker-edge-of-space/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-09T08:00:22+00:00",
-          "summary": "A Siberian Husky with a habit of escaping from the garden was the inspiration behind a smart pet tracker that eventually traveled 36 km above Earth. UK-based Zoomi has selected Soracom to provide cellular IoT connectivity for its Zoomitag GPS pet tracker. The device combines live GPS tracking with activity and sleep monitoring, shareable pet […] The post How a Smart Pet Tracker Reached the Edge of Space appeared first on eeNews Europe .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "ac4de95a3e25",
-          "coverage": []
         }
       ],
-      "narrative": "13 distinct electronics developments appeared in this time window. Highest-ranked topics: Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency; Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications; Three-phase AC fault detector with invisible power supply. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "12 distinct electronics developments appeared in this time window. Highest-ranked topics: Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency; Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications; Three-phase AC fault detector with invisible power supply. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1466,174 +1597,175 @@
       "high": 0,
       "top": [
         {
-          "title": "Rethinking Humanoid Control",
-          "url": "https://semiengineering.com/rethinking-humanoid-control",
+          "title": "The Future Of Memory: Where HBM Goes Next",
+          "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-09T08:02:43+00:00",
-          "summary": "Learn how Menlo Research runs humanoid robot control and AI inference on one Arm Linux system, coordinating 25 motors within a clear 5 ms control budget The post Rethinking Humanoid Control appeared first on Semiconductor Engineering .",
+          "published": "2026-12-10T08:08:02+00:00",
+          "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "0ea04ea48ab7",
+          "event_id": "bdae752a3cb7",
           "coverage": []
         },
         {
-          "title": "Blog Review: Dec. 9",
-          "url": "https://semiengineering.com/blog-review-dec-9-3",
+          "title": "A Little AI Goes A Long Way",
+          "url": "https://semiengineering.com/a-little-ai-goes-a-long-way",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-09T08:01:07+00:00",
-          "summary": "Startup success; confidential computing; production part approval; post-quantum cryptography; testing Wi-Fi 8. The post Blog Review: Dec. 9 appeared first on Semiconductor Engineering .",
+          "published": "2026-12-10T08:04:39+00:00",
+          "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "cf5c763ef7a7",
+          "event_id": "59195809ff0c",
           "coverage": []
         },
         {
-          "title": "Optimize AI Data Center Compute From Chip to Rack",
-          "url": "https://semiengineering.com/optimize-ai-data-center-compute-from-chip-to-rack",
+          "title": "Designing For Less Memory",
+          "url": "https://semiengineering.com/designing-for-less-memory",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-09T08:01:16+00:00",
-          "summary": "Maximizing performance per watt while managing power, thermal, memory, and interconnect constraints from chip to rack. The post Optimize AI Data Center Compute From Chip to Rack appeared first on Semiconductor Engineering .",
-          "score": 7,
+          "published": "2026-12-10T08:01:25+00:00",
+          "summary": "Memory selection, design, and interfacing are major architectural trade-offs, especially when prices are high and supply is constrained. How does the industry react? The post Designing For Less Memory appeared first on Semiconductor Engineering .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "b0c389d60cee",
+          "event_id": "94064e960fbf",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Rethinking Humanoid Control",
-          "url": "https://semiengineering.com/rethinking-humanoid-control",
+          "title": "The Future Of Memory: Where HBM Goes Next",
+          "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-09T08:02:43+00:00",
-          "summary": "Learn how Menlo Research runs humanoid robot control and AI inference on one Arm Linux system, coordinating 25 motors within a clear 5 ms control budget The post Rethinking Humanoid Control appeared first on Semiconductor Engineering .",
+          "published": "2026-12-10T08:08:02+00:00",
+          "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "0ea04ea48ab7",
+          "event_id": "bdae752a3cb7",
           "coverage": []
         },
         {
-          "title": "Blog Review: Dec. 9",
-          "url": "https://semiengineering.com/blog-review-dec-9-3",
+          "title": "A Little AI Goes A Long Way",
+          "url": "https://semiengineering.com/a-little-ai-goes-a-long-way",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-09T08:01:07+00:00",
-          "summary": "Startup success; confidential computing; production part approval; post-quantum cryptography; testing Wi-Fi 8. The post Blog Review: Dec. 9 appeared first on Semiconductor Engineering .",
+          "published": "2026-12-10T08:04:39+00:00",
+          "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "cf5c763ef7a7",
+          "event_id": "59195809ff0c",
           "coverage": []
         },
         {
-          "title": "Optimize AI Data Center Compute From Chip to Rack",
-          "url": "https://semiengineering.com/optimize-ai-data-center-compute-from-chip-to-rack",
+          "title": "Designing For Less Memory",
+          "url": "https://semiengineering.com/designing-for-less-memory",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-09T08:01:16+00:00",
-          "summary": "Maximizing performance per watt while managing power, thermal, memory, and interconnect constraints from chip to rack. The post Optimize AI Data Center Compute From Chip to Rack appeared first on Semiconductor Engineering .",
+          "published": "2026-12-10T08:01:25+00:00",
+          "summary": "Memory selection, design, and interfacing are major architectural trade-offs, especially when prices are high and supply is constrained. How does the industry react? The post Designing For Less Memory appeared first on Semiconductor Engineering .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "94064e960fbf",
+          "coverage": []
+        },
+        {
+          "title": "Moving Compute To The Data",
+          "url": "https://semiengineering.com/moving-compute-to-the-data",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-10T08:01:36+00:00",
+          "summary": "Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abound. The post Moving Compute To The Data appeared first on Semiconductor Engineering .",
           "score": 7,
           "priority": "Other developments",
           "interests": [
+            "Electronics",
             "Semiconductors"
           ],
-          "event_id": "b0c389d60cee",
+          "event_id": "1478a2f08690",
           "coverage": []
         },
         {
-          "title": "Signal And Power Integrity In The Era Of AI And Chiplets",
-          "url": "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets",
+          "title": "Closing The Silicon Photonics Verification Gap",
+          "url": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-09T08:03:20+00:00",
-          "summary": "Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery. The post Signal And Power Integrity In The Era Of AI And Chiplets appeared first on Semiconductor Engineering .",
+          "published": "2026-12-10T08:06:36+00:00",
+          "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "8de1c2560d11",
+          "event_id": "c643fcb20cbf",
           "coverage": []
         },
         {
-          "title": "Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance",
-          "url": "https://semiengineering.com/data-center-evolution-ddr5-dual-in-line-memory-modules-advance-server-performance",
+          "title": "Introduction To FP8 Formats: Part 2",
+          "url": "https://semiengineering.com/introduction-to-fp8-formats-part-2",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-09T08:02:34+00:00",
-          "summary": "How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads. The post Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance appeared first on Semiconductor Engineering .",
+          "published": "2026-12-10T08:02:49+00:00",
+          "summary": "8-bit floating-point instructions, from conversion and scaling to dot products, matrix multiplication, and outer products. The post Introduction To FP8 Formats: Part 2 appeared first on Semiconductor Engineering .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "2bb73dbf66c8",
+          "event_id": "27009d38f916",
           "coverage": []
         },
         {
-          "title": "Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem",
-          "url": "https://semiengineering.com/efficient-computer-a-data-flow-approach-to-edge-ais-energy-problem",
+          "title": "Scaling Data Centers Exposes An Interconnect Gap",
+          "url": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-09T08:01:37+00:00",
-          "summary": "A Carnegie Mellon spinout wants to power the next wave of robots, drones, and physical AI. The post Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem appeared first on Semiconductor Engineering .",
+          "published": "2026-12-10T08:02:49+00:00",
+          "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "f4dcbd58a278",
+          "event_id": "1091885f7cf9",
           "coverage": []
         },
         {
-          "title": "Chimera GPNPU Versus SIMT For Edge Inference",
-          "url": "https://semiengineering.com/chimera-gpnpu-versus-simt-for-edge-inference",
+          "title": "Demystifying Downstream Port Containment (DPC) In PCIe",
+          "url": "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-09T08:01:27+00:00",
-          "summary": "Where the difference is measurable. The post Chimera GPNPU Versus SIMT For Edge Inference appeared first on Semiconductor Engineering .",
+          "published": "2026-12-10T08:01:28+00:00",
+          "summary": "Preventing corrupted traffic from spreading through the rest of the system. The post Demystifying Downstream Port Containment (DPC) In PCIe appeared first on Semiconductor Engineering .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "7f893280c60e",
-          "coverage": []
-        },
-        {
-          "title": "Accelerate Semiconductor IP Verification with Agentic AI",
-          "url": "https://semiengineering.com/accelerate-semiconductor-ip-verification-with-agentic-ai",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-09T08:01:12+00:00",
-          "summary": "How to move from AI assistance to autonomous flows. The post Accelerate Semiconductor IP Verification with Agentic AI appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "d89ec3526d4b",
+          "event_id": "53744f2ca4f7",
           "coverage": []
         }
       ],
-      "narrative": "8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Rethinking Humanoid Control; Blog Review: Dec. 9; Optimize AI Data Center Compute From Chip to Rack. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: The Future Of Memory: Where HBM Goes Next; A Little AI Goes A Long Way; Designing For Less Memory. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1643,7 +1775,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:55.799796+00:00",
+      "last_success": "2026-12-10T08:42:46.868588+00:00",
       "error": ""
     },
     {
@@ -1652,7 +1784,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-10T05:28:06.851065+00:00",
+      "last_success": "2026-12-10T08:42:58.945020+00:00",
       "error": ""
     },
     {
@@ -1661,7 +1793,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:51.253101+00:00",
+      "last_success": "2026-12-10T08:42:42.102300+00:00",
       "error": ""
     },
     {
@@ -1670,7 +1802,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:52.006517+00:00",
+      "last_success": "2026-12-10T08:42:42.857172+00:00",
       "error": ""
     },
     {
@@ -1679,7 +1811,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:51.733988+00:00",
+      "last_success": "2026-12-10T08:42:42.622436+00:00",
       "error": ""
     },
     {
@@ -1688,7 +1820,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:50.985682+00:00",
+      "last_success": "2026-12-10T08:42:41.795638+00:00",
       "error": ""
     },
     {
@@ -1697,7 +1829,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:50.790290+00:00",
+      "last_success": "2026-12-10T08:42:41.488628+00:00",
       "error": ""
     },
     {
@@ -1706,7 +1838,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:55.076024+00:00",
+      "last_success": "2026-12-10T08:42:46.141240+00:00",
       "error": ""
     },
     {
@@ -1715,7 +1847,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:49.474607+00:00",
+      "last_success": "2026-12-10T08:42:39.622067+00:00",
       "error": ""
     },
     {
@@ -1724,7 +1856,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:54.783769+00:00",
+      "last_success": "2026-12-10T08:42:45.792421+00:00",
       "error": ""
     },
     {
@@ -1733,7 +1865,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:54.297080+00:00",
+      "last_success": "2026-12-10T08:42:45.250190+00:00",
       "error": ""
     },
     {
@@ -1742,7 +1874,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:56.657549+00:00",
+      "last_success": "2026-12-10T08:42:48.022290+00:00",
       "error": ""
     },
     {
@@ -1751,7 +1883,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:56.606935+00:00",
+      "last_success": "2026-12-10T08:42:47.869235+00:00",
       "error": ""
     },
     {
@@ -1760,7 +1892,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:51.538764+00:00",
+      "last_success": "2026-12-10T08:42:42.384663+00:00",
       "error": ""
     },
     {
@@ -1769,7 +1901,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-10T05:28:00.312276+00:00",
+      "last_success": "2026-12-10T08:42:52.071184+00:00",
       "error": ""
     },
     {
@@ -1778,7 +1910,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:49.663181+00:00",
+      "last_success": "2026-12-10T08:42:39.943071+00:00",
       "error": ""
     },
     {
@@ -1787,7 +1919,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:57.028815+00:00",
+      "last_success": "2026-12-10T08:42:48.610501+00:00",
       "error": ""
     },
     {
@@ -1796,7 +1928,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:55.076005+00:00",
+      "last_success": "2026-12-10T08:42:46.141219+00:00",
       "error": ""
     },
     {
@@ -1805,7 +1937,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:53.816875+00:00",
+      "last_success": "2026-12-10T08:42:44.575028+00:00",
       "error": ""
     },
     {
@@ -1814,7 +1946,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:49.960165+00:00",
+      "last_success": "2026-12-10T08:42:40.476946+00:00",
       "error": ""
     },
     {
@@ -1823,7 +1955,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-10T05:28:03.569078+00:00",
+      "last_success": "2026-12-10T08:42:55.443515+00:00",
       "error": ""
     },
     {
@@ -1832,7 +1964,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:53.065531+00:00",
+      "last_success": "2026-12-10T08:42:43.782533+00:00",
       "error": ""
     },
     {
@@ -1841,7 +1973,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:50.264786+00:00",
+      "last_success": "2026-12-10T08:42:40.967045+00:00",
       "error": ""
     },
     {
@@ -1850,7 +1982,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:56.180181+00:00",
+      "last_success": "2026-12-10T08:42:47.476420+00:00",
       "error": ""
     },
     {
@@ -1859,7 +1991,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:49.554486+00:00",
+      "last_success": "2026-12-10T08:42:39.759760+00:00",
       "error": ""
     },
     {
@@ -1868,7 +2000,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:50.095553+00:00",
+      "last_success": "2026-12-10T08:42:40.733535+00:00",
       "error": ""
     },
     {
@@ -1877,7 +2009,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:53.376824+00:00",
+      "last_success": "2026-12-10T08:42:44.277085+00:00",
       "error": ""
     },
     {
@@ -1886,7 +2018,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:56.099189+00:00",
+      "last_success": "2026-12-10T08:42:47.311851+00:00",
       "error": ""
     },
     {
@@ -1895,7 +2027,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:55.075148+00:00",
+      "last_success": "2026-12-10T08:42:46.140309+00:00",
       "error": ""
     },
     {
@@ -1904,7 +2036,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:49.871180+00:00",
+      "last_success": "2026-12-10T08:42:40.337130+00:00",
       "error": ""
     },
     {
@@ -1913,7 +2045,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T05:27:54.082429+00:00",
+      "last_success": "2026-12-10T08:42:44.893842+00:00",
       "error": ""
     },
     {
@@ -1921,7 +2053,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 8,
+      "failures": 9,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1930,7 +2062,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 3,
+      "failures": 4,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1971,7 +2103,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Lebanon and Middle East (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-10",
     "stories": [
