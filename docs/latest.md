@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-11T07:26:40.248861+00:00  
+**Generated:** 2026-12-11T09:57:15.236902+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 70 · **High-signal candidates:** 1 · **Sources reporting:** 17
+**Distinct events:** 72 · **High-signal candidates:** 1 · **Sources reporting:** 17
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (2), Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (1), Power Electronics (1), Semiconductors (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -16,11 +16,23 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 The seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park will combine 3.2 GW of solar capacity with a 1.6 GW battery energy storage system. The post Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project appeared first on pv magazine Global .
 
-### [Australian researchers report bismuth semiconductor materials breakthrough](https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough)
+### [Finnish solar park starts building 30 MW/60 MWh battery](https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery)
 
-**Renewable Energy · Worth watching · Score 12 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-Researchers from RMIT University Melbourne have made a breakthrough experimenting with a new class of advanced semiconductors known as chalcohalides, by controlling its two-dimensional crystal structures using water-based chemistry. The post Australian researchers report bismuth semiconductor materi
+Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year. The post Finnish solar park starts building 30 MW/60 MWh battery appeared first on pv magazine Global .
+
+### [GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks](https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks)
+
+**Power Electronics · Worth watching · Score 10 · Power Electronics News**
+
+A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-up. The post GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks appeared first on Power Electronics News .
+
+### [Chip Industry Week In Review](https://semiengineering.com/chip-industry-week-in-review-167)
+
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+
+Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Sem
 
 ### [The whole-house generator: A good investment for the power-outage hater](https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater)
 
@@ -34,41 +46,29 @@ Utility-fed electricity down? Thanks to a hefty hunk of equipment, you need not 
 
 German energy marketer Suena Energy found that co-located solar-plus-storage projects generated revenues just 3.9% below those of standalone batteries in the 12 months to June 2026, with real-time generation data helping improve returns. The post German study puts co-located battery revenues within 
 
-### [Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output](https://www.pv-magazine.com/2026/12/11/stiebel-eltron-unveils-indoor-propane-heat-pumps-with-5-7-kw-output)
+### [Calcium and strontium can improve sodium-ion battery performance](https://www.pv-magazine.com/2026/12/11/calcium-and-strontium-can-improve-sodium-ion-battery-performance)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
-The new systems feature a patented safety concept designed to mitigate risks associated with refrigerant leaks and are particularly suitable for densely built-up residential areas. The new products are scheduled for commercial release in early 2027. The post Stiebel Eltron unveils indoor propane hea
+Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhances air and moisture resistance, while strontium improves sodium-ion transport and
 
-### [Arevon brings utility-scale solar facility online in Illinois](https://www.solarpowerworldonline.com/2026/12/arevon-brings-new-utility-scale-solar-facility-online-in-illinois)
-
-**Renewable Energy · Other developments · Score 9 · Solar Power World**
-
-This week, Arevon Energy, Inc. announced the start of commercial operations at its first utility-scale solar facility in Illinois. The 124 megawatt (MWdc) Big Muddy Solar Project in Jackson County will generate enough electricity to power more than 24,000 Illinois homes annually. The company develop
-
-### [Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions](https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/)
-
-**Power Systems · Other developments · Score 9 · POWER Magazine**
-
-Romania’s state-controlled nuclear utility Nuclearelectrica will seek another U.S. small modular reactor (SMR) technology partner for its planned coal-to-nuclear conversion at Doicești after negotiations with NuScale Power failed to yield binding commercial commitments required under the project’s c
-
-### [Australia’s Edify Energy wins 3.8 GWh across state tenders](https://www.pv-magazine.com/2026/12/10/australias-edify-energy-wins-3-8-gwh-across-state-tenders)
+### [China’s perovskite solar achievements at a glance](https://www.pv-magazine.com/2026/12/11/chinas-perovskite-solar-achievements-at-a-glance)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Australian renewable energy developer Edify Energy has secured four long-term energy service agreements in New South Wales, covering 540 MW of solar and battery projects with 3,785 MWh of storage capacity. The post Australia’s Edify Energy wins 3.8 GWh across state tenders appeared first on pv magaz
+Chinese researchers have found that the country’s perovskite solar industry is entering a critical industrial stress-test phase, despite rapid advances in module efficiency and manufacturing capacity. Long-term stability, production yields, cost competitiveness and market demand will increasingly de
 
-### [AMEA Power closes financing for Egypt’s first standalone battery storage projects](https://www.energy-storage.news/amea-power-closes-financing-for-egypts-first-standalone-battery-storage-projects)
+### [Uruguay’s UTE raises $30 million for 30 MW solar project](https://www.pv-magazine.com/2026/12/11/uruguays-ute-raises-30-million-for-30-mw-solar-project)
 
-**Lebanon and Middle East · Other developments · Score 9 · Energy Storage News**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Developer AMEA Power has secured US$326 million in financing for two large-scale battery projects in Egypt, the North African country’s first.
+Uruguayan state utility UTE is offering five-year bonds to raise $30 million for its 30 MW Fray Bentos solar plant, with retail investors able to participate from $500 and earn a fixed annual interest rate of 5.25%. The post Uruguay’s UTE raises $30 million for 30 MW solar project appeared first on 
 
-### [Solar PV emerges as the heart of Europe’s energy transition](https://www.pv-magazine.com/2026/12/11/solar-pv-emerges-as-the-heart-of-europes-energy-transition)
+### [Austria shifts renewable energy subsidies toward battery storage](https://www.pv-magazine.com/2026/12/11/austria-shifts-renewable-energy-subsidies-toward-battery-storage)
 
-**Renewable Energy · Other developments · Score 8 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-By mid-century, solar PV could become Europe’s largest source of energy. Rooftop PV, prosumer systems, single-axis tracking PV, vertical PV, and agrivoltaics could meet much of Europe's energy demand and support its energy transition. Research demonstrates the possible future shares of solar PV in t
+The Austrian parliament has approved changes to its Renewable Energy Expansion Act, redirecting annual funding toward grid-supportive battery storage and multifunctional solar installations while requiring European-made inverters for storage systems at new PV installations. The post Austria shifts r
 
 ## Lebanon and Middle East — 2 distinct findings, 1 high-signal
 
@@ -108,15 +108,15 @@ A Wisconsin-based fusion energy company said its technology has received U.S. De
 
 Virginia is the first state to require utilities to report detailed grid utilization data. Publishing such data could inform better decision-making by utilities, experts say, but it’s also a powerful tool of public scrutiny and potentially a threat to their profits.
 
-## Renewable Energy — 36 distinct findings, 0 high-signal
+## Renewable Energy — 40 distinct findings, 0 high-signal
 
-36 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian researchers report bismuth semiconductor materials breakthrough; German study puts co-located battery revenues within 4% of standalone; Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+40 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Finnish solar park starts building 30 MW/60 MWh battery; German study puts co-located battery revenues within 4% of standalone; Calcium and strontium can improve sodium-ion battery performance. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Australian researchers report bismuth semiconductor materials breakthrough](https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough)
+### [Finnish solar park starts building 30 MW/60 MWh battery](https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery)
 
-**Renewable Energy · Worth watching · Score 12 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-Researchers from RMIT University Melbourne have made a breakthrough experimenting with a new class of advanced semiconductors known as chalcohalides, by controlling its two-dimensional crystal structures using water-based chemistry. The post Australian researchers report bismuth semiconductor materi
+Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year. The post Finnish solar park starts building 30 MW/60 MWh battery appeared first on pv magazine Global .
 
 ### [German study puts co-located battery revenues within 4% of standalone](https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone)
 
@@ -124,15 +124,21 @@ Researchers from RMIT University Melbourne have made a breakthrough experimentin
 
 German energy marketer Suena Energy found that co-located solar-plus-storage projects generated revenues just 3.9% below those of standalone batteries in the 12 months to June 2026, with real-time generation data helping improve returns. The post German study puts co-located battery revenues within 
 
-### [Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output](https://www.pv-magazine.com/2026/12/11/stiebel-eltron-unveils-indoor-propane-heat-pumps-with-5-7-kw-output)
+### [Calcium and strontium can improve sodium-ion battery performance](https://www.pv-magazine.com/2026/12/11/calcium-and-strontium-can-improve-sodium-ion-battery-performance)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
-The new systems feature a patented safety concept designed to mitigate risks associated with refrigerant leaks and are particularly suitable for densely built-up residential areas. The new products are scheduled for commercial release in early 2027. The post Stiebel Eltron unveils indoor propane hea
+Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhances air and moisture resistance, while strontium improves sodium-ion transport and
 
-## Energy Storage — 6 distinct findings, 0 high-signal
+## Energy Storage — 7 distinct findings, 0 high-signal
 
-6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico; Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland; Utility PPC Group brings Greece’s first 4-hour duration large-scale BESS online. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors; Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico; Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors](https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors)
+
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
+
+Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.
 
 ### [Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico](https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico)
 
@@ -146,15 +152,15 @@ The Otero County Commission has approved industrial revenue bonds worth up to US
 
 IPPs Kyon Energy and Alight have launched construction on large-scale BESS projects in Germany and Finland.
 
-### [Utility PPC Group brings Greece’s first 4-hour duration large-scale BESS online](https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online)
+## Power Electronics — 3 distinct findings, 0 high-signal
 
-**Energy Storage · Other developments · Score 7 · Energy Storage News**
+3 distinct power electronics developments appeared in this time window. Highest-ranked topics: GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks; Power Corner: WeEn Semiconductors Discusses its SiC SST Power Modules; Vishay Adds Axial and Radial MLCCs for Automotive Electronics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Greece’s largest electric utility company has brought the southern European country’s first 4-hour duration large-scale battery energy storage system (BESS) into operation.
+### [GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks](https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks)
 
-## Power Electronics — 2 distinct findings, 0 high-signal
+**Power Electronics · Worth watching · Score 10 · Power Electronics News**
 
-2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Power Corner: WeEn Semiconductors Discusses its SiC SST Power Modules; Vishay Adds Axial and Radial MLCCs for Automotive Electronics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-up. The post GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks appeared first on Power Electronics News .
 
 ### [Power Corner: WeEn Semiconductors Discusses its SiC SST Power Modules](https://www.powerelectronicsnews.com/power-corner-ween-semiconductors-discusses-its-sic-sst-power-modules)
 
@@ -168,9 +174,9 @@ WeEn's Thomas Kimmer explains how its 1.2–2.3 kV WMSC SiC modules map to each 
 
 The new axial and radial MLCCs offer AEC-Q200 qualification, flexible mounting and reduced susceptibility to mechanical stress. The post Vishay Adds Axial and Radial MLCCs for Automotive Electronics appeared first on Power Electronics News .
 
-## Electronics — 7 distinct findings, 0 high-signal
+## Electronics — 9 distinct findings, 0 high-signal
 
-7 distinct electronics developments appeared in this time window. Highest-ranked topics: The whole-house generator: A good investment for the power-outage hater; Google to Install Quantum Computer at MIT in 2028; Bel Fuse Expands India Manufacturing as It Diversifies from China. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct electronics developments appeared in this time window. Highest-ranked topics: The whole-house generator: A good investment for the power-outage hater; Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill; From Semiconductor Wafers to Physical AI: Inside Infineon at electronica 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [The whole-house generator: A good investment for the power-outage hater](https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater)
 
@@ -178,39 +184,33 @@ The new axial and radial MLCCs offer AEC-Q200 qualification, flexible mounting a
 
 Utility-fed electricity down? Thanks to a hefty hunk of equipment, you need not worry, as long as natural gas is still flowing, alternatively. The post The whole-house generator: A good investment for the power-outage hater appeared first on EDN .
 
-### [Google to Install Quantum Computer at MIT in 2028](https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028)
+### [Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill](https://www.edn.com/two-faces-of-ai-compute-revisited-rated-flops-useful-tokens-and-the-real-bill)
 
-**Electronics · Other developments · Score 7 · EE Times**
+**Electronics · Other developments · Score 6 · EDN**
 
-Google will install its first university-based quantum computing system in MIT’s new Quantum Systems Laboratory by 2028. The post Google to Install Quantum Computer at MIT in 2028 appeared first on EE Times .
+Here is why datasheet does not set price of an inference token and what questions design engineers should ask in this regard. The post Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill appeared first on EDN .
 
-### [Bel Fuse Expands India Manufacturing as It Diversifies from China](https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china)
+### [From Semiconductor Wafers to Physical AI: Inside Infineon at electronica 2026](https://www.eenewseurope.com/en/infineon-at-electronica-2026/)
 
-**Electronics · Other developments · Score 5 · EE Times**
+**Electronics · Other developments · Score 6 · eeNews Europe**
 
-Bel Fuse is adding India capacity and a Noida sales hub to diversify from China and attract data center, rail, industrial customers. The post Bel Fuse Expands India Manufacturing as It Diversifies from China appeared first on EE Times .
+As an electronics engineer, attending electronica for the first time was an exciting experience for me. Having the opportunity to see technologies I often read and write about, examine the hardware, and speak directly with the people behind their development made the experience particularly special.
 
-## Semiconductors — 8 distinct findings, 0 high-signal
+## Semiconductors — 2 distinct findings, 0 high-signal
 
-8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: The Future Of Memory: Where HBM Goes Next; A Little AI Goes A Long Way; Designing For Less Memory. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Week In Review; From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [The Future Of Memory: Where HBM Goes Next](https://semiengineering.com/the-future-of-memory-where-hbm-goes-next)
+### [Chip Industry Week In Review](https://semiengineering.com/chip-industry-week-in-review-167)
 
-**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
 
-cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .
+Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Sem
 
-### [A Little AI Goes A Long Way](https://semiengineering.com/a-little-ai-goes-a-long-way)
+### [From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow](https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow)
 
-**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 6 · Semiconductor Engineering**
 
-Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .
-
-### [Designing For Less Memory](https://semiengineering.com/designing-for-less-memory)
-
-**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
-
-Memory selection, design, and interfacing are major architectural trade-offs, especially when prices are high and supply is constrained. How does the industry react? The post Designing For Less Memory appeared first on Semiconductor Engineering .
+Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification. The post From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow appeared first on Semiconductor Engineering .
 
 ---
 
