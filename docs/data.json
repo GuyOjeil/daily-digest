@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-10T21:55:33.133841+00:00",
+  "generated": "2026-12-11T07:26:40.248861+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-09T21:55:33.133841+00:00",
+  "window_start": "2026-12-10T07:26:40.248861+00:00",
   "stats": {
-    "events": 63,
+    "events": 70,
     "high": 1,
-    "sources_reporting": 15,
+    "sources_reporting": 17,
     "categories": 7,
-    "records_inserted": 11,
-    "fetched": 360,
-    "sources_failed": 6,
+    "records_inserted": 27,
+    "fetched": 350,
+    "sources_failed": 7,
     "source_checks": 37
   },
   "top": [
@@ -47,22 +47,6 @@
       "coverage": []
     },
     {
-      "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
-      "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders",
-      "source": "Energy Storage News",
-      "category": "Energy Storage",
-      "published": "2026-12-10T03:49:02+00:00",
-      "summary": "New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "385ff232068f",
-      "coverage": []
-    },
-    {
       "title": "The whole-house generator: A good investment for the power-outage hater",
       "url": "https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater",
       "source": "EDN",
@@ -94,33 +78,34 @@
       "coverage": []
     },
     {
-      "title": "South Korea launches final solar tender under RPS scheme with no capacity cap",
-      "url": "https://www.pv-magazine.com/2026/12/10/south-korea-launches-final-solar-tender-under-rps-scheme-with-no-capacity-cap",
+      "title": "Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output",
+      "url": "https://www.pv-magazine.com/2026/12/11/stiebel-eltron-unveils-indoor-propane-heat-pumps-with-5-7-kw-output",
       "source": "pv magazine",
       "category": "Renewable Energy",
-      "published": "2026-12-10T06:27:38+00:00",
-      "summary": "South Korea has launched its second solar tender of 2026 without a procurement capacity limit. The government has set a ceiling price of KRW 146.915 ($0.10)/kWh for new installations and will apply higher price ceilings to older operational PV plants to encourage their transition to long-term contracts. The post South Korea launches final solar tender under RPS scheme with no capacity cap appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
+      "published": "2026-12-11T05:28:10+00:00",
+      "summary": "The new systems feature a patented safety concept designed to mitigate risks associated with refrigerant leaks and are particularly suitable for densely built-up residential areas. The new products are scheduled for commercial release in early 2027. The post Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
       "interests": [
         "Renewable Energy"
       ],
-      "event_id": "4a1a54e9af4b",
+      "event_id": "035383bb591a",
       "coverage": []
     },
     {
-      "title": "Roll-A-Rack launches low-profile SunChord solar racking system",
-      "url": "https://www.pv-magazine.com/2026/12/10/roll-a-rack-launches-low-profile-sunchord-solar-racking-system",
-      "source": "pv magazine",
+      "title": "Arevon brings utility-scale solar facility online in Illinois",
+      "url": "https://www.solarpowerworldonline.com/2026/12/arevon-brings-new-utility-scale-solar-facility-online-in-illinois",
+      "source": "Solar Power World",
       "category": "Renewable Energy",
-      "published": "2026-12-10T05:45:00+00:00",
-      "summary": "US-based Roll-A-Rack's SunChord ground-mount system uses 34% less land than conventional fixed-tilt layouts and captures 95% of rainfall falling on the array, according to the company. The post Roll-A-Rack launches low-profile SunChord solar racking system appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
+      "published": "2026-12-11T00:56:52+00:00",
+      "summary": "This week, Arevon Energy, Inc. announced the start of commercial operations at its first utility-scale solar facility in Illinois. The 124 megawatt (MWdc) Big Muddy Solar Project in Jackson County will generate enough electricity to power more than 24,000 Illinois homes annually. The company developed, financed and constructed the project with the help of engineering,… The post Arevon brings utility-scale solar facility online in Illinois appeared first on Solar Power World .",
+      "score": 9,
+      "priority": "Other developments",
       "interests": [
+        "Power Systems",
         "Renewable Energy"
       ],
-      "event_id": "c8f50e30b922",
+      "event_id": "ecfa263bc907",
       "coverage": []
     },
     {
@@ -167,6 +152,21 @@
         "Energy Storage"
       ],
       "event_id": "db10ced37426",
+      "coverage": []
+    },
+    {
+      "title": "Solar PV emerges as the heart of Europe’s energy transition",
+      "url": "https://www.pv-magazine.com/2026/12/11/solar-pv-emerges-as-the-heart-of-europes-energy-transition",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-11T06:22:09+00:00",
+      "summary": "By mid-century, solar PV could become Europe’s largest source of energy. Rooftop PV, prosumer systems, single-axis tracking PV, vertical PV, and agrivoltaics could meet much of Europe's energy demand and support its energy transition. Research demonstrates the possible future shares of solar PV in the total electricity generation mix and answers the questions: how PV expansion in Europe could lower electricity costs, reduce dependence on fuel imports, create new industrial opportunities for export, and how much land this would require? The post Solar PV emerges as the heart of Europe’s energy transition appeared first on pv magazine Global .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "375295fc3abe",
       "coverage": []
     }
   ],
@@ -245,7 +245,7 @@
     },
     {
       "name": "Power Systems",
-      "count": 8,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -363,6 +363,22 @@
           "coverage": []
         },
         {
+          "title": "Parametric Identification of Inverter-based Resources Using Nonlinear Optimization",
+          "url": "https://arxiv.org/abs/2612.17091v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-10T16:56:22+00:00",
+          "summary": "The increasing penetration of inverter-based resources necessitates advanced control strategies for their integration into the power grid. However, manufacturers typically provide grid operators with proprietary black-box models, which traditionally restrict system-wide analysis to time-domain simulations and increase the simulation complexity when heterogeneous proprietary models are used. This lack of model transparency precludes the direct application of eigenvalue analysis and other frequency-domain methods, significantly complicating the comprehensive assessment of modern power system stability. White-box models with a known structure overcome these limitations, but their parameters are rarely disclosed. This work introduces the approach of parameterizing a generic three-phase model of a grid-forming (GFM) and grid-following (GFL) converter using time-domain simulations of the original black-box model. We use a generic nonlinear $dq$-domain model that includes droop-based synchron",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Power Electronics"
+          ],
+          "event_id": "a3204591667c",
+          "coverage": []
+        },
+        {
           "title": "The AP1000 Is ready. No one wants to go first after Vogtle.",
           "url": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502",
           "source": "Utility Dive",
@@ -406,11 +422,11 @@
           "coverage": []
         }
       ],
-      "narrative": "8 distinct power systems developments appeared in this time window. Highest-ranked topics: Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions; Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification; ‘The most detailed utility data ever made public’ could change everything. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct power systems developments appeared in this time window. Highest-ranked topics: Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions; Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification; ‘The most detailed utility data ever made public’ could change everything. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 30,
+      "count": 36,
       "high": 0,
       "top": [
         {
@@ -447,18 +463,18 @@
           "coverage": []
         },
         {
-          "title": "South Korea launches final solar tender under RPS scheme with no capacity cap",
-          "url": "https://www.pv-magazine.com/2026/12/10/south-korea-launches-final-solar-tender-under-rps-scheme-with-no-capacity-cap",
+          "title": "Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output",
+          "url": "https://www.pv-magazine.com/2026/12/11/stiebel-eltron-unveils-indoor-propane-heat-pumps-with-5-7-kw-output",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-10T06:27:38+00:00",
-          "summary": "South Korea has launched its second solar tender of 2026 without a procurement capacity limit. The government has set a ceiling price of KRW 146.915 ($0.10)/kWh for new installations and will apply higher price ceilings to older operational PV plants to encourage their transition to long-term contracts. The post South Korea launches final solar tender under RPS scheme with no capacity cap appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
+          "published": "2026-12-11T05:28:10+00:00",
+          "summary": "The new systems feature a patented safety concept designed to mitigate risks associated with refrigerant leaks and are particularly suitable for densely built-up residential areas. The new products are scheduled for commercial release in early 2027. The post Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "4a1a54e9af4b",
+          "event_id": "035383bb591a",
           "coverage": []
         }
       ],
@@ -497,33 +513,34 @@
           "coverage": []
         },
         {
-          "title": "South Korea launches final solar tender under RPS scheme with no capacity cap",
-          "url": "https://www.pv-magazine.com/2026/12/10/south-korea-launches-final-solar-tender-under-rps-scheme-with-no-capacity-cap",
+          "title": "Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output",
+          "url": "https://www.pv-magazine.com/2026/12/11/stiebel-eltron-unveils-indoor-propane-heat-pumps-with-5-7-kw-output",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-10T06:27:38+00:00",
-          "summary": "South Korea has launched its second solar tender of 2026 without a procurement capacity limit. The government has set a ceiling price of KRW 146.915 ($0.10)/kWh for new installations and will apply higher price ceilings to older operational PV plants to encourage their transition to long-term contracts. The post South Korea launches final solar tender under RPS scheme with no capacity cap appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
+          "published": "2026-12-11T05:28:10+00:00",
+          "summary": "The new systems feature a patented safety concept designed to mitigate risks associated with refrigerant leaks and are particularly suitable for densely built-up residential areas. The new products are scheduled for commercial release in early 2027. The post Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "4a1a54e9af4b",
+          "event_id": "035383bb591a",
           "coverage": []
         },
         {
-          "title": "Roll-A-Rack launches low-profile SunChord solar racking system",
-          "url": "https://www.pv-magazine.com/2026/12/10/roll-a-rack-launches-low-profile-sunchord-solar-racking-system",
-          "source": "pv magazine",
+          "title": "Arevon brings utility-scale solar facility online in Illinois",
+          "url": "https://www.solarpowerworldonline.com/2026/12/arevon-brings-new-utility-scale-solar-facility-online-in-illinois",
+          "source": "Solar Power World",
           "category": "Renewable Energy",
-          "published": "2026-12-10T05:45:00+00:00",
-          "summary": "US-based Roll-A-Rack's SunChord ground-mount system uses 34% less land than conventional fixed-tilt layouts and captures 95% of rainfall falling on the array, according to the company. The post Roll-A-Rack launches low-profile SunChord solar racking system appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
+          "published": "2026-12-11T00:56:52+00:00",
+          "summary": "This week, Arevon Energy, Inc. announced the start of commercial operations at its first utility-scale solar facility in Illinois. The 124 megawatt (MWdc) Big Muddy Solar Project in Jackson County will generate enough electricity to power more than 24,000 Illinois homes annually. The company developed, financed and constructed the project with the help of engineering,… The post Arevon brings utility-scale solar facility online in Illinois appeared first on Solar Power World .",
+          "score": 9,
+          "priority": "Other developments",
           "interests": [
+            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "c8f50e30b922",
+          "event_id": "ecfa263bc907",
           "coverage": []
         },
         {
@@ -543,19 +560,18 @@
           "coverage": []
         },
         {
-          "title": "Bangladesh earmarks 6,880 hectares of public land for up to 4 GW of solar",
-          "url": "https://www.pv-magazine.com/2026/12/10/bangladesh-earmarks-6880-hectares-of-public-land-for-up-to-4-gw-of-solar",
+          "title": "Solar PV emerges as the heart of Europe’s energy transition",
+          "url": "https://www.pv-magazine.com/2026/12/11/solar-pv-emerges-as-the-heart-of-europes-energy-transition",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-10T06:47:42+00:00",
-          "summary": "The Bangladeshi government plans to develop utility-scale solar-plus-storage projects through public-private partnerships, attracting domestic and international investment. Preliminary feasibility studies and site assessments are underway at 15 shortlisted state-owned sites. The post Bangladesh earmarks 6,880 hectares of public land for up to 4 GW of solar appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-11T06:22:09+00:00",
+          "summary": "By mid-century, solar PV could become Europe’s largest source of energy. Rooftop PV, prosumer systems, single-axis tracking PV, vertical PV, and agrivoltaics could meet much of Europe's energy demand and support its energy transition. Research demonstrates the possible future shares of solar PV in the total electricity generation mix and answers the questions: how PV expansion in Europe could lower electricity costs, reduce dependence on fuel imports, create new industrial opportunities for export, and how much land this would require? The post Solar PV emerges as the heart of Europe’s energy transition appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "d8c5b9b77a5e",
+          "event_id": "375295fc3abe",
           "coverage": []
         },
         {
@@ -653,19 +669,51 @@
           "coverage": []
         },
         {
-          "title": "China completes full-load testing of 8 MW high-temperature heat pump with molten salt storage",
-          "url": "https://www.pv-magazine.com/2026/12/10/china-completes-full-load-testing-of-8-mw-high-temperature-heat-pump-with-molten-salt-storage",
+          "title": "Australia to fast-track national framework for plug-in solar and batteries",
+          "url": "https://www.pv-magazine.com/2026/12/11/plug-in-solar-and-battery-national-framework-on-the-table-in-early-2027",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-10T06:04:33+00:00",
-          "summary": "The pilot system upgrades industrial waste heat to temperatures exceeding 400 C, combining flexible electricity consumption with thermal energy storage. The post China completes full-load testing of 8 MW high-temperature heat pump with molten salt storage appeared first on pv magazine Global .",
-          "score": 8,
+          "published": "2026-12-11T06:51:42+00:00",
+          "summary": "State and federal energy and climate ministers have agreed 'as soon as possible' to the development of a national framework for the safe deployment of plug-in consumer energy resources. The post Australia to fast-track national framework for plug-in solar and batteries appeared first on pv magazine Global .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "5d383ec33a60",
+          "event_id": "06f831e34dfd",
+          "coverage": []
+        },
+        {
+          "title": "In search of a battery business model",
+          "url": "https://www.pv-magazine.com/2026/12/11/in-search-of-a-battery-business-model",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-11T05:00:00+00:00",
+          "summary": "Battery storage is gaining significant momentum in France to meet growing electricity system flexibility needs. While projects are multiplying and revenues remain attractive, the market still needs to find the right balance between standalone and hybrid installations, energy arbitrage and ancillary services. By 2030, financing and the evolution of revenue models will be decisive in scaling up the sector. The post In search of a battery business model appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "e97d22e11e58",
+          "coverage": []
+        },
+        {
+          "title": "Sierra Club Argues for Less Fossil Fuels, Lower Costs in Court",
+          "url": "https://cleantechnica.com/2026/12/10/sierra-club-argues-for-less-fossil-fuels-lower-costs-in-court/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T23:28:15+00:00",
+          "summary": "WASHINGTON, D.C. — Today, the Sierra Club and partner organizations argued at the United States Court of Appeals for the D.C. Circuit challenging the Federal Energy Regulatory Commission’s approval of the Southwest Power Pool’s grid proposal that favors costly, polluting fossil fuels over renewable energy. SPP, which serves approximately 19   ... [continued] The post Sierra Club Argues for Less Fossil Fuels, Lower Costs in Court appeared first on CleanTechnica .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Electronics"
+          ],
+          "event_id": "fc824894481f",
           "coverage": []
         },
         {
@@ -700,6 +748,23 @@
           "coverage": []
         },
         {
+          "title": "Adaptive Fusion of Fuzzy and Crisp Regimes for Renewable-Energy Forecasting: A Neutrosophic Random Forest Framework",
+          "url": "https://arxiv.org/abs/2612.16700v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T13:01:31+00:00",
+          "summary": "Accurate solar and wind power forecasts support reserve allocation, storage scheduling, market participation, and grid operation. We propose an adaptive Dual-Clustering Neutrosophic Random Forest (DCN-RF) for direct multi-horizon forecasting. Fuzzy C-Means memberships and normalized K-Means proximity distributions capture complementary operating regimes. After centroid-based alignment, the model fuses the two representations using inverse reconstruction-error weights estimated from training data. Dominant-regime support, normalized membership entropy, and cross-partition disagreement define the Truth, Indeterminacy, and Falsity descriptors, respectively. A global Random Forest and membership-weighted local models produce forecasts. Confidence gating and shrinkage control the contribution of regime-specific adjustments based on chronological validation. We ran the experiments in R on eight hourly solar and wind generation series from Belgium, France, Germany, and Spain at horizons of 1,",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Electronics"
+          ],
+          "event_id": "e3f28e5ca373",
+          "coverage": []
+        },
+        {
           "title": "Arevon puts 124MWdc Illinois solar project into commercial operation",
           "url": "https://www.pv-tech.org/arevon-puts-124mwdc-illinois-solar-project-into-commercial-operation/",
           "source": "PV Tech",
@@ -731,35 +796,34 @@
           "coverage": []
         },
         {
-          "title": "India’s solar manufacturing ambition needs a quartz and ingot plan first",
-          "url": "https://www.pv-magazine.com/2026/12/10/indias-solar-manufacturing-ambition-needs-a-quartz-and-ingot-plan-first",
+          "title": "Analyst estimates SpaceX’s first HJT solar cell manufacturing line at 0.7 GW, sees 30 GW buildout by 2031",
+          "url": "https://www.pv-magazine.com/2026/12/11/analyst-estimates-spacexs-first-hjt-solar-cell-manufacturing-line-at-0-7-gw-sees-30-gw-buildout-by-2031",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-10T06:31:24+00:00",
-          "summary": "India's ALMM listed solar module capacity has reached more than 230 GW. Its operational ingot and wafer layer was about 2 GW as of April 2026. The next phase of India's solar build-out will be decided upstream, in quartz, crucibles and crystal growth. The post India’s solar manufacturing ambition needs a quartz and ingot plan first appeared first on pv magazine Global .",
-          "score": 7,
+          "published": "2026-12-11T05:15:47+00:00",
+          "summary": "A solar cell manufacturing equipment order from Singulus Technologies is expected to supply a new SpaceX facility in Bastrop, Texas. The post Analyst estimates SpaceX’s first HJT solar cell manufacturing line at 0.7 GW, sees 30 GW buildout by 2031 appeared first on pv magazine Global .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Semiconductors"
+            "Renewable Energy"
           ],
-          "event_id": "27626c8bba23",
+          "event_id": "35a1db450c4b",
           "coverage": []
         },
         {
-          "title": "ES Foundry has shipped over 300 MW of cells containing U.S. polysilicon in 2026",
-          "url": "https://www.pv-magazine.com/2026/12/10/es-foundry-has-shipped-over-300-mw-of-cells-containing-u-s-polysilicon-in-2026",
-          "source": "pv magazine",
+          "title": "Geothermal Heating & Cooling Can Cut Costs & Carbon in US Buildings",
+          "url": "https://cleantechnica.com/2026/12/10/geothermal-heating-cooling-can-cut-costs-carbon-in-us-buildings/",
+          "source": "CleanTechnica",
           "category": "Renewable Energy",
-          "published": "2026-12-10T06:00:00+00:00",
-          "summary": "The South Carolina-based solar cell manufacturer says it plans to increase the percentage of cells made using domestic polysilicon in the coming year as it works to expand its domestic sourcing for upstream materials. The post ES Foundry has shipped over 300 MW of cells containing U.S. polysilicon in 2026 appeared first on pv magazine Global .",
-          "score": 7,
+          "published": "2026-12-11T04:57:55+00:00",
+          "summary": "With federal tax credits available through 2034, schools, cities and public utilities have a chance to implement geothermal heating and cooling. Here’s how it works in practice. Heating and cooling buildings with efficient, clean systems is essential to decarbonizing the U.S. economy. Buildings account for 31% of the country’s greenhouse   ... [continued] The post Geothermal Heating & Cooling Can Cut Costs & Carbon in US Buildings appeared first on CleanTechnica .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Semiconductors"
+            "Power Systems",
+            "Renewable Energy"
           ],
-          "event_id": "89275c292466",
+          "event_id": "3a8578d76368",
           "coverage": []
         },
         {
@@ -776,6 +840,22 @@
             "Research"
           ],
           "event_id": "faf81eede2ea",
+          "coverage": []
+        },
+        {
+          "title": "Performance Cost of Lateral Disorder in Photovoltaic Devices",
+          "url": "https://arxiv.org/abs/2612.17041v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T16:25:36+00:00",
+          "summary": "Spatial disorder is ubiquitous in photovoltaic devices, yet its impact on macroscopic performance is difficult to predict because local photodiodes are electrically coupled and respond exponentially to voltage. Here, we develop a general analytical and numerical framework that quantifies the performance cost of lateral disorder. In the equipotential regime, we show that the open-circuit voltage penalty has an exact statistical form governed by the cumulant generating function of the local photovoltage distribution. This result establishes a universal disorder penalty and identifies a dimensionless disorder strength that determines the importance of distribution shape. Weak disorder is governed primarily by variance, whereas stronger disorder becomes increasingly sensitive to skewness, higher-order statistics, and low-voltage tails. Finite element simulations of spatially coupled photodiodes validate the analytical predictions and connect the theory to variations in carrier lifetime, do",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Electronics"
+          ],
+          "event_id": "91e06d871e35",
           "coverage": []
         },
         {
@@ -893,18 +973,18 @@
           "coverage": []
         },
         {
-          "title": "Martin Solar develops hinged clamp to simplify rooftop solar maintenance",
-          "url": "https://www.pv-magazine.com/2026/12/10/martin-solar-develops-hinged-clamp-to-simplify-rooftop-solar-maintenance",
+          "title": "Misleading energy models",
+          "url": "https://www.pv-magazine.com/2026/12/11/misleading-energy-models",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-10T05:23:25+00:00",
-          "summary": "Hinged Panel Clamp Assembly lets crews pivot modules for under-array access without full removal. The post Martin Solar develops hinged clamp to simplify rooftop solar maintenance appeared first on pv magazine Global .",
-          "score": 6,
+          "published": "2026-12-11T06:15:37+00:00",
+          "summary": "Simple and fast models of energy systems are more useful than complex, slow and opaque models. Thousands of papers and reports attempt to map the future of energy. Most are wrong and few are useful. A fundamental problem is that error bars are missing from most model results. The post Misleading energy models appeared first on pv magazine Global .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "a8441b10288b",
+          "event_id": "30b559ca5878",
           "coverage": []
         },
         {
@@ -923,6 +1003,21 @@
           "coverage": []
         },
         {
+          "title": "Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting",
+          "url": "https://arxiv.org/abs/2612.16625v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Renewable Energy",
+          "published": "2026-12-10T12:12:27+00:00",
+          "summary": "Accurate renewable energy forecasting is complicated by the unpredictable and complex dynamics of weather systems. While classical Reservoir Computing mitigates the computational costs associated with training standard recurrent neural networks, its predictive performance remains fundamentally bounded by the linear separability of the reservoir's temporal states. To address this limitation, this paper proposes a hybrid quantum-classical architecture that pairs dual, parallel classical reservoirs for temporal state extraction with a novel Quantum Kernel Ridge Regression readout. The quantum readout is driven by a Quantum Game-based feature map, where the classical temporal features are cast as independent players that apply data-driven strategy gates to a shared, entangled quantum state. By projecting the temporal dynamics into a high-dimensional quantum Hilbert space, the model naturally captures complex, non-linear interference patterns that both classical linear and standard non-line",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "37ea293bd24e",
+          "coverage": []
+        },
+        {
           "title": "GameChange secures 411MWp of solar tracker contracts in Latin America",
           "url": "https://www.pv-tech.org/gamechange-411mwp-solar-tracker-contracts-latin-america/",
           "source": "PV Tech",
@@ -936,31 +1031,28 @@
           ],
           "event_id": "dff6c3a471ff",
           "coverage": []
+        },
+        {
+          "title": "Terravis releases specs of defrost-free residential heat pump for cold climates",
+          "url": "https://www.pv-magazine.com/2026/12/11/terravis-releases-specs-of-defrost-free-residential-heat-pump-for-cold-climates",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-11T06:39:17+00:00",
+          "summary": "The US startup has unveiled the final specifications of its 10.5 kW residential air-source heat pump, which reportedly operates without defrost cycles at temperatures as low as −35 C. The system uses R32 as the refrigerant and features a heating seasonal performance factor (HSPF2) of 10 and a seasonal energy efficiency ratio (SEER2) of 20. The post Terravis releases specs of defrost-free residential heat pump for cold climates appeared first on pv magazine Global .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "a63a30e39129",
+          "coverage": []
         }
       ],
-      "narrative": "30 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian researchers report bismuth semiconductor materials breakthrough; German study puts co-located battery revenues within 4% of standalone; South Korea launches final solar tender under RPS scheme with no capacity cap. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "36 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian researchers report bismuth semiconductor materials breakthrough; German study puts co-located battery revenues within 4% of standalone; Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
       "count": 6,
       "high": 0,
       "top": [
-        {
-          "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
-          "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-10T03:49:02+00:00",
-          "summary": "New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "385ff232068f",
-          "coverage": []
-        },
         {
           "title": "Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico",
           "url": "https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico",
@@ -990,25 +1082,25 @@
           ],
           "event_id": "f267c26cf772",
           "coverage": []
+        },
+        {
+          "title": "Utility PPC Group brings Greece’s first 4-hour duration large-scale BESS online",
+          "url": "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-10T11:08:38+00:00",
+          "summary": "Greece’s largest electric utility company has brought the southern European country’s first 4-hour duration large-scale battery energy storage system (BESS) into operation.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "197e4923b4f8",
+          "coverage": []
         }
       ],
       "items": [
-        {
-          "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
-          "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-10T03:49:02+00:00",
-          "summary": "New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "385ff232068f",
-          "coverage": []
-        },
         {
           "title": "Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico",
           "url": "https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico",
@@ -1056,6 +1148,37 @@
           "coverage": []
         },
         {
+          "title": "CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets",
+          "url": "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-11T06:50:34+00:00",
+          "summary": "CATL has inaugurated a cell manufacturing plant in Indonesia, with a ceremony attended by the Southeast Asian country’s president, Prabowo Subianto.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "3f48fcc50669",
+          "coverage": []
+        },
+        {
+          "title": "US wind power jumped 9.4% – here’s what to expect in 2027",
+          "url": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-10T22:42:52+00:00",
+          "summary": "US wind farms generated 9.4% more electricity in the first nine months of 2026 than they did a year earlier. And the US Energy Information Administration (EIA) expects the country to add nearly 10 gigawatts (GW) of wind capacity in 2027, bringing the total to 179 GW by year-end. That’s about 20 GW more than the US had at the end of 2025. more…",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "f86897335284",
+          "coverage": []
+        },
+        {
           "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
           "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more",
           "source": "Electrek",
@@ -1070,24 +1193,9 @@
           ],
           "event_id": "02dc80d847e6",
           "coverage": []
-        },
-        {
-          "title": "Global energy storage cost reductions slow sharply in 2026 as lithium-ion prices rise: BNEF",
-          "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-10T06:03:27+00:00",
-          "summary": "Global average prices for turnkey battery energy storage systems (BESS) fell by just 9% year-on-year in 2026.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "62e9daa627be",
-          "coverage": []
         }
       ],
-      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders; Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico; Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico; Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland; Utility PPC Group brings Greece’s first 4-hour duration large-scale BESS online. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1197,18 +1305,16 @@
           "coverage": []
         },
         {
-          "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
-          "url": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense",
+          "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
+          "url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-09T22:00:00+00:00",
-          "summary": "SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it would not be the first time that industrial logic lost to other considerations. The post Tesla & SpaceX: It Made (Almost) Perfect Sense appeared first on EE Times .",
-          "score": 6,
+          "published": "2026-12-10T23:00:00+00:00",
+          "summary": "Bel Fuse is adding India capacity and a Noida sales hub to diversify from China and attract data center, rail, industrial customers. The post Bel Fuse Expands India Manufacturing as It Diversifies from China appeared first on EE Times .",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "fa8a9f5d48da",
+          "interests": [],
+          "event_id": "2ae513dc29a0",
           "coverage": []
         }
       ],
@@ -1244,18 +1350,16 @@
           "coverage": []
         },
         {
-          "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
-          "url": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense",
+          "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
+          "url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-09T22:00:00+00:00",
-          "summary": "SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it would not be the first time that industrial logic lost to other considerations. The post Tesla & SpaceX: It Made (Almost) Perfect Sense appeared first on EE Times .",
-          "score": 6,
+          "published": "2026-12-10T23:00:00+00:00",
+          "summary": "Bel Fuse is adding India capacity and a Noida sales hub to diversify from China and attract data center, rail, industrial customers. The post Bel Fuse Expands India Manufacturing as It Diversifies from China appeared first on EE Times .",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "fa8a9f5d48da",
+          "interests": [],
+          "event_id": "2ae513dc29a0",
           "coverage": []
         },
         {
@@ -1315,7 +1419,7 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct electronics developments appeared in this time window. Highest-ranked topics: The whole-house generator: A good investment for the power-outage hater; Google to Install Quantum Computer at MIT in 2028; Tesla & SpaceX: It Made (Almost) Perfect Sense. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct electronics developments appeared in this time window. Highest-ranked topics: The whole-house generator: A good investment for the power-outage hater; Google to Install Quantum Computer at MIT in 2028; Bel Fuse Expands India Manufacturing as It Diversifies from China. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1501,7 +1605,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:40.595961+00:00",
+      "last_success": "2026-12-11T07:26:47.247925+00:00",
       "error": ""
     },
     {
@@ -1510,7 +1614,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:52.039208+00:00",
+      "last_success": "2026-12-11T07:27:01.220227+00:00",
       "error": ""
     },
     {
@@ -1519,7 +1623,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:36.263511+00:00",
+      "last_success": "2026-12-11T07:26:42.680946+00:00",
       "error": ""
     },
     {
@@ -1528,7 +1632,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:36.872735+00:00",
+      "last_success": "2026-12-11T07:26:43.218848+00:00",
       "error": ""
     },
     {
@@ -1537,7 +1641,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:36.678554+00:00",
+      "last_success": "2026-12-11T07:26:43.016283+00:00",
       "error": ""
     },
     {
@@ -1546,7 +1650,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:35.933624+00:00",
+      "last_success": "2026-12-11T07:26:42.132530+00:00",
       "error": ""
     },
     {
@@ -1555,7 +1659,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:35.701804+00:00",
+      "last_success": "2026-12-11T07:26:41.936835+00:00",
       "error": ""
     },
     {
@@ -1564,7 +1668,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:39.959758+00:00",
+      "last_success": "2026-12-11T07:26:46.474192+00:00",
       "error": ""
     },
     {
@@ -1573,7 +1677,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:34.238998+00:00",
+      "last_success": "2026-12-11T07:26:40.544324+00:00",
       "error": ""
     },
     {
@@ -1582,7 +1686,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:39.559388+00:00",
+      "last_success": "2026-12-11T07:26:46.143409+00:00",
       "error": ""
     },
     {
@@ -1591,7 +1695,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:39.086012+00:00",
+      "last_success": "2026-12-11T07:26:45.626514+00:00",
       "error": ""
     },
     {
@@ -1600,7 +1704,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:41.697802+00:00",
+      "last_success": "2026-12-11T07:26:48.169331+00:00",
       "error": ""
     },
     {
@@ -1609,7 +1713,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:41.624367+00:00",
+      "last_success": "2026-12-11T07:26:48.050291+00:00",
       "error": ""
     },
     {
@@ -1618,7 +1722,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:36.479107+00:00",
+      "last_success": "2026-12-11T07:26:42.861045+00:00",
       "error": ""
     },
     {
@@ -1627,7 +1731,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:45.356705+00:00",
+      "last_success": "2026-12-11T07:26:52.481904+00:00",
       "error": ""
     },
     {
@@ -1636,7 +1740,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:34.492775+00:00",
+      "last_success": "2026-12-11T07:26:40.759413+00:00",
       "error": ""
     },
     {
@@ -1645,7 +1749,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:42.027492+00:00",
+      "last_success": "2026-12-11T07:26:48.887928+00:00",
       "error": ""
     },
     {
@@ -1654,7 +1758,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:39.959736+00:00",
+      "last_success": "2026-12-11T07:26:46.474176+00:00",
       "error": ""
     },
     {
@@ -1663,7 +1767,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:38.452254+00:00",
+      "last_success": "2026-12-11T07:26:45.032317+00:00",
       "error": ""
     },
     {
@@ -1672,7 +1776,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:34.942040+00:00",
+      "last_success": "2026-12-11T07:26:41.215845+00:00",
       "error": ""
     },
     {
@@ -1681,7 +1785,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:48.634570+00:00",
+      "last_success": "2026-12-11T07:26:57.804769+00:00",
       "error": ""
     },
     {
@@ -1690,7 +1794,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:37.896777+00:00",
+      "last_success": "2026-12-11T07:26:44.310898+00:00",
       "error": ""
     },
     {
@@ -1699,16 +1803,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:35.403301+00:00",
-      "error": ""
-    },
-    {
-      "source": "SolarQuarter Middle East",
-      "kind": "feed",
-      "status": "ok",
-      "count": 10,
-      "failures": 0,
-      "last_success": "2026-12-10T21:55:41.174773+00:00",
+      "last_success": "2026-12-11T07:26:41.581954+00:00",
       "error": ""
     },
     {
@@ -1717,7 +1812,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:34.353556+00:00",
+      "last_success": "2026-12-11T07:26:40.641385+00:00",
       "error": ""
     },
     {
@@ -1726,7 +1821,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:35.166813+00:00",
+      "last_success": "2026-12-11T07:26:41.419196+00:00",
       "error": ""
     },
     {
@@ -1735,7 +1830,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:38.191288+00:00",
+      "last_success": "2026-12-11T07:26:44.726554+00:00",
       "error": ""
     },
     {
@@ -1744,7 +1839,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:41.111919+00:00",
+      "last_success": "2026-12-11T07:26:47.729564+00:00",
       "error": ""
     },
     {
@@ -1753,7 +1848,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:39.958767+00:00",
+      "last_success": "2026-12-11T07:26:46.473319+00:00",
       "error": ""
     },
     {
@@ -1762,7 +1857,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:34.813401+00:00",
+      "last_success": "2026-12-11T07:26:41.103158+00:00",
       "error": ""
     },
     {
@@ -1771,7 +1866,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-10T21:55:38.731820+00:00",
+      "last_success": "2026-12-11T07:26:45.319941+00:00",
       "error": ""
     },
     {
@@ -1779,7 +1874,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 11,
+      "failures": 12,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1788,7 +1883,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 6,
+      "failures": 7,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1820,6 +1915,15 @@
       "error": "404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed"
     },
     {
+      "source": "SolarQuarter Middle East",
+      "kind": "feed",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-10T21:55:41.174773+00:00",
+      "error": "403 Client Error: Forbidden for url: https://solarquarter.com/tag/middle-east/feed/"
+    },
+    {
       "source": "T&D World",
       "kind": "feed",
       "status": "error",
@@ -1829,44 +1933,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Lebanon and Middle East (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (2), Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "stories": [
       {
-        "title": "Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories",
-        "url": "https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories",
+        "title": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project",
+        "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project",
         "source": "pv magazine",
         "category": "Lebanon and Middle East",
-        "published": "2026-12-09T13:10:00+00:00"
+        "published": "2026-12-10T15:21:52+00:00"
       },
       {
-        "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
-        "url": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency",
-        "source": "EE Times",
-        "category": "Electronics",
-        "published": "2026-12-09T08:55:56+00:00"
-      },
-      {
-        "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
-        "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders",
-        "source": "Energy Storage News",
-        "category": "Energy Storage",
-        "published": "2026-12-10T03:49:02+00:00"
-      },
-      {
-        "title": "Egypt launches 1GW industrial rooftop solar programme",
-        "url": "https://www.pv-tech.org/egypt-launches-1gw-industrial-rooftop-solar-programme/",
-        "source": "PV Tech",
-        "category": "Lebanon and Middle East",
-        "published": "2026-12-09T16:11:50+00:00"
-      },
-      {
-        "title": "Peru unveils $11.1 billion power and grid investment pipeline",
-        "url": "https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline",
+        "title": "Australian researchers report bismuth semiconductor materials breakthrough",
+        "url": "https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-09T12:27:16+00:00"
+        "published": "2026-12-10T08:17:55+00:00"
+      },
+      {
+        "title": "The whole-house generator: A good investment for the power-outage hater",
+        "url": "https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater",
+        "source": "EDN",
+        "category": "Electronics",
+        "published": "2026-12-10T13:00:23+00:00"
+      },
+      {
+        "title": "German study puts co-located battery revenues within 4% of standalone",
+        "url": "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-10T10:15:00+00:00"
+      },
+      {
+        "title": "Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output",
+        "url": "https://www.pv-magazine.com/2026/12/11/stiebel-eltron-unveils-indoor-propane-heat-pumps-with-5-7-kw-output",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-11T05:28:10+00:00"
       }
     ]
   }
