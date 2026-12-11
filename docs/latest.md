@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-11T18:45:41.154342+00:00  
+**Generated:** 2026-12-11T22:49:38.021094+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 58 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 59 · **High-signal candidates:** 0 · **Sources reporting:** 15
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Electronics (2), Semiconductors (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Electronics (2), Semiconductors (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -33,6 +33,12 @@ A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-u
 **Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
 
 Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Sem
+
+### [ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast](https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/)
+
+**Power Systems · Other developments · Score 9 · POWER Magazine**
+
+Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid e
 
 ### [Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights](https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights)
 
@@ -64,21 +70,15 @@ Uruguayan state utility UTE is offering five-year bonds to raise $30 million for
 
 The Austrian parliament has approved changes to its Renewable Energy Expansion Act, redirecting annual funding toward grid-supportive battery storage and multifunctional solar installations while requiring European-made inverters for storage systems at new PV installations. The post Austria shifts r
 
-### [Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output](https://www.pv-magazine.com/2026/12/11/stiebel-eltron-unveils-indoor-propane-heat-pumps-with-5-7-kw-output)
+## Power Systems — 6 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+6 distinct power systems developments appeared in this time window. Highest-ranked topics: ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast; Most data centers planned in Texas ‘have no end-use customer under contract’; A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-The new systems feature a patented safety concept designed to mitigate risks associated with refrigerant leaks and are particularly suitable for densely built-up residential areas. The new products are scheduled for commercial release in early 2027. The post Stiebel Eltron unveils indoor propane hea
-
-## Power Systems — 5 distinct findings, 0 high-signal
-
-5 distinct power systems developments appeared in this time window. Highest-ranked topics: Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions; Most data centers planned in Texas ‘have no end-use customer under contract’; Batch Zero to Sixty: ERCOT Offers AI Load Applicants New Paths to Interconnection. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions](https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/)
+### [ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast](https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/)
 
 **Power Systems · Other developments · Score 9 · POWER Magazine**
 
-Romania’s state-controlled nuclear utility Nuclearelectrica will seek another U.S. small modular reactor (SMR) technology partner for its planned coal-to-nuclear conversion at Doicești after negotiations with NuScale Power failed to yield binding commercial commitments required under the project’s c
+Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid e
 
 ### [Most data centers planned in Texas ‘have no end-use customer under contract’](https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057)
 
@@ -86,15 +86,15 @@ Romania’s state-controlled nuclear utility Nuclearelectrica will seek another 
 
 The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.
 
-### [Batch Zero to Sixty: ERCOT Offers AI Load Applicants New Paths to Interconnection](https://www.powermag.com/batch-zero-to-sixty-ercot-offers-ai-load-applicants-new-paths-to-interconnection/)
+### [A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom](https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria)
 
-**Power Systems · Other developments · Score 6 · POWER Magazine**
+**Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
 
-Winter Storm Uri swung a cold slap in the face to everyone in Texas when the protracted freezeout blasted through the Lone Star state in early 2021. It caused temporarily devastating economic damage, killed residents, and nearly brought down the entire Electric Reliability Council of Texas (ERCOT) g
+Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in un
 
-## Renewable Energy — 34 distinct findings, 0 high-signal
+## Renewable Energy — 32 distinct findings, 0 high-signal
 
-34 distinct renewable energy developments appeared in this time window. Highest-ranked topics: EU reforms electricity grid tariffs and connection rules; Finnish solar park starts building 30 MW/60 MWh battery; Calcium and strontium can improve sodium-ion battery performance. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+32 distinct renewable energy developments appeared in this time window. Highest-ranked topics: EU reforms electricity grid tariffs and connection rules; Finnish solar park starts building 30 MW/60 MWh battery; Calcium and strontium can improve sodium-ion battery performance. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [EU reforms electricity grid tariffs and connection rules](https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules)
 
@@ -114,9 +114,9 @@ Alight’s first co-located battery project in Finland will share an existing gr
 
 Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhances air and moisture resistance, while strontium improves sodium-ion transport and
 
-## Energy Storage — 6 distinct findings, 0 high-signal
+## Energy Storage — 5 distinct findings, 0 high-signal
 
-6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan; CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors; Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors](https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors)
 
@@ -124,17 +124,17 @@ Japanese researchers have found that calcium and strontium doping can improve th
 
 Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.
 
+### [Idaho turns to solar + storage to ease a looming power shortfall](https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall)
+
+**Energy Storage · Other developments · Score 7 · Electrek**
+
+Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…
+
 ### [New York Power Authority targets 2.8GW of new battery storage in draft strategic plan](https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan)
 
 **Energy Storage · Other developments · Score 6 · Energy Storage News**
 
 The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.
-
-### [CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets](https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets)
-
-**Energy Storage · Other developments · Score 6 · Energy Storage News**
-
-CATL has inaugurated a cell manufacturing plant in Indonesia, with a ceremony attended by the Southeast Asian country’s president, Prabowo Subianto.
 
 ## Power Electronics — 3 distinct findings, 0 high-signal
 
@@ -158,27 +158,27 @@ Here’s a RoundUp of this week’s must-read articles – we’ll delve into th
 
 Enphase has validated its 342-module IQ SST architecture at 34.5 kV, targeting 800 VDC power distribution for AI data centers. The post Enphase Demonstrates 34.5 kV SST for AI Data Centers appeared first on Power Electronics News .
 
-## Electronics — 8 distinct findings, 0 high-signal
+## Electronics — 11 distinct findings, 0 high-signal
 
-8 distinct electronics developments appeared in this time window. Highest-ranked topics: IBM targets $30 billion quantum revenue within a decade; Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill; From Semiconductor Wafers to Physical AI: Inside Infineon at electronica 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct electronics developments appeared in this time window. Highest-ranked topics: Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era; IBM targets $30 billion quantum revenue within a decade. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip](https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip)
+
+**Electronics · Other developments · Score 8 · EE Times**
+
+Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .
+
+### [Why Materials Will Decide the Next Chip Era](https://www.eetimes.com/why-materials-will-decide-the-next-chip-era)
+
+**Electronics · Other developments · Score 7 · EE Times**
+
+As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .
 
 ### [IBM targets $30 billion quantum revenue within a decade](https://www.eenewseurope.com/en/ibm-targets-30-billion-quantum-revenue-within-a-decade/)
 
 **Electronics · Other developments · Score 6 · eeNews Europe**
 
 IBM has outlined ambitious growth plans for its quantum computing business, projecting nearly $5 billion in annual book of business by 2030 and $30 billion in annual quantum revenue potential within a decade. The company presented its commercialization strategy during an investor event at its resear
-
-### [Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill](https://www.edn.com/two-faces-of-ai-compute-revisited-rated-flops-useful-tokens-and-the-real-bill)
-
-**Electronics · Other developments · Score 6 · EDN**
-
-Here is why datasheet does not set price of an inference token and what questions design engineers should ask in this regard. The post Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill appeared first on EDN .
-
-### [From Semiconductor Wafers to Physical AI: Inside Infineon at electronica 2026](https://www.eenewseurope.com/en/infineon-at-electronica-2026/)
-
-**Electronics · Other developments · Score 6 · eeNews Europe**
-
-As an electronics engineer, attending electronica for the first time was an exciting experience for me. Having the opportunity to see technologies I often read and write about, examine the hardware, and speak directly with the people behind their development made the experience particularly special.
 
 ## Semiconductors — 2 distinct findings, 0 high-signal
 
