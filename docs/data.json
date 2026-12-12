@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-12T10:23:56.439921+00:00",
+  "generated": "2026-12-12T17:27:44.829891+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-11T10:23:56.439921+00:00",
+  "window_start": "2026-12-11T17:27:44.829891+00:00",
   "stats": {
-    "events": 37,
+    "events": 18,
     "high": 0,
-    "sources_reporting": 13,
+    "sources_reporting": 7,
     "categories": 5,
-    "records_inserted": 5,
+    "records_inserted": 6,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -29,22 +29,6 @@
         "Electronics"
       ],
       "event_id": "2ee4791de5ca",
-      "coverage": []
-    },
-    {
-      "title": "EU reforms electricity grid tariffs and connection rules",
-      "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-11T12:00:00+00:00",
-      "summary": "EU energy ministers have agreed to revise electricity network charges and connection rules, allowing targeted tariffs for large consumers and prioritizing projects ready to connect, while setting targets for smart meter deployment across the bloc. The post EU reforms electricity grid tariffs and connection rules appeared first on pv magazine Global .",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "f02460b9296c",
       "coverage": []
     },
     {
@@ -157,25 +141,42 @@
       "coverage": []
     },
     {
-      "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
-      "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057",
-      "source": "Utility Dive",
-      "category": "Power Systems",
-      "published": "2026-12-11T14:07:04+00:00",
-      "summary": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
-      "score": 8,
+      "title": "Idaho turns to solar + storage to ease a looming power shortfall",
+      "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
+      "source": "Electrek",
+      "category": "Energy Storage",
+      "published": "2026-12-11T21:48:01+00:00",
+      "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
+      "score": 7,
       "priority": "Other developments",
       "interests": [
-        "Power Systems"
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
       ],
-      "event_id": "551fa9c75f06",
+      "event_id": "32262b91c4c8",
+      "coverage": []
+    },
+    {
+      "title": "Why Materials Will Decide the Next Chip Era",
+      "url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era",
+      "source": "EE Times",
+      "category": "Electronics",
+      "published": "2026-12-11T21:02:24+00:00",
+      "summary": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .",
+      "score": 7,
+      "priority": "Other developments",
+      "interests": [
+        "Semiconductors"
+      ],
+      "event_id": "8e4be05d05b7",
       "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 6,
+      "count": 3,
       "high": 0,
       "top": [
         {
@@ -195,21 +196,6 @@
           "coverage": []
         },
         {
-          "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
-          "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-11T14:07:04+00:00",
-          "summary": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "551fa9c75f06",
-          "coverage": []
-        },
-        {
           "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
           "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
           "source": "IEEE Spectrum Energy",
@@ -220,82 +206,6 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "f5be1c342a45",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast",
-          "url": "https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-11T20:48:17+00:00",
-          "summary": "Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid engineering services for the planned Firemain Linked Auxiliary Supply/Hydraulic Energy Storage (FLASHES) microgrid projects […] The post ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "8f1abc6bca06",
-          "coverage": []
-        },
-        {
-          "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
-          "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-11T14:07:04+00:00",
-          "summary": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "551fa9c75f06",
-          "coverage": []
-        },
-        {
-          "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-          "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-11T19:00:01+00:00",
-          "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors. Two Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast . They have grown from receiving the organization’s seed funding to attracting global investments worth millions of US dollars. GVE was cofounded by IEEE Member Ifeanyi Orajaka , Chuka Eze , and Ikechukwu Onyekwelu to develop and build minigrids for rural offgrid communities in Nigeria. It has expanded to include solar energy solutions for ",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "f5be1c342a45",
-          "coverage": []
-        },
-        {
-          "title": "Batch Zero to Sixty: ERCOT Offers AI Load Applicants New Paths to Interconnection",
-          "url": "https://www.powermag.com/batch-zero-to-sixty-ercot-offers-ai-load-applicants-new-paths-to-interconnection/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-11T16:41:29+00:00",
-          "summary": "Winter Storm Uri swung a cold slap in the face to everyone in Texas when the protracted freezeout blasted through the Lone Star state in early 2021. It caused temporarily devastating economic damage, killed residents, and nearly brought down the entire Electric Reliability Council of Texas (ERCOT) grid. Grid operators were forced to shed 20 […] The post Batch Zero to Sixty: ERCOT Offers AI Load Applicants New Paths to Interconnection appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "19a134689292",
-          "coverage": []
-        },
-        {
-          "title": "FERC to flex new transmission powers, but staffing could pose challenge",
-          "url": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-11T13:44:26+00:00",
-          "summary": "The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "c0d9300edfa0",
           "coverage": []
         },
         {
@@ -312,11 +222,55 @@
           "coverage": []
         }
       ],
-      "narrative": "6 distinct power systems developments appeared in this time window. Highest-ranked topics: ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast; Most data centers planned in Texas ‘have no end-use customer under contract’; A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "items": [
+        {
+          "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast",
+          "url": "https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-11T20:48:17+00:00",
+          "summary": "Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid engineering services for the planned Firemain Linked Auxiliary Supply/Hydraulic Energy Storage (FLASHES) microgrid projects […] The post ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "8f1abc6bca06",
+          "coverage": []
+        },
+        {
+          "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+          "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+          "source": "IEEE Spectrum Energy",
+          "category": "Power Systems",
+          "published": "2026-12-11T19:00:01+00:00",
+          "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors. Two Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast . They have grown from receiving the organization’s seed funding to attracting global investments worth millions of US dollars. GVE was cofounded by IEEE Member Ifeanyi Orajaka , Chuka Eze , and Ikechukwu Onyekwelu to develop and build minigrids for rural offgrid communities in Nigeria. It has expanded to include solar energy solutions for ",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "f5be1c342a45",
+          "coverage": []
+        },
+        {
+          "title": "Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana",
+          "url": "https://www.powermag.com/hallador-energy-will-build-new-gas-fired-plant-next-to-existing-coal-fired-station-in-indiana/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-11T19:40:30+00:00",
+          "summary": "Hallador Energy said it has reached a final investment decision (FID) for construction of a 460-MW gas-fired power plant that will be built adjacent to the company’s existing 1-GW coal-fired facility in Indiana. Hallador, a vertically integrated independent power producer headquartered in Terre Haute, Indiana, on December 8 said the Turtle Creek Gas Generation Plant […] The post Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "c83238bc7ad8",
+          "coverage": []
+        }
+      ],
+      "narrative": "3 distinct power systems developments appeared in this time window. Highest-ranked topics: ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast; A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom; Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 19,
+      "count": 8,
       "high": 0,
       "top": [
         {
@@ -338,22 +292,6 @@
           "coverage": []
         },
         {
-          "title": "EU reforms electricity grid tariffs and connection rules",
-          "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T12:00:00+00:00",
-          "summary": "EU energy ministers have agreed to revise electricity network charges and connection rules, allowing targeted tariffs for large consumers and prioritizing projects ready to connect, while setting targets for smart meter deployment across the bloc. The post EU reforms electricity grid tariffs and connection rules appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "f02460b9296c",
-          "coverage": []
-        },
-        {
           "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
           "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool",
           "source": "pv magazine",
@@ -366,6 +304,22 @@
             "Renewable Energy"
           ],
           "event_id": "ba58f0377dbd",
+          "coverage": []
+        },
+        {
+          "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
+          "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-12T04:57:17+00:00",
+          "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval, or connected to the grid. Solar,   ... [continued] The post Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers appeared first on CleanTechnica .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "1a216bcd2053",
           "coverage": []
         }
       ],
@@ -386,22 +340,6 @@
             "Electronics"
           ],
           "event_id": "2ee4791de5ca",
-          "coverage": []
-        },
-        {
-          "title": "EU reforms electricity grid tariffs and connection rules",
-          "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T12:00:00+00:00",
-          "summary": "EU energy ministers have agreed to revise electricity network charges and connection rules, allowing targeted tariffs for large consumers and prioritizing projects ready to connect, while setting targets for smart meter deployment across the bloc. The post EU reforms electricity grid tariffs and connection rules appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "f02460b9296c",
           "coverage": []
         },
         {
@@ -451,65 +389,18 @@
           "coverage": []
         },
         {
-          "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
-          "url": "https://www.pv-magazine.com/2026/12/11/sri-lanka-plans-1-2-gw-of-batteries-as-storage-bid-drops-11",
-          "source": "pv magazine",
+          "title": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
+          "url": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/",
+          "source": "CleanTechnica",
           "category": "Renewable Energy",
-          "published": "2026-12-11T13:45:00+00:00",
-          "summary": "Sri Lanka's government says a bid in its second battery tender came in about 11% below the first round's selected price, as it plans to expand grid-connected storage from 160 MW to 1,245 MW by 2029. The post Sri Lanka plans 1.2 GW of batteries as storage bid drops 11% appeared first on pv magazine Global .",
-          "score": 8,
+          "published": "2026-12-12T15:14:11+00:00",
+          "summary": "What's the argument against EVs when an affordable (emphasis on affordable) EV can recharge its battery as fast as a gasmobile can re-gas? The post Solid-State Sulfide EV Batteries Are Getting The Last Laugh appeared first on CleanTechnica .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "cd1c1d3bfaa0",
-          "coverage": []
-        },
-        {
-          "title": "EU cross-border tender backs eight solar projects in Finland, Bulgaria",
-          "url": "https://www.pv-magazine.com/2026/12/11/eu-cross-border-tender-backs-eight-solar-projects-in-finland-bulgaria",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T13:00:00+00:00",
-          "summary": "The third round of the EU’s cross-border renewable energy program is investing €31.2 million ($33.8 million) across seven solar projects in Finland and one solar-plus-storage project in Bulgaria with a combined PV capacity of 500 MW. The post EU cross-border tender backs eight solar projects in Finland, Bulgaria appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "82bc4f53ce98",
-          "coverage": []
-        },
-        {
-          "title": "Australia ROUND-UP: NSW tender results, Frontier’s financing close and Vertis invests AU$400m in distributed energy",
-          "url": "https://www.pv-tech.org/australia-solar-roundup-nsw-awards-1-8gw-pv-bess-tender/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T12:29:13+00:00",
-          "summary": "News round-up of the Australian solar market with tender results from NSW awarding 1.8GW solar PV, Frontier Energy's financial close on Waroona solar-plus-storage project and Vertis Energy distributed energy partnership.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "4766b7d68cde",
-          "coverage": []
-        },
-        {
-          "title": "Projects: Rapid rollout",
-          "url": "https://www.pv-magazine.com/2026/12/11/projects-rapid-rollout",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T17:00:00+00:00",
-          "summary": "After announcing our 2026 pv magazine Award winners last week, we’re taking a closer look at the winners and runners up in each category. Today the Projects category is up. Keep an eye out for the other categories being shared this week. The post Projects: Rapid rollout appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "b0a207f0b0f8",
+          "event_id": "eaa95370b3e0",
           "coverage": []
         },
         {
@@ -556,118 +447,13 @@
           ],
           "event_id": "0fde3b34f4d4",
           "coverage": []
-        },
-        {
-          "title": "Can this battery tech compete with gas for data center power? — This Week in Cleantech",
-          "url": "https://www.renewableenergyworld.com/energy-storage/battery/can-this-battery-tech-compete-with-gas-for-data-center-power-this-week-in-cleantech",
-          "source": "Renewable Energy World",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T16:42:04+00:00",
-          "summary": "On this episode of the This Week in Cleantech podcast, Dan Gearino from Inside Climate News breaks down how thermal batteries could help data centers reduce their carbon footprint.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "a69855b5cf2b",
-          "coverage": []
-        },
-        {
-          "title": "Chinese PV Industry Brief: PV exports up 16.9% as output falls",
-          "url": "https://www.pv-magazine.com/2026/12/11/chinese-pv-industry-brief-pv-exports-up-16-9-as-output-falls",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T13:00:00+00:00",
-          "summary": "The China Photovoltaic Industry Association (CPIA) says China's PV export value rose 16.9% year on year in the first 10 months of 2026 despite lower manufacturing output, while China Three Gorges has awarded about 5.24 GW in its first module procurement round for 2027. The post Chinese PV Industry Brief: PV exports up 16.9% as output falls appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "4b76092bb5dc",
-          "coverage": []
-        },
-        {
-          "title": "IMIP to develop 261MW solar PV plant in Indonesia",
-          "url": "https://www.pv-tech.org/imip-develop-261mw-solar-pv-plant-indonesia/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T12:30:45+00:00",
-          "summary": "IMIP is developing a 260.88MWp solar power plant in Central Sulawesi, Indonesia, with operations targeted to begin in April 2027.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "2e24419f538a",
-          "coverage": []
-        },
-        {
-          "title": "Taiwan eases permitting requirements for building-mounted solar",
-          "url": "https://www.pv-magazine.com/2026/12/11/taiwan-eases-permitting-requirements-for-building-mounted-solar",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T11:30:00+00:00",
-          "summary": "The Taiwanese government is exempting exterior wall-mounted solar PV systems from miscellaneous building licenses providing installations meet clearance and structural safety rules. The post Taiwan eases permitting requirements for building-mounted solar appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "640db35fd3f0",
-          "coverage": []
-        },
-        {
-          "title": "The next evolution for solar cells",
-          "url": "https://www.pv-magazine.com/2026/12/11/the-next-evolution-for-solar-cells",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T11:15:00+00:00",
-          "summary": "Despite tough market conditions and talk of perovskite tandem technology coming to the market, cell and module manufacturers are still pushing for higher performance from silicon modules. And, as was made clear at this week’s Global BC Workshop in Berlin, many now see back contact cells as the most effective way to do this, and are scaling up production of various iterations of this technology. The post The next evolution for solar cells appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "42bf317c985f",
-          "coverage": []
-        },
-        {
-          "title": "UrbanChain signs 200 GWh PPA for UK solar and wind",
-          "url": "https://www.pv-magazine.com/2026/12/11/urbanchain-signs-200-gwh-ppa-for-uk-solar-and-wind",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T10:30:00+00:00",
-          "summary": "Energy supplier inks five-year power purchase agreement (PPA) with Dankse Commodities following a tender by Renewabl. The tender called for a winter shaped profile to more closely match generation to offtaker requirements. The post UrbanChain signs 200 GWh PPA for UK solar and wind appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "8a6b77422515",
-          "coverage": []
-        },
-        {
-          "title": "Atmospheric rivers, Super El Niño bring 20-year irradiance lows to four US states",
-          "url": "https://www.pv-magazine.com/2026/12/11/atmospheric-rivers-super-el-nino-bring-20-year-irradiance-lows-to-four-us-states",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T12:30:00+00:00",
-          "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that Washington, Oregon, Nevada and Florida each recorded their lowest November irradiance in 20 years. The post Atmospheric rivers, Super El Niño bring 20-year irradiance lows to four US states appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bebc6af2a454",
-          "coverage": []
         }
       ],
-      "narrative": "19 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; EU reforms electricity grid tariffs and connection rules; AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool; Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 3,
+      "count": 1,
       "high": 0,
       "top": [
         {
@@ -685,37 +471,6 @@
             "Energy Storage"
           ],
           "event_id": "32262b91c4c8",
-          "coverage": []
-        },
-        {
-          "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
-          "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-11T10:46:18+00:00",
-          "summary": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "f4c909beac6b",
-          "coverage": []
-        },
-        {
-          "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
-          "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-11T12:08:52+00:00",
-          "summary": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "3e4530b09e34",
           "coverage": []
         }
       ],
@@ -736,40 +491,9 @@
           ],
           "event_id": "32262b91c4c8",
           "coverage": []
-        },
-        {
-          "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
-          "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-11T10:46:18+00:00",
-          "summary": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "f4c909beac6b",
-          "coverage": []
-        },
-        {
-          "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
-          "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-11T12:08:52+00:00",
-          "summary": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "3e4530b09e34",
-          "coverage": []
         }
       ],
-      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan; From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Idaho turns to solar + storage to ease a looming power shortfall. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -845,7 +569,7 @@
     },
     {
       "name": "Electronics",
-      "count": 7,
+      "count": 4,
       "high": 0,
       "top": [
         {
@@ -943,19 +667,6 @@
           "coverage": []
         },
         {
-          "title": "IBM targets $30 billion quantum revenue within a decade",
-          "url": "https://www.eenewseurope.com/en/ibm-targets-30-billion-quantum-revenue-within-a-decade/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-11T13:11:52+00:00",
-          "summary": "IBM has outlined ambitious growth plans for its quantum computing business, projecting nearly $5 billion in annual book of business by 2030 and $30 billion in annual quantum revenue potential within a decade. The company presented its commercialization strategy during an investor event at its research headquarters in Yorktown Heights, New York, highlighting advances in […] The post IBM targets $30 billion quantum revenue within a decade appeared first on eeNews Europe .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "a1b8ef972d0d",
-          "coverage": []
-        },
-        {
           "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
           "url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare",
           "source": "EE Times",
@@ -967,37 +678,9 @@
           "interests": [],
           "event_id": "8220dff011e9",
           "coverage": []
-        },
-        {
-          "title": "Sabi and AMD Control AI with Your Thoughts",
-          "url": "https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T15:07:30+00:00",
-          "summary": "Sabi's vision is a direct interface between the user's brain and an AI model. The post Sabi and AMD Control AI with Your Thoughts appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "68abd33ff583",
-          "coverage": []
-        },
-        {
-          "title": "Multiple views of measurements",
-          "url": "https://www.edn.com/multiple-views-of-measurements",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-11T13:00:14+00:00",
-          "summary": "The four domains available in a modern digital oscilloscope, each with strengths and contributions, aid in the analysis of acquired signals. The post Multiple views of measurements appeared first on EDN .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "c4d16fad6f31",
-          "coverage": []
         }
       ],
-      "narrative": "7 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1007,7 +690,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:03.058654+00:00",
+      "last_success": "2026-12-12T17:27:52.109511+00:00",
       "error": ""
     },
     {
@@ -1016,7 +699,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:14.297303+00:00",
+      "last_success": "2026-12-12T17:28:06.483193+00:00",
       "error": ""
     },
     {
@@ -1025,7 +708,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:58.366181+00:00",
+      "last_success": "2026-12-12T17:27:47.320780+00:00",
       "error": ""
     },
     {
@@ -1034,7 +717,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:59.716549+00:00",
+      "last_success": "2026-12-12T17:27:48.109280+00:00",
       "error": ""
     },
     {
@@ -1043,7 +726,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:58.827701+00:00",
+      "last_success": "2026-12-12T17:27:47.830241+00:00",
       "error": ""
     },
     {
@@ -1052,7 +735,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:58.133398+00:00",
+      "last_success": "2026-12-12T17:27:46.945130+00:00",
       "error": ""
     },
     {
@@ -1061,7 +744,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:57.901018+00:00",
+      "last_success": "2026-12-12T17:27:46.589805+00:00",
       "error": ""
     },
     {
@@ -1070,7 +753,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:02.531789+00:00",
+      "last_success": "2026-12-12T17:27:51.424403+00:00",
       "error": ""
     },
     {
@@ -1079,7 +762,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:56.824894+00:00",
+      "last_success": "2026-12-12T17:27:45.247205+00:00",
       "error": ""
     },
     {
@@ -1088,7 +771,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:02.291251+00:00",
+      "last_success": "2026-12-12T17:27:51.116166+00:00",
       "error": ""
     },
     {
@@ -1097,7 +780,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:01.917923+00:00",
+      "last_success": "2026-12-12T17:27:50.666739+00:00",
       "error": ""
     },
     {
@@ -1106,7 +789,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:03.911038+00:00",
+      "last_success": "2026-12-12T17:27:53.623174+00:00",
       "error": ""
     },
     {
@@ -1115,7 +798,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:03.809808+00:00",
+      "last_success": "2026-12-12T17:27:53.438637+00:00",
       "error": ""
     },
     {
@@ -1124,7 +807,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:58.573009+00:00",
+      "last_success": "2026-12-12T17:27:47.580216+00:00",
       "error": ""
     },
     {
@@ -1133,7 +816,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:07.670555+00:00",
+      "last_success": "2026-12-12T17:27:59.578954+00:00",
       "error": ""
     },
     {
@@ -1142,7 +825,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:57.033531+00:00",
+      "last_success": "2026-12-12T17:27:45.485676+00:00",
       "error": ""
     },
     {
@@ -1151,7 +834,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:04.318398+00:00",
+      "last_success": "2026-12-12T17:27:54.037341+00:00",
       "error": ""
     },
     {
@@ -1160,7 +843,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:02.531763+00:00",
+      "last_success": "2026-12-12T17:27:51.424381+00:00",
       "error": ""
     },
     {
@@ -1169,7 +852,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:01.467156+00:00",
+      "last_success": "2026-12-12T17:27:50.064276+00:00",
       "error": ""
     },
     {
@@ -1178,7 +861,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:57.353526+00:00",
+      "last_success": "2026-12-12T17:27:45.913606+00:00",
       "error": ""
     },
     {
@@ -1187,7 +870,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:11.022546+00:00",
+      "last_success": "2026-12-12T17:28:03.127492+00:00",
       "error": ""
     },
     {
@@ -1196,7 +879,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:00.827293+00:00",
+      "last_success": "2026-12-12T17:27:49.346454+00:00",
       "error": ""
     },
     {
@@ -1205,7 +888,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:57.604908+00:00",
+      "last_success": "2026-12-12T17:27:46.291997+00:00",
       "error": ""
     },
     {
@@ -1214,7 +897,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:03.417196+00:00",
+      "last_success": "2026-12-12T17:27:53.151213+00:00",
       "error": ""
     },
     {
@@ -1223,7 +906,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:56.925789+00:00",
+      "last_success": "2026-12-12T17:27:45.329523+00:00",
       "error": ""
     },
     {
@@ -1232,7 +915,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:57.465261+00:00",
+      "last_success": "2026-12-12T17:27:46.132668+00:00",
       "error": ""
     },
     {
@@ -1241,7 +924,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:01.199803+00:00",
+      "last_success": "2026-12-12T17:27:49.778623+00:00",
       "error": ""
     },
     {
@@ -1250,7 +933,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:03.352293+00:00",
+      "last_success": "2026-12-12T17:27:52.944835+00:00",
       "error": ""
     },
     {
@@ -1259,7 +942,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:02.530709+00:00",
+      "last_success": "2026-12-12T17:27:51.423497+00:00",
       "error": ""
     },
     {
@@ -1268,7 +951,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T10:23:57.248819+00:00",
+      "last_success": "2026-12-12T17:27:45.805616+00:00",
       "error": ""
     },
     {
@@ -1277,7 +960,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T10:24:01.695609+00:00",
+      "last_success": "2026-12-12T17:27:50.371760+00:00",
       "error": ""
     },
     {
@@ -1285,7 +968,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 17,
+      "failures": 18,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1294,7 +977,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 12,
+      "failures": 13,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1335,7 +1018,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Electronics (2), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (4), Electronics (3), Power Systems (1), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-12",
     "stories": [
