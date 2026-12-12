@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-12T17:27:44.829891+00:00",
+  "generated": "2026-12-12T21:30:16.819632+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-11T17:27:44.829891+00:00",
+  "window_start": "2026-12-11T21:30:16.819632+00:00",
   "stats": {
-    "events": 18,
+    "events": 10,
     "high": 0,
-    "sources_reporting": 7,
-    "categories": 5,
-    "records_inserted": 6,
+    "sources_reporting": 4,
+    "categories": 3,
+    "records_inserted": 0,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -63,38 +63,6 @@
       "coverage": []
     },
     {
-      "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast",
-      "url": "https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-11T20:48:17+00:00",
-      "summary": "Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid engineering services for the planned Firemain Linked Auxiliary Supply/Hydraulic Energy Storage (FLASHES) microgrid projects […] The post ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast appeared first on POWER Magazine .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Energy Storage"
-      ],
-      "event_id": "8f1abc6bca06",
-      "coverage": []
-    },
-    {
-      "title": "Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights",
-      "url": "https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights",
-      "source": "Power Electronics News",
-      "category": "Power Electronics",
-      "published": "2026-12-11T17:38:15+00:00",
-      "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21! The post Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights appeared first on Power Electronics News .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Electronics",
-        "Electronics"
-      ],
-      "event_id": "89ce93b7d1ca",
-      "coverage": []
-    },
-    {
       "title": "Spain allocates €581 million to 722 renewable energy projects",
       "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
       "source": "pv magazine",
@@ -125,22 +93,6 @@
       "coverage": []
     },
     {
-      "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
-      "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-11T20:53:28+00:00",
-      "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Power Electronics",
-        "Semiconductors"
-      ],
-      "event_id": "c8fd80137e45",
-      "coverage": []
-    },
-    {
       "title": "Idaho turns to solar + storage to ease a looming power shortfall",
       "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
       "source": "Electrek",
@@ -158,116 +110,67 @@
       "coverage": []
     },
     {
-      "title": "Why Materials Will Decide the Next Chip Era",
-      "url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-11T21:02:24+00:00",
-      "summary": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .",
-      "score": 7,
+      "title": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
+      "url": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/",
+      "source": "CleanTechnica",
+      "category": "Renewable Energy",
+      "published": "2026-12-12T15:14:11+00:00",
+      "summary": "What's the argument against EVs when an affordable (emphasis on affordable) EV can recharge its battery as fast as a gasmobile can re-gas? The post Solid-State Sulfide EV Batteries Are Getting The Last Laugh appeared first on CleanTechnica .",
+      "score": 6,
       "priority": "Other developments",
       "interests": [
-        "Semiconductors"
+        "Energy Storage"
       ],
-      "event_id": "8e4be05d05b7",
+      "event_id": "eaa95370b3e0",
+      "coverage": []
+    },
+    {
+      "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+      "url": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-12T10:00:00+00:00",
+      "summary": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security. The post The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain appeared first on pv magazine Global .",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "5f46959b305b",
+      "coverage": []
+    },
+    {
+      "title": "Greece passes law letting households, businesses share renewable power",
+      "url": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-12T09:00:00+00:00",
+      "summary": "Greece has transposed EU energy sharing rules that let households, small and medium-sized enterprises (SMEs), and public bodies jointly use up to 6 MW of renewable energy or storage capacity. The post Greece passes law letting households, businesses share renewable power appeared first on pv magazine Global .",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "e998b27910dd",
+      "coverage": []
+    },
+    {
+      "title": "Tracker evolution",
+      "url": "https://www.pv-magazine.com/2026/12/12/tracker-evolution",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue their approach makes deployment simpler and faster by doing more of the assembly and manufacturing work in the factory. The post Tracker evolution appeared first on pv magazine Global .",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "0fde3b34f4d4",
       "coverage": []
     }
   ],
   "categories": [
-    {
-      "name": "Power Systems",
-      "count": 3,
-      "high": 0,
-      "top": [
-        {
-          "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast",
-          "url": "https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-11T20:48:17+00:00",
-          "summary": "Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid engineering services for the planned Firemain Linked Auxiliary Supply/Hydraulic Energy Storage (FLASHES) microgrid projects […] The post ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "8f1abc6bca06",
-          "coverage": []
-        },
-        {
-          "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-          "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-11T19:00:01+00:00",
-          "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors. Two Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast . They have grown from receiving the organization’s seed funding to attracting global investments worth millions of US dollars. GVE was cofounded by IEEE Member Ifeanyi Orajaka , Chuka Eze , and Ikechukwu Onyekwelu to develop and build minigrids for rural offgrid communities in Nigeria. It has expanded to include solar energy solutions for ",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "f5be1c342a45",
-          "coverage": []
-        },
-        {
-          "title": "Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana",
-          "url": "https://www.powermag.com/hallador-energy-will-build-new-gas-fired-plant-next-to-existing-coal-fired-station-in-indiana/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-11T19:40:30+00:00",
-          "summary": "Hallador Energy said it has reached a final investment decision (FID) for construction of a 460-MW gas-fired power plant that will be built adjacent to the company’s existing 1-GW coal-fired facility in Indiana. Hallador, a vertically integrated independent power producer headquartered in Terre Haute, Indiana, on December 8 said the Turtle Creek Gas Generation Plant […] The post Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "c83238bc7ad8",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast",
-          "url": "https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-11T20:48:17+00:00",
-          "summary": "Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid engineering services for the planned Firemain Linked Auxiliary Supply/Hydraulic Energy Storage (FLASHES) microgrid projects […] The post ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "8f1abc6bca06",
-          "coverage": []
-        },
-        {
-          "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-          "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-11T19:00:01+00:00",
-          "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors. Two Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast . They have grown from receiving the organization’s seed funding to attracting global investments worth millions of US dollars. GVE was cofounded by IEEE Member Ifeanyi Orajaka , Chuka Eze , and Ikechukwu Onyekwelu to develop and build minigrids for rural offgrid communities in Nigeria. It has expanded to include solar energy solutions for ",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "f5be1c342a45",
-          "coverage": []
-        },
-        {
-          "title": "Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana",
-          "url": "https://www.powermag.com/hallador-energy-will-build-new-gas-fired-plant-next-to-existing-coal-fired-station-in-indiana/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-11T19:40:30+00:00",
-          "summary": "Hallador Energy said it has reached a final investment decision (FID) for construction of a 460-MW gas-fired power plant that will be built adjacent to the company’s existing 1-GW coal-fired facility in Indiana. Hallador, a vertically integrated independent power producer headquartered in Terre Haute, Indiana, on December 8 said the Turtle Creek Gas Generation Plant […] The post Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "c83238bc7ad8",
-          "coverage": []
-        }
-      ],
-      "narrative": "3 distinct power systems developments appeared in this time window. Highest-ranked topics: ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast; A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom; Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
     {
       "name": "Renewable Energy",
       "count": 8,
@@ -496,80 +399,8 @@
       "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Idaho turns to solar + storage to ease a looming power shortfall. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
-      "name": "Power Electronics",
-      "count": 2,
-      "high": 0,
-      "top": [
-        {
-          "title": "Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights",
-          "url": "https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-11T17:38:15+00:00",
-          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21! The post Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights appeared first on Power Electronics News .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "89ce93b7d1ca",
-          "coverage": []
-        },
-        {
-          "title": "Enphase Demonstrates 34.5 kV SST for AI Data Centers",
-          "url": "https://www.powerelectronicsnews.com/enphase-demonstrates-34-5-kv-sst-for-ai-data-centers",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-11T17:37:25+00:00",
-          "summary": "Enphase has validated its 342-module IQ SST architecture at 34.5 kV, targeting 800 VDC power distribution for AI data centers. The post Enphase Demonstrates 34.5 kV SST for AI Data Centers appeared first on Power Electronics News .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "6c336d0f2051",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights",
-          "url": "https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-11T17:38:15+00:00",
-          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21! The post Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights appeared first on Power Electronics News .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "89ce93b7d1ca",
-          "coverage": []
-        },
-        {
-          "title": "Enphase Demonstrates 34.5 kV SST for AI Data Centers",
-          "url": "https://www.powerelectronicsnews.com/enphase-demonstrates-34-5-kv-sst-for-ai-data-centers",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-11T17:37:25+00:00",
-          "summary": "Enphase has validated its 342-module IQ SST architecture at 34.5 kV, targeting 800 VDC power distribution for AI data centers. The post Enphase Demonstrates 34.5 kV SST for AI Data Centers appeared first on Power Electronics News .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "6c336d0f2051",
-          "coverage": []
-        }
-      ],
-      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights; Enphase Demonstrates 34.5 kV SST for AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
       "name": "Electronics",
-      "count": 4,
+      "count": 1,
       "high": 0,
       "top": [
         {
@@ -585,37 +416,6 @@
             "Semiconductors"
           ],
           "event_id": "893251b897a4",
-          "coverage": []
-        },
-        {
-          "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
-          "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T20:53:28+00:00",
-          "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "c8fd80137e45",
-          "coverage": []
-        },
-        {
-          "title": "Why Materials Will Decide the Next Chip Era",
-          "url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T21:02:24+00:00",
-          "summary": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "8e4be05d05b7",
           "coverage": []
         }
       ],
@@ -634,53 +434,9 @@
           ],
           "event_id": "893251b897a4",
           "coverage": []
-        },
-        {
-          "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
-          "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T20:53:28+00:00",
-          "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "c8fd80137e45",
-          "coverage": []
-        },
-        {
-          "title": "Why Materials Will Decide the Next Chip Era",
-          "url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T21:02:24+00:00",
-          "summary": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "8e4be05d05b7",
-          "coverage": []
-        },
-        {
-          "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
-          "url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T21:11:05+00:00",
-          "summary": "See how Macronix NVM tackles AI, automotive and healthcare storage with secure, high-performance flash, 3D NOR, and sNOVA manufacturing. The post Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "8220dff011e9",
-          "coverage": []
         }
       ],
-      "narrative": "4 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -690,7 +446,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:52.109511+00:00",
+      "last_success": "2026-12-12T21:30:22.408302+00:00",
       "error": ""
     },
     {
@@ -699,7 +455,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T17:28:06.483193+00:00",
+      "last_success": "2026-12-12T21:30:33.303298+00:00",
       "error": ""
     },
     {
@@ -708,7 +464,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:47.320780+00:00",
+      "last_success": "2026-12-12T21:30:18.335072+00:00",
       "error": ""
     },
     {
@@ -717,7 +473,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:48.109280+00:00",
+      "last_success": "2026-12-12T21:30:19.027970+00:00",
       "error": ""
     },
     {
@@ -726,7 +482,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:47.830241+00:00",
+      "last_success": "2026-12-12T21:30:18.888181+00:00",
       "error": ""
     },
     {
@@ -735,7 +491,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:46.945130+00:00",
+      "last_success": "2026-12-12T21:30:18.147728+00:00",
       "error": ""
     },
     {
@@ -744,7 +500,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:46.589805+00:00",
+      "last_success": "2026-12-12T21:30:18.018253+00:00",
       "error": ""
     },
     {
@@ -753,7 +509,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:51.424403+00:00",
+      "last_success": "2026-12-12T21:30:21.907981+00:00",
       "error": ""
     },
     {
@@ -762,7 +518,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:45.247205+00:00",
+      "last_success": "2026-12-12T21:30:17.055826+00:00",
       "error": ""
     },
     {
@@ -771,7 +527,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:51.116166+00:00",
+      "last_success": "2026-12-12T21:30:21.573896+00:00",
       "error": ""
     },
     {
@@ -780,7 +536,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:50.666739+00:00",
+      "last_success": "2026-12-12T21:30:21.189756+00:00",
       "error": ""
     },
     {
@@ -789,7 +545,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:53.623174+00:00",
+      "last_success": "2026-12-12T21:30:22.842609+00:00",
       "error": ""
     },
     {
@@ -798,7 +554,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:53.438637+00:00",
+      "last_success": "2026-12-12T21:30:22.789481+00:00",
       "error": ""
     },
     {
@@ -807,7 +563,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:47.580216+00:00",
+      "last_success": "2026-12-12T21:30:18.816420+00:00",
       "error": ""
     },
     {
@@ -816,7 +572,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:59.578954+00:00",
+      "last_success": "2026-12-12T21:30:26.643925+00:00",
       "error": ""
     },
     {
@@ -825,7 +581,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:45.485676+00:00",
+      "last_success": "2026-12-12T21:30:17.217760+00:00",
       "error": ""
     },
     {
@@ -834,7 +590,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:54.037341+00:00",
+      "last_success": "2026-12-12T21:30:23.326000+00:00",
       "error": ""
     },
     {
@@ -843,7 +599,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:51.424381+00:00",
+      "last_success": "2026-12-12T21:30:21.907956+00:00",
       "error": ""
     },
     {
@@ -852,7 +608,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:50.064276+00:00",
+      "last_success": "2026-12-12T21:30:20.697754+00:00",
       "error": ""
     },
     {
@@ -861,7 +617,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:45.913606+00:00",
+      "last_success": "2026-12-12T21:30:17.523788+00:00",
       "error": ""
     },
     {
@@ -870,7 +626,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T17:28:03.127492+00:00",
+      "last_success": "2026-12-12T21:30:29.962602+00:00",
       "error": ""
     },
     {
@@ -879,7 +635,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:49.346454+00:00",
+      "last_success": "2026-12-12T21:30:20.177202+00:00",
       "error": ""
     },
     {
@@ -888,7 +644,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:46.291997+00:00",
+      "last_success": "2026-12-12T21:30:17.799659+00:00",
       "error": ""
     },
     {
@@ -897,7 +653,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:53.151213+00:00",
+      "last_success": "2026-12-12T21:30:22.618314+00:00",
       "error": ""
     },
     {
@@ -906,7 +662,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:45.329523+00:00",
+      "last_success": "2026-12-12T21:30:17.128949+00:00",
       "error": ""
     },
     {
@@ -915,7 +671,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:46.132668+00:00",
+      "last_success": "2026-12-12T21:30:17.706626+00:00",
       "error": ""
     },
     {
@@ -924,7 +680,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:49.778623+00:00",
+      "last_success": "2026-12-12T21:30:20.463730+00:00",
       "error": ""
     },
     {
@@ -933,7 +689,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:52.944835+00:00",
+      "last_success": "2026-12-12T21:30:22.577575+00:00",
       "error": ""
     },
     {
@@ -942,7 +698,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:51.423497+00:00",
+      "last_success": "2026-12-12T21:30:21.906923+00:00",
       "error": ""
     },
     {
@@ -951,7 +707,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:45.805616+00:00",
+      "last_success": "2026-12-12T21:30:17.465843+00:00",
       "error": ""
     },
     {
@@ -960,7 +716,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T17:27:50.371760+00:00",
+      "last_success": "2026-12-12T21:30:20.910092+00:00",
       "error": ""
     },
     {
@@ -968,7 +724,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 18,
+      "failures": 19,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -977,7 +733,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 13,
+      "failures": 14,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1018,7 +774,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (4), Electronics (3), Power Systems (1), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-12",
     "stories": [
