@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-11T22:49:38.021094+00:00  
+**Generated:** 2026-12-12T07:22:54.772189+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 59 · **High-signal candidates:** 0 · **Sources reporting:** 15
+**Distinct events:** 51 · **High-signal candidates:** 0 · **Sources reporting:** 13
 
 ## Executive brief
 
 The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Electronics (2), Semiconductors (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [France considers 25 MW grid connections for hybrid solar and storage](https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage)
+
+**Renewable Energy · Worth watching · Score 12 · pv magazine**
+
+France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage ap
 
 ### [EU reforms electricity grid tariffs and connection rules](https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules)
 
@@ -64,12 +70,6 @@ Chinese researchers have found that the country’s perovskite solar industry is
 
 Uruguayan state utility UTE is offering five-year bonds to raise $30 million for its 30 MW Fray Bentos solar plant, with retail investors able to participate from $500 and earn a fixed annual interest rate of 5.25%. The post Uruguay’s UTE raises $30 million for 30 MW solar project appeared first on 
 
-### [Austria shifts renewable energy subsidies toward battery storage](https://www.pv-magazine.com/2026/12/11/austria-shifts-renewable-energy-subsidies-toward-battery-storage)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-The Austrian parliament has approved changes to its Renewable Energy Expansion Act, redirecting annual funding toward grid-supportive battery storage and multifunctional solar installations while requiring European-made inverters for storage systems at new PV installations. The post Austria shifts r
-
 ## Power Systems — 6 distinct findings, 0 high-signal
 
 6 distinct power systems developments appeared in this time window. Highest-ranked topics: ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast; Most data centers planned in Texas ‘have no end-use customer under contract’; A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
@@ -92,9 +92,15 @@ The Texas grid operator’s much-anticipated audit of data center projects paint
 
 Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in un
 
-## Renewable Energy — 32 distinct findings, 0 high-signal
+## Renewable Energy — 25 distinct findings, 0 high-signal
 
-32 distinct renewable energy developments appeared in this time window. Highest-ranked topics: EU reforms electricity grid tariffs and connection rules; Finnish solar park starts building 30 MW/60 MWh battery; Calcium and strontium can improve sodium-ion battery performance. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; EU reforms electricity grid tariffs and connection rules; Finnish solar park starts building 30 MW/60 MWh battery. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [France considers 25 MW grid connections for hybrid solar and storage](https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage)
+
+**Renewable Energy · Worth watching · Score 12 · pv magazine**
+
+France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage ap
 
 ### [EU reforms electricity grid tariffs and connection rules](https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules)
 
@@ -108,15 +114,9 @@ EU energy ministers have agreed to revise electricity network charges and connec
 
 Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year. The post Finnish solar park starts building 30 MW/60 MWh battery appeared first on pv magazine Global .
 
-### [Calcium and strontium can improve sodium-ion battery performance](https://www.pv-magazine.com/2026/12/11/calcium-and-strontium-can-improve-sodium-ion-battery-performance)
+## Energy Storage — 4 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhances air and moisture resistance, while strontium improves sodium-ion transport and
-
-## Energy Storage — 5 distinct findings, 0 high-signal
-
-5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors; Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors; Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors](https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors)
 
@@ -160,7 +160,13 @@ Enphase has validated its 342-module IQ SST architecture at 34.5 kV, targeting 8
 
 ## Electronics — 11 distinct findings, 0 high-signal
 
-11 distinct electronics developments appeared in this time window. Highest-ranked topics: Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era; IBM targets $30 billion quantum revenue within a decade. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders](https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders)
+
+**Electronics · Other developments · Score 8 · EE Times**
+
+Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .
 
 ### [Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip](https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip)
 
@@ -173,12 +179,6 @@ Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positio
 **Electronics · Other developments · Score 7 · EE Times**
 
 As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .
-
-### [IBM targets $30 billion quantum revenue within a decade](https://www.eenewseurope.com/en/ibm-targets-30-billion-quantum-revenue-within-a-decade/)
-
-**Electronics · Other developments · Score 6 · eeNews Europe**
-
-IBM has outlined ambitious growth plans for its quantum computing business, projecting nearly $5 billion in annual book of business by 2030 and $30 billion in annual quantum revenue potential within a decade. The company presented its commercialization strategy during an investor event at its resear
 
 ## Semiconductors — 2 distinct findings, 0 high-signal
 

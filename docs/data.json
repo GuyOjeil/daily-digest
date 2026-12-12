@@ -1,18 +1,36 @@
 {
-  "generated": "2026-12-11T22:49:38.021094+00:00",
+  "generated": "2026-12-12T07:22:54.772189+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-10T22:49:38.021094+00:00",
+  "window_start": "2026-12-11T07:22:54.772189+00:00",
   "stats": {
-    "events": 59,
+    "events": 51,
     "high": 0,
-    "sources_reporting": 15,
+    "sources_reporting": 13,
     "categories": 6,
-    "records_inserted": 17,
+    "records_inserted": 8,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "France considers 25 MW grid connections for hybrid solar and storage",
+      "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-12T07:00:00+00:00",
+      "summary": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage appeared first on pv magazine Global .",
+      "score": 12,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage",
+        "Electronics"
+      ],
+      "event_id": "2ee4791de5ca",
+      "coverage": []
+    },
     {
       "title": "EU reforms electricity grid tariffs and connection rules",
       "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules",
@@ -155,24 +173,6 @@
         "Renewable Energy"
       ],
       "event_id": "4470e093580a",
-      "coverage": []
-    },
-    {
-      "title": "Austria shifts renewable energy subsidies toward battery storage",
-      "url": "https://www.pv-magazine.com/2026/12/11/austria-shifts-renewable-energy-subsidies-toward-battery-storage",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-11T07:30:00+00:00",
-      "summary": "The Austrian parliament has approved changes to its Renewable Energy Expansion Act, redirecting annual funding toward grid-supportive battery storage and multifunctional solar installations while requiring European-made inverters for storage systems at new PV installations. The post Austria shifts renewable energy subsidies toward battery storage appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage",
-        "Power Electronics"
-      ],
-      "event_id": "6a24df8ac463",
       "coverage": []
     }
   ],
@@ -320,9 +320,27 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 32,
+      "count": 25,
       "high": 0,
       "top": [
+        {
+          "title": "France considers 25 MW grid connections for hybrid solar and storage",
+          "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-12T07:00:00+00:00",
+          "summary": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage appeared first on pv magazine Global .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage",
+            "Electronics"
+          ],
+          "event_id": "2ee4791de5ca",
+          "coverage": []
+        },
         {
           "title": "EU reforms electricity grid tariffs and connection rules",
           "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules",
@@ -355,25 +373,27 @@
           ],
           "event_id": "669e7a27fb55",
           "coverage": []
-        },
-        {
-          "title": "Calcium and strontium can improve sodium-ion battery performance",
-          "url": "https://www.pv-magazine.com/2026/12/11/calcium-and-strontium-can-improve-sodium-ion-battery-performance",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T08:44:15+00:00",
-          "summary": "Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhances air and moisture resistance, while strontium improves sodium-ion transport and high-rate performance. The post Calcium and strontium can improve sodium-ion battery performance appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage",
-            "Research"
-          ],
-          "event_id": "1368345b39f7",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "France considers 25 MW grid connections for hybrid solar and storage",
+          "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-12T07:00:00+00:00",
+          "summary": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage appeared first on pv magazine Global .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage",
+            "Electronics"
+          ],
+          "event_id": "2ee4791de5ca",
+          "coverage": []
+        },
         {
           "title": "EU reforms electricity grid tariffs and connection rules",
           "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules",
@@ -474,34 +494,18 @@
           "coverage": []
         },
         {
-          "title": "Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output",
-          "url": "https://www.pv-magazine.com/2026/12/11/stiebel-eltron-unveils-indoor-propane-heat-pumps-with-5-7-kw-output",
+          "title": "Spain allocates €581 million to 722 renewable energy projects",
+          "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-11T05:28:10+00:00",
-          "summary": "The new systems feature a patented safety concept designed to mitigate risks associated with refrigerant leaks and are particularly suitable for densely built-up residential areas. The new products are scheduled for commercial release in early 2027. The post Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-12T06:00:00+00:00",
+          "summary": "Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage. Agrivoltaics received more than half of the funding. The post Spain allocates €581 million to 722 renewable energy projects appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "035383bb591a",
-          "coverage": []
-        },
-        {
-          "title": "Arevon brings utility-scale solar facility online in Illinois",
-          "url": "https://www.solarpowerworldonline.com/2026/12/arevon-brings-new-utility-scale-solar-facility-online-in-illinois",
-          "source": "Solar Power World",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T00:56:52+00:00",
-          "summary": "This week, Arevon Energy, Inc. announced the start of commercial operations at its first utility-scale solar facility in Illinois. The 124 megawatt (MWdc) Big Muddy Solar Project in Jackson County will generate enough electricity to power more than 24,000 Illinois homes annually. The company developed, financed and constructed the project with the help of engineering,… The post Arevon brings utility-scale solar facility online in Illinois appeared first on Solar Power World .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "ecfa263bc907",
+          "event_id": "4125479d9671",
           "coverage": []
         },
         {
@@ -582,21 +586,6 @@
           "coverage": []
         },
         {
-          "title": "Solar PV emerges as the heart of Europe’s energy transition",
-          "url": "https://www.pv-magazine.com/2026/12/11/solar-pv-emerges-as-the-heart-of-europes-energy-transition",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T06:22:09+00:00",
-          "summary": "By mid-century, solar PV could become Europe’s largest source of energy. Rooftop PV, prosumer systems, single-axis tracking PV, vertical PV, and agrivoltaics could meet much of Europe's energy demand and support its energy transition. Research demonstrates the possible future shares of solar PV in the total electricity generation mix and answers the questions: how PV expansion in Europe could lower electricity costs, reduce dependence on fuel imports, create new industrial opportunities for export, and how much land this would require? The post Solar PV emerges as the heart of Europe’s energy transition appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "375295fc3abe",
-          "coverage": []
-        },
-        {
           "title": "Projects: Rapid rollout",
           "url": "https://www.pv-magazine.com/2026/12/11/projects-rapid-rollout",
           "source": "pv magazine",
@@ -612,51 +601,18 @@
           "coverage": []
         },
         {
-          "title": "Australia to fast-track national framework for plug-in solar and batteries",
-          "url": "https://www.pv-magazine.com/2026/12/11/plug-in-solar-and-battery-national-framework-on-the-table-in-early-2027",
+          "title": "Tracker evolution",
+          "url": "https://www.pv-magazine.com/2026/12/12/tracker-evolution",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-11T06:51:42+00:00",
-          "summary": "State and federal energy and climate ministers have agreed 'as soon as possible' to the development of a national framework for the safe deployment of plug-in consumer energy resources. The post Australia to fast-track national framework for plug-in solar and batteries appeared first on pv magazine Global .",
-          "score": 7,
+          "published": "2026-12-12T05:00:00+00:00",
+          "summary": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue their approach makes deployment simpler and faster by doing more of the assembly and manufacturing work in the factory. The post Tracker evolution appeared first on pv magazine Global .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Energy Storage"
+            "Renewable Energy"
           ],
-          "event_id": "06f831e34dfd",
-          "coverage": []
-        },
-        {
-          "title": "In search of a battery business model",
-          "url": "https://www.pv-magazine.com/2026/12/11/in-search-of-a-battery-business-model",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T05:00:00+00:00",
-          "summary": "Battery storage is gaining significant momentum in France to meet growing electricity system flexibility needs. While projects are multiplying and revenues remain attractive, the market still needs to find the right balance between standalone and hybrid installations, energy arbitrage and ancillary services. By 2030, financing and the evolution of revenue models will be decisive in scaling up the sector. The post In search of a battery business model appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "e97d22e11e58",
-          "coverage": []
-        },
-        {
-          "title": "Sierra Club Argues for Less Fossil Fuels, Lower Costs in Court",
-          "url": "https://cleantechnica.com/2026/12/10/sierra-club-argues-for-less-fossil-fuels-lower-costs-in-court/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-10T23:28:15+00:00",
-          "summary": "WASHINGTON, D.C. — Today, the Sierra Club and partner organizations argued at the United States Court of Appeals for the D.C. Circuit challenging the Federal Energy Regulatory Commission’s approval of the Southwest Power Pool’s grid proposal that favors costly, polluting fossil fuels over renewable energy. SPP, which serves approximately 19   ... [continued] The post Sierra Club Argues for Less Fossil Fuels, Lower Costs in Court appeared first on CleanTechnica .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Electronics"
-          ],
-          "event_id": "fc824894481f",
+          "event_id": "0fde3b34f4d4",
           "coverage": []
         },
         {
@@ -766,37 +722,6 @@
           "coverage": []
         },
         {
-          "title": "Analyst estimates SpaceX’s first HJT solar cell manufacturing line at 0.7 GW, sees 30 GW buildout by 2031",
-          "url": "https://www.pv-magazine.com/2026/12/11/analyst-estimates-spacexs-first-hjt-solar-cell-manufacturing-line-at-0-7-gw-sees-30-gw-buildout-by-2031",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T05:15:47+00:00",
-          "summary": "A solar cell manufacturing equipment order from Singulus Technologies is expected to supply a new SpaceX facility in Bastrop, Texas. The post Analyst estimates SpaceX’s first HJT solar cell manufacturing line at 0.7 GW, sees 30 GW buildout by 2031 appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "35a1db450c4b",
-          "coverage": []
-        },
-        {
-          "title": "Geothermal Heating & Cooling Can Cut Costs & Carbon in US Buildings",
-          "url": "https://cleantechnica.com/2026/12/10/geothermal-heating-cooling-can-cut-costs-carbon-in-us-buildings/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T04:57:55+00:00",
-          "summary": "With federal tax credits available through 2034, schools, cities and public utilities have a chance to implement geothermal heating and cooling. Here’s how it works in practice. Heating and cooling buildings with efficient, clean systems is essential to decarbonizing the U.S. economy. Buildings account for 31% of the country’s greenhouse   ... [continued] The post Geothermal Heating & Cooling Can Cut Costs & Carbon in US Buildings appeared first on CleanTechnica .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "3a8578d76368",
-          "coverage": []
-        },
-        {
           "title": "Atmospheric rivers, Super El Niño bring 20-year irradiance lows to four US states",
           "url": "https://www.pv-magazine.com/2026/12/11/atmospheric-rivers-super-el-nino-bring-20-year-irradiance-lows-to-four-us-states",
           "source": "pv magazine",
@@ -840,41 +765,13 @@
           ],
           "event_id": "46c0e5934382",
           "coverage": []
-        },
-        {
-          "title": "Misleading energy models",
-          "url": "https://www.pv-magazine.com/2026/12/11/misleading-energy-models",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T06:15:37+00:00",
-          "summary": "Simple and fast models of energy systems are more useful than complex, slow and opaque models. Thousands of papers and reports attempt to map the future of energy. Most are wrong and few are useful. A fundamental problem is that error bars are missing from most model results. The post Misleading energy models appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "30b559ca5878",
-          "coverage": []
-        },
-        {
-          "title": "Terravis releases specs of defrost-free residential heat pump for cold climates",
-          "url": "https://www.pv-magazine.com/2026/12/11/terravis-releases-specs-of-defrost-free-residential-heat-pump-for-cold-climates",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T06:39:17+00:00",
-          "summary": "The US startup has unveiled the final specifications of its 10.5 kW residential air-source heat pump, which reportedly operates without defrost cycles at temperatures as low as −35 C. The system uses R32 as the refrigerant and features a heating seasonal performance factor (HSPF2) of 10 and a seasonal energy efficiency ratio (SEER2) of 20. The post Terravis releases specs of defrost-free residential heat pump for cold climates appeared first on pv magazine Global .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "a63a30e39129",
-          "coverage": []
         }
       ],
-      "narrative": "32 distinct renewable energy developments appeared in this time window. Highest-ranked topics: EU reforms electricity grid tariffs and connection rules; Finnish solar park starts building 30 MW/60 MWh battery; Calcium and strontium can improve sodium-ion battery performance. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; EU reforms electricity grid tariffs and connection rules; Finnish solar park starts building 30 MW/60 MWh battery. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 5,
+      "count": 4,
       "high": 0,
       "top": [
         {
@@ -976,21 +873,6 @@
           "coverage": []
         },
         {
-          "title": "CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets",
-          "url": "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-11T06:50:34+00:00",
-          "summary": "CATL has inaugurated a cell manufacturing plant in Indonesia, with a ceremony attended by the Southeast Asian country’s president, Prabowo Subianto.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "3f48fcc50669",
-          "coverage": []
-        },
-        {
           "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
           "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions",
           "source": "Energy Storage News",
@@ -1006,7 +888,7 @@
           "coverage": []
         }
       ],
-      "narrative": "5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors; Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors; Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1116,6 +998,21 @@
       "high": 0,
       "top": [
         {
+          "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
+          "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-11T23:00:00+00:00",
+          "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "893251b897a4",
+          "coverage": []
+        },
+        {
           "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
           "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip",
           "source": "EE Times",
@@ -1145,22 +1042,24 @@
           ],
           "event_id": "8e4be05d05b7",
           "coverage": []
-        },
-        {
-          "title": "IBM targets $30 billion quantum revenue within a decade",
-          "url": "https://www.eenewseurope.com/en/ibm-targets-30-billion-quantum-revenue-within-a-decade/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-11T13:11:52+00:00",
-          "summary": "IBM has outlined ambitious growth plans for its quantum computing business, projecting nearly $5 billion in annual book of business by 2030 and $30 billion in annual quantum revenue potential within a decade. The company presented its commercialization strategy during an investor event at its research headquarters in Yorktown Heights, New York, highlighting advances in […] The post IBM targets $30 billion quantum revenue within a decade appeared first on eeNews Europe .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "a1b8ef972d0d",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
+          "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-11T23:00:00+00:00",
+          "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "893251b897a4",
+          "coverage": []
+        },
         {
           "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
           "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip",
@@ -1303,22 +1202,9 @@
           ],
           "event_id": "c4d16fad6f31",
           "coverage": []
-        },
-        {
-          "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
-          "url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-10T23:00:00+00:00",
-          "summary": "Bel Fuse is adding India capacity and a Noida sales hub to diversify from China and attract data center, rail, industrial customers. The post Bel Fuse Expands India Manufacturing as It Diversifies from China appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "2ae513dc29a0",
-          "coverage": []
         }
       ],
-      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era; IBM targets $30 billion quantum revenue within a decade. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1400,7 +1286,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:44.996707+00:00",
+      "last_success": "2026-12-12T07:23:01.230569+00:00",
       "error": ""
     },
     {
@@ -1409,7 +1295,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:57.366244+00:00",
+      "last_success": "2026-12-12T07:23:14.413696+00:00",
       "error": ""
     },
     {
@@ -1418,7 +1304,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:40.605250+00:00",
+      "last_success": "2026-12-12T07:22:56.849137+00:00",
       "error": ""
     },
     {
@@ -1427,7 +1313,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:41.378966+00:00",
+      "last_success": "2026-12-12T07:22:57.550801+00:00",
       "error": ""
     },
     {
@@ -1436,7 +1322,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:41.188259+00:00",
+      "last_success": "2026-12-12T07:22:57.292127+00:00",
       "error": ""
     },
     {
@@ -1445,7 +1331,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:40.151755+00:00",
+      "last_success": "2026-12-12T07:22:56.516179+00:00",
       "error": ""
     },
     {
@@ -1454,7 +1340,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:39.857109+00:00",
+      "last_success": "2026-12-12T07:22:56.305337+00:00",
       "error": ""
     },
     {
@@ -1463,7 +1349,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:44.263959+00:00",
+      "last_success": "2026-12-12T07:23:00.607954+00:00",
       "error": ""
     },
     {
@@ -1472,7 +1358,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:38.341149+00:00",
+      "last_success": "2026-12-12T07:22:55.047834+00:00",
       "error": ""
     },
     {
@@ -1481,7 +1367,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:43.968958+00:00",
+      "last_success": "2026-12-12T07:23:00.346052+00:00",
       "error": ""
     },
     {
@@ -1490,7 +1376,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:43.597577+00:00",
+      "last_success": "2026-12-12T07:22:59.855063+00:00",
       "error": ""
     },
     {
@@ -1499,7 +1385,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:46.747853+00:00",
+      "last_success": "2026-12-12T07:23:03.430834+00:00",
       "error": ""
     },
     {
@@ -1508,7 +1394,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:46.624777+00:00",
+      "last_success": "2026-12-12T07:23:03.350398+00:00",
       "error": ""
     },
     {
@@ -1517,7 +1403,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:41.046744+00:00",
+      "last_success": "2026-12-12T07:22:57.090092+00:00",
       "error": ""
     },
     {
@@ -1526,7 +1412,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:50.667722+00:00",
+      "last_success": "2026-12-12T07:23:07.220835+00:00",
       "error": ""
     },
     {
@@ -1535,7 +1421,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:38.561959+00:00",
+      "last_success": "2026-12-12T07:22:55.194397+00:00",
       "error": ""
     },
     {
@@ -1544,7 +1430,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:47.332072+00:00",
+      "last_success": "2026-12-12T07:23:03.874002+00:00",
       "error": ""
     },
     {
@@ -1553,7 +1439,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:44.263942+00:00",
+      "last_success": "2026-12-12T07:23:00.607909+00:00",
       "error": ""
     },
     {
@@ -1562,7 +1448,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:43.071234+00:00",
+      "last_success": "2026-12-12T07:22:59.384412+00:00",
       "error": ""
     },
     {
@@ -1571,7 +1457,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:38.938735+00:00",
+      "last_success": "2026-12-12T07:22:55.540553+00:00",
       "error": ""
     },
     {
@@ -1580,7 +1466,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:53.999325+00:00",
+      "last_success": "2026-12-12T07:23:10.594459+00:00",
       "error": ""
     },
     {
@@ -1589,7 +1475,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:42.524838+00:00",
+      "last_success": "2026-12-12T07:22:58.828419+00:00",
       "error": ""
     },
     {
@@ -1598,7 +1484,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:39.354130+00:00",
+      "last_success": "2026-12-12T07:22:56.057328+00:00",
       "error": ""
     },
     {
@@ -1607,7 +1493,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:46.258218+00:00",
+      "last_success": "2026-12-12T07:23:03.115408+00:00",
       "error": ""
     },
     {
@@ -1616,7 +1502,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:38.438925+00:00",
+      "last_success": "2026-12-12T07:22:55.099593+00:00",
       "error": ""
     },
     {
@@ -1625,7 +1511,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:39.161050+00:00",
+      "last_success": "2026-12-12T07:22:55.814894+00:00",
       "error": ""
     },
     {
@@ -1634,7 +1520,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:42.800947+00:00",
+      "last_success": "2026-12-12T07:22:59.119604+00:00",
       "error": ""
     },
     {
@@ -1643,7 +1529,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:46.077044+00:00",
+      "last_success": "2026-12-12T07:23:01.686355+00:00",
       "error": ""
     },
     {
@@ -1652,7 +1538,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:44.262595+00:00",
+      "last_success": "2026-12-12T07:23:00.607154+00:00",
       "error": ""
     },
     {
@@ -1661,7 +1547,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:38.839933+00:00",
+      "last_success": "2026-12-12T07:22:55.465119+00:00",
       "error": ""
     },
     {
@@ -1670,7 +1556,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-11T22:49:43.290483+00:00",
+      "last_success": "2026-12-12T07:22:59.613118+00:00",
       "error": ""
     },
     {
@@ -1678,7 +1564,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 15,
+      "failures": 16,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1687,7 +1573,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 10,
+      "failures": 11,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1730,42 +1616,42 @@
   ],
   "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Electronics (2), Semiconductors (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "stories": [
       {
-        "title": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project",
-        "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project",
-        "source": "pv magazine",
-        "category": "Lebanon and Middle East",
-        "published": "2026-12-10T15:21:52+00:00"
-      },
-      {
-        "title": "Australian researchers report bismuth semiconductor materials breakthrough",
-        "url": "https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough",
+        "title": "France considers 25 MW grid connections for hybrid solar and storage",
+        "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-10T08:17:55+00:00"
+        "published": "2026-12-12T07:00:00+00:00"
       },
       {
-        "title": "The whole-house generator: A good investment for the power-outage hater",
-        "url": "https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater",
-        "source": "EDN",
-        "category": "Electronics",
-        "published": "2026-12-10T13:00:23+00:00"
-      },
-      {
-        "title": "German study puts co-located battery revenues within 4% of standalone",
-        "url": "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone",
+        "title": "EU reforms electricity grid tariffs and connection rules",
+        "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-10T10:15:00+00:00"
+        "published": "2026-12-11T12:00:00+00:00"
       },
       {
-        "title": "Stiebel Eltron unveils indoor propane heat pumps with 5-7 kW output",
-        "url": "https://www.pv-magazine.com/2026/12/11/stiebel-eltron-unveils-indoor-propane-heat-pumps-with-5-7-kw-output",
+        "title": "Finnish solar park starts building 30 MW/60 MWh battery",
+        "url": "https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-11T05:28:10+00:00"
+        "published": "2026-12-11T09:30:00+00:00"
+      },
+      {
+        "title": "GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks",
+        "url": "https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks",
+        "source": "Power Electronics News",
+        "category": "Power Electronics",
+        "published": "2026-12-11T08:03:14+00:00"
+      },
+      {
+        "title": "Chip Industry Week In Review",
+        "url": "https://semiengineering.com/chip-industry-week-in-review-167",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-12-11T08:01:36+00:00"
       }
     ]
   }
