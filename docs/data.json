@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-12T07:22:54.772189+00:00",
+  "generated": "2026-12-12T10:23:56.439921+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-11T07:22:54.772189+00:00",
+  "window_start": "2026-12-11T10:23:56.439921+00:00",
   "stats": {
-    "events": 51,
+    "events": 37,
     "high": 0,
     "sources_reporting": 13,
-    "categories": 6,
-    "records_inserted": 8,
+    "categories": 5,
+    "records_inserted": 5,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -48,51 +48,34 @@
       "coverage": []
     },
     {
-      "title": "Finnish solar park starts building 30 MW/60 MWh battery",
-      "url": "https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery",
+      "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
+      "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool",
       "source": "pv magazine",
       "category": "Renewable Energy",
-      "published": "2026-12-11T09:30:00+00:00",
-      "summary": "Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year. The post Finnish solar park starts building 30 MW/60 MWh battery appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. The post AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "ba58f0377dbd",
+      "coverage": []
+    },
+    {
+      "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
+      "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
+      "source": "CleanTechnica",
+      "category": "Renewable Energy",
+      "published": "2026-12-12T04:57:17+00:00",
+      "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval, or connected to the grid. Solar,   ... [continued] The post Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers appeared first on CleanTechnica .",
+      "score": 9,
+      "priority": "Other developments",
       "interests": [
         "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
+        "Renewable Energy"
       ],
-      "event_id": "669e7a27fb55",
-      "coverage": []
-    },
-    {
-      "title": "GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks",
-      "url": "https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks",
-      "source": "Power Electronics News",
-      "category": "Power Electronics",
-      "published": "2026-12-11T08:03:14+00:00",
-      "summary": "A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-up. The post GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks appeared first on Power Electronics News .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Electronics"
-      ],
-      "event_id": "daa814775c31",
-      "coverage": []
-    },
-    {
-      "title": "Chip Industry Week In Review",
-      "url": "https://semiengineering.com/chip-industry-week-in-review-167",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-11T08:01:36+00:00",
-      "summary": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Semiconductor Engineering .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Electronics",
-        "Semiconductors"
-      ],
-      "event_id": "710dfb07d89d",
+      "event_id": "1a216bcd2053",
       "coverage": []
     },
     {
@@ -128,51 +111,64 @@
       "coverage": []
     },
     {
-      "title": "Calcium and strontium can improve sodium-ion battery performance",
-      "url": "https://www.pv-magazine.com/2026/12/11/calcium-and-strontium-can-improve-sodium-ion-battery-performance",
+      "title": "Spain allocates €581 million to 722 renewable energy projects",
+      "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
       "source": "pv magazine",
       "category": "Renewable Energy",
-      "published": "2026-12-11T08:44:15+00:00",
-      "summary": "Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhances air and moisture resistance, while strontium improves sodium-ion transport and high-rate performance. The post Calcium and strontium can improve sodium-ion battery performance appeared first on pv magazine Global .",
-      "score": 9,
+      "published": "2026-12-12T06:00:00+00:00",
+      "summary": "Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage. Agrivoltaics received more than half of the funding. The post Spain allocates €581 million to 722 renewable energy projects appeared first on pv magazine Global .",
+      "score": 8,
       "priority": "Other developments",
       "interests": [
-        "Energy Storage",
-        "Research"
-      ],
-      "event_id": "1368345b39f7",
-      "coverage": []
-    },
-    {
-      "title": "China’s perovskite solar achievements at a glance",
-      "url": "https://www.pv-magazine.com/2026/12/11/chinas-perovskite-solar-achievements-at-a-glance",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-11T08:06:32+00:00",
-      "summary": "Chinese researchers have found that the country’s perovskite solar industry is entering a critical industrial stress-test phase, despite rapid advances in module efficiency and manufacturing capacity. Long-term stability, production yields, cost competitiveness and market demand will increasingly determine the technology’s commercial viability. The post China’s perovskite solar achievements at a glance appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Research"
-      ],
-      "event_id": "9eca30b7b959",
-      "coverage": []
-    },
-    {
-      "title": "Uruguay’s UTE raises $30 million for 30 MW solar project",
-      "url": "https://www.pv-magazine.com/2026/12/11/uruguays-ute-raises-30-million-for-30-mw-solar-project",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Uruguayan state utility UTE is offering five-year bonds to raise $30 million for its 30 MW Fray Bentos solar plant, with retail investors able to participate from $500 and earn a fixed annual interest rate of 5.25%. The post Uruguay’s UTE raises $30 million for 30 MW solar project appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
         "Renewable Energy"
       ],
-      "event_id": "4470e093580a",
+      "event_id": "4125479d9671",
+      "coverage": []
+    },
+    {
+      "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
+      "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders",
+      "source": "EE Times",
+      "category": "Electronics",
+      "published": "2026-12-11T23:00:00+00:00",
+      "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Semiconductors"
+      ],
+      "event_id": "893251b897a4",
+      "coverage": []
+    },
+    {
+      "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
+      "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip",
+      "source": "EE Times",
+      "category": "Electronics",
+      "published": "2026-12-11T20:53:28+00:00",
+      "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Power Electronics",
+        "Semiconductors"
+      ],
+      "event_id": "c8fd80137e45",
+      "coverage": []
+    },
+    {
+      "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+      "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057",
+      "source": "Utility Dive",
+      "category": "Power Systems",
+      "published": "2026-12-11T14:07:04+00:00",
+      "summary": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems"
+      ],
+      "event_id": "551fa9c75f06",
       "coverage": []
     }
   ],
@@ -320,7 +316,7 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 25,
+      "count": 19,
       "high": 0,
       "top": [
         {
@@ -358,20 +354,18 @@
           "coverage": []
         },
         {
-          "title": "Finnish solar park starts building 30 MW/60 MWh battery",
-          "url": "https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery",
+          "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
+          "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-11T09:30:00+00:00",
-          "summary": "Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year. The post Finnish solar park starts building 30 MW/60 MWh battery appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
+          "published": "2026-12-12T08:00:00+00:00",
+          "summary": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. The post AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
+            "Renewable Energy"
           ],
-          "event_id": "669e7a27fb55",
+          "event_id": "ba58f0377dbd",
           "coverage": []
         }
       ],
@@ -411,86 +405,34 @@
           "coverage": []
         },
         {
-          "title": "Finnish solar park starts building 30 MW/60 MWh battery",
-          "url": "https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery",
+          "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
+          "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-11T09:30:00+00:00",
-          "summary": "Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year. The post Finnish solar park starts building 30 MW/60 MWh battery appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "669e7a27fb55",
-          "coverage": []
-        },
-        {
-          "title": "Calcium and strontium can improve sodium-ion battery performance",
-          "url": "https://www.pv-magazine.com/2026/12/11/calcium-and-strontium-can-improve-sodium-ion-battery-performance",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T08:44:15+00:00",
-          "summary": "Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhances air and moisture resistance, while strontium improves sodium-ion transport and high-rate performance. The post Calcium and strontium can improve sodium-ion battery performance appeared first on pv magazine Global .",
+          "published": "2026-12-12T08:00:00+00:00",
+          "summary": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. The post AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool appeared first on pv magazine Global .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
-            "Energy Storage",
-            "Research"
+            "Renewable Energy"
           ],
-          "event_id": "1368345b39f7",
+          "event_id": "ba58f0377dbd",
           "coverage": []
         },
         {
-          "title": "China’s perovskite solar achievements at a glance",
-          "url": "https://www.pv-magazine.com/2026/12/11/chinas-perovskite-solar-achievements-at-a-glance",
-          "source": "pv magazine",
+          "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
+          "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
+          "source": "CleanTechnica",
           "category": "Renewable Energy",
-          "published": "2026-12-11T08:06:32+00:00",
-          "summary": "Chinese researchers have found that the country’s perovskite solar industry is entering a critical industrial stress-test phase, despite rapid advances in module efficiency and manufacturing capacity. Long-term stability, production yields, cost competitiveness and market demand will increasingly determine the technology’s commercial viability. The post China’s perovskite solar achievements at a glance appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "9eca30b7b959",
-          "coverage": []
-        },
-        {
-          "title": "Uruguay’s UTE raises $30 million for 30 MW solar project",
-          "url": "https://www.pv-magazine.com/2026/12/11/uruguays-ute-raises-30-million-for-30-mw-solar-project",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T08:00:00+00:00",
-          "summary": "Uruguayan state utility UTE is offering five-year bonds to raise $30 million for its 30 MW Fray Bentos solar plant, with retail investors able to participate from $500 and earn a fixed annual interest rate of 5.25%. The post Uruguay’s UTE raises $30 million for 30 MW solar project appeared first on pv magazine Global .",
+          "published": "2026-12-12T04:57:17+00:00",
+          "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval, or connected to the grid. Solar,   ... [continued] The post Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers appeared first on CleanTechnica .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "4470e093580a",
-          "coverage": []
-        },
-        {
-          "title": "Austria shifts renewable energy subsidies toward battery storage",
-          "url": "https://www.pv-magazine.com/2026/12/11/austria-shifts-renewable-energy-subsidies-toward-battery-storage",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T07:30:00+00:00",
-          "summary": "The Austrian parliament has approved changes to its Renewable Energy Expansion Act, redirecting annual funding toward grid-supportive battery storage and multifunctional solar installations while requiring European-made inverters for storage systems at new PV installations. The post Austria shifts renewable energy subsidies toward battery storage appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage",
-            "Power Electronics"
-          ],
-          "event_id": "6a24df8ac463",
+          "event_id": "1a216bcd2053",
           "coverage": []
         },
         {
@@ -556,36 +498,6 @@
           "coverage": []
         },
         {
-          "title": "2026 China PV review: industry moving from price wars to consolidation",
-          "url": "https://www.pv-tech.org/china-pv-industry-review-2026-market-rebalancing-slump-not-over/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T10:08:06+00:00",
-          "summary": "China’s PV manufacturing slump is not over, but the market is beginning to rebalance, according to the country's solar trade body.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "b135b47c5d78",
-          "coverage": []
-        },
-        {
-          "title": "Masdar signs PPA for 400MW floating solar project in Malaysia",
-          "url": "https://www.pv-tech.org/masdar-signs-ppa-400mw-floating-solar-pv-malaysia/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T09:44:29+00:00",
-          "summary": "Masdar has signed a PPA with the operating arm of Sarawak Energy, to develop a 400MW floating solar PV project in Sarawak, Malaysia.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "21301cc721af",
-          "coverage": []
-        },
-        {
           "title": "Projects: Rapid rollout",
           "url": "https://www.pv-magazine.com/2026/12/11/projects-rapid-rollout",
           "source": "pv magazine",
@@ -598,6 +510,36 @@
             "Renewable Energy"
           ],
           "event_id": "b0a207f0b0f8",
+          "coverage": []
+        },
+        {
+          "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+          "url": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-12T10:00:00+00:00",
+          "summary": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security. The post The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "5f46959b305b",
+          "coverage": []
+        },
+        {
+          "title": "Greece passes law letting households, businesses share renewable power",
+          "url": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-12T09:00:00+00:00",
+          "summary": "Greece has transposed EU energy sharing rules that let households, small and medium-sized enterprises (SMEs), and public bodies jointly use up to 6 MW of renewable energy or storage capacity. The post Greece passes law letting households, businesses share renewable power appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "e998b27910dd",
           "coverage": []
         },
         {
@@ -706,22 +648,6 @@
           "coverage": []
         },
         {
-          "title": "Peru approves distributed generation rules for systems up to 200 kW",
-          "url": "https://www.pv-magazine.com/2026/12/11/peru-approves-distributed-generation-rules-for-systems-up-to-200-kw",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T08:45:00+00:00",
-          "summary": "The Peruvian government has approved regulations for small-scale distributed generation, establishing net billing for surplus electricity fed into the grid, allowing shared generation systems and setting a 180-day deadline for complementary rules. The post Peru approves distributed generation rules for systems up to 200 kW appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "76295752ed9f",
-          "coverage": []
-        },
-        {
           "title": "Atmospheric rivers, Super El Niño bring 20-year irradiance lows to four US states",
           "url": "https://www.pv-magazine.com/2026/12/11/atmospheric-rivers-super-el-nino-bring-20-year-irradiance-lows-to-four-us-states",
           "source": "pv magazine",
@@ -735,110 +661,15 @@
           ],
           "event_id": "bebc6af2a454",
           "coverage": []
-        },
-        {
-          "title": "UK heat pump installations show signs of recovery in third quarter",
-          "url": "https://www.pv-magazine.com/2026/12/11/uk-heat-pump-installations-show-signs-of-recovery-in-third-quarter",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T09:07:00+00:00",
-          "summary": "Government quarterly statistics point to a return to 2025 volumes, but year-to-date retrofit installations still trail record set during previous year. Subsidy support continues to be the key driver of adoption. The post UK heat pump installations show signs of recovery in third quarter appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "9eebe1d90ed3",
-          "coverage": []
-        },
-        {
-          "title": "Pressure mounts on China TOPCon cell prices as year-end demand fades and costs ease",
-          "url": "https://www.pv-magazine.com/2026/12/11/pressure-mounts-on-china-topcon-cell-prices-as-year-end-demand-fades-and-costs-ease",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T08:11:28+00:00",
-          "summary": "In a new weekly update for pv magazine , OPIS, a Dow Jones company, provides a quick look at the main price trends in the global PV industry. The post Pressure mounts on China TOPCon cell prices as year-end demand fades and costs ease appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "46c0e5934382",
-          "coverage": []
         }
       ],
-      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; EU reforms electricity grid tariffs and connection rules; Finnish solar park starts building 30 MW/60 MWh battery. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "19 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; EU reforms electricity grid tariffs and connection rules; AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 4,
+      "count": 3,
       "high": 0,
       "top": [
-        {
-          "title": "Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors",
-          "url": "https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-11T08:19:41+00:00",
-          "summary": "Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "26e6e2b96726",
-          "coverage": []
-        },
-        {
-          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-11T21:48:01+00:00",
-          "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "32262b91c4c8",
-          "coverage": []
-        },
-        {
-          "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
-          "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-11T10:46:18+00:00",
-          "summary": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "f4c909beac6b",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors",
-          "url": "https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-11T08:19:41+00:00",
-          "summary": "Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "26e6e2b96726",
-          "coverage": []
-        },
         {
           "title": "Idaho turns to solar + storage to ease a looming power shortfall",
           "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
@@ -888,28 +719,63 @@
           "coverage": []
         }
       ],
-      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors; Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "items": [
+        {
+          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
+          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-11T21:48:01+00:00",
+          "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "32262b91c4c8",
+          "coverage": []
+        },
+        {
+          "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
+          "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-11T10:46:18+00:00",
+          "summary": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "f4c909beac6b",
+          "coverage": []
+        },
+        {
+          "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
+          "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-11T12:08:52+00:00",
+          "summary": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "3e4530b09e34",
+          "coverage": []
+        }
+      ],
+      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan; From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
-      "count": 3,
+      "count": 2,
       "high": 0,
       "top": [
-        {
-          "title": "GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks",
-          "url": "https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-11T08:03:14+00:00",
-          "summary": "A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-up. The post GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks appeared first on Power Electronics News .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "daa814775c31",
-          "coverage": []
-        },
         {
           "title": "Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights",
           "url": "https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights",
@@ -944,21 +810,6 @@
       ],
       "items": [
         {
-          "title": "GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks",
-          "url": "https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-11T08:03:14+00:00",
-          "summary": "A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-up. The post GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks appeared first on Power Electronics News .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "daa814775c31",
-          "coverage": []
-        },
-        {
           "title": "Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights",
           "url": "https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights",
           "source": "Power Electronics News",
@@ -990,11 +841,11 @@
           "coverage": []
         }
       ],
-      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks; Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights; Enphase Demonstrates 34.5 kV SST for AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights; Enphase Demonstrates 34.5 kV SST for AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 11,
+      "count": 7,
       "high": 0,
       "top": [
         {
@@ -1105,64 +956,6 @@
           "coverage": []
         },
         {
-          "title": "Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill",
-          "url": "https://www.edn.com/two-faces-of-ai-compute-revisited-rated-flops-useful-tokens-and-the-real-bill",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-11T09:46:29+00:00",
-          "summary": "Here is why datasheet does not set price of an inference token and what questions design engineers should ask in this regard. The post Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill appeared first on EDN .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "3d42e4dc67ca",
-          "coverage": []
-        },
-        {
-          "title": "From Semiconductor Wafers to Physical AI: Inside Infineon at electronica 2026",
-          "url": "https://www.eenewseurope.com/en/infineon-at-electronica-2026/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-11T09:00:32+00:00",
-          "summary": "As an electronics engineer, attending electronica for the first time was an exciting experience for me. Having the opportunity to see technologies I often read and write about, examine the hardware, and speak directly with the people behind their development made the experience particularly special. During electronica 2026 in Munich, I had the opportunity to […] The post From Semiconductor Wafers to Physical AI: Inside Infineon at electronica 2026 appeared first on eeNews Europe .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "2a218760ffd6",
-          "coverage": []
-        },
-        {
-          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
-          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T08:41:41+00:00",
-          "summary": "Why demand sensing is a resilience function, not just a sales function—and how to build supply networks that can withstand the next cycle. The post Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book? appeared first on EE Times .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "ff7a733c0dd0",
-          "coverage": []
-        },
-        {
-          "title": "Shenzhen Meishilong Electronic Technology Co., Ltd. Wins 2026 Global Electronic Component Distributor Excellence Award Again",
-          "url": "https://www.eetimes.com/shenzhen-meishilong-electronic-technology-co-ltd-wins-2026-global-electronic-component-distributor-excellence-award-again",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T08:36:36+00:00",
-          "summary": "Congratulations to Meishilong Electronics MSL FPGA INC for once again winning the 2026 Global Electronic Component Distributor Excellence Award! The post Shenzhen Meishilong Electronic Technology Co., Ltd. Wins 2026 Global Electronic Component Distributor Excellence Award Again appeared first on EE Times .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "521dd8e0eb65",
-          "coverage": []
-        },
-        {
           "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
           "url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare",
           "source": "EE Times",
@@ -1204,79 +997,7 @@
           "coverage": []
         }
       ],
-      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Semiconductors",
-      "count": 2,
-      "high": 0,
-      "top": [
-        {
-          "title": "Chip Industry Week In Review",
-          "url": "https://semiengineering.com/chip-industry-week-in-review-167",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-11T08:01:36+00:00",
-          "summary": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Semiconductor Engineering .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "710dfb07d89d",
-          "coverage": []
-        },
-        {
-          "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
-          "url": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-11T08:01:00+00:00",
-          "summary": "Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification. The post From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "ff216122be9b",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Chip Industry Week In Review",
-          "url": "https://semiengineering.com/chip-industry-week-in-review-167",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-11T08:01:36+00:00",
-          "summary": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Semiconductor Engineering .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "710dfb07d89d",
-          "coverage": []
-        },
-        {
-          "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
-          "url": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-11T08:01:00+00:00",
-          "summary": "Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification. The post From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "ff216122be9b",
-          "coverage": []
-        }
-      ],
-      "narrative": "2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Week In Review; From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1286,7 +1007,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:01.230569+00:00",
+      "last_success": "2026-12-12T10:24:03.058654+00:00",
       "error": ""
     },
     {
@@ -1295,7 +1016,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:14.413696+00:00",
+      "last_success": "2026-12-12T10:24:14.297303+00:00",
       "error": ""
     },
     {
@@ -1304,7 +1025,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:56.849137+00:00",
+      "last_success": "2026-12-12T10:23:58.366181+00:00",
       "error": ""
     },
     {
@@ -1313,7 +1034,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:57.550801+00:00",
+      "last_success": "2026-12-12T10:23:59.716549+00:00",
       "error": ""
     },
     {
@@ -1322,7 +1043,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:57.292127+00:00",
+      "last_success": "2026-12-12T10:23:58.827701+00:00",
       "error": ""
     },
     {
@@ -1331,7 +1052,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:56.516179+00:00",
+      "last_success": "2026-12-12T10:23:58.133398+00:00",
       "error": ""
     },
     {
@@ -1340,7 +1061,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:56.305337+00:00",
+      "last_success": "2026-12-12T10:23:57.901018+00:00",
       "error": ""
     },
     {
@@ -1349,7 +1070,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:00.607954+00:00",
+      "last_success": "2026-12-12T10:24:02.531789+00:00",
       "error": ""
     },
     {
@@ -1358,7 +1079,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:55.047834+00:00",
+      "last_success": "2026-12-12T10:23:56.824894+00:00",
       "error": ""
     },
     {
@@ -1367,7 +1088,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:00.346052+00:00",
+      "last_success": "2026-12-12T10:24:02.291251+00:00",
       "error": ""
     },
     {
@@ -1376,7 +1097,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:59.855063+00:00",
+      "last_success": "2026-12-12T10:24:01.917923+00:00",
       "error": ""
     },
     {
@@ -1385,7 +1106,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:03.430834+00:00",
+      "last_success": "2026-12-12T10:24:03.911038+00:00",
       "error": ""
     },
     {
@@ -1394,7 +1115,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:03.350398+00:00",
+      "last_success": "2026-12-12T10:24:03.809808+00:00",
       "error": ""
     },
     {
@@ -1403,7 +1124,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:57.090092+00:00",
+      "last_success": "2026-12-12T10:23:58.573009+00:00",
       "error": ""
     },
     {
@@ -1412,7 +1133,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:07.220835+00:00",
+      "last_success": "2026-12-12T10:24:07.670555+00:00",
       "error": ""
     },
     {
@@ -1421,7 +1142,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:55.194397+00:00",
+      "last_success": "2026-12-12T10:23:57.033531+00:00",
       "error": ""
     },
     {
@@ -1430,7 +1151,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:03.874002+00:00",
+      "last_success": "2026-12-12T10:24:04.318398+00:00",
       "error": ""
     },
     {
@@ -1439,7 +1160,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:00.607909+00:00",
+      "last_success": "2026-12-12T10:24:02.531763+00:00",
       "error": ""
     },
     {
@@ -1448,7 +1169,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:59.384412+00:00",
+      "last_success": "2026-12-12T10:24:01.467156+00:00",
       "error": ""
     },
     {
@@ -1457,7 +1178,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:55.540553+00:00",
+      "last_success": "2026-12-12T10:23:57.353526+00:00",
       "error": ""
     },
     {
@@ -1466,7 +1187,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:10.594459+00:00",
+      "last_success": "2026-12-12T10:24:11.022546+00:00",
       "error": ""
     },
     {
@@ -1475,7 +1196,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:58.828419+00:00",
+      "last_success": "2026-12-12T10:24:00.827293+00:00",
       "error": ""
     },
     {
@@ -1484,7 +1205,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:56.057328+00:00",
+      "last_success": "2026-12-12T10:23:57.604908+00:00",
       "error": ""
     },
     {
@@ -1493,7 +1214,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:03.115408+00:00",
+      "last_success": "2026-12-12T10:24:03.417196+00:00",
       "error": ""
     },
     {
@@ -1502,7 +1223,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:55.099593+00:00",
+      "last_success": "2026-12-12T10:23:56.925789+00:00",
       "error": ""
     },
     {
@@ -1511,7 +1232,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:55.814894+00:00",
+      "last_success": "2026-12-12T10:23:57.465261+00:00",
       "error": ""
     },
     {
@@ -1520,7 +1241,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:59.119604+00:00",
+      "last_success": "2026-12-12T10:24:01.199803+00:00",
       "error": ""
     },
     {
@@ -1529,7 +1250,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:01.686355+00:00",
+      "last_success": "2026-12-12T10:24:03.352293+00:00",
       "error": ""
     },
     {
@@ -1538,7 +1259,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T07:23:00.607154+00:00",
+      "last_success": "2026-12-12T10:24:02.530709+00:00",
       "error": ""
     },
     {
@@ -1547,7 +1268,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:55.465119+00:00",
+      "last_success": "2026-12-12T10:23:57.248819+00:00",
       "error": ""
     },
     {
@@ -1556,7 +1277,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T07:22:59.613118+00:00",
+      "last_success": "2026-12-12T10:24:01.695609+00:00",
       "error": ""
     },
     {
@@ -1564,7 +1285,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 16,
+      "failures": 17,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1573,7 +1294,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 11,
+      "failures": 12,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1614,7 +1335,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Electronics (2), Semiconductors (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Electronics (2), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-12",
     "stories": [

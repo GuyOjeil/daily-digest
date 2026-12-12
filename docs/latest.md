@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-12T07:22:54.772189+00:00  
+**Generated:** 2026-12-12T10:23:56.439921+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 51 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 37 · **High-signal candidates:** 0 · **Sources reporting:** 13
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Electronics (2), Semiconductors (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Electronics (2), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -22,23 +22,17 @@ France's energy regulator has backed a proposal to raise the connection threshol
 
 EU energy ministers have agreed to revise electricity network charges and connection rules, allowing targeted tariffs for large consumers and prioritizing projects ready to connect, while setting targets for smart meter deployment across the bloc. The post EU reforms electricity grid tariffs and con
 
-### [Finnish solar park starts building 30 MW/60 MWh battery](https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery)
+### [AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool](https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year. The post Finnish solar park starts building 30 MW/60 MWh battery appeared first on pv magazine Global .
+Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. The post AgRadi
 
-### [GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks](https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks)
+### [Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers](https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/)
 
-**Power Electronics · Worth watching · Score 10 · Power Electronics News**
+**Renewable Energy · Other developments · Score 9 · CleanTechnica**
 
-A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-up. The post GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks appeared first on Power Electronics News .
-
-### [Chip Industry Week In Review](https://semiengineering.com/chip-industry-week-in-review-167)
-
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
-
-Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Sem
+Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval, or c
 
 ### [ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast](https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/)
 
@@ -52,23 +46,29 @@ Three microgrids which are being designed to support community energy security a
 
 Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21! The post Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC
 
-### [Calcium and strontium can improve sodium-ion battery performance](https://www.pv-magazine.com/2026/12/11/calcium-and-strontium-can-improve-sodium-ion-battery-performance)
+### [Spain allocates €581 million to 722 renewable energy projects](https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Renewable Energy · Other developments · Score 8 · pv magazine**
 
-Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhances air and moisture resistance, while strontium improves sodium-ion transport and
+Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage. Agrivoltaics received more than half of the funding. The post Spain allocates €581 million to 722 renewable
 
-### [China’s perovskite solar achievements at a glance](https://www.pv-magazine.com/2026/12/11/chinas-perovskite-solar-achievements-at-a-glance)
+### [Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders](https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Electronics · Other developments · Score 8 · EE Times**
 
-Chinese researchers have found that the country’s perovskite solar industry is entering a critical industrial stress-test phase, despite rapid advances in module efficiency and manufacturing capacity. Long-term stability, production yields, cost competitiveness and market demand will increasingly de
+Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .
 
-### [Uruguay’s UTE raises $30 million for 30 MW solar project](https://www.pv-magazine.com/2026/12/11/uruguays-ute-raises-30-million-for-30-mw-solar-project)
+### [Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip](https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Electronics · Other developments · Score 8 · EE Times**
 
-Uruguayan state utility UTE is offering five-year bonds to raise $30 million for its 30 MW Fray Bentos solar plant, with retail investors able to participate from $500 and earn a fixed annual interest rate of 5.25%. The post Uruguay’s UTE raises $30 million for 30 MW solar project appeared first on 
+Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .
+
+### [Most data centers planned in Texas ‘have no end-use customer under contract’](https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057)
+
+**Power Systems · Other developments · Score 8 · Utility Dive**
+
+The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.
 
 ## Power Systems — 6 distinct findings, 0 high-signal
 
@@ -92,9 +92,9 @@ The Texas grid operator’s much-anticipated audit of data center projects paint
 
 Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in un
 
-## Renewable Energy — 25 distinct findings, 0 high-signal
+## Renewable Energy — 19 distinct findings, 0 high-signal
 
-25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; EU reforms electricity grid tariffs and connection rules; Finnish solar park starts building 30 MW/60 MWh battery. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+19 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; EU reforms electricity grid tariffs and connection rules; AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [France considers 25 MW grid connections for hybrid solar and storage](https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage)
 
@@ -108,21 +108,15 @@ France's energy regulator has backed a proposal to raise the connection threshol
 
 EU energy ministers have agreed to revise electricity network charges and connection rules, allowing targeted tariffs for large consumers and prioritizing projects ready to connect, while setting targets for smart meter deployment across the bloc. The post EU reforms electricity grid tariffs and con
 
-### [Finnish solar park starts building 30 MW/60 MWh battery](https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery)
+### [AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool](https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year. The post Finnish solar park starts building 30 MW/60 MWh battery appeared first on pv magazine Global .
+Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. The post AgRadi
 
-## Energy Storage — 4 distinct findings, 0 high-signal
+## Energy Storage — 3 distinct findings, 0 high-signal
 
-4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors; Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors](https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors)
-
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
-
-Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.
+3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan; From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Idaho turns to solar + storage to ease a looming power shortfall](https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall)
 
@@ -136,15 +130,15 @@ Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawa
 
 The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.
 
-## Power Electronics — 3 distinct findings, 0 high-signal
+### [From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions](https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions)
 
-3 distinct power electronics developments appeared in this time window. Highest-ranked topics: GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks; Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights; Enphase Demonstrates 34.5 kV SST for AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Energy Storage · Other developments · Score 5 · Energy Storage News**
 
-### [GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks](https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks)
+How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?
 
-**Power Electronics · Worth watching · Score 10 · Power Electronics News**
+## Power Electronics — 2 distinct findings, 0 high-signal
 
-A 68 mm module built with 650 V GaN for GPU load transients and full-load hold-up. The post GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks appeared first on Power Electronics News .
+2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights; Enphase Demonstrates 34.5 kV SST for AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights](https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights)
 
@@ -158,9 +152,9 @@ Here’s a RoundUp of this week’s must-read articles – we’ll delve into th
 
 Enphase has validated its 342-module IQ SST architecture at 34.5 kV, targeting 800 VDC power distribution for AI data centers. The post Enphase Demonstrates 34.5 kV SST for AI Data Centers appeared first on Power Electronics News .
 
-## Electronics — 11 distinct findings, 0 high-signal
+## Electronics — 7 distinct findings, 0 high-signal
 
-11 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders](https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders)
 
@@ -179,22 +173,6 @@ Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positio
 **Electronics · Other developments · Score 7 · EE Times**
 
 As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .
-
-## Semiconductors — 2 distinct findings, 0 high-signal
-
-2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Week In Review; From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Chip Industry Week In Review](https://semiengineering.com/chip-industry-week-in-review-167)
-
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
-
-Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Sem
-
-### [From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow](https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow)
-
-**Semiconductors · Other developments · Score 6 · Semiconductor Engineering**
-
-Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification. The post From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow appeared first on Semiconductor Engineering .
 
 ---
 
