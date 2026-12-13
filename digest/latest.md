@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-13T08:21:25.622767+00:00  
+**Generated:** 2026-12-13T16:44:35.084160+00:00  
 **Window: last 48 hours (UTC, rolling)**  
-**Distinct events:** 48 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 21 · **High-signal candidates:** 0 · **Sources reporting:** 8
 
 ## Executive brief
 
-The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (7), Power Systems (1), Power Electronics (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (6), Electronics (2), Power Systems (1), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -16,17 +16,11 @@ The highest-ranked developments in the last 48 hours concentrate on Renewable En
 
 France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage ap
 
-### [EU reforms electricity grid tariffs and connection rules](https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules)
+### [Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project](https://www.solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · Solar Power World**
 
-EU energy ministers have agreed to revise electricity network charges and connection rules, allowing targeted tariffs for large consumers and prioritizing projects ready to connect, while setting targets for smart meter deployment across the bloc. The post EU reforms electricity grid tariffs and con
-
-### [Finnish solar park starts building 30 MW/60 MWh battery](https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery)
-
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year. The post Finnish solar park starts building 30 MW/60 MWh battery appeared first on pv magazine Global .
+A former municipal landfill in Holliston, Massachusetts, is getting a second life as a renewable energy resource. The Town of Holliston and Onyx Renewables have announced the activation of the Marshall Street solar-plus-storage project, a 3.4-megawatt (MW) installation that combines solar generation
 
 ### [AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool](https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool)
 
@@ -52,11 +46,11 @@ Three microgrids which are being designed to support community energy security a
 
 Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21! The post Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC
 
-### [Calcium and strontium can improve sodium-ion battery performance](https://www.pv-magazine.com/2026/12/11/calcium-and-strontium-can-improve-sodium-ion-battery-performance)
+### [Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant](https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Renewable Energy · Other developments · Score 8 · CleanTechnica**
 
-Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhances air and moisture resistance, while strontium improves sodium-ion transport and
+Eastern German utility LEAG signed an agreement in early December 2026 to build a 1-gigawatt, 4-gigawatt-hour battery energy storage facility at its Boxberg power plant in Saxony. Once completed, the installation will rank among the largest single-site battery systems in Europe. Utility press releas
 
 ### [Spain allocates €581 million to 722 renewable energy projects](https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects)
 
@@ -70,9 +64,15 @@ Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 ren
 
 Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .
 
-## Power Systems — 6 distinct findings, 0 high-signal
+### [Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip](https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip)
 
-6 distinct power systems developments appeared in this time window. Highest-ranked topics: ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast; Most data centers planned in Texas ‘have no end-use customer under contract’; A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Electronics · Other developments · Score 8 · EE Times**
+
+Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .
+
+## Power Systems — 3 distinct findings, 0 high-signal
+
+3 distinct power systems developments appeared in this time window. Highest-ranked topics: ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast; A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom; Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast](https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/)
 
@@ -80,21 +80,21 @@ Conference panelists say homegrown innovators need real customers and clear miss
 
 Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid e
 
-### [Most data centers planned in Texas ‘have no end-use customer under contract’](https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057)
-
-**Power Systems · Other developments · Score 8 · Utility Dive**
-
-The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.
-
 ### [A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom](https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria)
 
 **Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
 
 Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in un
 
-## Renewable Energy — 26 distinct findings, 0 high-signal
+### [Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana](https://www.powermag.com/hallador-energy-will-build-new-gas-fired-plant-next-to-existing-coal-fired-station-in-indiana/)
 
-26 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; EU reforms electricity grid tariffs and connection rules; Finnish solar park starts building 30 MW/60 MWh battery. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Power Systems · Other developments · Score 4 · POWER Magazine**
+
+Hallador Energy said it has reached a final investment decision (FID) for construction of a 460-MW gas-fired power plant that will be built adjacent to the company’s existing 1-GW coal-fired facility in Indiana. Hallador, a vertically integrated independent power producer headquartered in Terre Haut
+
+## Renewable Energy — 11 distinct findings, 0 high-signal
+
+11 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project; AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [France considers 25 MW grid connections for hybrid solar and storage](https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage)
 
@@ -102,39 +102,27 @@ Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 p
 
 France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage ap
 
-### [EU reforms electricity grid tariffs and connection rules](https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules)
+### [Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project](https://www.solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · Solar Power World**
 
-EU energy ministers have agreed to revise electricity network charges and connection rules, allowing targeted tariffs for large consumers and prioritizing projects ready to connect, while setting targets for smart meter deployment across the bloc. The post EU reforms electricity grid tariffs and con
+A former municipal landfill in Holliston, Massachusetts, is getting a second life as a renewable energy resource. The Town of Holliston and Onyx Renewables have announced the activation of the Marshall Street solar-plus-storage project, a 3.4-megawatt (MW) installation that combines solar generation
 
-### [Finnish solar park starts building 30 MW/60 MWh battery](https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery)
+### [AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool](https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year. The post Finnish solar park starts building 30 MW/60 MWh battery appeared first on pv magazine Global .
+Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. The post AgRadi
 
-## Energy Storage — 3 distinct findings, 0 high-signal
+## Energy Storage — 1 distinct findings, 0 high-signal
 
-3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Idaho turns to solar + storage to ease a looming power shortfall; New York Power Authority targets 2.8GW of new battery storage in draft strategic plan; From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Idaho turns to solar + storage to ease a looming power shortfall. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Idaho turns to solar + storage to ease a looming power shortfall](https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall)
 
 **Energy Storage · Other developments · Score 7 · Electrek**
 
 Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…
-
-### [New York Power Authority targets 2.8GW of new battery storage in draft strategic plan](https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan)
-
-**Energy Storage · Other developments · Score 6 · Energy Storage News**
-
-The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.
-
-### [From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions](https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions)
-
-**Energy Storage · Other developments · Score 5 · Energy Storage News**
-
-How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
@@ -152,9 +140,9 @@ Here’s a RoundUp of this week’s must-read articles – we’ll delve into th
 
 Enphase has validated its 342-module IQ SST architecture at 34.5 kV, targeting 800 VDC power distribution for AI data centers. The post Enphase Demonstrates 34.5 kV SST for AI Data Centers appeared first on Power Electronics News .
 
-## Electronics — 11 distinct findings, 0 high-signal
+## Electronics — 4 distinct findings, 0 high-signal
 
-11 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+4 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders](https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders)
 
