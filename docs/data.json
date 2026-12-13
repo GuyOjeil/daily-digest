@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-12T21:30:16.819632+00:00",
+  "generated": "2026-12-13T05:49:12.118067+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-11T21:30:16.819632+00:00",
+  "window_start": "2026-12-12T05:49:12.118067+00:00",
   "stats": {
-    "events": 10,
+    "events": 6,
     "high": 0,
-    "sources_reporting": 4,
-    "categories": 3,
-    "records_inserted": 0,
+    "sources_reporting": 2,
+    "categories": 1,
+    "records_inserted": 2,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -47,22 +47,6 @@
       "coverage": []
     },
     {
-      "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
-      "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
-      "source": "CleanTechnica",
-      "category": "Renewable Energy",
-      "published": "2026-12-12T04:57:17+00:00",
-      "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval, or connected to the grid. Solar,   ... [continued] The post Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers appeared first on CleanTechnica .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "1a216bcd2053",
-      "coverage": []
-    },
-    {
       "title": "Spain allocates €581 million to 722 renewable energy projects",
       "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
       "source": "pv magazine",
@@ -75,38 +59,6 @@
         "Renewable Energy"
       ],
       "event_id": "4125479d9671",
-      "coverage": []
-    },
-    {
-      "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
-      "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-11T23:00:00+00:00",
-      "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Semiconductors"
-      ],
-      "event_id": "893251b897a4",
-      "coverage": []
-    },
-    {
-      "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-      "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-12-11T21:48:01+00:00",
-      "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
-      "score": 7,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "32262b91c4c8",
       "coverage": []
     },
     {
@@ -153,27 +105,12 @@
       ],
       "event_id": "e998b27910dd",
       "coverage": []
-    },
-    {
-      "title": "Tracker evolution",
-      "url": "https://www.pv-magazine.com/2026/12/12/tracker-evolution",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-12T05:00:00+00:00",
-      "summary": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue their approach makes deployment simpler and faster by doing more of the assembly and manufacturing work in the factory. The post Tracker evolution appeared first on pv magazine Global .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "0fde3b34f4d4",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Renewable Energy",
-      "count": 8,
+      "count": 6,
       "high": 0,
       "top": [
         {
@@ -210,19 +147,18 @@
           "coverage": []
         },
         {
-          "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
-          "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
-          "source": "CleanTechnica",
+          "title": "Spain allocates €581 million to 722 renewable energy projects",
+          "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-12T04:57:17+00:00",
-          "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval, or connected to the grid. Solar,   ... [continued] The post Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers appeared first on CleanTechnica .",
-          "score": 9,
+          "published": "2026-12-12T06:00:00+00:00",
+          "summary": "Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage. Agrivoltaics received more than half of the funding. The post Spain allocates €581 million to 722 renewable energy projects appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "1a216bcd2053",
+          "event_id": "4125479d9671",
           "coverage": []
         }
       ],
@@ -258,22 +194,6 @@
             "Renewable Energy"
           ],
           "event_id": "ba58f0377dbd",
-          "coverage": []
-        },
-        {
-          "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
-          "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T04:57:17+00:00",
-          "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval, or connected to the grid. Solar,   ... [continued] The post Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers appeared first on CleanTechnica .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "1a216bcd2053",
           "coverage": []
         },
         {
@@ -335,108 +255,9 @@
           ],
           "event_id": "e998b27910dd",
           "coverage": []
-        },
-        {
-          "title": "Tracker evolution",
-          "url": "https://www.pv-magazine.com/2026/12/12/tracker-evolution",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T05:00:00+00:00",
-          "summary": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue their approach makes deployment simpler and faster by doing more of the assembly and manufacturing work in the factory. The post Tracker evolution appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "0fde3b34f4d4",
-          "coverage": []
         }
       ],
-      "narrative": "8 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool; Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Energy Storage",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-11T21:48:01+00:00",
-          "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "32262b91c4c8",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-11T21:48:01+00:00",
-          "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "32262b91c4c8",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Idaho turns to solar + storage to ease a looming power shortfall. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Electronics",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
-          "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T23:00:00+00:00",
-          "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "893251b897a4",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
-          "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T23:00:00+00:00",
-          "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "893251b897a4",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool; Spain allocates €581 million to 722 renewable energy projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -446,7 +267,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:22.408302+00:00",
+      "last_success": "2026-12-13T05:49:18.393609+00:00",
       "error": ""
     },
     {
@@ -455,7 +276,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:33.303298+00:00",
+      "last_success": "2026-12-13T05:49:30.245735+00:00",
       "error": ""
     },
     {
@@ -464,7 +285,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:18.335072+00:00",
+      "last_success": "2026-12-13T05:49:14.092901+00:00",
       "error": ""
     },
     {
@@ -473,7 +294,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:19.027970+00:00",
+      "last_success": "2026-12-13T05:49:14.867209+00:00",
       "error": ""
     },
     {
@@ -482,7 +303,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:18.888181+00:00",
+      "last_success": "2026-12-13T05:49:14.594713+00:00",
       "error": ""
     },
     {
@@ -491,7 +312,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:18.147728+00:00",
+      "last_success": "2026-12-13T05:49:13.713311+00:00",
       "error": ""
     },
     {
@@ -500,7 +321,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:18.018253+00:00",
+      "last_success": "2026-12-13T05:49:13.547488+00:00",
       "error": ""
     },
     {
@@ -509,7 +330,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:21.907981+00:00",
+      "last_success": "2026-12-13T05:49:17.767962+00:00",
       "error": ""
     },
     {
@@ -518,7 +339,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:17.055826+00:00",
+      "last_success": "2026-12-13T05:49:12.403412+00:00",
       "error": ""
     },
     {
@@ -527,7 +348,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:21.573896+00:00",
+      "last_success": "2026-12-13T05:49:17.491555+00:00",
       "error": ""
     },
     {
@@ -536,7 +357,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:21.189756+00:00",
+      "last_success": "2026-12-13T05:49:17.145341+00:00",
       "error": ""
     },
     {
@@ -545,7 +366,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:22.842609+00:00",
+      "last_success": "2026-12-13T05:49:19.663291+00:00",
       "error": ""
     },
     {
@@ -554,7 +375,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:22.789481+00:00",
+      "last_success": "2026-12-13T05:49:19.573380+00:00",
       "error": ""
     },
     {
@@ -563,7 +384,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:18.816420+00:00",
+      "last_success": "2026-12-13T05:49:14.331815+00:00",
       "error": ""
     },
     {
@@ -572,7 +393,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:26.643925+00:00",
+      "last_success": "2026-12-13T05:49:23.440306+00:00",
       "error": ""
     },
     {
@@ -581,7 +402,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:17.217760+00:00",
+      "last_success": "2026-12-13T05:49:12.577518+00:00",
       "error": ""
     },
     {
@@ -590,7 +411,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:23.326000+00:00",
+      "last_success": "2026-12-13T05:49:20.045870+00:00",
       "error": ""
     },
     {
@@ -599,7 +420,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:21.907956+00:00",
+      "last_success": "2026-12-13T05:49:17.767940+00:00",
       "error": ""
     },
     {
@@ -608,7 +429,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:20.697754+00:00",
+      "last_success": "2026-12-13T05:49:16.624914+00:00",
       "error": ""
     },
     {
@@ -617,7 +438,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:17.523788+00:00",
+      "last_success": "2026-12-13T05:49:12.896121+00:00",
       "error": ""
     },
     {
@@ -626,7 +447,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:29.962602+00:00",
+      "last_success": "2026-12-13T05:49:26.870875+00:00",
       "error": ""
     },
     {
@@ -635,7 +456,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:20.177202+00:00",
+      "last_success": "2026-12-13T05:49:16.057969+00:00",
       "error": ""
     },
     {
@@ -644,7 +465,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:17.799659+00:00",
+      "last_success": "2026-12-13T05:49:13.330272+00:00",
       "error": ""
     },
     {
@@ -653,7 +474,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:22.618314+00:00",
+      "last_success": "2026-12-13T05:49:19.339494+00:00",
       "error": ""
     },
     {
@@ -662,7 +483,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:17.128949+00:00",
+      "last_success": "2026-12-13T05:49:12.479937+00:00",
       "error": ""
     },
     {
@@ -671,7 +492,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:17.706626+00:00",
+      "last_success": "2026-12-13T05:49:13.109029+00:00",
       "error": ""
     },
     {
@@ -680,7 +501,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:20.463730+00:00",
+      "last_success": "2026-12-13T05:49:16.380741+00:00",
       "error": ""
     },
     {
@@ -689,7 +510,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:22.577575+00:00",
+      "last_success": "2026-12-13T05:49:19.254148+00:00",
       "error": ""
     },
     {
@@ -698,7 +519,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:21.906923+00:00",
+      "last_success": "2026-12-13T05:49:17.767004+00:00",
       "error": ""
     },
     {
@@ -707,7 +528,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:17.465843+00:00",
+      "last_success": "2026-12-13T05:49:12.839199+00:00",
       "error": ""
     },
     {
@@ -716,7 +537,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-12T21:30:20.910092+00:00",
+      "last_success": "2026-12-13T05:49:16.890393+00:00",
       "error": ""
     },
     {
@@ -724,7 +545,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 19,
+      "failures": 20,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -733,7 +554,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 14,
+      "failures": 15,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -774,44 +595,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "stories": [
       {
-        "title": "France considers 25 MW grid connections for hybrid solar and storage",
-        "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage",
+        "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
+        "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-12T07:00:00+00:00"
+        "published": "2026-12-12T08:00:00+00:00"
       },
       {
-        "title": "EU reforms electricity grid tariffs and connection rules",
-        "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules",
+        "title": "Spain allocates €581 million to 722 renewable energy projects",
+        "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-11T12:00:00+00:00"
+        "published": "2026-12-12T06:00:00+00:00"
       },
       {
-        "title": "Finnish solar park starts building 30 MW/60 MWh battery",
-        "url": "https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery",
+        "title": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
+        "url": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/",
+        "source": "CleanTechnica",
+        "category": "Renewable Energy",
+        "published": "2026-12-12T15:14:11+00:00"
+      },
+      {
+        "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+        "url": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-11T09:30:00+00:00"
+        "published": "2026-12-12T10:00:00+00:00"
       },
       {
-        "title": "GaNext Unveils a 12 kW GaN AI Server PSU Reference Design for 19-Inch Racks",
-        "url": "https://www.powerelectronicsnews.com/ganext-unveils-a-12-kw-gan-ai-server-psu-reference-design-for-19-inch-racks",
-        "source": "Power Electronics News",
-        "category": "Power Electronics",
-        "published": "2026-12-11T08:03:14+00:00"
-      },
-      {
-        "title": "Chip Industry Week In Review",
-        "url": "https://semiengineering.com/chip-industry-week-in-review-167",
-        "source": "Semiconductor Engineering",
-        "category": "Semiconductors",
-        "published": "2026-12-11T08:01:36+00:00"
+        "title": "Greece passes law letting households, businesses share renewable power",
+        "url": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-12T09:00:00+00:00"
       }
     ]
   }
