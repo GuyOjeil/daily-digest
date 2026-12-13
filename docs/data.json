@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-13T16:44:35.084160+00:00",
+  "generated": "2026-12-13T20:51:46.962072+00:00",
   "window_hours": 48,
-  "window_start": "2026-12-11T16:44:35.084160+00:00",
+  "window_start": "2026-12-11T20:51:46.962072+00:00",
   "stats": {
-    "events": 21,
+    "events": 16,
     "high": 0,
-    "sources_reporting": 8,
-    "categories": 5,
-    "records_inserted": 7,
+    "sources_reporting": 5,
+    "categories": 3,
+    "records_inserted": 2,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -29,6 +29,23 @@
         "Electronics"
       ],
       "event_id": "2ee4791de5ca",
+      "coverage": []
+    },
+    {
+      "title": "HyperStrong targets the next energy frontier",
+      "url": "https://www.solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier",
+      "source": "Solar Power World",
+      "category": "Renewable Energy",
+      "published": "2026-12-13T17:26:34+00:00",
+      "summary": "The growing demand for reliable, flexible energy storage is creating opportunities well beyond traditional renewable energy applications. At the RE+ conference last month, energy storage manufacturer HyperStrong put that evolution on display, showcasing its latest utility-scale battery systems alongside solutions designed to meet the increasingly complex power requirements of artificial intelligence data centers. Battery energy… The post HyperStrong targets the next energy frontier appeared first on Solar Power World .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "d19d2fe75a4f",
       "coverage": []
     },
     {
@@ -77,38 +94,6 @@
         "Renewable Energy"
       ],
       "event_id": "1a216bcd2053",
-      "coverage": []
-    },
-    {
-      "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast",
-      "url": "https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-11T20:48:17+00:00",
-      "summary": "Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid engineering services for the planned Firemain Linked Auxiliary Supply/Hydraulic Energy Storage (FLASHES) microgrid projects […] The post ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast appeared first on POWER Magazine .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Energy Storage"
-      ],
-      "event_id": "8f1abc6bca06",
-      "coverage": []
-    },
-    {
-      "title": "Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights",
-      "url": "https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights",
-      "source": "Power Electronics News",
-      "category": "Power Electronics",
-      "published": "2026-12-11T17:38:15+00:00",
-      "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21! The post Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights appeared first on Power Electronics News .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Electronics",
-        "Electronics"
-      ],
-      "event_id": "89ce93b7d1ca",
       "coverage": []
     },
     {
@@ -172,103 +157,26 @@
       ],
       "event_id": "c8fd80137e45",
       "coverage": []
+    },
+    {
+      "title": "Idaho turns to solar + storage to ease a looming power shortfall",
+      "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
+      "source": "Electrek",
+      "category": "Energy Storage",
+      "published": "2026-12-11T21:48:01+00:00",
+      "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
+      "score": 7,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "32262b91c4c8",
+      "coverage": []
     }
   ],
   "categories": [
-    {
-      "name": "Power Systems",
-      "count": 3,
-      "high": 0,
-      "top": [
-        {
-          "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast",
-          "url": "https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-11T20:48:17+00:00",
-          "summary": "Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid engineering services for the planned Firemain Linked Auxiliary Supply/Hydraulic Energy Storage (FLASHES) microgrid projects […] The post ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "8f1abc6bca06",
-          "coverage": []
-        },
-        {
-          "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-          "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-11T19:00:01+00:00",
-          "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors. Two Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast . They have grown from receiving the organization’s seed funding to attracting global investments worth millions of US dollars. GVE was cofounded by IEEE Member Ifeanyi Orajaka , Chuka Eze , and Ikechukwu Onyekwelu to develop and build minigrids for rural offgrid communities in Nigeria. It has expanded to include solar energy solutions for ",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "f5be1c342a45",
-          "coverage": []
-        },
-        {
-          "title": "Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana",
-          "url": "https://www.powermag.com/hallador-energy-will-build-new-gas-fired-plant-next-to-existing-coal-fired-station-in-indiana/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-11T19:40:30+00:00",
-          "summary": "Hallador Energy said it has reached a final investment decision (FID) for construction of a 460-MW gas-fired power plant that will be built adjacent to the company’s existing 1-GW coal-fired facility in Indiana. Hallador, a vertically integrated independent power producer headquartered in Terre Haute, Indiana, on December 8 said the Turtle Creek Gas Generation Plant […] The post Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "c83238bc7ad8",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast",
-          "url": "https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-11T20:48:17+00:00",
-          "summary": "Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid engineering services for the planned Firemain Linked Auxiliary Supply/Hydraulic Energy Storage (FLASHES) microgrid projects […] The post ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "8f1abc6bca06",
-          "coverage": []
-        },
-        {
-          "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-          "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-11T19:00:01+00:00",
-          "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors. Two Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast . They have grown from receiving the organization’s seed funding to attracting global investments worth millions of US dollars. GVE was cofounded by IEEE Member Ifeanyi Orajaka , Chuka Eze , and Ikechukwu Onyekwelu to develop and build minigrids for rural offgrid communities in Nigeria. It has expanded to include solar energy solutions for ",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "f5be1c342a45",
-          "coverage": []
-        },
-        {
-          "title": "Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana",
-          "url": "https://www.powermag.com/hallador-energy-will-build-new-gas-fired-plant-next-to-existing-coal-fired-station-in-indiana/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-11T19:40:30+00:00",
-          "summary": "Hallador Energy said it has reached a final investment decision (FID) for construction of a 460-MW gas-fired power plant that will be built adjacent to the company’s existing 1-GW coal-fired facility in Indiana. Hallador, a vertically integrated independent power producer headquartered in Terre Haute, Indiana, on December 8 said the Turtle Creek Gas Generation Plant […] The post Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "c83238bc7ad8",
-          "coverage": []
-        }
-      ],
-      "narrative": "3 distinct power systems developments appeared in this time window. Highest-ranked topics: ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast; A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom; Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
     {
       "name": "Renewable Energy",
       "count": 11,
@@ -293,6 +201,23 @@
           "coverage": []
         },
         {
+          "title": "HyperStrong targets the next energy frontier",
+          "url": "https://www.solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-12-13T17:26:34+00:00",
+          "summary": "The growing demand for reliable, flexible energy storage is creating opportunities well beyond traditional renewable energy applications. At the RE+ conference last month, energy storage manufacturer HyperStrong put that evolution on display, showcasing its latest utility-scale battery systems alongside solutions designed to meet the increasingly complex power requirements of artificial intelligence data centers. Battery energy… The post HyperStrong targets the next energy frontier appeared first on Solar Power World .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "d19d2fe75a4f",
+          "coverage": []
+        },
+        {
           "title": "Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project",
           "url": "https://www.solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy",
           "source": "Solar Power World",
@@ -307,21 +232,6 @@
             "Energy Storage"
           ],
           "event_id": "ff206043b628",
-          "coverage": []
-        },
-        {
-          "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
-          "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T08:00:00+00:00",
-          "summary": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. The post AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "ba58f0377dbd",
           "coverage": []
         }
       ],
@@ -342,6 +252,23 @@
             "Electronics"
           ],
           "event_id": "2ee4791de5ca",
+          "coverage": []
+        },
+        {
+          "title": "HyperStrong targets the next energy frontier",
+          "url": "https://www.solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-12-13T17:26:34+00:00",
+          "summary": "The growing demand for reliable, flexible energy storage is creating opportunities well beyond traditional renewable energy applications. At the RE+ conference last month, energy storage manufacturer HyperStrong put that evolution on display, showcasing its latest utility-scale battery systems alongside solutions designed to meet the increasingly complex power requirements of artificial intelligence data centers. Battery energy… The post HyperStrong targets the next energy frontier appeared first on Solar Power World .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "d19d2fe75a4f",
           "coverage": []
         },
         {
@@ -424,21 +351,6 @@
           "coverage": []
         },
         {
-          "title": "Projects: Rapid rollout",
-          "url": "https://www.pv-magazine.com/2026/12/11/projects-rapid-rollout",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-11T17:00:00+00:00",
-          "summary": "After announcing our 2026 pv magazine Award winners last week, we’re taking a closer look at the winners and runners up in each category. Today the Projects category is up. Keep an eye out for the other categories being shared this week. The post Projects: Rapid rollout appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "b0a207f0b0f8",
-          "coverage": []
-        },
-        {
           "title": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
           "url": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/",
           "source": "CleanTechnica",
@@ -499,7 +411,7 @@
           "coverage": []
         }
       ],
-      "narrative": "11 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project; AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; HyperStrong targets the next energy frontier; Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -544,78 +456,6 @@
         }
       ],
       "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Idaho turns to solar + storage to ease a looming power shortfall. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Power Electronics",
-      "count": 2,
-      "high": 0,
-      "top": [
-        {
-          "title": "Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights",
-          "url": "https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-11T17:38:15+00:00",
-          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21! The post Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights appeared first on Power Electronics News .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "89ce93b7d1ca",
-          "coverage": []
-        },
-        {
-          "title": "Enphase Demonstrates 34.5 kV SST for AI Data Centers",
-          "url": "https://www.powerelectronicsnews.com/enphase-demonstrates-34-5-kv-sst-for-ai-data-centers",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-11T17:37:25+00:00",
-          "summary": "Enphase has validated its 342-module IQ SST architecture at 34.5 kV, targeting 800 VDC power distribution for AI data centers. The post Enphase Demonstrates 34.5 kV SST for AI Data Centers appeared first on Power Electronics News .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "6c336d0f2051",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights",
-          "url": "https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-11T17:38:15+00:00",
-          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21! The post Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights appeared first on Power Electronics News .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "89ce93b7d1ca",
-          "coverage": []
-        },
-        {
-          "title": "Enphase Demonstrates 34.5 kV SST for AI Data Centers",
-          "url": "https://www.powerelectronicsnews.com/enphase-demonstrates-34-5-kv-sst-for-ai-data-centers",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-11T17:37:25+00:00",
-          "summary": "Enphase has validated its 342-module IQ SST architecture at 34.5 kV, targeting 800 VDC power distribution for AI data centers. The post Enphase Demonstrates 34.5 kV SST for AI Data Centers appeared first on Power Electronics News .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "6c336d0f2051",
-          "coverage": []
-        }
-      ],
-      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights; Enphase Demonstrates 34.5 kV SST for AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
@@ -740,7 +580,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:41.850461+00:00",
+      "last_success": "2026-12-13T20:51:53.838413+00:00",
       "error": ""
     },
     {
@@ -749,7 +589,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:57.957915+00:00",
+      "last_success": "2026-12-13T20:52:30.912365+00:00",
       "error": ""
     },
     {
@@ -758,7 +598,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:37.368551+00:00",
+      "last_success": "2026-12-13T20:51:49.668042+00:00",
       "error": ""
     },
     {
@@ -767,7 +607,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:38.363706+00:00",
+      "last_success": "2026-12-13T20:51:50.401468+00:00",
       "error": ""
     },
     {
@@ -776,7 +616,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:37.851369+00:00",
+      "last_success": "2026-12-13T20:51:50.187018+00:00",
       "error": ""
     },
     {
@@ -785,7 +625,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:36.937104+00:00",
+      "last_success": "2026-12-13T20:51:49.374226+00:00",
       "error": ""
     },
     {
@@ -794,7 +634,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:36.721438+00:00",
+      "last_success": "2026-12-13T20:51:49.117158+00:00",
       "error": ""
     },
     {
@@ -803,7 +643,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:41.260858+00:00",
+      "last_success": "2026-12-13T20:51:53.307779+00:00",
       "error": ""
     },
     {
@@ -812,7 +652,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:35.467548+00:00",
+      "last_success": "2026-12-13T20:51:47.960374+00:00",
       "error": ""
     },
     {
@@ -821,7 +661,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:40.947519+00:00",
+      "last_success": "2026-12-13T20:51:53.001863+00:00",
       "error": ""
     },
     {
@@ -830,7 +670,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:40.545744+00:00",
+      "last_success": "2026-12-13T20:51:52.598931+00:00",
       "error": ""
     },
     {
@@ -839,7 +679,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:43.082828+00:00",
+      "last_success": "2026-12-13T20:51:54.737385+00:00",
       "error": ""
     },
     {
@@ -848,7 +688,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:42.988940+00:00",
+      "last_success": "2026-12-13T20:51:54.617598+00:00",
       "error": ""
     },
     {
@@ -857,7 +697,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:37.714540+00:00",
+      "last_success": "2026-12-13T20:51:49.986696+00:00",
       "error": ""
     },
     {
@@ -866,7 +706,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:48.927125+00:00",
+      "last_success": "2026-12-13T20:52:10.495598+00:00",
       "error": ""
     },
     {
@@ -875,7 +715,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:35.634589+00:00",
+      "last_success": "2026-12-13T20:51:48.179702+00:00",
       "error": ""
     },
     {
@@ -884,7 +724,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:43.806099+00:00",
+      "last_success": "2026-12-13T20:51:55.222843+00:00",
       "error": ""
     },
     {
@@ -893,7 +733,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:41.260832+00:00",
+      "last_success": "2026-12-13T20:51:53.307764+00:00",
       "error": ""
     },
     {
@@ -902,7 +742,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:40.032775+00:00",
+      "last_success": "2026-12-13T20:51:52.085280+00:00",
       "error": ""
     },
     {
@@ -911,7 +751,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:36.021500+00:00",
+      "last_success": "2026-12-13T20:51:48.509078+00:00",
       "error": ""
     },
     {
@@ -920,7 +760,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:52.841957+00:00",
+      "last_success": "2026-12-13T20:52:22.607947+00:00",
       "error": ""
     },
     {
@@ -929,7 +769,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:39.480148+00:00",
+      "last_success": "2026-12-13T20:51:51.589952+00:00",
       "error": ""
     },
     {
@@ -938,7 +778,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:36.430002+00:00",
+      "last_success": "2026-12-13T20:51:48.800764+00:00",
       "error": ""
     },
     {
@@ -947,7 +787,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:42.735402+00:00",
+      "last_success": "2026-12-13T20:51:54.245179+00:00",
       "error": ""
     },
     {
@@ -956,7 +796,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:35.541171+00:00",
+      "last_success": "2026-12-13T20:51:48.044738+00:00",
       "error": ""
     },
     {
@@ -965,7 +805,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:36.245902+00:00",
+      "last_success": "2026-12-13T20:51:48.693449+00:00",
       "error": ""
     },
     {
@@ -974,7 +814,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:39.779552+00:00",
+      "last_success": "2026-12-13T20:51:51.848674+00:00",
       "error": ""
     },
     {
@@ -983,7 +823,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:42.638512+00:00",
+      "last_success": "2026-12-13T20:51:54.156994+00:00",
       "error": ""
     },
     {
@@ -992,7 +832,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:41.259899+00:00",
+      "last_success": "2026-12-13T20:51:53.306920+00:00",
       "error": ""
     },
     {
@@ -1001,7 +841,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:35.932878+00:00",
+      "last_success": "2026-12-13T20:51:48.405490+00:00",
       "error": ""
     },
     {
@@ -1010,7 +850,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T16:44:40.280536+00:00",
+      "last_success": "2026-12-13T20:51:52.315661+00:00",
       "error": ""
     },
     {
@@ -1018,7 +858,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 22,
+      "failures": 23,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1027,7 +867,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 17,
+      "failures": 18,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1068,7 +908,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (6), Electronics (2), Power Systems (1), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (7), Electronics (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-13",
     "stories": [
