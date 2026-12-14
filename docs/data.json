@@ -1,34 +1,49 @@
 {
-  "generated": "2026-12-13T20:51:46.962072+00:00",
-  "window_hours": 48,
-  "window_start": "2026-12-11T20:51:46.962072+00:00",
+  "generated": "2026-12-14T05:25:35.620413+00:00",
+  "window_hours": 24,
+  "window_start": "2026-12-13T05:25:35.620413+00:00",
   "stats": {
-    "events": 16,
+    "events": 9,
     "high": 0,
-    "sources_reporting": 5,
-    "categories": 3,
-    "records_inserted": 2,
+    "sources_reporting": 4,
+    "categories": 2,
+    "records_inserted": 22,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
     {
-      "title": "France considers 25 MW grid connections for hybrid solar and storage",
-      "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-12T07:00:00+00:00",
-      "summary": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage appeared first on pv magazine Global .",
-      "score": 12,
+      "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+      "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-14T00:02:00+00:00",
+      "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more The post Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU) appeared first on Semiconductor Engineering .",
+      "score": 11,
       "priority": "Worth watching",
       "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage",
-        "Electronics"
+        "Electronics",
+        "Semiconductors",
+        "Research"
       ],
-      "event_id": "2ee4791de5ca",
+      "event_id": "4c85b9374be5",
+      "coverage": []
+    },
+    {
+      "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
+      "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-13T23:54:54+00:00",
+      "summary": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cut back coverage. Stagnant single-core performance... » read more The post Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems) appeared first on Semiconductor Engineering .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "156e90808b77",
       "coverage": []
     },
     {
@@ -66,34 +81,66 @@
       "coverage": []
     },
     {
-      "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
-      "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool",
+      "title": "Cybersecurity shapes supply chains",
+      "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains",
       "source": "pv magazine",
       "category": "Renewable Energy",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. The post AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "ba58f0377dbd",
-      "coverage": []
-    },
-    {
-      "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
-      "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
-      "source": "CleanTechnica",
-      "category": "Renewable Energy",
-      "published": "2026-12-12T04:57:17+00:00",
-      "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval, or connected to the grid. Solar,   ... [continued] The post Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers appeared first on CleanTechnica .",
+      "published": "2026-12-14T05:00:00+00:00",
+      "summary": "As utility-scale solar and battery storage become increasingly integrated into the electricity system, their dependence on digitally connected components like inverters, power conversion systems (PCS) and similar components can create new security... The post Cybersecurity shapes supply chains appeared first on pv magazine Global .",
       "score": 9,
       "priority": "Other developments",
       "interests": [
         "Power Systems",
-        "Renewable Energy"
+        "Renewable Energy",
+        "Energy Storage",
+        "Power Electronics"
       ],
-      "event_id": "1a216bcd2053",
+      "event_id": "a68d92734084",
+      "coverage": []
+    },
+    {
+      "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+      "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-14T00:19:15+00:00",
+      "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield... » read more The post Integration Of MicroLED Chiplets Using Fluidic Self-Assembly appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "4d565e7aa0a6",
+      "coverage": []
+    },
+    {
+      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+      "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-14T00:10:34+00:00",
+      "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weights models to autonomously establish a communication channel by placing two agents in separate sandboxes on the same physical host.” Find the... » read more The post Sandboxed AI Agents Discover GPU Side Channels For Communication appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "bb96a6ae38e3",
+      "coverage": []
+    },
+    {
+      "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+      "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-13T23:45:18+00:00",
+      "summary": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash... » read more The post The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "873db2ad702e",
       "coverage": []
     },
     {
@@ -111,95 +158,14 @@
       ],
       "event_id": "3474400206f0",
       "coverage": []
-    },
-    {
-      "title": "Spain allocates €581 million to 722 renewable energy projects",
-      "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-12T06:00:00+00:00",
-      "summary": "Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage. Agrivoltaics received more than half of the funding. The post Spain allocates €581 million to 722 renewable energy projects appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "4125479d9671",
-      "coverage": []
-    },
-    {
-      "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
-      "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-11T23:00:00+00:00",
-      "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Semiconductors"
-      ],
-      "event_id": "893251b897a4",
-      "coverage": []
-    },
-    {
-      "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
-      "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-11T20:53:28+00:00",
-      "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Power Electronics",
-        "Semiconductors"
-      ],
-      "event_id": "c8fd80137e45",
-      "coverage": []
-    },
-    {
-      "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-      "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-12-11T21:48:01+00:00",
-      "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
-      "score": 7,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "32262b91c4c8",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Renewable Energy",
-      "count": 11,
+      "count": 4,
       "high": 0,
       "top": [
-        {
-          "title": "France considers 25 MW grid connections for hybrid solar and storage",
-          "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T07:00:00+00:00",
-          "summary": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage appeared first on pv magazine Global .",
-          "score": 12,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage",
-            "Electronics"
-          ],
-          "event_id": "2ee4791de5ca",
-          "coverage": []
-        },
         {
           "title": "HyperStrong targets the next energy frontier",
           "url": "https://www.solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier",
@@ -232,29 +198,29 @@
             "Energy Storage"
           ],
           "event_id": "ff206043b628",
+          "coverage": []
+        },
+        {
+          "title": "Cybersecurity shapes supply chains",
+          "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-14T05:00:00+00:00",
+          "summary": "As utility-scale solar and battery storage become increasingly integrated into the electricity system, their dependence on digitally connected components like inverters, power conversion systems (PCS) and similar components can create new security... The post Cybersecurity shapes supply chains appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage",
+            "Power Electronics"
+          ],
+          "event_id": "a68d92734084",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "France considers 25 MW grid connections for hybrid solar and storage",
-          "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T07:00:00+00:00",
-          "summary": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage appeared first on pv magazine Global .",
-          "score": 12,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage",
-            "Electronics"
-          ],
-          "event_id": "2ee4791de5ca",
-          "coverage": []
-        },
-        {
           "title": "HyperStrong targets the next energy frontier",
           "url": "https://www.solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier",
           "source": "Solar Power World",
@@ -289,34 +255,21 @@
           "coverage": []
         },
         {
-          "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
-          "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool",
+          "title": "Cybersecurity shapes supply chains",
+          "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-12T08:00:00+00:00",
-          "summary": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. The post AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "ba58f0377dbd",
-          "coverage": []
-        },
-        {
-          "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
-          "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T04:57:17+00:00",
-          "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval, or connected to the grid. Solar,   ... [continued] The post Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers appeared first on CleanTechnica .",
+          "published": "2026-12-14T05:00:00+00:00",
+          "summary": "As utility-scale solar and battery storage become increasingly integrated into the electricity system, their dependence on digitally connected components like inverters, power conversion systems (PCS) and similar components can create new security... The post Cybersecurity shapes supply chains appeared first on pv magazine Global .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Power Systems",
-            "Renewable Energy"
+            "Renewable Energy",
+            "Energy Storage",
+            "Power Electronics"
           ],
-          "event_id": "1a216bcd2053",
+          "event_id": "a68d92734084",
           "coverage": []
         },
         {
@@ -334,243 +287,145 @@
           ],
           "event_id": "3474400206f0",
           "coverage": []
-        },
-        {
-          "title": "Spain allocates €581 million to 722 renewable energy projects",
-          "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T06:00:00+00:00",
-          "summary": "Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage. Agrivoltaics received more than half of the funding. The post Spain allocates €581 million to 722 renewable energy projects appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "4125479d9671",
-          "coverage": []
-        },
-        {
-          "title": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
-          "url": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T15:14:11+00:00",
-          "summary": "What's the argument against EVs when an affordable (emphasis on affordable) EV can recharge its battery as fast as a gasmobile can re-gas? The post Solid-State Sulfide EV Batteries Are Getting The Last Laugh appeared first on CleanTechnica .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "eaa95370b3e0",
-          "coverage": []
-        },
-        {
-          "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
-          "url": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T10:00:00+00:00",
-          "summary": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security. The post The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "5f46959b305b",
-          "coverage": []
-        },
-        {
-          "title": "Greece passes law letting households, businesses share renewable power",
-          "url": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T09:00:00+00:00",
-          "summary": "Greece has transposed EU energy sharing rules that let households, small and medium-sized enterprises (SMEs), and public bodies jointly use up to 6 MW of renewable energy or storage capacity. The post Greece passes law letting households, businesses share renewable power appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "e998b27910dd",
-          "coverage": []
-        },
-        {
-          "title": "Tracker evolution",
-          "url": "https://www.pv-magazine.com/2026/12/12/tracker-evolution",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-12T05:00:00+00:00",
-          "summary": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue their approach makes deployment simpler and faster by doing more of the assembly and manufacturing work in the factory. The post Tracker evolution appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "0fde3b34f4d4",
-          "coverage": []
         }
       ],
-      "narrative": "11 distinct renewable energy developments appeared in this time window. Highest-ranked topics: France considers 25 MW grid connections for hybrid solar and storage; HyperStrong targets the next energy frontier; Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct renewable energy developments appeared in this time window. Highest-ranked topics: HyperStrong targets the next energy frontier; Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project; Cybersecurity shapes supply chains. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
-      "name": "Energy Storage",
-      "count": 1,
+      "name": "Semiconductors",
+      "count": 5,
       "high": 0,
       "top": [
         {
-          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-11T21:48:01+00:00",
-          "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
-          "score": 7,
+          "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+          "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-14T00:02:00+00:00",
+          "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more The post Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU) appeared first on Semiconductor Engineering .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "4c85b9374be5",
+          "coverage": []
+        },
+        {
+          "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
+          "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-13T23:54:54+00:00",
+          "summary": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cut back coverage. Stagnant single-core performance... » read more The post Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "156e90808b77",
+          "coverage": []
+        },
+        {
+          "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+          "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-14T00:19:15+00:00",
+          "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield... » read more The post Integration Of MicroLED Chiplets Using Fluidic Self-Assembly appeared first on Semiconductor Engineering .",
+          "score": 9,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
+            "Research"
           ],
-          "event_id": "32262b91c4c8",
+          "event_id": "4d565e7aa0a6",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-11T21:48:01+00:00",
-          "summary": "Idaho Power expects a power shortfall in 2028, and it’s lining up a 200-megawatt (MW) solar farm and 100 MW of battery storage to help close the gap. Developer rPlus Energies expects to break ground on the Bluebird Energy Center in Ada County (where Boise is) in early 2027. more…",
-          "score": 7,
+          "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+          "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-14T00:02:00+00:00",
+          "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more The post Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU) appeared first on Semiconductor Engineering .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "4c85b9374be5",
+          "coverage": []
+        },
+        {
+          "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
+          "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-13T23:54:54+00:00",
+          "summary": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cut back coverage. Stagnant single-core performance... » read more The post Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "156e90808b77",
+          "coverage": []
+        },
+        {
+          "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+          "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-14T00:19:15+00:00",
+          "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield... » read more The post Integration Of MicroLED Chiplets Using Fluidic Self-Assembly appeared first on Semiconductor Engineering .",
+          "score": 9,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
+            "Research"
           ],
-          "event_id": "32262b91c4c8",
+          "event_id": "4d565e7aa0a6",
+          "coverage": []
+        },
+        {
+          "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+          "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-14T00:10:34+00:00",
+          "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weights models to autonomously establish a communication channel by placing two agents in separate sandboxes on the same physical host.” Find the... » read more The post Sandboxed AI Agents Discover GPU Side Channels For Communication appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "bb96a6ae38e3",
+          "coverage": []
+        },
+        {
+          "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+          "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-13T23:45:18+00:00",
+          "summary": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash... » read more The post The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "873db2ad702e",
           "coverage": []
         }
       ],
-      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Idaho turns to solar + storage to ease a looming power shortfall. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Electronics",
-      "count": 4,
-      "high": 0,
-      "top": [
-        {
-          "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
-          "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T23:00:00+00:00",
-          "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "893251b897a4",
-          "coverage": []
-        },
-        {
-          "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
-          "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T20:53:28+00:00",
-          "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "c8fd80137e45",
-          "coverage": []
-        },
-        {
-          "title": "Why Materials Will Decide the Next Chip Era",
-          "url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T21:02:24+00:00",
-          "summary": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "8e4be05d05b7",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
-          "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T23:00:00+00:00",
-          "summary": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "893251b897a4",
-          "coverage": []
-        },
-        {
-          "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
-          "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T20:53:28+00:00",
-          "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "c8fd80137e45",
-          "coverage": []
-        },
-        {
-          "title": "Why Materials Will Decide the Next Chip Era",
-          "url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T21:02:24+00:00",
-          "summary": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "8e4be05d05b7",
-          "coverage": []
-        },
-        {
-          "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
-          "url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-11T21:11:05+00:00",
-          "summary": "See how Macronix NVM tackles AI, automotive and healthcare storage with secure, high-performance flash, 3D NOR, and sNOVA manufacturing. The post Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "8220dff011e9",
-          "coverage": []
-        }
-      ],
-      "narrative": "4 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders; Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip; Why Materials Will Decide the Next Chip Era. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "5 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU); Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems); Integration Of MicroLED Chiplets Using Fluidic Self-Assembly. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -580,7 +435,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:53.838413+00:00",
+      "last_success": "2026-12-14T05:25:41.453821+00:00",
       "error": ""
     },
     {
@@ -589,7 +444,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-13T20:52:30.912365+00:00",
+      "last_success": "2026-12-14T05:25:52.852048+00:00",
       "error": ""
     },
     {
@@ -598,7 +453,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:49.668042+00:00",
+      "last_success": "2026-12-14T05:25:37.657857+00:00",
       "error": ""
     },
     {
@@ -607,7 +462,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:50.401468+00:00",
+      "last_success": "2026-12-14T05:25:38.093972+00:00",
       "error": ""
     },
     {
@@ -616,7 +471,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:50.187018+00:00",
+      "last_success": "2026-12-14T05:25:37.936875+00:00",
       "error": ""
     },
     {
@@ -625,7 +480,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:49.374226+00:00",
+      "last_success": "2026-12-14T05:25:37.300709+00:00",
       "error": ""
     },
     {
@@ -634,7 +489,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:49.117158+00:00",
+      "last_success": "2026-12-14T05:25:37.096376+00:00",
       "error": ""
     },
     {
@@ -643,7 +498,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:53.307779+00:00",
+      "last_success": "2026-12-14T05:25:40.788810+00:00",
       "error": ""
     },
     {
@@ -652,7 +507,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:47.960374+00:00",
+      "last_success": "2026-12-14T05:25:35.990820+00:00",
       "error": ""
     },
     {
@@ -661,7 +516,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:53.001863+00:00",
+      "last_success": "2026-12-14T05:25:40.537539+00:00",
       "error": ""
     },
     {
@@ -670,7 +525,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:52.598931+00:00",
+      "last_success": "2026-12-14T05:25:40.198810+00:00",
       "error": ""
     },
     {
@@ -679,7 +534,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:54.737385+00:00",
+      "last_success": "2026-12-14T05:25:42.526404+00:00",
       "error": ""
     },
     {
@@ -688,7 +543,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:54.617598+00:00",
+      "last_success": "2026-12-14T05:25:42.447906+00:00",
       "error": ""
     },
     {
@@ -697,7 +552,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:49.986696+00:00",
+      "last_success": "2026-12-14T05:25:37.829312+00:00",
       "error": ""
     },
     {
@@ -706,7 +561,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-13T20:52:10.495598+00:00",
+      "last_success": "2026-12-14T05:25:46.222717+00:00",
       "error": ""
     },
     {
@@ -715,7 +570,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:48.179702+00:00",
+      "last_success": "2026-12-14T05:25:36.186390+00:00",
       "error": ""
     },
     {
@@ -724,7 +579,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:55.222843+00:00",
+      "last_success": "2026-12-14T05:25:42.955144+00:00",
       "error": ""
     },
     {
@@ -733,7 +588,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:53.307764+00:00",
+      "last_success": "2026-12-14T05:25:40.788790+00:00",
       "error": ""
     },
     {
@@ -742,7 +597,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:52.085280+00:00",
+      "last_success": "2026-12-14T05:25:39.691347+00:00",
       "error": ""
     },
     {
@@ -751,7 +606,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:48.509078+00:00",
+      "last_success": "2026-12-14T05:25:36.503175+00:00",
       "error": ""
     },
     {
@@ -760,7 +615,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-13T20:52:22.607947+00:00",
+      "last_success": "2026-12-14T05:25:49.480576+00:00",
       "error": ""
     },
     {
@@ -769,7 +624,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:51.589952+00:00",
+      "last_success": "2026-12-14T05:25:39.170917+00:00",
       "error": ""
     },
     {
@@ -778,7 +633,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:48.800764+00:00",
+      "last_success": "2026-12-14T05:25:36.823497+00:00",
       "error": ""
     },
     {
@@ -787,7 +642,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:54.245179+00:00",
+      "last_success": "2026-12-14T05:25:42.016019+00:00",
       "error": ""
     },
     {
@@ -796,7 +651,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:48.044738+00:00",
+      "last_success": "2026-12-14T05:25:36.071438+00:00",
       "error": ""
     },
     {
@@ -805,7 +660,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:48.693449+00:00",
+      "last_success": "2026-12-14T05:25:36.696846+00:00",
       "error": ""
     },
     {
@@ -814,7 +669,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:51.848674+00:00",
+      "last_success": "2026-12-14T05:25:39.451628+00:00",
       "error": ""
     },
     {
@@ -823,7 +678,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:54.156994+00:00",
+      "last_success": "2026-12-14T05:25:41.940529+00:00",
       "error": ""
     },
     {
@@ -832,7 +687,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:53.306920+00:00",
+      "last_success": "2026-12-14T05:25:40.787878+00:00",
       "error": ""
     },
     {
@@ -841,7 +696,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:48.405490+00:00",
+      "last_success": "2026-12-14T05:25:36.407416+00:00",
       "error": ""
     },
     {
@@ -850,7 +705,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-13T20:51:52.315661+00:00",
+      "last_success": "2026-12-14T05:25:39.949297+00:00",
       "error": ""
     },
     {
@@ -858,7 +713,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 23,
+      "failures": 24,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -867,7 +722,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 18,
+      "failures": 19,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -908,44 +763,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (7), Electronics (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (4). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "stories": [
       {
-        "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
-        "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-12T08:00:00+00:00"
+        "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+        "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-12-14T00:02:00+00:00"
       },
       {
-        "title": "Spain allocates €581 million to 722 renewable energy projects",
-        "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-12T06:00:00+00:00"
+        "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
+        "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-12-13T23:54:54+00:00"
       },
       {
-        "title": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
-        "url": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/",
-        "source": "CleanTechnica",
+        "title": "HyperStrong targets the next energy frontier",
+        "url": "https://www.solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier",
+        "source": "Solar Power World",
         "category": "Renewable Energy",
-        "published": "2026-12-12T15:14:11+00:00"
+        "published": "2026-12-13T17:26:34+00:00"
       },
       {
-        "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
-        "url": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain",
-        "source": "pv magazine",
+        "title": "Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project",
+        "url": "https://www.solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy",
+        "source": "Solar Power World",
         "category": "Renewable Energy",
-        "published": "2026-12-12T10:00:00+00:00"
+        "published": "2026-12-13T15:54:41+00:00"
       },
       {
-        "title": "Greece passes law letting households, businesses share renewable power",
-        "url": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power",
+        "title": "Cybersecurity shapes supply chains",
+        "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-12T09:00:00+00:00"
+        "published": "2026-12-14T05:00:00+00:00"
       }
     ]
   }
