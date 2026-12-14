@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-14T05:25:35.620413+00:00  
+**Generated:** 2026-12-14T08:52:23.736237+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 9 · **High-signal candidates:** 0 · **Sources reporting:** 4
+**Distinct events:** 17 · **High-signal candidates:** 0 · **Sources reporting:** 6
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (4). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (5). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -34,6 +34,12 @@ The growing demand for reliable, flexible energy storage is creating opportuniti
 
 A former municipal landfill in Holliston, Massachusetts, is getting a second life as a renewable energy resource. The Town of Holliston and Onyx Renewables have announced the activation of the Marshall Street solar-plus-storage project, a 3.4-megawatt (MW) installation that combines solar generation
 
+### [Vertis and Origin target AUD 400 million in Australian C&I energy projects](https://www.pv-magazine.com/2026/12/14/vertis-origin-australian-ci-energy-partnership)
+
+**Renewable Energy · Other developments · Score 9 · pv magazine**
+
+Australian energy companies Vertis Energy and Origin Energy are targeting AUD 400 million ($261 million) of behind-the-meter solar, battery storage and electrification projects for commercial and industrial customers over five years, with initial projects expected from early 2027. The post Vertis an
+
 ### [Cybersecurity shapes supply chains](https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
@@ -58,15 +64,15 @@ Researchers at Pivotal Research, MATS, George Washington University, and Intelli
 
 Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) mod
 
-### [Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant](https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/)
+### [UK residential batteries are on a charge](https://www.pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge)
 
-**Renewable Energy · Other developments · Score 8 · CleanTechnica**
+**Renewable Energy · Other developments · Score 8 · pv magazine**
 
-Eastern German utility LEAG signed an agreement in early December 2026 to build a 1-gigawatt, 4-gigawatt-hour battery energy storage facility at its Boxberg power plant in Saxony. Once completed, the installation will rank among the largest single-site battery systems in Europe. Utility press releas
+Monthly records continue to tumble for UK small-scale battery installations. Leading distributors, manufacturers and utilities all expect further growth for a segment that may finally be taking flight, amid volatile energy prices, planned government policy support and a growing range of products. Th
 
-## Renewable Energy — 4 distinct findings, 0 high-signal
+## Renewable Energy — 9 distinct findings, 0 high-signal
 
-4 distinct renewable energy developments appeared in this time window. Highest-ranked topics: HyperStrong targets the next energy frontier; Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project; Cybersecurity shapes supply chains. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: HyperStrong targets the next energy frontier; Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project; Vertis and Origin target AUD 400 million in Australian C&I energy projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [HyperStrong targets the next energy frontier](https://www.solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier)
 
@@ -80,15 +86,31 @@ The growing demand for reliable, flexible energy storage is creating opportuniti
 
 A former municipal landfill in Holliston, Massachusetts, is getting a second life as a renewable energy resource. The Town of Holliston and Onyx Renewables have announced the activation of the Marshall Street solar-plus-storage project, a 3.4-megawatt (MW) installation that combines solar generation
 
-### [Cybersecurity shapes supply chains](https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains)
+### [Vertis and Origin target AUD 400 million in Australian C&I energy projects](https://www.pv-magazine.com/2026/12/14/vertis-origin-australian-ci-energy-partnership)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
-As utility-scale solar and battery storage become increasingly integrated into the electricity system, their dependence on digitally connected components like inverters, power conversion systems (PCS) and similar components can create new security... The post Cybersecurity shapes supply chains appea
+Australian energy companies Vertis Energy and Origin Energy are targeting AUD 400 million ($261 million) of behind-the-meter solar, battery storage and electrification projects for commercial and industrial customers over five years, with initial projects expected from early 2027. The post Vertis an
 
-## Semiconductors — 5 distinct findings, 0 high-signal
+## Electronics — 2 distinct findings, 0 high-signal
 
-5 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU); Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems); Integration Of MicroLED Chiplets Using Fluidic Self-Assembly. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct electronics developments appeared in this time window. Highest-ranked topics: Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms; Beyond silicon: How optical logic gates are speeding the future. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms](https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms)
+
+**Electronics · Other developments · Score 8 · EE Times**
+
+Lambda 51° chips for assisted driving, infotainment, and physical AI will be developed at Transparent Factory in Dresden. The post Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms appeared first on EE Times .
+
+### [Beyond silicon: How optical logic gates are speeding the future](https://www.edn.com/beyond-silicon-how-optical-logic-gates-are-speeding-the-future)
+
+**Electronics · Other developments · Score 4 · EDN**
+
+An optical logic gate performs the same binary operations as its electronic counterpart—AND, OR, NOT—but with beams of light. The post Beyond silicon: How optical logic gates are speeding the future appeared first on EDN .
+
+## Semiconductors — 6 distinct findings, 0 high-signal
+
+6 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU); Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems); Integration Of MicroLED Chiplets Using Fluidic Self-Assembly. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)](https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu)
 

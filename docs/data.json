@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-14T05:25:35.620413+00:00",
+  "generated": "2026-12-14T08:52:23.736237+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-13T05:25:35.620413+00:00",
+  "window_start": "2026-12-13T08:52:23.736237+00:00",
   "stats": {
-    "events": 9,
+    "events": 17,
     "high": 0,
-    "sources_reporting": 4,
-    "categories": 2,
-    "records_inserted": 22,
+    "sources_reporting": 6,
+    "categories": 3,
+    "records_inserted": 8,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -81,6 +81,22 @@
       "coverage": []
     },
     {
+      "title": "Vertis and Origin target AUD 400 million in Australian C&I energy projects",
+      "url": "https://www.pv-magazine.com/2026/12/14/vertis-origin-australian-ci-energy-partnership",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-14T07:00:00+00:00",
+      "summary": "Australian energy companies Vertis Energy and Origin Energy are targeting AUD 400 million ($261 million) of behind-the-meter solar, battery storage and electrification projects for commercial and industrial customers over five years, with initial projects expected from early 2027. The post Vertis and Origin target AUD 400 million in Australian C&I energy projects appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "36ba43e6ff95",
+      "coverage": []
+    },
+    {
       "title": "Cybersecurity shapes supply chains",
       "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains",
       "source": "pv magazine",
@@ -144,26 +160,27 @@
       "coverage": []
     },
     {
-      "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
-      "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/",
-      "source": "CleanTechnica",
+      "title": "UK residential batteries are on a charge",
+      "url": "https://www.pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge",
+      "source": "pv magazine",
       "category": "Renewable Energy",
-      "published": "2026-12-13T12:06:25+00:00",
-      "summary": "Eastern German utility LEAG signed an agreement in early December 2026 to build a 1-gigawatt, 4-gigawatt-hour battery energy storage facility at its Boxberg power plant in Saxony. Once completed, the installation will rank among the largest single-site battery systems in Europe. Utility press releases across Europe routinely cite multi-gigawatt pipelines,   ... [continued] The post Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant appeared first on CleanTechnica .",
+      "published": "2026-12-14T07:40:01+00:00",
+      "summary": "Monthly records continue to tumble for UK small-scale battery installations. Leading distributors, manufacturers and utilities all expect further growth for a segment that may finally be taking flight, amid volatile energy prices, planned government policy support and a growing range of products. The post UK residential batteries are on a charge appeared first on pv magazine Global .",
       "score": 8,
       "priority": "Other developments",
       "interests": [
         "Power Systems",
+        "Renewable Energy",
         "Energy Storage"
       ],
-      "event_id": "3474400206f0",
+      "event_id": "0c6734f8867b",
       "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Renewable Energy",
-      "count": 4,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -201,21 +218,19 @@
           "coverage": []
         },
         {
-          "title": "Cybersecurity shapes supply chains",
-          "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains",
+          "title": "Vertis and Origin target AUD 400 million in Australian C&I energy projects",
+          "url": "https://www.pv-magazine.com/2026/12/14/vertis-origin-australian-ci-energy-partnership",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-14T05:00:00+00:00",
-          "summary": "As utility-scale solar and battery storage become increasingly integrated into the electricity system, their dependence on digitally connected components like inverters, power conversion systems (PCS) and similar components can create new security... The post Cybersecurity shapes supply chains appeared first on pv magazine Global .",
+          "published": "2026-12-14T07:00:00+00:00",
+          "summary": "Australian energy companies Vertis Energy and Origin Energy are targeting AUD 400 million ($261 million) of behind-the-meter solar, battery storage and electrification projects for commercial and industrial customers over five years, with initial projects expected from early 2027. The post Vertis and Origin target AUD 400 million in Australian C&I energy projects appeared first on pv magazine Global .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
             "Renewable Energy",
-            "Energy Storage",
-            "Power Electronics"
+            "Energy Storage"
           ],
-          "event_id": "a68d92734084",
+          "event_id": "36ba43e6ff95",
           "coverage": []
         }
       ],
@@ -255,6 +270,22 @@
           "coverage": []
         },
         {
+          "title": "Vertis and Origin target AUD 400 million in Australian C&I energy projects",
+          "url": "https://www.pv-magazine.com/2026/12/14/vertis-origin-australian-ci-energy-partnership",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-14T07:00:00+00:00",
+          "summary": "Australian energy companies Vertis Energy and Origin Energy are targeting AUD 400 million ($261 million) of behind-the-meter solar, battery storage and electrification projects for commercial and industrial customers over five years, with initial projects expected from early 2027. The post Vertis and Origin target AUD 400 million in Australian C&I energy projects appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "36ba43e6ff95",
+          "coverage": []
+        },
+        {
           "title": "Cybersecurity shapes supply chains",
           "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains",
           "source": "pv magazine",
@@ -273,6 +304,56 @@
           "coverage": []
         },
         {
+          "title": "UK residential batteries are on a charge",
+          "url": "https://www.pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-14T07:40:01+00:00",
+          "summary": "Monthly records continue to tumble for UK small-scale battery installations. Leading distributors, manufacturers and utilities all expect further growth for a segment that may finally be taking flight, amid volatile energy prices, planned government policy support and a growing range of products. The post UK residential batteries are on a charge appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "0c6734f8867b",
+          "coverage": []
+        },
+        {
+          "title": "Gopin Semicon to expand into solar ingot and wafer manufacturing",
+          "url": "https://www.pv-magazine.com/2026/12/14/gopin-semicon-to-expand-into-solar-ingot-and-wafer-manufacturing",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-14T07:19:34+00:00",
+          "summary": "India’s Gopin Semicon plans to invest INR 100 billion ($1.09 billion) in Gujarat to expand its solar manufacturing and energy storage operations. The proposed investment will cover advanced solar cell manufacturing, silicon ingot and wafer production, and energy storage systems. The post Gopin Semicon to expand into solar ingot and wafer manufacturing appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage",
+            "Semiconductors"
+          ],
+          "event_id": "bf13db59517d",
+          "coverage": []
+        },
+        {
+          "title": "Octopus advances 243 MW/486 MWh BESS in Australia",
+          "url": "https://www.pv-magazine.com/2026/12/14/octopus-completes-panel-installation-at-australian-solar-storage-project",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-14T06:15:00+00:00",
+          "summary": "Octopus Australia is building a 243 MW/486 MWh battery energy storage system (BESS) alongside its 300 MW Blind Creek solar farm in Australia, where installation of all 505,992 solar panels is now complete. The post Octopus advances 243 MW/486 MWh BESS in Australia appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "55db2e1ec63c",
+          "coverage": []
+        },
+        {
           "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
           "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/",
           "source": "CleanTechnica",
@@ -287,13 +368,94 @@
           ],
           "event_id": "3474400206f0",
           "coverage": []
+        },
+        {
+          "title": "US heat pump startup raises $320 million in funding round",
+          "url": "https://www.pv-magazine.com/2026/12/14/us-heat-pump-startup-raises-320-million-in-funding-round",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-14T07:33:52+00:00",
+          "summary": "Karman Industries has raised $320 million to scale its heat pump-based cooling technology for data centers. Its system uses CO2 as a refrigerant and incorporates turbomachinery derived from rocket engineering. The post US heat pump startup raises $320 million in funding round appeared first on pv magazine Global .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "8637fd8100ff",
+          "coverage": []
         }
       ],
-      "narrative": "4 distinct renewable energy developments appeared in this time window. Highest-ranked topics: HyperStrong targets the next energy frontier; Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project; Cybersecurity shapes supply chains. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: HyperStrong targets the next energy frontier; Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project; Vertis and Origin target AUD 400 million in Australian C&I energy projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Electronics",
+      "count": 2,
+      "high": 0,
+      "top": [
+        {
+          "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
+          "url": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-14T06:59:29+00:00",
+          "summary": "Lambda 51° chips for assisted driving, infotainment, and physical AI will be developed at Transparent Factory in Dresden. The post Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "aeba14a42bed",
+          "coverage": []
+        },
+        {
+          "title": "Beyond silicon: How optical logic gates are speeding the future",
+          "url": "https://www.edn.com/beyond-silicon-how-optical-logic-gates-are-speeding-the-future",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-14T07:12:24+00:00",
+          "summary": "An optical logic gate performs the same binary operations as its electronic counterpart—AND, OR, NOT—but with beams of light. The post Beyond silicon: How optical logic gates are speeding the future appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "6fdfcff2f8db",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
+          "url": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-14T06:59:29+00:00",
+          "summary": "Lambda 51° chips for assisted driving, infotainment, and physical AI will be developed at Transparent Factory in Dresden. The post Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "aeba14a42bed",
+          "coverage": []
+        },
+        {
+          "title": "Beyond silicon: How optical logic gates are speeding the future",
+          "url": "https://www.edn.com/beyond-silicon-how-optical-logic-gates-are-speeding-the-future",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-14T07:12:24+00:00",
+          "summary": "An optical logic gate performs the same binary operations as its electronic counterpart—AND, OR, NOT—but with beams of light. The post Beyond silicon: How optical logic gates are speeding the future appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "6fdfcff2f8db",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct electronics developments appeared in this time window. Highest-ranked topics: Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms; Beyond silicon: How optical logic gates are speeding the future. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
-      "count": 5,
+      "count": 6,
       "high": 0,
       "top": [
         {
@@ -423,9 +585,24 @@
           ],
           "event_id": "873db2ad702e",
           "coverage": []
+        },
+        {
+          "title": "New Approaches Open The Door To Mass-Market Chiplets",
+          "url": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-14T08:01:03+00:00",
+          "summary": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable. The post New Approaches Open The Door To Mass-Market Chiplets appeared first on Semiconductor Engineering .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "80706633ef89",
+          "coverage": []
         }
       ],
-      "narrative": "5 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU); Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems); Integration Of MicroLED Chiplets Using Fluidic Self-Assembly. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU); Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems); Integration Of MicroLED Chiplets Using Fluidic Self-Assembly. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -435,7 +612,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:41.453821+00:00",
+      "last_success": "2026-12-14T08:52:31.813364+00:00",
       "error": ""
     },
     {
@@ -444,7 +621,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:52.852048+00:00",
+      "last_success": "2026-12-14T08:52:43.974772+00:00",
       "error": ""
     },
     {
@@ -453,7 +630,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:37.657857+00:00",
+      "last_success": "2026-12-14T08:52:25.812146+00:00",
       "error": ""
     },
     {
@@ -462,7 +639,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:38.093972+00:00",
+      "last_success": "2026-12-14T08:52:27.600386+00:00",
       "error": ""
     },
     {
@@ -471,7 +648,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:37.936875+00:00",
+      "last_success": "2026-12-14T08:52:27.363404+00:00",
       "error": ""
     },
     {
@@ -480,7 +657,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:37.300709+00:00",
+      "last_success": "2026-12-14T08:52:25.567942+00:00",
       "error": ""
     },
     {
@@ -489,7 +666,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:37.096376+00:00",
+      "last_success": "2026-12-14T08:52:25.372020+00:00",
       "error": ""
     },
     {
@@ -498,7 +675,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:40.788810+00:00",
+      "last_success": "2026-12-14T08:52:31.125298+00:00",
       "error": ""
     },
     {
@@ -507,7 +684,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:35.990820+00:00",
+      "last_success": "2026-12-14T08:52:24.082398+00:00",
       "error": ""
     },
     {
@@ -516,7 +693,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:40.537539+00:00",
+      "last_success": "2026-12-14T08:52:30.794906+00:00",
       "error": ""
     },
     {
@@ -525,7 +702,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:40.198810+00:00",
+      "last_success": "2026-12-14T08:52:30.256860+00:00",
       "error": ""
     },
     {
@@ -534,7 +711,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:42.526404+00:00",
+      "last_success": "2026-12-14T08:52:32.689079+00:00",
       "error": ""
     },
     {
@@ -543,7 +720,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:42.447906+00:00",
+      "last_success": "2026-12-14T08:52:32.609691+00:00",
       "error": ""
     },
     {
@@ -552,7 +729,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:37.829312+00:00",
+      "last_success": "2026-12-14T08:52:27.201844+00:00",
       "error": ""
     },
     {
@@ -561,7 +738,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:46.222717+00:00",
+      "last_success": "2026-12-14T08:52:36.988665+00:00",
       "error": ""
     },
     {
@@ -570,7 +747,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:36.186390+00:00",
+      "last_success": "2026-12-14T08:52:24.337463+00:00",
       "error": ""
     },
     {
@@ -579,7 +756,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:42.955144+00:00",
+      "last_success": "2026-12-14T08:52:33.251640+00:00",
       "error": ""
     },
     {
@@ -588,7 +765,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:40.788790+00:00",
+      "last_success": "2026-12-14T08:52:31.125284+00:00",
       "error": ""
     },
     {
@@ -597,7 +774,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:39.691347+00:00",
+      "last_success": "2026-12-14T08:52:29.569072+00:00",
       "error": ""
     },
     {
@@ -606,7 +783,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:36.503175+00:00",
+      "last_success": "2026-12-14T08:52:24.757001+00:00",
       "error": ""
     },
     {
@@ -615,7 +792,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:49.480576+00:00",
+      "last_success": "2026-12-14T08:52:40.356546+00:00",
       "error": ""
     },
     {
@@ -624,7 +801,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:39.170917+00:00",
+      "last_success": "2026-12-14T08:52:28.829937+00:00",
       "error": ""
     },
     {
@@ -633,7 +810,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:36.823497+00:00",
+      "last_success": "2026-12-14T08:52:25.138747+00:00",
       "error": ""
     },
     {
@@ -642,7 +819,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:42.016019+00:00",
+      "last_success": "2026-12-14T08:52:32.392808+00:00",
       "error": ""
     },
     {
@@ -651,7 +828,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:36.071438+00:00",
+      "last_success": "2026-12-14T08:52:24.190831+00:00",
       "error": ""
     },
     {
@@ -660,7 +837,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:36.696846+00:00",
+      "last_success": "2026-12-14T08:52:24.913203+00:00",
       "error": ""
     },
     {
@@ -669,7 +846,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:39.451628+00:00",
+      "last_success": "2026-12-14T08:52:29.232015+00:00",
       "error": ""
     },
     {
@@ -678,7 +855,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:41.940529+00:00",
+      "last_success": "2026-12-14T08:52:32.250114+00:00",
       "error": ""
     },
     {
@@ -687,7 +864,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:40.787878+00:00",
+      "last_success": "2026-12-14T08:52:31.124435+00:00",
       "error": ""
     },
     {
@@ -696,7 +873,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:36.407416+00:00",
+      "last_success": "2026-12-14T08:52:24.653319+00:00",
       "error": ""
     },
     {
@@ -705,7 +882,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T05:25:39.949297+00:00",
+      "last_success": "2026-12-14T08:52:29.905920+00:00",
       "error": ""
     },
     {
@@ -713,7 +890,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 24,
+      "failures": 25,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -722,7 +899,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 19,
+      "failures": 20,
       "last_success": "2026-12-09T04:30:43.332919+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -763,7 +940,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (4). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (5). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-14",
     "stories": [
