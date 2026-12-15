@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-15T11:48:59.155604+00:00",
+  "generated": "2026-12-15T14:53:08.314326+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-14T11:48:59.155604+00:00",
+  "window_start": "2026-12-14T14:53:08.314326+00:00",
   "stats": {
-    "events": 62,
+    "events": 49,
     "high": 0,
     "sources_reporting": 14,
     "categories": 7,
-    "records_inserted": 54,
+    "records_inserted": 14,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -28,22 +28,6 @@
         "Energy Storage"
       ],
       "event_id": "c2c4575b0075",
-      "coverage": []
-    },
-    {
-      "title": "US government opens tariff probes into imported batteries, energy storage systems",
-      "url": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-14T12:10:03+00:00",
-      "summary": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027. The post US government opens tariff probes into imported batteries, energy storage systems appeared first on pv magazine Global .",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "10cc7af0dcee",
       "coverage": []
     },
     {
@@ -169,12 +153,27 @@
       ],
       "event_id": "e753c882f604",
       "coverage": []
+    },
+    {
+      "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
+      "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-14T21:36:42+00:00",
+      "summary": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip... » read more The post Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "df4e97c3cffb",
+      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Lebanon and Middle East",
-      "count": 1,
+      "count": 2,
       "high": 0,
       "top": [
         {
@@ -190,6 +189,21 @@
             "Renewable Energy"
           ],
           "event_id": "630ca0c8eeff",
+          "coverage": []
+        },
+        {
+          "title": "SPX Cooling Tech brings Marley cooling solutions to POWERGEN 2027",
+          "url": "https://www.power-eng.com/events/spx-cooling-tech-brings-marley-cooling-solutions-to-powergen-2027",
+          "source": "Power Engineering",
+          "category": "Lebanon and Middle East",
+          "published": "2026-12-15T11:00:00+00:00",
+          "summary": "Jordan Belloli on cooling towers, fluid coolers and plant upgrades, plus a nuclear restart returning 800+ MW to the grid. Visit the SPX team at Booth #2415.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "0576493ffa87",
           "coverage": []
         }
       ],
@@ -208,13 +222,28 @@
           ],
           "event_id": "630ca0c8eeff",
           "coverage": []
+        },
+        {
+          "title": "SPX Cooling Tech brings Marley cooling solutions to POWERGEN 2027",
+          "url": "https://www.power-eng.com/events/spx-cooling-tech-brings-marley-cooling-solutions-to-powergen-2027",
+          "source": "Power Engineering",
+          "category": "Lebanon and Middle East",
+          "published": "2026-12-15T11:00:00+00:00",
+          "summary": "Jordan Belloli on cooling towers, fluid coolers and plant upgrades, plus a nuclear restart returning 800+ MW to the grid. Visit the SPX team at Booth #2415.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "0576493ffa87",
+          "coverage": []
         }
       ],
-      "narrative": "1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: DEWA sets lowest solar-plus-storage LCOE in latest tender for Al Maktoum Solar Park. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: DEWA sets lowest solar-plus-storage LCOE in latest tender for Al Maktoum Solar Park; SPX Cooling Tech brings Marley cooling solutions to POWERGEN 2027. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Systems",
-      "count": 8,
+      "count": 2,
       "high": 0,
       "top": [
         {
@@ -232,120 +261,6 @@
             "Energy Storage"
           ],
           "event_id": "c2c4575b0075",
-          "coverage": []
-        },
-        {
-          "title": "The POWER Interview: Nautilus Solar Exec on the Evolution of DERs",
-          "url": "https://www.powermag.com/the-power-interview-nautilus-solar-exec-on-the-evolution-of-ders/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-14T14:22:09+00:00",
-          "summary": "Distributed energy resources (DERs) continue to grow in importance. Technologies such as rooftop solar, batteries, electric vehicles (EVs) and more are not only helping meet demand for power, they also increasingly are supporting the larger power grid. Community solar providers are helping electricity customers by allowing access to renewable energy to customers who are not […] The post The POWER Interview: Nautilus Solar Exec on the Evolution of DERs appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "58d67e9f54a2",
-          "coverage": []
-        },
-        {
-          "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
-          "url": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-14T13:28:42+00:00",
-          "summary": "The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "652936005a0c",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan",
-          "url": "https://www.powermag.com/chiles-battery-storage-buildout-gains-200m-boost-through-european-investment-bank-loan/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-14T15:55:21+00:00",
-          "summary": "Italy-based multinational energy firm ENEL Group is building more than a gigawatt of new battery storage generation capacity in Chile to help that nation balance its increasingly renewable grid. The European Investment Bank is backing that battery-based approach. The bank’s international development arm, EIB Global, signed a $200 million loan agreement with Enel Chile S.A. […] The post Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan appeared first on POWER Magazine .",
-          "score": 12,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "c2c4575b0075",
-          "coverage": []
-        },
-        {
-          "title": "The POWER Interview: Nautilus Solar Exec on the Evolution of DERs",
-          "url": "https://www.powermag.com/the-power-interview-nautilus-solar-exec-on-the-evolution-of-ders/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-14T14:22:09+00:00",
-          "summary": "Distributed energy resources (DERs) continue to grow in importance. Technologies such as rooftop solar, batteries, electric vehicles (EVs) and more are not only helping meet demand for power, they also increasingly are supporting the larger power grid. Community solar providers are helping electricity customers by allowing access to renewable energy to customers who are not […] The post The POWER Interview: Nautilus Solar Exec on the Evolution of DERs appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "58d67e9f54a2",
-          "coverage": []
-        },
-        {
-          "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
-          "url": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-14T13:28:42+00:00",
-          "summary": "The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "652936005a0c",
-          "coverage": []
-        },
-        {
-          "title": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
-          "url": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-14T14:31:22+00:00",
-          "summary": "A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include “sufficient transition periods” in any new restrictions.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "0ed911ab1e87",
-          "coverage": []
-        },
-        {
-          "title": "What PJM’s capacity auction is telling us about the electricity market: COO Stu Bresler",
-          "url": "https://www.utilitydive.com/news/what-pjms-capacity-auction-is-telling-us-about-electricity-market/876787",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-14T13:03:35+00:00",
-          "summary": "PJM has fallen short of procuring the capacity required to meet its reliability standard in the last two auctions, and we should be prepared for the possibility that this happens again, writes Bresler.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "641ff1626eb9",
           "coverage": []
         },
         {
@@ -363,59 +278,50 @@
           ],
           "event_id": "0188036aaaa6",
           "coverage": []
-        },
-        {
-          "title": "Amperon Expands AI-Powered Forecasting to Natural Gas Market",
-          "url": "https://www.powermag.com/amperon-expands-ai-powered-forecasting-to-natural-gas-market/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-14T13:53:08+00:00",
-          "summary": "Amperon said the company has expanded its work into natural gas demand forecasting. The Houston, Texas-headquartered company, which provides energy forecasting powered by artificial intelligence (AI), said the expansion announced December 14 builds on the group’s work in power markets. Amperon’s forecasts help gas traders, utilities, and power generators anticipate weather-driven swings in demand, plan […] The post Amperon Expands AI-Powered Forecasting to Natural Gas Market appeared first on POWER Magazine .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "0b863bc315bd",
-          "coverage": []
-        },
-        {
-          "title": "Self-Contained Actuators Offer Steam Turbine Owners a Bevy of Benefits",
-          "url": "https://www.powermag.com/self-contained-actuators-offer-steam-turbine-owners-a-bevy-of-benefits/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-14T12:01:32+00:00",
-          "summary": "Many steam turbines still run on mechanical-hydraulic control or early electrohydraulic control (EHC) systems. The people who know how to keep those systems working are leaving the workforce. That leaves plants with complicated, aging equipment and fewer experienced hands to maintain it. Pat Casey, a principal mechanical solutions engineer at Omterra (formerly Siemens Energy), discussed […] The post Self-Contained Actuators Offer Steam Turbine Owners a Bevy of Benefits appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "901ed83bd9dd",
-          "coverage": []
         }
       ],
-      "narrative": "8 distinct power systems developments appeared in this time window. Highest-ranked topics: Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan; The POWER Interview: Nautilus Solar Exec on the Evolution of DERs; Southeast utilities stymie regional transmission planning to boost profits: Complaint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Renewable Energy",
-      "count": 28,
-      "high": 0,
-      "top": [
+      "items": [
         {
-          "title": "US government opens tariff probes into imported batteries, energy storage systems",
-          "url": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-14T12:10:03+00:00",
-          "summary": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027. The post US government opens tariff probes into imported batteries, energy storage systems appeared first on pv magazine Global .",
-          "score": 11,
+          "title": "Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan",
+          "url": "https://www.powermag.com/chiles-battery-storage-buildout-gains-200m-boost-through-european-investment-bank-loan/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-14T15:55:21+00:00",
+          "summary": "Italy-based multinational energy firm ENEL Group is building more than a gigawatt of new battery storage generation capacity in Chile to help that nation balance its increasingly renewable grid. The European Investment Bank is backing that battery-based approach. The bank’s international development arm, EIB Global, signed a $200 million loan agreement with Enel Chile S.A. […] The post Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan appeared first on POWER Magazine .",
+          "score": 12,
           "priority": "Worth watching",
           "interests": [
+            "Power Systems",
             "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "10cc7af0dcee",
+          "event_id": "c2c4575b0075",
           "coverage": []
         },
+        {
+          "title": "From Singularity Induced Bifurcations to Subsynchronous Oscillations in Power Systems With Large Data Center Loads",
+          "url": "https://arxiv.org/abs/2612.22909v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-14T18:51:01+00:00",
+          "summary": "Large data centers are asked to hold their power when the voltage changes. In a phasor model, such constant power loads can lead to a singularity induced bifurcation (SIB), at which an eigenvalue passes through infinity. This paper shows what such an SIB means for the electromagnetic transient (EMT) model. One equation in the admittance of the network at two mirror frequencies gives the SIB and the resonances of the network. At a load bus with capacitance, we prove analytically that the network alone, with a constant power load without delay, has a positive real eigenvalue for every load beyond the SIB of the phasor model. When the dynamics of the network are put back, the SIB becomes a Hopf point under a sign condition and nondegeneracy conditions. In an 11-bus Kundur system and in a 240-bus representation of the western power system, the subsynchronous oscillation of the EMT model is the numerical continuation of this singular Hopf bifurcation, which originates at the SIB of the phas",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Electronics"
+          ],
+          "event_id": "0188036aaaa6",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct power systems developments appeared in this time window. Highest-ranked topics: Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan; From Singularity Induced Bifurcations to Subsynchronous Oscillations in Power Systems With Large Data Center Loads. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Renewable Energy",
+      "count": 20,
+      "high": 0,
+      "top": [
         {
           "title": "Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%",
           "url": "https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/",
@@ -446,25 +352,24 @@
           ],
           "event_id": "777d945ea4e4",
           "coverage": []
+        },
+        {
+          "title": "LONGi to launch Hi-MO X12 in Europe in January",
+          "url": "https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-15T10:00:00+00:00",
+          "summary": "The company’s new module series, which breaks with conventional module design to increase power and efficiency, will make its European debut in Switzerland in January 2027. The post LONGi to launch Hi-MO X12 in Europe in January appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "9c49c7513186",
+          "coverage": []
         }
       ],
       "items": [
-        {
-          "title": "US government opens tariff probes into imported batteries, energy storage systems",
-          "url": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-14T12:10:03+00:00",
-          "summary": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027. The post US government opens tariff probes into imported batteries, energy storage systems appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "10cc7af0dcee",
-          "coverage": []
-        },
         {
           "title": "Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%",
           "url": "https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/",
@@ -545,21 +450,6 @@
           "coverage": []
         },
         {
-          "title": "LONGi’s Hi-MO X12 breaks with conventional module design to increase power and efficiency",
-          "url": "https://www.pv-tech.org/longi-himox12-modules-increase-power-efficiency/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-14T13:00:36+00:00",
-          "summary": "With its new Hi-MO X12 series, LONGi has redesigned two fundamental elements of solar module architecture, delivering up to 20W of additional power.",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "9b1241df5405",
-          "coverage": []
-        },
-        {
           "title": "EU committees back tougher Industrial Accelerator Act for PV, gaps remain",
           "url": "https://www.pv-tech.org/europe-industrial-accelerator-act-solar-tougher-lanuage/",
           "source": "PV Tech",
@@ -622,63 +512,18 @@
           "coverage": []
         },
         {
-          "title": "Rooftop PV study finds snow, frost can reduce winter solar yield by nearly 17%",
-          "url": "https://www.pv-magazine.com/2026/12/14/rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nearly-17",
+          "title": "Irish renewable generators should be compensated for curtailment, finds EU court",
+          "url": "https://www.pv-magazine.com/2026/12/15/irish-renewable-generators-should-be-compensated-for-curtailment-finds-eu-court",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-14T13:51:45+00:00",
-          "summary": "An international research team has used a paired-module approach to quantify snow and frost-related energy losses in southern Norway. Its findings show that the widely used Marion snow loss model systematically overestimates losses, particularly under partial snow coverage. The post Rooftop PV study finds snow, frost can reduce winter solar yield by nearly 17% appeared first on pv magazine Global .",
-          "score": 8,
+          "published": "2026-12-15T13:26:03+00:00",
+          "summary": "The highest court in the European Union found in favor of a group of Irish renewable generators who took a case against the Irish energy regulator, the CRU, over the regulator’s interpretation of Ireland’s curtailment compensation outside the market. Despite the win, it is only a preliminary ruling, and generators might have to wait several more years to be compensated, as Aurora Energy Research’s Alexander Karlsson told pv magazine. The post Irish renewable generators should be compensated for curtailment, finds EU court appeared first on pv magazine Global .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "9ba8f6020003",
-          "coverage": []
-        },
-        {
-          "title": "China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project",
-          "url": "https://www.pv-magazine.com/2026/12/14/china-huaneng-completes-typhoon-resistant-offshore-wind-solar-demonstration-project",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-14T13:30:59+00:00",
-          "summary": "The 600 kW fixed offshore PV installation features 960 bifacial double-glass modules and is expected to generate 800 MWh annually. The system has a design lifetime of at least 25 years and is engineered to withstand wind speeds of up to 183 km/h. The post China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "f14c92c3fa6d",
-          "coverage": []
-        },
-        {
-          "title": "EU awards cross-border tender deals to 500MW solar PV capacity",
-          "url": "https://www.pv-tech.org/eu-awards-cross-border-tender-deals-to-500mw-solar-pv-capacity/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-14T12:45:50+00:00",
-          "summary": "The European Union (EU) has selected seven solar PV projects in Finland and one solar-plus-storage facility in Bulgaria to receive €38.18 million (US$41 million) of funding.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "28a03fa239d4",
-          "coverage": []
-        },
-        {
-          "title": "Greenko begins construction of 1.6 GW pumped storage project in India",
-          "url": "https://www.pv-magazine.com/2026/12/14/greenko-begins-construction-of-its-1-6-gw-pumped-storage-project-in-karnataka",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-14T11:59:29+00:00",
-          "summary": "The 1.6 GW closed-loop pumped storage project, integrated with 1,000 MW of solar and 400 MW of wind power capacity, is targeted for commissioning in 2028. The post Greenko begins construction of 1.6 GW pumped storage project in India appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "f4630868596e",
+          "event_id": "e80d03d0f1da",
           "coverage": []
         },
         {
@@ -710,38 +555,6 @@
             "Renewable Energy"
           ],
           "event_id": "a8397fdfada5",
-          "coverage": []
-        },
-        {
-          "title": "Fire hits Deye inverter factory in China",
-          "url": "https://www.pv-magazine.com/2026/12/14/fire-hits-deye-inverter-factory-in-china",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-14T13:13:05+00:00",
-          "summary": "A fire involving a Deye inverter manufacturing facility and an adjacent packaging factory in eastern China has killed three people and injured 33. The Chinese inverter manufacturer is still assessing the impact on its production capacity and business operations. The post Fire hits Deye inverter factory in China appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "08ac1e394279",
-          "coverage": []
-        },
-        {
-          "title": "How will utility affordability evolve under BAAJA and the evolution of public trust?",
-          "url": "https://www.renewableenergyworld.com/power-grid/how-will-utility-affordability-evolve-under-baaja-and-the-evolution-of-public-trust",
-          "source": "Renewable Energy World",
-          "category": "Renewable Energy",
-          "published": "2026-12-14T12:00:00+00:00",
-          "summary": "The Affordability by Design report argues that utility affordability is not a spend-less problem but is instead an ownership problem.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "be2d07da74f3",
           "coverage": []
         },
         {
@@ -790,18 +603,18 @@
           "coverage": []
         },
         {
-          "title": "Solar recycling looks to the next generation of PV technology",
-          "url": "https://www.pv-tech.org/solar-recycling-looks-to-the-next-generation-of-pv-technology/",
-          "source": "PV Tech",
+          "title": "European Parliament moves to strengthen EU content requirements for renewables auctions",
+          "url": "https://www.pv-magazine.com/2026/12/15/european-parliament-moves-to-strengthen-eu-content-requirements-for-renewables-auctions",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-14T13:49:39+00:00",
-          "summary": "US recycler SPR is exploring solutions to prepare for the recycling challenges posed by emerging perovskite solar technologies.",
-          "score": 6,
+          "published": "2026-12-15T13:54:43+00:00",
+          "summary": "The European Parliament is seeking stricter EU content requirements for renewable energy auctions, covering at least 40% of annual auction volumes or 8 GW per member state. The proposed measures also include the exclusion of high-risk suppliers and tighter conditions on foreign investment in strategic technologies. The post European Parliament moves to strengthen EU content requirements for renewables auctions appeared first on pv magazine Global .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "c4b21e74d27f",
+          "event_id": "17ae82be0fe6",
           "coverage": []
         },
         {
@@ -835,21 +648,6 @@
           "coverage": []
         },
         {
-          "title": "T1 Energy files Section 232 onshoring plan to US Commerce",
-          "url": "https://www.pv-tech.org/t1-energy-files-section-232-onshoring-plan-us-commerce/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-14T14:07:56+00:00",
-          "summary": "Solar module manufacturer T1 Energy has filed a Section 232 onshoring plan application with the US Department of Commerce (DoC).",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "04f923b7eb74",
-          "coverage": []
-        },
-        {
           "title": "No settlement reached as regulators prepare to decide fate of Consumers Energy dam sale",
           "url": "https://www.renewableenergyworld.com/hydro-power/dams-civil-structures/no-settlement-reached-as-regulators-prepare-to-decide-fate-of-consumers-energy-dam-sale",
           "source": "Renewable Energy World",
@@ -876,11 +674,11 @@
           "coverage": []
         }
       ],
-      "narrative": "28 distinct renewable energy developments appeared in this time window. Highest-ranked topics: US government opens tariff probes into imported batteries, energy storage systems; Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "20 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 10,
+      "count": 8,
       "high": 0,
       "top": [
         {
@@ -1039,36 +837,6 @@
           "coverage": []
         },
         {
-          "title": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
-          "url": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-14T11:51:06+00:00",
-          "summary": "Speaking to ESN Premium, Kapil Kane, CEO, Pai Kane Energy, explains why semi-solid LFP batteries could shape India's BESS future.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "e981511ff93d",
-          "coverage": []
-        },
-        {
-          "title": "US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports",
-          "url": "https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-14T12:00:12+00:00",
-          "summary": "The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "2e4781bd8e50",
-          "coverage": []
-        },
-        {
           "title": "Stem Inc doubles down on software strategy despite going concern doubts",
           "url": "https://www.energy-storage.news/stem-inc-doubles-down-on-software-strategy-despite-going-concern-doubts",
           "source": "Energy Storage News",
@@ -1082,7 +850,7 @@
           "coverage": []
         }
       ],
-      "narrative": "10 distinct energy storage developments appeared in this time window. Highest-ranked topics: New York’s largest offshore wind farm is now online; The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: New York’s largest offshore wind farm is now online; The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1090,6 +858,21 @@
       "high": 0,
       "top": [
         {
+          "title": "More on Enphase’s recent IQ SST demo and GaN BDS-supercluster approach",
+          "url": "https://www.powerelectronicsnews.com/more-on-enphases-recent-iq-sst-demo-and-gan-bds-supercluster-approach",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-15T13:00:00+00:00",
+          "summary": "Enphase's Raghu Belur details the 13.8- and 34.5-kV IQ SST demos, 900-V GaN BDS, controls, and manufacturing. The post More on Enphase’s recent IQ SST demo and GaN BDS-supercluster approach appeared first on Power Electronics News .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "82aad8146fcb",
+          "coverage": []
+        },
+        {
           "title": "Power Electronics Course with QSPICE (Episode 22): SCR Operation in AC Circuits",
           "url": "https://www.powerelectronicsnews.com/power-electronics-course-with-qspice-episode-22-scr-operation-in-ac-circuits",
           "source": "Power Electronics News",
@@ -1119,27 +902,26 @@
             "Electronics"
           ],
           "event_id": "f8d75b508779",
-          "coverage": []
-        },
-        {
-          "title": "Motor Control, from Humanoids to Automotive",
-          "url": "https://www.powerelectronicsnews.com/motor-control-from-humanoids-to-automotive",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-14T13:00:00+00:00",
-          "summary": "In this issue, we discuss concepts in motor control, including applications in automotive and humanoid robotics. The post Motor Control, from Humanoids to Automotive appeared first on Power Electronics News .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation",
-            "Power Electronics"
-          ],
-          "event_id": "d6c7e70b0400",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "More on Enphase’s recent IQ SST demo and GaN BDS-supercluster approach",
+          "url": "https://www.powerelectronicsnews.com/more-on-enphases-recent-iq-sst-demo-and-gan-bds-supercluster-approach",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-15T13:00:00+00:00",
+          "summary": "Enphase's Raghu Belur details the 13.8- and 34.5-kV IQ SST demos, 900-V GaN BDS, controls, and manufacturing. The post More on Enphase’s recent IQ SST demo and GaN BDS-supercluster approach appeared first on Power Electronics News .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "82aad8146fcb",
+          "coverage": []
+        },
+        {
           "title": "Power Electronics Course with QSPICE (Episode 22): SCR Operation in AC Circuits",
           "url": "https://www.powerelectronicsnews.com/power-electronics-course-with-qspice-episode-22-scr-operation-in-ac-circuits",
           "source": "Power Electronics News",
@@ -1170,29 +952,13 @@
           ],
           "event_id": "f8d75b508779",
           "coverage": []
-        },
-        {
-          "title": "Motor Control, from Humanoids to Automotive",
-          "url": "https://www.powerelectronicsnews.com/motor-control-from-humanoids-to-automotive",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-14T13:00:00+00:00",
-          "summary": "In this issue, we discuss concepts in motor control, including applications in automotive and humanoid robotics. The post Motor Control, from Humanoids to Automotive appeared first on Power Electronics News .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation",
-            "Power Electronics"
-          ],
-          "event_id": "d6c7e70b0400",
-          "coverage": []
         }
       ],
-      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: Power Electronics Course with QSPICE (Episode 22): SCR Operation in AC Circuits; Vishay Extends Automotive MLCC Voltage Ratings to 3 kV; Motor Control, from Humanoids to Automotive. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: More on Enphase’s recent IQ SST demo and GaN BDS-supercluster approach; Power Electronics Course with QSPICE (Episode 22): SCR Operation in AC Circuits; Vishay Extends Automotive MLCC Voltage Ratings to 3 kV. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 8,
+      "count": 10,
       "high": 0,
       "top": [
         {
@@ -1226,16 +992,16 @@
           "coverage": []
         },
         {
-          "title": "South Holland’s Quantum Ambition: Give the Science Room to Grow",
-          "url": "https://www.eetimes.com/south-hollands-quantum-ambition-give-the-science-room-to-grow",
+          "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
+          "url": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-15T09:39:01+00:00",
-          "summary": "Talent, capital, and shared infrastructure underpin a regional effort to turn quantum research into an industry that matters to the Netherlands and Europe. The post South Holland’s Quantum Ambition: Give the Science Room to Grow appeared first on EE Times .",
+          "published": "2026-12-15T14:28:33+00:00",
+          "summary": "A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global reach and impact on China’s electronics sector. The post Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone” appeared first on EE Times .",
           "score": 7,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "0af7dc7dc0f5",
+          "event_id": "5ba984b9a7d7",
           "coverage": []
         }
       ],
@@ -1271,6 +1037,32 @@
           "coverage": []
         },
         {
+          "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
+          "url": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-15T14:28:33+00:00",
+          "summary": "A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global reach and impact on China’s electronics sector. The post Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone” appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "5ba984b9a7d7",
+          "coverage": []
+        },
+        {
+          "title": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
+          "url": "https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-15T14:18:52+00:00",
+          "summary": "Join this webinar as our expert explores how 3D IC design is evolving toward a more connected, system-level approach. The post Designing What’s Next: Breaking Down Silos for the Future of 3D IC appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "3135f3e50fcb",
+          "coverage": []
+        },
+        {
           "title": "South Holland’s Quantum Ambition: Give the Science Room to Grow",
           "url": "https://www.eetimes.com/south-hollands-quantum-ambition-give-the-science-room-to-grow",
           "source": "EE Times",
@@ -1281,6 +1073,21 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "0af7dc7dc0f5",
+          "coverage": []
+        },
+        {
+          "title": "EU Chips Act 2.0. Targets Demand and Supply Chain Gaps",
+          "url": "https://www.eetimes.com/eu-chips-act-2-0-targets-demand-and-supply-chain-gaps",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-15T13:24:38+00:00",
+          "summary": "As AI shakes up global chip demand, Brussels seeks to address six key industrial gaps while aligning new funding with the 2028 to 2034 EU budget. The post EU Chips Act 2.0. Targets Demand and Supply Chain Gaps appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "8172206f1b55",
           "coverage": []
         },
         {
@@ -1299,61 +1106,48 @@
           "coverage": []
         },
         {
-          "title": "CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices",
-          "url": "https://www.eetimes.com/ces-2027-emass-shows-always-on-edge-ai-for-battery-powered-devices",
+          "title": "The 24-Month Vehicle: Rethinking Automotive Development",
+          "url": "https://www.eetimes.com/the-24-month-vehicle-rethinking-automotive-development",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-14T14:00:00+00:00",
-          "summary": "Battery-powered devices are now expected to see, hear, and sense their surroundings all the time. Smart glasses should respond to a spoken command, a door lock should notice someone approaching, an asset tracker should know the moment a pallet is dropped, and a motor should flag a failing bearing before it stops. For the engineers […] The post CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices appeared first on EE Times .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "3e3d7aac2b07",
-          "coverage": []
-        },
-        {
-          "title": "Arm Challenges x86’s CPU Dominance in the Agentic AI Era",
-          "url": "https://www.eetimes.com/arm-challenges-x86-cpu-dominance-in-the-agentic-ai-era",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-14T13:47:25+00:00",
-          "summary": "Agentic AI is reviving CPU demand in data centers, giving Arm new opportunities to challenge x86 through power efficiency and licensing flexibility. The post Arm Challenges x86’s CPU Dominance in the Agentic AI Era appeared first on EE Times .",
+          "published": "2026-12-15T14:00:00+00:00",
+          "summary": "Discover why automakers are rethinking vehicle development and how virtual-first engineering can accelerate innovation, integration, and time to market. The post The 24-Month Vehicle: Rethinking Automotive Development appeared first on EE Times .",
           "score": 5,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "9df7df1051b3",
+          "event_id": "1181acf48e7b",
           "coverage": []
         },
         {
-          "title": "Dissecting a DisplayLink dock",
-          "url": "https://www.edn.com/dissecting-a-displaylink-dock",
+          "title": "Enhancing your micro’s analog to digital performance",
+          "url": "https://www.edn.com/enhancing-your-micros-analog-to-digital-performance",
           "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-14T13:00:11+00:00",
-          "summary": "The supported output combinations are modest at best, and the system interface is prior-gen. But it's still \"kosher\" for concept validation. The post Dissecting a DisplayLink dock appeared first on EDN .",
-          "score": 4,
+          "published": "2026-12-15T13:00:37+00:00",
+          "summary": "This ADC calibration method avoids the multiplication required and sample selection sensitivity exhibited by standard techniques. The post Enhancing your micro’s analog to digital performance appeared first on EDN .",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "8a03e872caf4",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "8989e6f16b73",
           "coverage": []
         },
         {
-          "title": "Kontron industrial edge AI computer delivers up to 180 TOPS",
-          "url": "https://www.eenewseurope.com/en/kontron-industrial-edge-ai-computer-delivers-up-to-180-tops/",
-          "source": "eeNews Europe",
+          "title": "What to consider before committing to an SoC architecture",
+          "url": "https://www.edn.com/what-to-consider-before-committing-to-an-soc-architecture",
+          "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-14T12:19:49+00:00",
-          "summary": "Kontron has introduced the KBox A-151-PTL, an industrial edge AI computer based on Intel Core Ultra Series 3 processors. Combining up to 16 CPU cores, Intel Xe3 graphics and integrated AI acceleration, the platform delivers up to 180 TOPS of AI performance for computationally intensive industrial applications. For eeNews Europe readers working on embedded computing […] The post Kontron industrial edge AI computer delivers up to 180 TOPS appeared first on eeNews Europe .",
+          "published": "2026-12-15T14:32:17+00:00",
+          "summary": "Connecting IP blocks within an SoC introduces interactions that must be checked for address-mapping and coherence issues. The post What to consider before committing to an SoC architecture appeared first on EDN .",
           "score": 4,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "7f5b14d7d5d2",
+          "event_id": "531dc06ae424",
           "coverage": []
         }
       ],
-      "narrative": "8 distinct electronics developments appeared in this time window. Highest-ranked topics: PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design; PCB Design with KiCad 10: From Schematic to Finished PCB; South Holland’s Quantum Ambition: Give the Science Room to Grow. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design; PCB Design with KiCad 10: From Schematic to Finished PCB; Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1478,7 +1272,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:06.028121+00:00",
+      "last_success": "2026-12-15T14:53:15.827428+00:00",
       "error": ""
     },
     {
@@ -1487,7 +1281,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:18.523191+00:00",
+      "last_success": "2026-12-15T14:53:27.584589+00:00",
       "error": ""
     },
     {
@@ -1496,7 +1290,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:01.603097+00:00",
+      "last_success": "2026-12-15T14:53:10.853044+00:00",
       "error": ""
     },
     {
@@ -1505,7 +1299,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:02.257970+00:00",
+      "last_success": "2026-12-15T14:53:11.671419+00:00",
       "error": ""
     },
     {
@@ -1514,7 +1308,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:02.026229+00:00",
+      "last_success": "2026-12-15T14:53:11.348327+00:00",
       "error": ""
     },
     {
@@ -1523,7 +1317,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:01.310397+00:00",
+      "last_success": "2026-12-15T14:53:10.564891+00:00",
       "error": ""
     },
     {
@@ -1532,7 +1326,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:01.012066+00:00",
+      "last_success": "2026-12-15T14:53:10.381018+00:00",
       "error": ""
     },
     {
@@ -1541,7 +1335,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:05.352741+00:00",
+      "last_success": "2026-12-15T14:53:15.223476+00:00",
       "error": ""
     },
     {
@@ -1550,7 +1344,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-15T11:48:59.619321+00:00",
+      "last_success": "2026-12-15T14:53:08.713900+00:00",
       "error": ""
     },
     {
@@ -1559,7 +1353,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:05.051764+00:00",
+      "last_success": "2026-12-15T14:53:14.803107+00:00",
       "error": ""
     },
     {
@@ -1568,7 +1362,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:04.607022+00:00",
+      "last_success": "2026-12-15T14:53:14.270467+00:00",
       "error": ""
     },
     {
@@ -1577,7 +1371,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:07.346323+00:00",
+      "last_success": "2026-12-15T14:53:17.020629+00:00",
       "error": ""
     },
     {
@@ -1586,7 +1380,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:07.248554+00:00",
+      "last_success": "2026-12-15T14:53:16.883115+00:00",
       "error": ""
     },
     {
@@ -1595,7 +1389,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:01.826172+00:00",
+      "last_success": "2026-12-15T14:53:11.100852+00:00",
       "error": ""
     },
     {
@@ -1604,7 +1398,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:11.762176+00:00",
+      "last_success": "2026-12-15T14:53:20.784209+00:00",
       "error": ""
     },
     {
@@ -1613,7 +1407,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:48:59.868710+00:00",
+      "last_success": "2026-12-15T14:53:08.998155+00:00",
       "error": ""
     },
     {
@@ -1622,7 +1416,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:08.187252+00:00",
+      "last_success": "2026-12-15T14:53:17.408073+00:00",
       "error": ""
     },
     {
@@ -1631,7 +1425,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:05.352725+00:00",
+      "last_success": "2026-12-15T14:53:15.223467+00:00",
       "error": ""
     },
     {
@@ -1640,7 +1434,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:04.083234+00:00",
+      "last_success": "2026-12-15T14:53:13.564065+00:00",
       "error": ""
     },
     {
@@ -1649,7 +1443,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:00.262506+00:00",
+      "last_success": "2026-12-15T14:53:09.616728+00:00",
       "error": ""
     },
     {
@@ -1658,7 +1452,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:15.117935+00:00",
+      "last_success": "2026-12-15T14:53:24.113632+00:00",
       "error": ""
     },
     {
@@ -1667,7 +1461,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:03.505347+00:00",
+      "last_success": "2026-12-15T14:53:12.815903+00:00",
       "error": ""
     },
     {
@@ -1676,7 +1470,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:00.761173+00:00",
+      "last_success": "2026-12-15T14:53:10.037136+00:00",
       "error": ""
     },
     {
@@ -1685,7 +1479,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:06.646808+00:00",
+      "last_success": "2026-12-15T14:53:16.577012+00:00",
       "error": ""
     },
     {
@@ -1694,7 +1488,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:48:59.740198+00:00",
+      "last_success": "2026-12-15T14:53:08.782405+00:00",
       "error": ""
     },
     {
@@ -1703,7 +1497,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:00.554077+00:00",
+      "last_success": "2026-12-15T14:53:09.890936+00:00",
       "error": ""
     },
     {
@@ -1712,7 +1506,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:03.789207+00:00",
+      "last_success": "2026-12-15T14:53:13.224373+00:00",
       "error": ""
     },
     {
@@ -1721,7 +1515,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:06.469814+00:00",
+      "last_success": "2026-12-15T14:53:16.455377+00:00",
       "error": ""
     },
     {
@@ -1730,7 +1524,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:05.351870+00:00",
+      "last_success": "2026-12-15T14:53:15.222650+00:00",
       "error": ""
     },
     {
@@ -1739,7 +1533,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:00.158964+00:00",
+      "last_success": "2026-12-15T14:53:09.419281+00:00",
       "error": ""
     },
     {
@@ -1748,7 +1542,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T11:49:04.325292+00:00",
+      "last_success": "2026-12-15T14:53:13.872763+00:00",
       "error": ""
     },
     {
@@ -1756,9 +1550,18 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 28,
+      "failures": 29,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
+    },
+    {
+      "source": "arXiv Signal Processing",
+      "kind": "feed",
+      "status": "error",
+      "count": 0,
+      "failures": 2,
+      "last_success": "2026-12-15T00:23:42.744392+00:00",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
     {
       "source": "AGBI",
@@ -1795,18 +1598,9 @@
       "failures": 1,
       "last_success": null,
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
-    },
-    {
-      "source": "arXiv Signal Processing",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-15T00:23:42.744392+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Energy Storage (2), Power Systems (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Energy Storage (2), Power Systems (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-15",
     "stories": [
