@@ -1,20 +1,26 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-15T14:53:08.314326+00:00  
+**Generated:** 2026-12-15T22:17:22.413129+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 49 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 55 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Energy Storage (2), Power Systems (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Electronics (2), Energy Storage (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
-### [Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan](https://www.powermag.com/chiles-battery-storage-buildout-gains-200m-boost-through-european-investment-bank-loan/)
+### [Africa to add over 1.5 GW of batteries in 2026](https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026)
 
-**Power Systems · Worth watching · Score 12 · POWER Magazine**
+**Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
 
-Italy-based multinational energy firm ENEL Group is building more than a gigawatt of new battery storage generation capacity in Chile to help that nation balance its increasingly renewable grid. The European Investment Bank is backing that battery-based approach. The bank’s international development
+Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment expands into new markets across the continent. The post Africa to add over 1.5 GW of batteries in 2026 app
+
+### [Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs](https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts)
+
+**Electronics · Worth watching · Score 11 · EE Times**
+
+Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .
 
 ### [Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%](https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/)
 
@@ -64,21 +70,15 @@ Finnish researchers have found that vertical east-west bifacial PV systems can i
 
 AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .
 
-### [Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)](https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable
-
 ## Lebanon and Middle East — 2 distinct findings, 0 high-signal
 
-2 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: DEWA sets lowest solar-plus-storage LCOE in latest tender for Al Maktoum Solar Park; SPX Cooling Tech brings Marley cooling solutions to POWERGEN 2027. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Africa to add over 1.5 GW of batteries in 2026; SPX Cooling Tech brings Marley cooling solutions to POWERGEN 2027. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [DEWA sets lowest solar-plus-storage LCOE in latest tender for Al Maktoum Solar Park](https://www.pv-tech.org/dewa-lowest-solar-plus-storage-lcoe-latest-tender/)
+### [Africa to add over 1.5 GW of batteries in 2026](https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026)
 
-**Lebanon and Middle East · Other developments · Score 9 · PV Tech**
+**Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
 
-The Dubai Electricity & Water Authority (DEWA) has awarded the lowest LCOE for a solar-plus-storage project at 2.485 US cents per kWh.
+Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment expands into new markets across the continent. The post Africa to add over 1.5 GW of batteries in 2026 app
 
 ### [SPX Cooling Tech brings Marley cooling solutions to POWERGEN 2027](https://www.power-eng.com/events/spx-cooling-tech-brings-marley-cooling-solutions-to-powergen-2027)
 
@@ -86,25 +86,31 @@ The Dubai Electricity & Water Authority (DEWA) has awarded the lowest LCOE for a
 
 Jordan Belloli on cooling towers, fluid coolers and plant upgrades, plus a nuclear restart returning 800+ MW to the grid. Visit the SPX team at Booth #2415.
 
-## Power Systems — 2 distinct findings, 0 high-signal
+## Power Systems — 7 distinct findings, 0 high-signal
 
-2 distinct power systems developments appeared in this time window. Highest-ranked topics: Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan; From Singularity Induced Bifurcations to Subsynchronous Oscillations in Power Systems With Large Data Center Loads. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct power systems developments appeared in this time window. Highest-ranked topics: What a hydrogen storage project taught us about community engagement: Kit Carson CEO; Standard Solar Acquires Virginia Community Solar Project from Apex; How the permitting law creates opportunity and risk for electric utilities. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan](https://www.powermag.com/chiles-battery-storage-buildout-gains-200m-boost-through-european-investment-bank-loan/)
+### [What a hydrogen storage project taught us about community engagement: Kit Carson CEO](https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508)
 
-**Power Systems · Worth watching · Score 12 · POWER Magazine**
+**Power Systems · Other developments · Score 8 · Utility Dive**
 
-Italy-based multinational energy firm ENEL Group is building more than a gigawatt of new battery storage generation capacity in Chile to help that nation balance its increasingly renewable grid. The European Investment Bank is backing that battery-based approach. The bank’s international development
+Utilities have a responsibility to not only address specific questions but to understand the concerns behind them, writes Kit Carson Electric Cooperative CEO Luis A. Reyes Jr. A technically accurate presentation can still fall short.
 
-### [From Singularity Induced Bifurcations to Subsynchronous Oscillations in Power Systems With Large Data Center Loads](https://arxiv.org/abs/2612.22909v1)
+### [Standard Solar Acquires Virginia Community Solar Project from Apex](https://www.powermag.com/standard-solar-acquires-virginia-community-solar-project-from-apex/)
 
-**Power Systems · Other developments · Score 5 · arXiv Search: Power Systems**
+**Power Systems · Other developments · Score 8 · POWER Magazine**
 
-Large data centers are asked to hold their power when the voltage changes. In a phasor model, such constant power loads can lead to a singularity induced bifurcation (SIB), at which an eigenvalue passes through infinity. This paper shows what such an SIB means for the electromagnetic transient (EMT)
+Maryland-headquartered Standard Solar, a developer, owner and operator of commercial and community solar assets, announced the acquisition of a 6.7-MW community solar project in Chesapeake, Virginia, from Apex Clean Energy. Standard Solar on Tuesday said the acquisition strengthens the company’s pre
 
-## Renewable Energy — 20 distinct findings, 0 high-signal
+### [How the permitting law creates opportunity and risk for electric utilities](https://www.utilitydive.com/news/how-the-permitting-law-creates-opportunity-and-risk-for-electric-utilities/877355)
 
-20 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Power Systems · Other developments · Score 8 · Utility Dive**
+
+Reforms could speed project construction, but utilities must ensure they are “not running so fast that they don't have clear traceability of the benefit and value of particular projects,” one expert said. “It's a new way of operating.”
+
+## Renewable Energy — 22 distinct findings, 0 high-signal
+
+22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%](https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/)
 
@@ -124,9 +130,9 @@ The South Korean government says a standards committee is reviewing 71 changes t
 
 The company’s new module series, which breaks with conventional module design to increase power and efficiency, will make its European debut in Switzerland in January 2027. The post LONGi to launch Hi-MO X12 in Europe in January appeared first on pv magazine Global .
 
-## Energy Storage — 8 distinct findings, 0 high-signal
+## Energy Storage — 9 distinct findings, 0 high-signal
 
-8 distinct energy storage developments appeared in this time window. Highest-ranked topics: New York’s largest offshore wind farm is now online; The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct energy storage developments appeared in this time window. Highest-ranked topics: New York’s largest offshore wind farm is now online; The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [New York’s largest offshore wind farm is now online](https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online)
 
@@ -146,9 +152,9 @@ As the UK BESS market matures, the gap between investment assumptions and market
 
 Developer-operator Aypa Power has received approval for its 1,150MW/9,200MWh Euismod Energy Storage Project in Kern County, California, US.
 
-## Power Electronics — 3 distinct findings, 0 high-signal
+## Power Electronics — 2 distinct findings, 0 high-signal
 
-3 distinct power electronics developments appeared in this time window. Highest-ranked topics: More on Enphase’s recent IQ SST demo and GaN BDS-supercluster approach; Power Electronics Course with QSPICE (Episode 22): SCR Operation in AC Circuits; Vishay Extends Automotive MLCC Voltage Ratings to 3 kV. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct power electronics developments appeared in this time window. Highest-ranked topics: More on Enphase’s recent IQ SST demo and GaN BDS-supercluster approach; Power Electronics Course with QSPICE (Episode 22): SCR Operation in AC Circuits. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [More on Enphase’s recent IQ SST demo and GaN BDS-supercluster approach](https://www.powerelectronicsnews.com/more-on-enphases-recent-iq-sst-demo-and-gan-bds-supercluster-approach)
 
@@ -162,15 +168,15 @@ Enphase's Raghu Belur details the 13.8- and 34.5-kV IQ SST demos, 900-V GaN BDS,
 
 After examining SCR operation in DC circuits, this installment of the course turns our attention to AC-powered systems, one of the main application areas for... The post Power Electronics Course with QSPICE (Episode 22): SCR Operation in AC Circuits appeared first on Power Electronics News .
 
-### [Vishay Extends Automotive MLCC Voltage Ratings to 3 kV](https://www.powerelectronicsnews.com/vishay-extends-automotive-mlcc-voltage-ratings-to-3-kv)
+## Electronics — 11 distinct findings, 0 high-signal
 
-**Power Electronics · Other developments · Score 6 · Power Electronics News**
+11 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design; PCB Design with KiCad 10: From Schematic to Finished PCB. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Vishay expands its AEC-Q200-qualified GA….31G series with C0G and X7R MLCCs rated up to 3 kV for EV power electronics. The post Vishay Extends Automotive MLCC Voltage Ratings to 3 kV appeared first on Power Electronics News .
+### [Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs](https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts)
 
-## Electronics — 10 distinct findings, 0 high-signal
+**Electronics · Worth watching · Score 11 · EE Times**
 
-10 distinct electronics developments appeared in this time window. Highest-ranked topics: PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design; PCB Design with KiCad 10: From Schematic to Finished PCB; Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .
 
 ### [PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design](https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design)
 
@@ -184,33 +190,21 @@ AI data centers are pushing SiC, GaN, and 800 V architectures into India’s pow
 
 ​Designing a circuit is one thing. Turning it into a printed circuit board (PCB) that can be manufactured and assembled is another. Where should you place your components? How wide should your copper tracks be? And what do you need to check before sending your design to a PCB manufacturer? Peter Dal
 
-### [Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”](https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone)
+## Semiconductors — 2 distinct findings, 0 high-signal
 
-**Electronics · Other developments · Score 7 · EE Times**
-
-A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global reach and impact on China’s electronics sector. The post Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone” appeared first on EE Times .
-
-## Semiconductors — 4 distinct findings, 0 high-signal
-
-4 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale); Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL); Chip Industry Technical Paper Roundup: Dec. 15. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)](https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable
-
-### [Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)](https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Researchers at The University of Texas at Austin and Tokyo Electron published “Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon.” Abstract excerpt “Here, we show that plasma-enhanced growth with borazine at 25 °C produces stoichiometric a-BN f
+2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Technical Paper Roundup: Dec. 15; What Comes After AXI Bridges. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Chip Industry Technical Paper Roundup: Dec. 15](https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15)
 
 **Semiconductors · Other developments · Score 7 · Semiconductor Engineering**
 
 Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF for LLM inference; faster processing-using-DRAM; microLED chiplet self-assembly; GPU hardware side channels. The post Chip Industry Technical Paper Roundup: Dec. 15 appeared first on Semicondu
+
+### [What Comes After AXI Bridges](https://semiengineering.com/what-comes-after-axi-bridges)
+
+**Semiconductors · Other developments · Score 6 · Semiconductor Engineering**
+
+Simplifying and speeding up data movement in multi-die assemblies. The post What Comes After AXI Bridges appeared first on Semiconductor Engineering .
 
 ---
 
