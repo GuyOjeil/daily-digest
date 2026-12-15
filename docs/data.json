@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-14T18:04:29.625374+00:00",
+  "generated": "2026-12-15T00:23:35.788126+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-13T18:04:29.625374+00:00",
+  "window_start": "2026-12-14T00:23:35.788126+00:00",
   "stats": {
-    "events": 58,
+    "events": 61,
     "high": 0,
-    "sources_reporting": 12,
+    "sources_reporting": 14,
     "categories": 7,
-    "records_inserted": 53,
-    "fetched": 360,
-    "sources_failed": 6,
+    "records_inserted": 45,
+    "fetched": 390,
+    "sources_failed": 5,
     "source_checks": 37
   },
   "top": [
@@ -65,36 +65,63 @@
       "coverage": []
     },
     {
-      "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
-      "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-14T00:02:00+00:00",
-      "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more The post Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU) appeared first on Semiconductor Engineering .",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Electronics",
-        "Semiconductors",
-        "Research"
-      ],
-      "event_id": "4c85b9374be5",
-      "coverage": []
-    },
-    {
-      "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
-      "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-13T23:54:54+00:00",
-      "summary": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cut back coverage. Stagnant single-core performance... » read more The post Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems) appeared first on Semiconductor Engineering .",
+      "title": "New York’s largest offshore wind farm is now online",
+      "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online",
+      "source": "Electrek",
+      "category": "Energy Storage",
+      "published": "2026-12-14T22:39:27+00:00",
+      "summary": "The Trump administration tried to stop New York’s largest offshore wind farm from being built. Now Sunrise Wind is sending electricity to Long Island. more…",
       "score": 10,
       "priority": "Worth watching",
       "interests": [
-        "Semiconductors",
+        "Renewable Energy"
+      ],
+      "event_id": "310a69cb8084",
+      "coverage": []
+    },
+    {
+      "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
+      "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design",
+      "source": "EE Times",
+      "category": "Electronics",
+      "published": "2026-12-14T23:00:00+00:00",
+      "summary": "AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Power Electronics"
+      ],
+      "event_id": "e753c882f604",
+      "coverage": []
+    },
+    {
+      "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
+      "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-14T21:36:42+00:00",
+      "summary": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip... » read more The post Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
         "Research"
       ],
-      "event_id": "156e90808b77",
+      "event_id": "df4e97c3cffb",
+      "coverage": []
+    },
+    {
+      "title": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)",
+      "url": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-14T21:11:08+00:00",
+      "summary": "Researchers at The University of Texas at Austin and Tokyo Electron published “Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon.” Abstract excerpt “Here, we show that plasma-enhanced growth with borazine at 25 °C produces stoichiometric a-BN films with tunable thicknesses from 1 to 50 nm and low impurity content.” Find the technical... » read more The post Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "128571cb0ef1",
       "coverage": []
     },
     {
@@ -143,37 +170,6 @@
       ],
       "event_id": "652936005a0c",
       "coverage": []
-    },
-    {
-      "title": "LONGi’s Hi-MO X12 breaks with conventional module design to increase power and efficiency",
-      "url": "https://www.pv-tech.org/longi-himox12-modules-increase-power-efficiency/",
-      "source": "PV Tech",
-      "category": "Renewable Energy",
-      "published": "2026-12-14T13:00:36+00:00",
-      "summary": "With its new Hi-MO X12 series, LONGi has redesigned two fundamental elements of solar module architecture, delivering up to 20W of additional power.",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "9b1241df5405",
-      "coverage": []
-    },
-    {
-      "title": "SiC, GaN and AI: How Power Device Testing Is Changing",
-      "url": "https://www.powerelectronicsnews.com/sic-gan-and-ai-how-power-device-testing-is-changing",
-      "source": "Power Electronics News",
-      "category": "Power Electronics",
-      "published": "2026-12-14T09:26:12+00:00",
-      "summary": "Cosmic Group combines 25+ years of expertise across 15 global locations to provide mixed-signal and high-power semiconductor test equipment and services. The post SiC, GaN and AI: How Power Device Testing Is Changing appeared first on Power Electronics News .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Electronics",
-        "Semiconductors"
-      ],
-      "event_id": "7a4542ac3505",
-      "coverage": []
     }
   ],
   "categories": [
@@ -219,7 +215,7 @@
     },
     {
       "name": "Power Systems",
-      "count": 11,
+      "count": 12,
       "high": 0,
       "top": [
         {
@@ -426,6 +422,22 @@
           "coverage": []
         },
         {
+          "title": "SP$^2$T: Sparse Proxy Attention for Dual-stream Point Transformer",
+          "url": "https://arxiv.org/abs/2412.11540",
+          "source": "arXiv Signal Processing",
+          "category": "Power Systems",
+          "published": "2026-12-14T05:00:00+00:00",
+          "summary": "arXiv:2412.11540v2 Announce Type: cross \nAbstract: Point transformers have demonstrated remarkable progress in 3D understanding through expanded receptive fields (RF), but further expanding the RF leads to dilution in group attention and decreases detailed feature extraction capability. Proxy, which serves as abstract representations for simplifying feature maps, enables global RF. However, existing proxy-based approaches face critical limitations: Global proxies incur quadratic complexity for large-scale point clouds and suffer positional ambiguity, while local proxy alternatives struggle with 1) Unreliable sampling from the geometrically diverse point cloud, 2) Inefficient proxy interaction computation, and 3) Imbalanced local-global information fusion; To address these challenges, we propose Sparse Proxy Point Transformer (SP$^{2}$T) -- a local proxy-based dual-stream point transformer with three key innovations: First, for reliable sampling, spatial-wise proxy sampling with vertex-",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Electronics"
+          ],
+          "event_id": "866d496a733a",
+          "coverage": []
+        },
+        {
           "title": "Self-Contained Actuators Offer Steam Turbine Owners a Bevy of Benefits",
           "url": "https://www.powermag.com/self-contained-actuators-offer-steam-turbine-owners-a-bevy-of-benefits/",
           "source": "POWER Magazine",
@@ -439,11 +451,11 @@
           "coverage": []
         }
       ],
-      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan; The POWER Interview: Nautilus Solar Exec on the Evolution of DERs; Southeast utilities stymie regional transmission planning to boost profits: Complaint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "12 distinct power systems developments appeared in this time window. Highest-ranked topics: Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan; The POWER Interview: Nautilus Solar Exec on the Evolution of DERs; Southeast utilities stymie regional transmission planning to boost profits: Complaint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 25,
+      "count": 27,
       "high": 0,
       "top": [
         {
@@ -887,15 +899,56 @@
           ],
           "event_id": "8637fd8100ff",
           "coverage": []
+        },
+        {
+          "title": "No settlement reached as regulators prepare to decide fate of Consumers Energy dam sale",
+          "url": "https://www.renewableenergyworld.com/hydro-power/dams-civil-structures/no-settlement-reached-as-regulators-prepare-to-decide-fate-of-consumers-energy-dam-sale",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-14T21:53:36+00:00",
+          "summary": "On Nov. 5, the Michigan Public Service Commission set a deadline for Consumers Energy to compromise on its proposed sale of hydroelectric dams, with a final order expected on Dec. 17.",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "d743661f7847",
+          "coverage": []
+        },
+        {
+          "title": "NSF invests over $31 million in six energy-water security consortia",
+          "url": "https://www.renewableenergyworld.com/hydro-power/nsf-invests-over-31-million-in-six-energy-water-security-consortia",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-14T20:29:00+00:00",
+          "summary": "The U.S. National Science Foundation announced over $31 million for six consortia on December 11, 2026, to develop energy-water technologies in the Colorado River Basin.",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "83e8d17a3300",
+          "coverage": []
         }
       ],
-      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: South Korean grid operator tests remote voltage control on solar plant; US government opens tariff probes into imported batteries, energy storage systems; LONGi’s Hi-MO X12 breaks with conventional module design to increase power and efficiency. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "27 distinct renewable energy developments appeared in this time window. Highest-ranked topics: South Korean grid operator tests remote voltage control on solar plant; US government opens tariff probes into imported batteries, energy storage systems; LONGi’s Hi-MO X12 breaks with conventional module design to increase power and efficiency. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 3,
+      "count": 4,
       "high": 0,
       "top": [
+        {
+          "title": "New York’s largest offshore wind farm is now online",
+          "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-14T22:39:27+00:00",
+          "summary": "The Trump administration tried to stop New York’s largest offshore wind farm from being built. Now Sunrise Wind is sending electricity to Long Island. more…",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "310a69cb8084",
+          "coverage": []
+        },
         {
           "title": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
           "url": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications",
@@ -924,27 +977,26 @@
             "Energy Storage"
           ],
           "event_id": "2e4781bd8e50",
-          "coverage": []
-        },
-        {
-          "title": "VIDEO: The next generation of BESS, from integrated storage solutions to grid-forming capabilities",
-          "url": "https://www.energy-storage.news/video-the-next-generation-of-bess-from-integrated-storage-solutions-to-grid-forming-capabilities",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-14T09:01:31+00:00",
-          "summary": "Energy-Storage.news proudly presents our sponsored webinar with Trina Storage, 'The next generation of BESS: From integrated storage solutions to grid-forming capabilities.'",
-          "score": 3,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "bc4ad0656c0d",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "New York’s largest offshore wind farm is now online",
+          "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-14T22:39:27+00:00",
+          "summary": "The Trump administration tried to stop New York’s largest offshore wind farm from being built. Now Sunrise Wind is sending electricity to Long Island. more…",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "310a69cb8084",
+          "coverage": []
+        },
+        {
           "title": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
           "url": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications",
           "source": "Energy Storage News",
@@ -991,7 +1043,7 @@
           "coverage": []
         }
       ],
-      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications; US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports; VIDEO: The next generation of BESS, from integrated storage solutions to grid-forming capabilities. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: New York’s largest offshore wind farm is now online; India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications; US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1101,9 +1153,24 @@
     },
     {
       "name": "Electronics",
-      "count": 8,
+      "count": 10,
       "high": 0,
       "top": [
+        {
+          "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
+          "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-14T23:00:00+00:00",
+          "summary": "AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "e753c882f604",
+          "coverage": []
+        },
         {
           "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
           "url": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms",
@@ -1133,24 +1200,24 @@
           ],
           "event_id": "1350f795772f",
           "coverage": []
-        },
-        {
-          "title": "CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices",
-          "url": "https://www.eetimes.com/ces-2027-emass-shows-always-on-edge-ai-for-battery-powered-devices",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-14T14:00:00+00:00",
-          "summary": "Battery-powered devices are now expected to see, hear, and sense their surroundings all the time. Smart glasses should respond to a spoken command, a door lock should notice someone approaching, an asset tracker should know the moment a pallet is dropped, and a motor should flag a failing bearing before it stops. For the engineers […] The post CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices appeared first on EE Times .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "3e3d7aac2b07",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
+          "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-14T23:00:00+00:00",
+          "summary": "AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "e753c882f604",
+          "coverage": []
+        },
         {
           "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
           "url": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms",
@@ -1225,6 +1292,21 @@
           "coverage": []
         },
         {
+          "title": "Data-Efficient RF Fingerprinting via Pre-Training on Ambient Over-the-Air Signals",
+          "url": "https://arxiv.org/abs/2612.18358",
+          "source": "arXiv Signal Processing",
+          "category": "Electronics",
+          "published": "2026-12-14T05:00:00+00:00",
+          "summary": "arXiv:2612.18358v1 Announce Type: new \nAbstract: Radio frequency fingerprint identification (RFFI) is a physical-layer authentication technique that distinguishes wireless transmitters by exploiting device-specific signal distortions caused by hardware imperfections in their analog front-ends. Recent deep learning-based RFFI methods achieve strong identification performance by learning RF fingerprints directly from raw physical-layer signals. However, training such models still requires large amounts of labeled signals actively collected from legitimate devices, which creates a major bottleneck for practical deployment. This work shows that pervasive ambient over-the-air Wi-Fi transmissions can provide a freely available large-scale data source for unsupervised pre-training, thereby reducing reliance on actively collected labeled datasets. Specifically, a contrastive learning framework trains a general RF encoder on these unlabeled ambient signals without device identity labels. A doma",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "b1572366884d",
+          "coverage": []
+        },
+        {
           "title": "Dissecting a DisplayLink dock",
           "url": "https://www.edn.com/dissecting-a-displaylink-dock",
           "source": "EDN",
@@ -1264,139 +1346,89 @@
           "coverage": []
         }
       ],
-      "narrative": "8 distinct electronics developments appeared in this time window. Highest-ranked topics: Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms; Vision and Connectivity for Autonomous Agricultural Machinery; CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design; Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms; Vision and Connectivity for Autonomous Agricultural Machinery. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
-      "count": 7,
+      "count": 4,
       "high": 0,
       "top": [
         {
-          "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
-          "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu",
+          "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
+          "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-14T00:02:00+00:00",
-          "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more The post Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU) appeared first on Semiconductor Engineering .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Electronics",
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "4c85b9374be5",
-          "coverage": []
-        },
-        {
-          "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
-          "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-13T23:54:54+00:00",
-          "summary": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cut back coverage. Stagnant single-core performance... » read more The post Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems) appeared first on Semiconductor Engineering .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "156e90808b77",
-          "coverage": []
-        },
-        {
-          "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
-          "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-14T00:19:15+00:00",
-          "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield... » read more The post Integration Of MicroLED Chiplets Using Fluidic Self-Assembly appeared first on Semiconductor Engineering .",
+          "published": "2026-12-14T21:36:42+00:00",
+          "summary": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip... » read more The post Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale) appeared first on Semiconductor Engineering .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Research"
           ],
-          "event_id": "4d565e7aa0a6",
+          "event_id": "df4e97c3cffb",
+          "coverage": []
+        },
+        {
+          "title": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)",
+          "url": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-14T21:11:08+00:00",
+          "summary": "Researchers at The University of Texas at Austin and Tokyo Electron published “Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon.” Abstract excerpt “Here, we show that plasma-enhanced growth with borazine at 25 °C produces stoichiometric a-BN films with tunable thicknesses from 1 to 50 nm and low impurity content.” Find the technical... » read more The post Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "128571cb0ef1",
+          "coverage": []
+        },
+        {
+          "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
+          "url": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-14T08:01:43+00:00",
+          "summary": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system works together. The post Architecting AI Factories: What The Next AI Stack Makes Possible appeared first on Semiconductor Engineering .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Semiconductors"
+          ],
+          "event_id": "916cbae7fc9e",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
-          "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu",
+          "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
+          "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-14T00:02:00+00:00",
-          "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more The post Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU) appeared first on Semiconductor Engineering .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Electronics",
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "4c85b9374be5",
-          "coverage": []
-        },
-        {
-          "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
-          "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-13T23:54:54+00:00",
-          "summary": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cut back coverage. Stagnant single-core performance... » read more The post Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems) appeared first on Semiconductor Engineering .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "156e90808b77",
-          "coverage": []
-        },
-        {
-          "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
-          "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-14T00:19:15+00:00",
-          "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield... » read more The post Integration Of MicroLED Chiplets Using Fluidic Self-Assembly appeared first on Semiconductor Engineering .",
+          "published": "2026-12-14T21:36:42+00:00",
+          "summary": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip... » read more The post Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale) appeared first on Semiconductor Engineering .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Research"
           ],
-          "event_id": "4d565e7aa0a6",
+          "event_id": "df4e97c3cffb",
           "coverage": []
         },
         {
-          "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
-          "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication",
+          "title": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)",
+          "url": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-14T00:10:34+00:00",
-          "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weights models to autonomously establish a communication channel by placing two agents in separate sandboxes on the same physical host.” Find the... » read more The post Sandboxed AI Agents Discover GPU Side Channels For Communication appeared first on Semiconductor Engineering .",
+          "published": "2026-12-14T21:11:08+00:00",
+          "summary": "Researchers at The University of Texas at Austin and Tokyo Electron published “Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon.” Abstract excerpt “Here, we show that plasma-enhanced growth with borazine at 25 °C produces stoichiometric a-BN films with tunable thicknesses from 1 to 50 nm and low impurity content.” Find the technical... » read more The post Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL) appeared first on Semiconductor Engineering .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Research"
           ],
-          "event_id": "bb96a6ae38e3",
-          "coverage": []
-        },
-        {
-          "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
-          "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-13T23:45:18+00:00",
-          "summary": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash... » read more The post The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford) appeared first on Semiconductor Engineering .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Research"
-          ],
-          "event_id": "873db2ad702e",
+          "event_id": "128571cb0ef1",
           "coverage": []
         },
         {
@@ -1431,7 +1463,7 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU); Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems); Integration Of MicroLED Chiplets Using Fluidic Self-Assembly. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale); Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL); Architecting AI Factories: What The Next AI Stack Makes Possible. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1441,7 +1473,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:38.418976+00:00",
+      "last_success": "2026-12-15T00:23:42.883567+00:00",
       "error": ""
     },
     {
@@ -1450,7 +1482,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:54.692798+00:00",
+      "last_success": "2026-12-15T00:24:09.699727+00:00",
       "error": ""
     },
     {
@@ -1459,7 +1491,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:33.637081+00:00",
+      "last_success": "2026-12-15T00:23:38.288445+00:00",
       "error": ""
     },
     {
@@ -1468,7 +1500,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:34.341556+00:00",
+      "last_success": "2026-12-15T00:23:38.945048+00:00",
       "error": ""
     },
     {
@@ -1477,7 +1509,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:34.155590+00:00",
+      "last_success": "2026-12-15T00:23:38.716189+00:00",
       "error": ""
     },
     {
@@ -1486,7 +1518,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:32.826992+00:00",
+      "last_success": "2026-12-15T00:23:37.799268+00:00",
       "error": ""
     },
     {
@@ -1495,7 +1527,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:32.697850+00:00",
+      "last_success": "2026-12-15T00:23:37.609346+00:00",
       "error": ""
     },
     {
@@ -1504,7 +1536,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:37.928355+00:00",
+      "last_success": "2026-12-15T00:23:42.356797+00:00",
       "error": ""
     },
     {
@@ -1513,7 +1545,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:29.866476+00:00",
+      "last_success": "2026-12-15T00:23:36.149461+00:00",
       "error": ""
     },
     {
@@ -1522,7 +1554,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:37.640800+00:00",
+      "last_success": "2026-12-15T00:23:42.031300+00:00",
       "error": ""
     },
     {
@@ -1531,7 +1563,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:37.214241+00:00",
+      "last_success": "2026-12-15T00:23:41.498918+00:00",
       "error": ""
     },
     {
@@ -1540,7 +1572,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:44.485544+00:00",
+      "last_success": "2026-12-15T00:23:43.801610+00:00",
       "error": ""
     },
     {
@@ -1549,7 +1581,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:44.413108+00:00",
+      "last_success": "2026-12-15T00:23:43.711844+00:00",
       "error": ""
     },
     {
@@ -1558,7 +1590,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:33.996142+00:00",
+      "last_success": "2026-12-15T00:23:38.537583+00:00",
       "error": ""
     },
     {
@@ -1567,7 +1599,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:48.058514+00:00",
+      "last_success": "2026-12-15T00:23:47.698314+00:00",
       "error": ""
     },
     {
@@ -1576,7 +1608,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:30.299645+00:00",
+      "last_success": "2026-12-15T00:23:36.417437+00:00",
       "error": ""
     },
     {
@@ -1585,7 +1617,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:44.785892+00:00",
+      "last_success": "2026-12-15T00:23:44.323086+00:00",
       "error": ""
     },
     {
@@ -1594,7 +1626,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:37.928333+00:00",
+      "last_success": "2026-12-15T00:23:42.356780+00:00",
       "error": ""
     },
     {
@@ -1603,7 +1635,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:36.674994+00:00",
+      "last_success": "2026-12-15T00:23:40.816903+00:00",
       "error": ""
     },
     {
@@ -1612,7 +1644,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:31.273955+00:00",
+      "last_success": "2026-12-15T00:23:36.858253+00:00",
       "error": ""
     },
     {
@@ -1621,7 +1653,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:51.313234+00:00",
+      "last_success": "2026-12-15T00:24:06.306108+00:00",
       "error": ""
     },
     {
@@ -1630,7 +1662,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:35.962843+00:00",
+      "last_success": "2026-12-15T00:23:40.029780+00:00",
       "error": ""
     },
     {
@@ -1639,7 +1671,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:32.471782+00:00",
+      "last_success": "2026-12-15T00:23:37.261356+00:00",
       "error": ""
     },
     {
@@ -1648,7 +1680,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:44.174647+00:00",
+      "last_success": "2026-12-15T00:23:43.468708+00:00",
       "error": ""
     },
     {
@@ -1657,7 +1689,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:29.939504+00:00",
+      "last_success": "2026-12-15T00:23:36.269591+00:00",
       "error": ""
     },
     {
@@ -1666,7 +1698,16 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:32.201997+00:00",
+      "last_success": "2026-12-15T00:23:37.066249+00:00",
+      "error": ""
+    },
+    {
+      "source": "arXiv Signal Processing",
+      "kind": "feed",
+      "status": "ok",
+      "count": 30,
+      "failures": 0,
+      "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": ""
     },
     {
@@ -1675,7 +1716,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:36.270987+00:00",
+      "last_success": "2026-12-15T00:23:40.469888+00:00",
       "error": ""
     },
     {
@@ -1684,7 +1725,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:44.117354+00:00",
+      "last_success": "2026-12-15T00:23:43.353447+00:00",
       "error": ""
     },
     {
@@ -1693,7 +1734,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:37.927436+00:00",
+      "last_success": "2026-12-15T00:23:42.355927+00:00",
       "error": ""
     },
     {
@@ -1702,7 +1743,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:30.894644+00:00",
+      "last_success": "2026-12-15T00:23:36.729950+00:00",
       "error": ""
     },
     {
@@ -1711,7 +1752,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-14T18:04:36.952961+00:00",
+      "last_success": "2026-12-15T00:23:41.184526+00:00",
       "error": ""
     },
     {
@@ -1719,18 +1760,9 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 26,
+      "failures": 27,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
-    },
-    {
-      "source": "arXiv Signal Processing",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 21,
-      "last_success": "2026-12-09T04:30:43.332919+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
     {
       "source": "AGBI",
@@ -1769,44 +1801,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Systems (3), Renewable Energy (3), Semiconductors (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Systems (3), Renewable Energy (2), Semiconductors (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "stories": [
       {
-        "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
-        "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu",
-        "source": "Semiconductor Engineering",
-        "category": "Semiconductors",
-        "published": "2026-12-14T00:02:00+00:00"
+        "title": "Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan",
+        "url": "https://www.powermag.com/chiles-battery-storage-buildout-gains-200m-boost-through-european-investment-bank-loan/",
+        "source": "POWER Magazine",
+        "category": "Power Systems",
+        "published": "2026-12-14T15:55:21+00:00"
       },
       {
-        "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
-        "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems",
-        "source": "Semiconductor Engineering",
-        "category": "Semiconductors",
-        "published": "2026-12-13T23:54:54+00:00"
-      },
-      {
-        "title": "HyperStrong targets the next energy frontier",
-        "url": "https://www.solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier",
-        "source": "Solar Power World",
-        "category": "Renewable Energy",
-        "published": "2026-12-13T17:26:34+00:00"
-      },
-      {
-        "title": "Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project",
-        "url": "https://www.solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy",
-        "source": "Solar Power World",
-        "category": "Renewable Energy",
-        "published": "2026-12-13T15:54:41+00:00"
-      },
-      {
-        "title": "Cybersecurity shapes supply chains",
-        "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains",
+        "title": "South Korean grid operator tests remote voltage control on solar plant",
+        "url": "https://www.pv-magazine.com/2026/12/14/south-korean-grid-operator-tests-remote-voltage-control-on-solar-plant",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-14T05:00:00+00:00"
+        "published": "2026-12-14T10:15:00+00:00"
+      },
+      {
+        "title": "US government opens tariff probes into imported batteries, energy storage systems",
+        "url": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-14T12:10:03+00:00"
+      },
+      {
+        "title": "New York’s largest offshore wind farm is now online",
+        "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online",
+        "source": "Electrek",
+        "category": "Energy Storage",
+        "published": "2026-12-14T22:39:27+00:00"
+      },
+      {
+        "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
+        "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design",
+        "source": "EE Times",
+        "category": "Electronics",
+        "published": "2026-12-14T23:00:00+00:00"
       }
     ]
   }
