@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-15T22:17:22.413129+00:00  
+**Generated:** 2026-12-16T01:52:29.191464+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 55 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 54 · **High-signal candidates:** 0 · **Sources reporting:** 13
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Electronics (2), Energy Storage (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Lebanon and Middle East (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -34,12 +34,6 @@ SolarPower Europe expects the EU to add a record 69.2GW of new solar capacity in
 
 The South Korean government says a standards committee is reviewing 71 changes to the country's electrical rules, including new safety requirements for agrivoltaics, battery rooms and wind turbines. The post South Korea reviews electrical code changes for agrivoltaics, batteries appeared first on pv
 
-### [New York’s largest offshore wind farm is now online](https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online)
-
-**Energy Storage · Worth watching · Score 10 · Electrek**
-
-The Trump administration tried to stop New York’s largest offshore wind farm from being built. Now Sunrise Wind is sending electricity to Long Island. more…
-
 ### [LONGi to launch Hi-MO X12 in Europe in January](https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
@@ -64,11 +58,17 @@ A case study shows how pairing pre-storm tracker commands with National Lab of t
 
 Finnish researchers have found that vertical east-west bifacial PV systems can improve electricity demand matching by 9.6% compared to conventional south-facing arrays. The vertical configuration could also increase electricity sales revenue by 11.8% in Germany and 16.9% in Finland under projected 2
 
-### [PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design](https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design)
+### [Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds](https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/)
 
-**Electronics · Other developments · Score 9 · EE Times**
+**Power Systems · Other developments · Score 8 · POWER Magazine**
 
-AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .
+Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money fir
+
+### [Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays](https://www.power-eng.com/energy-storage/batteries/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-the-holidays)
+
+**Power Systems · Other developments · Score 8 · Power Engineering**
+
+The U.S. Department of Energy has issued a conditional loan commitment of $3 billion to Hawaiian Electric Company for energy infrastructure projects in Hawaii.
 
 ## Lebanon and Middle East — 2 distinct findings, 0 high-signal
 
@@ -86,9 +86,21 @@ Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026,
 
 Jordan Belloli on cooling towers, fluid coolers and plant upgrades, plus a nuclear restart returning 800+ MW to the grid. Visit the SPX team at Booth #2415.
 
-## Power Systems — 7 distinct findings, 0 high-signal
+## Power Systems — 9 distinct findings, 0 high-signal
 
-7 distinct power systems developments appeared in this time window. Highest-ranked topics: What a hydrogen storage project taught us about community engagement: Kit Carson CEO; Standard Solar Acquires Virginia Community Solar Project from Apex; How the permitting law creates opportunity and risk for electric utilities. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct power systems developments appeared in this time window. Highest-ranked topics: Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds; Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays; What a hydrogen storage project taught us about community engagement: Kit Carson CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds](https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/)
+
+**Power Systems · Other developments · Score 8 · POWER Magazine**
+
+Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money fir
+
+### [Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays](https://www.power-eng.com/energy-storage/batteries/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-the-holidays)
+
+**Power Systems · Other developments · Score 8 · Power Engineering**
+
+The U.S. Department of Energy has issued a conditional loan commitment of $3 billion to Hawaiian Electric Company for energy infrastructure projects in Hawaii.
 
 ### [What a hydrogen storage project taught us about community engagement: Kit Carson CEO](https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508)
 
@@ -96,21 +108,9 @@ Jordan Belloli on cooling towers, fluid coolers and plant upgrades, plus a nucle
 
 Utilities have a responsibility to not only address specific questions but to understand the concerns behind them, writes Kit Carson Electric Cooperative CEO Luis A. Reyes Jr. A technically accurate presentation can still fall short.
 
-### [Standard Solar Acquires Virginia Community Solar Project from Apex](https://www.powermag.com/standard-solar-acquires-virginia-community-solar-project-from-apex/)
+## Renewable Energy — 21 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 8 · POWER Magazine**
-
-Maryland-headquartered Standard Solar, a developer, owner and operator of commercial and community solar assets, announced the acquisition of a 6.7-MW community solar project in Chesapeake, Virginia, from Apex Clean Energy. Standard Solar on Tuesday said the acquisition strengthens the company’s pre
-
-### [How the permitting law creates opportunity and risk for electric utilities](https://www.utilitydive.com/news/how-the-permitting-law-creates-opportunity-and-risk-for-electric-utilities/877355)
-
-**Power Systems · Other developments · Score 8 · Utility Dive**
-
-Reforms could speed project construction, but utilities must ensure they are “not running so fast that they don't have clear traceability of the benefit and value of particular projects,” one expert said. “It's a new way of operating.”
-
-## Renewable Energy — 22 distinct findings, 0 high-signal
-
-22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%](https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/)
 
@@ -130,15 +130,9 @@ The South Korean government says a standards committee is reviewing 71 changes t
 
 The company’s new module series, which breaks with conventional module design to increase power and efficiency, will make its European debut in Switzerland in January 2027. The post LONGi to launch Hi-MO X12 in Europe in January appeared first on pv magazine Global .
 
-## Energy Storage — 9 distinct findings, 0 high-signal
+## Energy Storage — 7 distinct findings, 0 high-signal
 
-9 distinct energy storage developments appeared in this time window. Highest-ranked topics: New York’s largest offshore wind farm is now online; The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [New York’s largest offshore wind farm is now online](https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online)
-
-**Energy Storage · Worth watching · Score 10 · Electrek**
-
-The Trump administration tried to stop New York’s largest offshore wind farm from being built. Now Sunrise Wind is sending electricity to Long Island. more…
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project; Energy Vault gets AEMO connection approval for 1GWh build-own-operate BESS project in NSW, Australia. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [The investment case meets reality: Managing value in a maturing UK BESS market](https://www.energy-storage.news/the-investment-case-meets-reality-managing-value-in-a-maturing-uk-bess-market)
 
@@ -151,6 +145,12 @@ As the UK BESS market matures, the gap between investment assumptions and market
 **Energy Storage · Other developments · Score 8 · Energy Storage News**
 
 Developer-operator Aypa Power has received approval for its 1,150MW/9,200MWh Euismod Energy Storage Project in Kern County, California, US.
+
+### [Energy Vault gets AEMO connection approval for 1GWh build-own-operate BESS project in NSW, Australia](https://www.energy-storage.news/energy-vault-aemo-connection-approval-1gwh-stoney-creek-bess-nsw-australia)
+
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
+
+Energy Vault has secured grid connection approval for its 125MW/1,000MWh Stoney Creek BESS in New South Wales (NSW), Australia.
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
@@ -170,7 +170,7 @@ After examining SCR operation in DC circuits, this installment of the course tur
 
 ## Electronics — 11 distinct findings, 0 high-signal
 
-11 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design; PCB Design with KiCad 10: From Schematic to Finished PCB. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; PCB Design with KiCad 10: From Schematic to Finished PCB; Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs](https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts)
 
@@ -178,17 +178,17 @@ After examining SCR operation in DC circuits, this installment of the course tur
 
 Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .
 
-### [PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design](https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design)
-
-**Electronics · Other developments · Score 9 · EE Times**
-
-AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .
-
 ### [PCB Design with KiCad 10: From Schematic to Finished PCB](https://www.eenewseurope.com/en/pcb-design-with-kicad-10/)
 
 **Electronics · Other developments · Score 8 · eeNews Europe**
 
 ​Designing a circuit is one thing. Turning it into a printed circuit board (PCB) that can be manufactured and assembled is another. Where should you place your components? How wide should your copper tracks be? And what do you need to check before sending your design to a PCB manufacturer? Peter Dal
+
+### [Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”](https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone)
+
+**Electronics · Other developments · Score 7 · EE Times**
+
+A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global reach and impact on China’s electronics sector. The post Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone” appeared first on EE Times .
 
 ## Semiconductors — 2 distinct findings, 0 high-signal
 

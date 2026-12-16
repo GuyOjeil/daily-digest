@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-15T22:17:22.413129+00:00",
+  "generated": "2026-12-16T01:52:29.191464+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-14T22:17:22.413129+00:00",
+  "window_start": "2026-12-15T01:52:29.191464+00:00",
   "stats": {
-    "events": 55,
+    "events": 54,
     "high": 0,
-    "sources_reporting": 14,
+    "sources_reporting": 13,
     "categories": 7,
-    "records_inserted": 28,
+    "records_inserted": 8,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -77,21 +77,6 @@
       "coverage": []
     },
     {
-      "title": "New York’s largest offshore wind farm is now online",
-      "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-12-14T22:39:27+00:00",
-      "summary": "The Trump administration tried to stop New York’s largest offshore wind farm from being built. Now Sunrise Wind is sending electricity to Long Island. more…",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "310a69cb8084",
-      "coverage": []
-    },
-    {
       "title": "LONGi to launch Hi-MO X12 in Europe in January",
       "url": "https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january",
       "source": "pv magazine",
@@ -155,19 +140,39 @@
       "coverage": []
     },
     {
-      "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
-      "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-14T23:00:00+00:00",
-      "summary": "AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .",
-      "score": 9,
+      "title": "Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds",
+      "url": "https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-16T01:28:18+00:00",
+      "summary": "Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money first allocated to the authority through the Infrastructure […] The post Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds appeared first on POWER Magazine .",
+      "score": 8,
       "priority": "Other developments",
       "interests": [
-        "Power Electronics"
+        "Power Systems"
       ],
-      "event_id": "e753c882f604",
+      "event_id": "d6cf47c09c57",
       "coverage": []
+    },
+    {
+      "title": "Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays",
+      "url": "https://www.power-eng.com/energy-storage/batteries/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-the-holidays",
+      "source": "Power Engineering",
+      "category": "Power Systems",
+      "published": "2026-12-15T21:39:22+00:00",
+      "summary": "The U.S. Department of Energy has issued a conditional loan commitment of $3 billion to Hawaiian Electric Company for energy infrastructure projects in Hawaii.",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems"
+      ],
+      "event_id": "2f0d0fc16802",
+      "coverage": [
+        {
+          "source": "Renewable Energy World",
+          "url": "https://www.renewableenergyworld.com/energy-storage/battery/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-christmas"
+        }
+      ]
     }
   ],
   "categories": [
@@ -245,9 +250,44 @@
     },
     {
       "name": "Power Systems",
-      "count": 7,
+      "count": 9,
       "high": 0,
       "top": [
+        {
+          "title": "Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds",
+          "url": "https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-16T01:28:18+00:00",
+          "summary": "Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money first allocated to the authority through the Infrastructure […] The post Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds appeared first on POWER Magazine .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "d6cf47c09c57",
+          "coverage": []
+        },
+        {
+          "title": "Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays",
+          "url": "https://www.power-eng.com/energy-storage/batteries/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-the-holidays",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-15T21:39:22+00:00",
+          "summary": "The U.S. Department of Energy has issued a conditional loan commitment of $3 billion to Hawaiian Electric Company for energy infrastructure projects in Hawaii.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "2f0d0fc16802",
+          "coverage": [
+            {
+              "source": "Renewable Energy World",
+              "url": "https://www.renewableenergyworld.com/energy-storage/battery/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-christmas"
+            }
+          ]
+        },
         {
           "title": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
           "url": "https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508",
@@ -262,39 +302,44 @@
           ],
           "event_id": "c08b799c5c68",
           "coverage": []
-        },
+        }
+      ],
+      "items": [
         {
-          "title": "Standard Solar Acquires Virginia Community Solar Project from Apex",
-          "url": "https://www.powermag.com/standard-solar-acquires-virginia-community-solar-project-from-apex/",
+          "title": "Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds",
+          "url": "https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-15T17:31:03+00:00",
-          "summary": "Maryland-headquartered Standard Solar, a developer, owner and operator of commercial and community solar assets, announced the acquisition of a 6.7-MW community solar project in Chesapeake, Virginia, from Apex Clean Energy. Standard Solar on Tuesday said the acquisition strengthens the company’s presence in Virginia and advances its national growth strategy. The company is actively pursuing project […] The post Standard Solar Acquires Virginia Community Solar Project from Apex appeared first on POWER Magazine .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bda568f50a95",
-          "coverage": []
-        },
-        {
-          "title": "How the permitting law creates opportunity and risk for electric utilities",
-          "url": "https://www.utilitydive.com/news/how-the-permitting-law-creates-opportunity-and-risk-for-electric-utilities/877355",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-15T15:16:50+00:00",
-          "summary": "Reforms could speed project construction, but utilities must ensure they are “not running so fast that they don't have clear traceability of the benefit and value of particular projects,” one expert said. “It's a new way of operating.”",
+          "published": "2026-12-16T01:28:18+00:00",
+          "summary": "Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money first allocated to the authority through the Infrastructure […] The post Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds appeared first on POWER Magazine .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
             "Power Systems"
           ],
-          "event_id": "98a7164bf003",
+          "event_id": "d6cf47c09c57",
           "coverage": []
-        }
-      ],
-      "items": [
+        },
+        {
+          "title": "Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays",
+          "url": "https://www.power-eng.com/energy-storage/batteries/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-the-holidays",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-15T21:39:22+00:00",
+          "summary": "The U.S. Department of Energy has issued a conditional loan commitment of $3 billion to Hawaiian Electric Company for energy infrastructure projects in Hawaii.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "2f0d0fc16802",
+          "coverage": [
+            {
+              "source": "Renewable Energy World",
+              "url": "https://www.renewableenergyworld.com/energy-storage/battery/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-christmas"
+            }
+          ]
+        },
         {
           "title": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
           "url": "https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508",
@@ -398,11 +443,11 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct power systems developments appeared in this time window. Highest-ranked topics: What a hydrogen storage project taught us about community engagement: Kit Carson CEO; Standard Solar Acquires Virginia Community Solar Project from Apex; How the permitting law creates opportunity and risk for electric utilities. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct power systems developments appeared in this time window. Highest-ranked topics: Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds; Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays; What a hydrogen storage project taught us about community engagement: Kit Carson CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 22,
+      "count": 21,
       "high": 0,
       "top": [
         {
@@ -577,21 +622,6 @@
             "Power Electronics"
           ],
           "event_id": "41447e0eeae5",
-          "coverage": []
-        },
-        {
-          "title": "EU–UK TCA Rules of Origin: Europe Cannot Build a Battery Industry While Weakening the Rules Designed to Support It",
-          "url": "https://cleantechnica.com/2026/12/14/eu-uk-tca-rules-of-origin-europe-cannot-build-a-battery-industry-while-weakening-the-rules-designed-to-support-it/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-15T00:40:15+00:00",
-          "summary": "A joint letter from T&E, European Metals, and Cefic calls for no further delays to the EU–UK TCA rules of origin for EVs and batteries. Europe’s battery materials producers committed substantial capital to European production capacity, responding to the EU’s ambition to build a resilient battery value chain and to   ... [continued] The post EU–UK TCA Rules of Origin: Europe Cannot Build a Battery Industry While Weakening the Rules Designed to Support It appeared first on CleanTechnica .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "9ad27adb717f",
           "coverage": []
         },
         {
@@ -791,28 +821,13 @@
           "coverage": []
         }
       ],
-      "narrative": "22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 9,
+      "count": 7,
       "high": 0,
       "top": [
-        {
-          "title": "New York’s largest offshore wind farm is now online",
-          "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-14T22:39:27+00:00",
-          "summary": "The Trump administration tried to stop New York’s largest offshore wind farm from being built. Now Sunrise Wind is sending electricity to Long Island. more…",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "310a69cb8084",
-          "coverage": []
-        },
         {
           "title": "The investment case meets reality: Managing value in a maturing UK BESS market",
           "url": "https://www.energy-storage.news/the-investment-case-meets-reality-managing-value-in-a-maturing-uk-bess-market",
@@ -842,24 +857,25 @@
           ],
           "event_id": "f6bd7415e0b4",
           "coverage": []
+        },
+        {
+          "title": "Energy Vault gets AEMO connection approval for 1GWh build-own-operate BESS project in NSW, Australia",
+          "url": "https://www.energy-storage.news/energy-vault-aemo-connection-approval-1gwh-stoney-creek-bess-nsw-australia",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-15T04:34:57+00:00",
+          "summary": "Energy Vault has secured grid connection approval for its 125MW/1,000MWh Stoney Creek BESS in New South Wales (NSW), Australia.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "e0991e9820dc",
+          "coverage": []
         }
       ],
       "items": [
-        {
-          "title": "New York’s largest offshore wind farm is now online",
-          "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-14T22:39:27+00:00",
-          "summary": "The Trump administration tried to stop New York’s largest offshore wind farm from being built. Now Sunrise Wind is sending electricity to Long Island. more…",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "310a69cb8084",
-          "coverage": []
-        },
         {
           "title": "The investment case meets reality: Managing value in a maturing UK BESS market",
           "url": "https://www.energy-storage.news/the-investment-case-meets-reality-managing-value-in-a-maturing-uk-bess-market",
@@ -953,22 +969,6 @@
           "coverage": []
         },
         {
-          "title": "Baby, it’s cold outside – but it’s warm inside with Briggs & Stratton’s Sequoya Cross",
-          "url": "https://electrek.co/2026/12/14/baby-its-cold-outside-but-its-warm-inside-with-briggs-strattons-sequoya-cross",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-15T00:35:44+00:00",
-          "summary": "The snow is FINALLY starting to fall on America’s midwest, and that means physically heavy loads on branches, power lines, and more that could cause outages. On today’s episode of Quick Charge, we take a look at one of the most compelling battery options in the business. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "b987011e7a5b",
-          "coverage": []
-        },
-        {
           "title": "Stem Inc doubles down on software strategy despite going concern doubts",
           "url": "https://www.energy-storage.news/stem-inc-doubles-down-on-software-strategy-despite-going-concern-doubts",
           "source": "Energy Storage News",
@@ -982,7 +982,7 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct energy storage developments appeared in this time window. Highest-ranked topics: New York’s largest offshore wind farm is now online; The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project; Energy Vault gets AEMO connection approval for 1GWh build-own-operate BESS project in NSW, Australia. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1078,21 +1078,6 @@
           "coverage": []
         },
         {
-          "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
-          "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-14T23:00:00+00:00",
-          "summary": "AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "e753c882f604",
-          "coverage": []
-        },
-        {
           "title": "PCB Design with KiCad 10: From Schematic to Finished PCB",
           "url": "https://www.eenewseurope.com/en/pcb-design-with-kicad-10/",
           "source": "eeNews Europe",
@@ -1105,6 +1090,19 @@
             "Electronics"
           ],
           "event_id": "1ce657d9e7f8",
+          "coverage": []
+        },
+        {
+          "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
+          "url": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-15T14:28:33+00:00",
+          "summary": "A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global reach and impact on China’s electronics sector. The post Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone” appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "5ba984b9a7d7",
           "coverage": []
         }
       ],
@@ -1123,21 +1121,6 @@
             "Electronics"
           ],
           "event_id": "46dd474717e3",
-          "coverage": []
-        },
-        {
-          "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
-          "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-14T23:00:00+00:00",
-          "summary": "AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "e753c882f604",
           "coverage": []
         },
         {
@@ -1192,6 +1175,21 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "0af7dc7dc0f5",
+          "coverage": []
+        },
+        {
+          "title": "Broadcom Bets on a Bigger Market for Custom AI Chips",
+          "url": "https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-15T23:00:00+00:00",
+          "summary": "OpenAI’s Jalapeño shows why inference could drive growth in Broadcom’s custom accelerator business. The post Broadcom Bets on a Bigger Market for Custom AI Chips appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "17b88a8d81a0",
           "coverage": []
         },
         {
@@ -1264,7 +1262,7 @@
           "coverage": []
         }
       ],
-      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design; PCB Design with KiCad 10: From Schematic to Finished PCB. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; PCB Design with KiCad 10: From Schematic to Finished PCB; Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1344,7 +1342,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:28.490598+00:00",
+      "last_success": "2026-12-16T01:52:35.534712+00:00",
       "error": ""
     },
     {
@@ -1353,7 +1351,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:39.942545+00:00",
+      "last_success": "2026-12-16T01:52:47.734020+00:00",
       "error": ""
     },
     {
@@ -1362,7 +1360,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:24.159716+00:00",
+      "last_success": "2026-12-16T01:52:31.077967+00:00",
       "error": ""
     },
     {
@@ -1371,7 +1369,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:24.887422+00:00",
+      "last_success": "2026-12-16T01:52:31.904703+00:00",
       "error": ""
     },
     {
@@ -1380,7 +1378,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:24.641160+00:00",
+      "last_success": "2026-12-16T01:52:31.683924+00:00",
       "error": ""
     },
     {
@@ -1389,7 +1387,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:23.947723+00:00",
+      "last_success": "2026-12-16T01:52:30.723513+00:00",
       "error": ""
     },
     {
@@ -1398,7 +1396,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:23.784784+00:00",
+      "last_success": "2026-12-16T01:52:30.534994+00:00",
       "error": ""
     },
     {
@@ -1407,7 +1405,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:27.856552+00:00",
+      "last_success": "2026-12-16T01:52:34.834529+00:00",
       "error": ""
     },
     {
@@ -1416,7 +1414,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:22.699099+00:00",
+      "last_success": "2026-12-16T01:52:29.399115+00:00",
       "error": ""
     },
     {
@@ -1425,7 +1423,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:27.571010+00:00",
+      "last_success": "2026-12-16T01:52:34.552586+00:00",
       "error": ""
     },
     {
@@ -1434,7 +1432,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:27.151192+00:00",
+      "last_success": "2026-12-16T01:52:34.144638+00:00",
       "error": ""
     },
     {
@@ -1443,7 +1441,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:29.357142+00:00",
+      "last_success": "2026-12-16T01:52:36.841834+00:00",
       "error": ""
     },
     {
@@ -1452,7 +1450,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:29.254106+00:00",
+      "last_success": "2026-12-16T01:52:36.735197+00:00",
       "error": ""
     },
     {
@@ -1461,7 +1459,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:24.436978+00:00",
+      "last_success": "2026-12-16T01:52:31.405641+00:00",
       "error": ""
     },
     {
@@ -1470,7 +1468,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:33.165510+00:00",
+      "last_success": "2026-12-16T01:52:40.649768+00:00",
       "error": ""
     },
     {
@@ -1479,7 +1477,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:22.874685+00:00",
+      "last_success": "2026-12-16T01:52:29.580922+00:00",
       "error": ""
     },
     {
@@ -1488,7 +1486,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:29.771124+00:00",
+      "last_success": "2026-12-16T01:52:37.230161+00:00",
       "error": ""
     },
     {
@@ -1497,7 +1495,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:27.856531+00:00",
+      "last_success": "2026-12-16T01:52:34.834505+00:00",
       "error": ""
     },
     {
@@ -1506,7 +1504,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:26.645529+00:00",
+      "last_success": "2026-12-16T01:52:33.618209+00:00",
       "error": ""
     },
     {
@@ -1515,7 +1513,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:23.246865+00:00",
+      "last_success": "2026-12-16T01:52:29.942830+00:00",
       "error": ""
     },
     {
@@ -1524,7 +1522,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:36.561913+00:00",
+      "last_success": "2026-12-16T01:52:44.005815+00:00",
       "error": ""
     },
     {
@@ -1533,7 +1531,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:26.013661+00:00",
+      "last_success": "2026-12-16T01:52:33.033929+00:00",
       "error": ""
     },
     {
@@ -1542,7 +1540,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:23.518762+00:00",
+      "last_success": "2026-12-16T01:52:30.335000+00:00",
       "error": ""
     },
     {
@@ -1551,7 +1549,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:29.017130+00:00",
+      "last_success": "2026-12-16T01:52:36.519758+00:00",
       "error": ""
     },
     {
@@ -1560,7 +1558,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:22.765966+00:00",
+      "last_success": "2026-12-16T01:52:29.492090+00:00",
       "error": ""
     },
     {
@@ -1569,7 +1567,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:23.388031+00:00",
+      "last_success": "2026-12-16T01:52:30.221281+00:00",
       "error": ""
     },
     {
@@ -1578,7 +1576,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:26.369928+00:00",
+      "last_success": "2026-12-16T01:52:33.342858+00:00",
       "error": ""
     },
     {
@@ -1587,7 +1585,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:28.929138+00:00",
+      "last_success": "2026-12-16T01:52:36.458608+00:00",
       "error": ""
     },
     {
@@ -1596,7 +1594,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:27.855588+00:00",
+      "last_success": "2026-12-16T01:52:34.833566+00:00",
       "error": ""
     },
     {
@@ -1605,7 +1603,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:23.140059+00:00",
+      "last_success": "2026-12-16T01:52:29.856122+00:00",
       "error": ""
     },
     {
@@ -1614,7 +1612,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-15T22:17:26.938358+00:00",
+      "last_success": "2026-12-16T01:52:33.873590+00:00",
       "error": ""
     },
     {
@@ -1622,7 +1620,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 30,
+      "failures": 31,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1631,7 +1629,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 3,
+      "failures": 4,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1672,44 +1670,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Electronics (2), Energy Storage (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Lebanon and Middle East (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "stories": [
       {
-        "title": "Chile’s Battery Storage Buildout Gains $200M Boost Through European Investment Bank Loan",
-        "url": "https://www.powermag.com/chiles-battery-storage-buildout-gains-200m-boost-through-european-investment-bank-loan/",
-        "source": "POWER Magazine",
-        "category": "Power Systems",
-        "published": "2026-12-14T15:55:21+00:00"
-      },
-      {
-        "title": "South Korean grid operator tests remote voltage control on solar plant",
-        "url": "https://www.pv-magazine.com/2026/12/14/south-korean-grid-operator-tests-remote-voltage-control-on-solar-plant",
+        "title": "Africa to add over 1.5 GW of batteries in 2026",
+        "url": "https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026",
         "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-14T10:15:00+00:00"
+        "category": "Lebanon and Middle East",
+        "published": "2026-12-15T15:48:56+00:00"
       },
       {
-        "title": "US government opens tariff probes into imported batteries, energy storage systems",
-        "url": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-14T12:10:03+00:00"
-      },
-      {
-        "title": "New York’s largest offshore wind farm is now online",
-        "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online",
-        "source": "Electrek",
-        "category": "Energy Storage",
-        "published": "2026-12-14T22:39:27+00:00"
-      },
-      {
-        "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
-        "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design",
+        "title": "Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs",
+        "url": "https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts",
         "source": "EE Times",
         "category": "Electronics",
-        "published": "2026-12-14T23:00:00+00:00"
+        "published": "2026-12-15T18:17:38+00:00"
+      },
+      {
+        "title": "Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%",
+        "url": "https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/",
+        "source": "PV Tech",
+        "category": "Renewable Energy",
+        "published": "2026-12-15T11:45:20+00:00"
+      },
+      {
+        "title": "South Korea reviews electrical code changes for agrivoltaics, batteries",
+        "url": "https://www.pv-magazine.com/2026/12/15/south-korea-reviews-electrical-code-changes-for-agrivoltaics-batteries",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-15T09:44:05+00:00"
+      },
+      {
+        "title": "LONGi to launch Hi-MO X12 in Europe in January",
+        "url": "https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-15T10:00:00+00:00"
       }
     ]
   }
