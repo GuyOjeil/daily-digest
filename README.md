@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-16T13:47:32.028907+00:00  
+**Generated:** 2026-12-16T16:39:49.656061+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 64 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 62 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Lebanon and Middle East (1), Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -15,12 +15,6 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 **Renewable Energy · Worth watching · Score 12 · pv magazine**
 
 US and German researchers have developed a harmonized measurement framework addressing key challenges in the performance characterization of industrial-scale tandem solar cells. Their findings highlight the importance of device stability, spectral tuning, and electrical contacting in ensuring reliab
-
-### [Africa to add over 1.5 GW of batteries in 2026](https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026)
-
-**Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
-
-Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment expands into new markets across the continent. The post Africa to add over 1.5 GW of batteries in 2026 app
 
 ### [Sunshare unveils 5 kWh batteries for residential PV applications](https://www.pv-magazine.com/2026/12/16/sunshare-unveils-5-kwh-batteries-for-residential-pv-applications)
 
@@ -33,6 +27,12 @@ The Chinese manufacturer has introduced two residential battery energy storage s
 **Electronics · Worth watching · Score 11 · EE Times**
 
 Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .
+
+### [As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO](https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890)
+
+**Power Systems · Worth watching · Score 10 · Utility Dive**
+
+Power demand is growing faster than the systems designed to manage it, but electric vehicle charging offers utilities a unique value proposition, writes EVgo CEO Badar Khan.
 
 ### [Moldova fast tracks grid connections for solar-plus-storage projects](https://www.pv-magazine.com/2026/12/16/moldova-fast-tracks-grid-connections-for-solar-plus-storage-projects)
 
@@ -70,19 +70,15 @@ India's Solar Energy Corp. (SECI) has launched two tenders for 12 GWh of pumped 
 
 An international research team has developed a tin oxide ink formulation that prevents nanoparticle agglomeration and ensures uniform deposition on flexible substrates. The researchers validated the ink on a pilot-scale production line operating at 8 m/min and demonstrated further performance gains 
 
-## Lebanon and Middle East — 1 distinct findings, 0 high-signal
-
-1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Africa to add over 1.5 GW of batteries in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Africa to add over 1.5 GW of batteries in 2026](https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026)
-
-**Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
-
-Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment expands into new markets across the continent. The post Africa to add over 1.5 GW of batteries in 2026 app
-
 ## Power Systems — 12 distinct findings, 0 high-signal
 
-12 distinct power systems developments appeared in this time window. Highest-ranked topics: newcleo Launches Advanced Modular Reactor Demonstration in Italy; Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds; Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+12 distinct power systems developments appeared in this time window. Highest-ranked topics: As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO; newcleo Launches Advanced Modular Reactor Demonstration in Italy; Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO](https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890)
+
+**Power Systems · Worth watching · Score 10 · Utility Dive**
+
+Power demand is growing faster than the systems designed to manage it, but electric vehicle charging offers utilities a unique value proposition, writes EVgo CEO Badar Khan.
 
 ### [newcleo Launches Advanced Modular Reactor Demonstration in Italy](https://www.powermag.com/newcleo-launches-advanced-modular-reactor-demonstration-in-italy/)
 
@@ -95,12 +91,6 @@ A European nuclear energy group that develops lead-cooled advanced modular react
 **Power Systems · Other developments · Score 8 · POWER Magazine**
 
 Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money fir
-
-### [Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays](https://www.power-eng.com/energy-storage/batteries/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-the-holidays)
-
-**Power Systems · Other developments · Score 8 · Power Engineering**
-
-The U.S. Department of Energy has issued a conditional loan commitment of $3 billion to Hawaiian Electric Company for energy infrastructure projects in Hawaii.
 
 ## Renewable Energy — 29 distinct findings, 0 high-signal
 
@@ -146,9 +136,15 @@ This edition of news in brief spans the US energy storage market from large-scal
 
 IPPs Qair, Decade Energy, BattMan Energy and European Energy have progressed projects towards construction with supply deals, investment decisions and financings, spanning three countries and 1.75GWh of combined capacity.
 
-## Power Electronics — 1 distinct findings, 0 high-signal
+## Power Electronics — 2 distinct findings, 0 high-signal
 
-1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Innovative Energy Storage Solutions for Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Navitas and X-FAB Strengthen Domestic SiC Supply; Innovative Energy Storage Solutions for Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Navitas and X-FAB Strengthen Domestic SiC Supply](https://www.powerelectronicsnews.com/navitas-and-x-fab-strengthen-domestic-sic-supply)
+
+**Power Electronics · Other developments · Score 7 · Power Electronics News**
+
+Navitas plans to invest up to $100 million with X-FAB to expand Texas SiC production, targeting 14,000 wafer starts per month by 2030. The post Navitas and X-FAB Strengthen Domestic SiC Supply appeared first on Power Electronics News .
 
 ### [Innovative Energy Storage Solutions for Data Centers](https://www.powerelectronicsnews.com/innovative-energy-storage-solutions-for-data-centers)
 
@@ -156,9 +152,9 @@ IPPs Qair, Decade Energy, BattMan Energy and European Energy have progressed pro
 
 As data center build-out for AI computation explodes, focus is increasing on the energy resources needed to support this growth. Energy storage solutions (ESS) form... The post Innovative Energy Storage Solutions for Data Centers appeared first on Power Electronics News .
 
-## Electronics — 13 distinct findings, 0 high-signal
+## Electronics — 11 distinct findings, 0 high-signal
 
-13 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers; SGS Wins Top Security Platform Award. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs](https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts)
 
@@ -166,17 +162,17 @@ As data center build-out for AI computation explodes, focus is increasing on the
 
 Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .
 
-### [Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers](https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers)
+### [Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout](https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout)
 
-**Electronics · Other developments · Score 7 · EDN**
+**Electronics · Other developments · Score 8 · EE Times**
 
-In this class taught by Chef de Cuisine Woodward, we'll be cooking up theme-appropriate (?) circuits for the Design Ideas kitchen. The post Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers appeared first on EDN .
+When a differential pair loses its balance, the symptoms show up late and expensively: closed eyes, failed EMC scans, and a board respin. This practical field guide gives high-speed PCB designers a clear framework for preventing those failures by keeping the two conductors of a pair electrically ide
 
-### [SGS Wins Top Security Platform Award](https://www.eetimes.com/sgs-wins-top-security-platform-award)
+### [From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters](https://www.eetimes.com/from-phase-noise-to-jitter-choosing-a-clock-source-for-high-speed-data-converters)
 
 **Electronics · Other developments · Score 7 · EE Times**
 
-SGS combines global cybersecurity resources with local testing expertise to help Taiwanese companies meet evolving international product security requirements. The post SGS Wins Top Security Platform Award appeared first on EE Times .
+The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency and resolution. Clock datasheets publish phase noise as a table of offsets, while conv
 
 ## Semiconductors — 2 distinct findings, 0 high-signal
 

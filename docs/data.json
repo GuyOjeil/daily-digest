@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T13:47:32.028907+00:00",
+  "generated": "2026-12-16T16:39:49.656061+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-15T13:47:32.028907+00:00",
+  "window_start": "2026-12-15T16:39:49.656061+00:00",
   "stats": {
-    "events": 64,
+    "events": 62,
     "high": 0,
     "sources_reporting": 14,
-    "categories": 7,
-    "records_inserted": 27,
+    "categories": 6,
+    "records_inserted": 15,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -28,22 +28,6 @@
         "Research"
       ],
       "event_id": "22ba41c03c7d",
-      "coverage": []
-    },
-    {
-      "title": "Africa to add over 1.5 GW of batteries in 2026",
-      "url": "https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026",
-      "source": "pv magazine",
-      "category": "Lebanon and Middle East",
-      "published": "2026-12-15T15:48:56+00:00",
-      "summary": "Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment expands into new markets across the continent. The post Africa to add over 1.5 GW of batteries in 2026 appeared first on pv magazine Global .",
-      "score": 12,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "e0c550ca7139",
       "coverage": []
     },
     {
@@ -76,6 +60,22 @@
         "Electronics"
       ],
       "event_id": "46dd474717e3",
+      "coverage": []
+    },
+    {
+      "title": "As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO",
+      "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890",
+      "source": "Utility Dive",
+      "category": "Power Systems",
+      "published": "2026-12-16T16:21:23+00:00",
+      "summary": "Power demand is growing faster than the systems designed to manage it, but electric vehicle charging offers utilities a unique value proposition, writes EVgo CEO Badar Khan.",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Energy Storage"
+      ],
+      "event_id": "3796b9ac5adf",
       "coverage": []
     },
     {
@@ -177,52 +177,26 @@
   ],
   "categories": [
     {
-      "name": "Lebanon and Middle East",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "Africa to add over 1.5 GW of batteries in 2026",
-          "url": "https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026",
-          "source": "pv magazine",
-          "category": "Lebanon and Middle East",
-          "published": "2026-12-15T15:48:56+00:00",
-          "summary": "Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment expands into new markets across the continent. The post Africa to add over 1.5 GW of batteries in 2026 appeared first on pv magazine Global .",
-          "score": 12,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "e0c550ca7139",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Africa to add over 1.5 GW of batteries in 2026",
-          "url": "https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026",
-          "source": "pv magazine",
-          "category": "Lebanon and Middle East",
-          "published": "2026-12-15T15:48:56+00:00",
-          "summary": "Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment expands into new markets across the continent. The post Africa to add over 1.5 GW of batteries in 2026 appeared first on pv magazine Global .",
-          "score": 12,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "e0c550ca7139",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Africa to add over 1.5 GW of batteries in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
       "name": "Power Systems",
       "count": 12,
       "high": 0,
       "top": [
+        {
+          "title": "As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO",
+          "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-16T16:21:23+00:00",
+          "summary": "Power demand is growing faster than the systems designed to manage it, but electric vehicle charging offers utilities a unique value proposition, writes EVgo CEO Badar Khan.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "3796b9ac5adf",
+          "coverage": []
+        },
         {
           "title": "newcleo Launches Advanced Modular Reactor Demonstration in Italy",
           "url": "https://www.powermag.com/newcleo-launches-advanced-modular-reactor-demonstration-in-italy/",
@@ -252,29 +226,25 @@
           ],
           "event_id": "d6cf47c09c57",
           "coverage": []
-        },
-        {
-          "title": "Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays",
-          "url": "https://www.power-eng.com/energy-storage/batteries/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-the-holidays",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-15T21:39:22+00:00",
-          "summary": "The U.S. Department of Energy has issued a conditional loan commitment of $3 billion to Hawaiian Electric Company for energy infrastructure projects in Hawaii.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "2f0d0fc16802",
-          "coverage": [
-            {
-              "source": "Renewable Energy World",
-              "url": "https://www.renewableenergyworld.com/energy-storage/battery/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-christmas"
-            }
-          ]
         }
       ],
       "items": [
+        {
+          "title": "As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO",
+          "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-16T16:21:23+00:00",
+          "summary": "Power demand is growing faster than the systems designed to manage it, but electric vehicle charging offers utilities a unique value proposition, writes EVgo CEO Badar Khan.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "3796b9ac5adf",
+          "coverage": []
+        },
         {
           "title": "newcleo Launches Advanced Modular Reactor Demonstration in Italy",
           "url": "https://www.powermag.com/newcleo-launches-advanced-modular-reactor-demonstration-in-italy/",
@@ -356,21 +326,6 @@
           "coverage": []
         },
         {
-          "title": "How the permitting law creates opportunity and risk for electric utilities",
-          "url": "https://www.utilitydive.com/news/how-the-permitting-law-creates-opportunity-and-risk-for-electric-utilities/877355",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-15T15:16:50+00:00",
-          "summary": "Reforms could speed project construction, but utilities must ensure they are “not running so fast that they don't have clear traceability of the benefit and value of particular projects,” one expert said. “It's a new way of operating.”",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "98a7164bf003",
-          "coverage": []
-        },
-        {
           "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
           "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952",
           "source": "Utility Dive",
@@ -387,21 +342,6 @@
           "coverage": []
         },
         {
-          "title": "New York orders utilities to improve encryption, develop manual operation plans",
-          "url": "https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-15T15:13:57+00:00",
-          "summary": "Advances in cryptanalysis by artificial intelligence models “pose new threats to cybersecurity systems,” New York utility regulators warned. Utilities must adopt post-quantum cryptography for the most critical systems by March 15, 2027.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "c7fe441e9e2f",
-          "coverage": []
-        },
-        {
           "title": "ARPA-E Commits Up to $30 Million to Convert Solid Carbon Into Electricity",
           "url": "https://www.powermag.com/arpa-e-commits-up-to-30-million-to-convert-solid-carbon-into-electricity/",
           "source": "POWER Magazine",
@@ -412,6 +352,19 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "1188d82decb1",
+          "coverage": []
+        },
+        {
+          "title": "Robotaxi charging depots proliferate across the US",
+          "url": "https://www.utilitydive.com/news/robotaxi-charging-depots-proliferate-across-the-us/877368",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-16T15:34:00+00:00",
+          "summary": "Fleet-charging company Voltera added 400 new charging stalls in six cities this year, with more coming in the next two years, the company said.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "f80b787b7ea8",
           "coverage": []
         },
         {
@@ -443,20 +396,20 @@
           "coverage": []
         },
         {
-          "title": "DOE makes $47M available for HVAC, other building innovations",
-          "url": "https://www.utilitydive.com/news/doe-makes-47m-available-for-hvac-other-building-innovations/877346",
-          "source": "Utility Dive",
+          "title": "Energy Asset Manager Closes Harbert Power Fund at $1B Hard Cap",
+          "url": "https://www.powermag.com/energy-asset-manager-closes-harbert-power-fund-at-1b-hard-cap/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-15T15:50:23+00:00",
-          "summary": "The U.S. Department of Energy will make awards up to $2 million each for the development of next-generation building controls, heating and cooling systems and construction material.",
-          "score": 5,
+          "published": "2026-12-16T15:40:38+00:00",
+          "summary": "Harbert Management Corp. (HMC), an alternative asset manager, announced the final close of Harbert Power Fund VII at its $1-billion hard cap. HMC on December 16 said HPF VII was oversubscribed, exceeding its $750-million fundraising target by 33%. Harbert Power also secured more than $90 million in related co-investment commitments to date, bringing total capital […] The post Energy Asset Manager Closes Harbert Power Fund at $1B Hard Cap appeared first on POWER Magazine .",
+          "score": 4,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "ca679c5be494",
+          "event_id": "627e94fb3afe",
           "coverage": []
         }
       ],
-      "narrative": "12 distinct power systems developments appeared in this time window. Highest-ranked topics: newcleo Launches Advanced Modular Reactor Demonstration in Italy; Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds; Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "12 distinct power systems developments appeared in this time window. Highest-ranked topics: As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO; newcleo Launches Advanced Modular Reactor Demonstration in Italy; Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
@@ -645,6 +598,52 @@
           "coverage": []
         },
         {
+          "title": "California to tax new solar and batteries",
+          "url": "https://www.pv-magazine.com/2026/12/16/california-to-tax-new-solar-and-batteries",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T16:37:12+00:00",
+          "summary": "A decades-old property tax exclusion for new solar and battery installations is scheduled to end on Jan. 1, 2027, after renewal legislation stalled in the state Assembly. Clean energy advocates, solar manufacturers, and Congressman-elect Scott Wiener warn the shift will add hundreds of dollars to annual bills, undercut low-income solar programs, and slow California's clean energy transition. The post California to tax new solar and batteries appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "5ce5d9bd09d3",
+          "coverage": []
+        },
+        {
+          "title": "Philippines nears halfway mark of 10 GW fast-track power program",
+          "url": "https://www.pv-magazine.com/2026/12/16/philippines-nears-halfway-mark-of-10-gw-fast-track-power-program",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T15:45:00+00:00",
+          "summary": "The government of the Philippines says 62 generation and storage projects totaling 4.24 GW have reached commercial operation under its Task Force 200 program, with renewables accounting for 3.53 GW. The post Philippines nears halfway mark of 10 GW fast-track power program appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "93cddc770b05",
+          "coverage": []
+        },
+        {
+          "title": "Aurys develops 3.2 mm hail-resistant solar glass",
+          "url": "https://www.pv-magazine.com/2026/12/16/aurys-develops-3-2-mm-hail-resistant-solar-glass",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T14:50:02+00:00",
+          "summary": "French glass manufacturer Aurys has developed an antimony-free solar glass designed to withstand hailstones measuring up to 55 mm in diameter. The patent-pending product is manufactured in France. The post Aurys develops 3.2 mm hail-resistant solar glass appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "c850829e4cd5",
+          "coverage": []
+        },
+        {
           "title": "Japanese company testing solar-integrated materials for slope protection",
           "url": "https://www.pv-magazine.com/2026/12/16/japanese-company-testing-solar-integrated-materials-for-slope-protection",
           "source": "pv magazine",
@@ -773,21 +772,6 @@
           "coverage": []
         },
         {
-          "title": "PV module imports to Brazil down 41% in first nine months to 7.6GW",
-          "url": "https://www.pv-tech.org/brazil-module-imports-down-41-nine-months-7-6gw/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-15T15:50:24+00:00",
-          "summary": "Solar module imports to Brazil have declined significantly in the first nine months of 2026, according to PV research and consultancy firm Greener.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "b8ed5a0877d8",
-          "coverage": []
-        },
-        {
           "title": "When more inverter power means buying another battery rack",
           "url": "https://www.pv-magazine.com/2026/12/16/when-more-inverter-power-means-buying-another-battery-rack",
           "source": "pv magazine",
@@ -802,6 +786,36 @@
             "Power Electronics"
           ],
           "event_id": "b6a0b5768c8a",
+          "coverage": []
+        },
+        {
+          "title": "Geronimo Power begins commercial operations at 150MW Bee Hollow PV plant in Illinois",
+          "url": "https://www.pv-tech.org/geronimo-power-150mw-bee-hollow-solar-plant-illinois/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T15:53:12+00:00",
+          "summary": "US independent power producer (IPP) Geronimo Power has begun operations at its 150MW Bee Hollow Solar plant in St. Clair County, Illinois.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "1076067f250a",
+          "coverage": []
+        },
+        {
+          "title": "BAAJA meets AI demand without breaking the grid — now let’s make it create affordability",
+          "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/baaja-meets-ai-demand-without-breaking-the-grid-now-lets-make-it-create-affordability",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T14:56:44+00:00",
+          "summary": "When non-firm capacity becomes Qualified Power, data centers come online faster, utilities earn new revenue without major new spending, and everyone's rates face downward pressure, writes contributor Christina Hayes.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "0248d0e80831",
           "coverage": []
         },
         {
@@ -867,21 +881,6 @@
           "coverage": []
         },
         {
-          "title": "What’s keeping Northeast utility executives up at night?",
-          "url": "https://www.renewableenergyworld.com/power-grid/whats-keeping-northeast-utility-executives-up-at-night",
-          "source": "Renewable Energy World",
-          "category": "Renewable Energy",
-          "published": "2026-12-15T15:02:00+00:00",
-          "summary": "Utility executives from Eversource, Avangrid, National Grid, and Energy New England shared what keeps them up at night at DTECH Northeast. Common concerns include long-term planning, load growth, and DER integration.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "cb575251855f",
-          "coverage": []
-        },
-        {
           "title": "SWELECT, Caelux to manufacture tandem solar modules from 2028",
           "url": "https://www.pv-tech.org/swelect-caelux-manufacture-tandem-solar-modules-2028/",
           "source": "PV Tech",
@@ -924,51 +923,6 @@
             "Power Systems"
           ],
           "event_id": "8830554c54f4",
-          "coverage": []
-        },
-        {
-          "title": "Explainer: Commerce releases guidance for Section 232 polysilicon onshoring plan",
-          "url": "https://www.pv-tech.org/us-commerce-section-232-polysilicon-onshoring-plan-procedures/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-15T15:49:11+00:00",
-          "summary": "The US Department of Commerce has released guidance for the onshoring of PV manufacturing under Section 232 polysilicon.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "8f6cf9749f97",
-          "coverage": []
-        },
-        {
-          "title": "How PV analysis, weather data and physics are changing the conversation around snow losses",
-          "url": "https://www.pv-tech.org/snow-loss-modelling-pv-plant-data-physical-simulation/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-15T14:58:10+00:00",
-          "summary": "Pablo Caballero of Solargis explores new modelling techniques to calculate the cost of snow losses over the lifetime of a PV plant.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "ad363532c165",
-          "coverage": []
-        },
-        {
-          "title": "European Parliament moves to strengthen EU content requirements for renewables auctions",
-          "url": "https://www.pv-magazine.com/2026/12/15/european-parliament-moves-to-strengthen-eu-content-requirements-for-renewables-auctions",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-15T13:54:43+00:00",
-          "summary": "The European Parliament is seeking stricter EU content requirements for renewable energy auctions, covering at least 40% of annual auction volumes or 8 GW per member state. The proposed measures also include the exclusion of high-risk suppliers and tighter conditions on foreign investment in strategic technologies. The post European Parliament moves to strengthen EU content requirements for renewables auctions appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "17ae82be0fe6",
           "coverage": []
         }
       ],
@@ -1127,9 +1081,25 @@
     },
     {
       "name": "Power Electronics",
-      "count": 1,
+      "count": 2,
       "high": 0,
       "top": [
+        {
+          "title": "Navitas and X-FAB Strengthen Domestic SiC Supply",
+          "url": "https://www.powerelectronicsnews.com/navitas-and-x-fab-strengthen-domestic-sic-supply",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-16T15:12:05+00:00",
+          "summary": "Navitas plans to invest up to $100 million with X-FAB to expand Texas SiC production, targeting 14,000 wafer starts per month by 2030. The post Navitas and X-FAB Strengthen Domestic SiC Supply appeared first on Power Electronics News .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "69c0bcd8d348",
+          "coverage": []
+        },
         {
           "title": "Innovative Energy Storage Solutions for Data Centers",
           "url": "https://www.powerelectronicsnews.com/innovative-energy-storage-solutions-for-data-centers",
@@ -1149,6 +1119,22 @@
       ],
       "items": [
         {
+          "title": "Navitas and X-FAB Strengthen Domestic SiC Supply",
+          "url": "https://www.powerelectronicsnews.com/navitas-and-x-fab-strengthen-domestic-sic-supply",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-16T15:12:05+00:00",
+          "summary": "Navitas plans to invest up to $100 million with X-FAB to expand Texas SiC production, targeting 14,000 wafer starts per month by 2030. The post Navitas and X-FAB Strengthen Domestic SiC Supply appeared first on Power Electronics News .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "69c0bcd8d348",
+          "coverage": []
+        },
+        {
           "title": "Innovative Energy Storage Solutions for Data Centers",
           "url": "https://www.powerelectronicsnews.com/innovative-energy-storage-solutions-for-data-centers",
           "source": "Power Electronics News",
@@ -1165,11 +1151,11 @@
           "coverage": []
         }
       ],
-      "narrative": "1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Innovative Energy Storage Solutions for Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Navitas and X-FAB Strengthen Domestic SiC Supply; Innovative Energy Storage Solutions for Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 13,
+      "count": 11,
       "high": 0,
       "top": [
         {
@@ -1189,31 +1175,34 @@
           "coverage": []
         },
         {
-          "title": "Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers",
-          "url": "https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers",
-          "source": "EDN",
+          "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
+          "url": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-16T13:00:28+00:00",
-          "summary": "In this class taught by Chef de Cuisine Woodward, we'll be cooking up theme-appropriate (?) circuits for the Design Ideas kitchen. The post Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers appeared first on EDN .",
-          "score": 7,
+          "published": "2026-12-16T15:00:00+00:00",
+          "summary": "When a differential pair loses its balance, the symptoms show up late and expensively: closed eyes, failed EMC scans, and a board respin. This practical field guide gives high-speed PCB designers a clear framework for preventing those failures by keeping the two conductors of a pair electrically identical from driver to receiver. The paper starts […] The post Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout appeared first on EE Times .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Electronics"
           ],
-          "event_id": "d67b49be5c2b",
+          "event_id": "60a977533dd5",
           "coverage": []
         },
         {
-          "title": "SGS Wins Top Security Platform Award",
-          "url": "https://www.eetimes.com/sgs-wins-top-security-platform-award",
+          "title": "From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters",
+          "url": "https://www.eetimes.com/from-phase-noise-to-jitter-choosing-a-clock-source-for-high-speed-data-converters",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-16T10:04:59+00:00",
-          "summary": "SGS combines global cybersecurity resources with local testing expertise to help Taiwanese companies meet evolving international product security requirements. The post SGS Wins Top Security Platform Award appeared first on EE Times .",
+          "published": "2026-12-16T15:00:00+00:00",
+          "summary": "The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency and resolution. Clock datasheets publish phase noise as a table of offsets, while converter datasheets specify jitter in femtoseconds. This brief […] The post From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters appeared first on EE Times .",
           "score": 7,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "cb65de445e8e",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "ef019802c164",
           "coverage": []
         }
       ],
@@ -1232,6 +1221,37 @@
             "Electronics"
           ],
           "event_id": "46dd474717e3",
+          "coverage": []
+        },
+        {
+          "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
+          "url": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-16T15:00:00+00:00",
+          "summary": "When a differential pair loses its balance, the symptoms show up late and expensively: closed eyes, failed EMC scans, and a board respin. This practical field guide gives high-speed PCB designers a clear framework for preventing those failures by keeping the two conductors of a pair electrically identical from driver to receiver. The paper starts […] The post Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "60a977533dd5",
+          "coverage": []
+        },
+        {
+          "title": "From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters",
+          "url": "https://www.eetimes.com/from-phase-noise-to-jitter-choosing-a-clock-source-for-high-speed-data-converters",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-16T15:00:00+00:00",
+          "summary": "The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency and resolution. Clock datasheets publish phase noise as a table of offsets, while converter datasheets specify jitter in femtoseconds. This brief […] The post From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "ef019802c164",
           "coverage": []
         },
         {
@@ -1294,32 +1314,6 @@
           "coverage": []
         },
         {
-          "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
-          "url": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-15T14:28:33+00:00",
-          "summary": "A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global reach and impact on China’s electronics sector. The post Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone” appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "5ba984b9a7d7",
-          "coverage": []
-        },
-        {
-          "title": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
-          "url": "https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-15T14:18:52+00:00",
-          "summary": "Join this webinar as our expert explores how 3D IC design is evolving toward a more connected, system-level approach. The post Designing What’s Next: Breaking Down Silos for the Future of 3D IC appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "3135f3e50fcb",
-          "coverage": []
-        },
-        {
           "title": "3 IP questions CPO designers should resolve before production",
           "url": "https://www.edn.com/3-ip-questions-cpo-designers-should-resolve-before-production",
           "source": "EDN",
@@ -1372,35 +1366,9 @@
           "interests": [],
           "event_id": "f931d067ac10",
           "coverage": []
-        },
-        {
-          "title": "The 24-Month Vehicle: Rethinking Automotive Development",
-          "url": "https://www.eetimes.com/the-24-month-vehicle-rethinking-automotive-development",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-15T14:00:00+00:00",
-          "summary": "Discover why automakers are rethinking vehicle development and how virtual-first engineering can accelerate innovation, integration, and time to market. The post The 24-Month Vehicle: Rethinking Automotive Development appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "1181acf48e7b",
-          "coverage": []
-        },
-        {
-          "title": "What to consider before committing to an SoC architecture",
-          "url": "https://www.edn.com/what-to-consider-before-committing-to-an-soc-architecture",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-15T14:32:17+00:00",
-          "summary": "Connecting IP blocks within an SoC introduces interactions that must be checked for address-mapping and coherence issues. The post What to consider before committing to an SoC architecture appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "531dc06ae424",
-          "coverage": []
         }
       ],
-      "narrative": "13 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers; SGS Wins Top Security Platform Award. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1480,7 +1448,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:39.204313+00:00",
+      "last_success": "2026-12-16T16:39:56.647318+00:00",
       "error": ""
     },
     {
@@ -1489,7 +1457,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:51.190195+00:00",
+      "last_success": "2026-12-16T16:40:08.786503+00:00",
       "error": ""
     },
     {
@@ -1498,7 +1466,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:34.540000+00:00",
+      "last_success": "2026-12-16T16:39:51.918775+00:00",
       "error": ""
     },
     {
@@ -1507,7 +1475,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:35.277846+00:00",
+      "last_success": "2026-12-16T16:39:52.729501+00:00",
       "error": ""
     },
     {
@@ -1516,7 +1484,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:34.998345+00:00",
+      "last_success": "2026-12-16T16:39:52.454613+00:00",
       "error": ""
     },
     {
@@ -1525,7 +1493,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:34.263957+00:00",
+      "last_success": "2026-12-16T16:39:51.601718+00:00",
       "error": ""
     },
     {
@@ -1534,7 +1502,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:33.909374+00:00",
+      "last_success": "2026-12-16T16:39:51.441567+00:00",
       "error": ""
     },
     {
@@ -1543,7 +1511,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:38.480946+00:00",
+      "last_success": "2026-12-16T16:39:55.922710+00:00",
       "error": ""
     },
     {
@@ -1552,7 +1520,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:32.478362+00:00",
+      "last_success": "2026-12-16T16:39:50.068275+00:00",
       "error": ""
     },
     {
@@ -1561,7 +1529,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:38.160569+00:00",
+      "last_success": "2026-12-16T16:39:55.564993+00:00",
       "error": ""
     },
     {
@@ -1570,7 +1538,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:37.774291+00:00",
+      "last_success": "2026-12-16T16:39:55.046249+00:00",
       "error": ""
     },
     {
@@ -1579,7 +1547,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:40.364622+00:00",
+      "last_success": "2026-12-16T16:39:57.532558+00:00",
       "error": ""
     },
     {
@@ -1588,7 +1556,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:40.265220+00:00",
+      "last_success": "2026-12-16T16:39:57.439854+00:00",
       "error": ""
     },
     {
@@ -1597,7 +1565,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:34.785312+00:00",
+      "last_success": "2026-12-16T16:39:52.209371+00:00",
       "error": ""
     },
     {
@@ -1606,7 +1574,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:44.226955+00:00",
+      "last_success": "2026-12-16T16:40:01.521704+00:00",
       "error": ""
     },
     {
@@ -1615,7 +1583,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:32.711864+00:00",
+      "last_success": "2026-12-16T16:39:50.301728+00:00",
       "error": ""
     },
     {
@@ -1624,7 +1592,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:40.825210+00:00",
+      "last_success": "2026-12-16T16:39:57.995851+00:00",
       "error": ""
     },
     {
@@ -1633,7 +1601,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:38.480888+00:00",
+      "last_success": "2026-12-16T16:39:55.922695+00:00",
       "error": ""
     },
     {
@@ -1642,7 +1610,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:37.303494+00:00",
+      "last_success": "2026-12-16T16:39:54.404056+00:00",
       "error": ""
     },
     {
@@ -1651,7 +1619,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:33.110077+00:00",
+      "last_success": "2026-12-16T16:39:50.726030+00:00",
       "error": ""
     },
     {
@@ -1660,7 +1628,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:47.624826+00:00",
+      "last_success": "2026-12-16T16:40:05.196303+00:00",
       "error": ""
     },
     {
@@ -1669,7 +1637,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:36.643481+00:00",
+      "last_success": "2026-12-16T16:39:53.770733+00:00",
       "error": ""
     },
     {
@@ -1678,7 +1646,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:33.455756+00:00",
+      "last_success": "2026-12-16T16:39:51.161071+00:00",
       "error": ""
     },
     {
@@ -1687,7 +1655,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:39.818486+00:00",
+      "last_success": "2026-12-16T16:39:57.045058+00:00",
       "error": ""
     },
     {
@@ -1696,7 +1664,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:32.565713+00:00",
+      "last_success": "2026-12-16T16:39:50.160018+00:00",
       "error": ""
     },
     {
@@ -1705,7 +1673,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:33.321059+00:00",
+      "last_success": "2026-12-16T16:39:50.976682+00:00",
       "error": ""
     },
     {
@@ -1714,7 +1682,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:37.044415+00:00",
+      "last_success": "2026-12-16T16:39:54.104090+00:00",
       "error": ""
     },
     {
@@ -1723,7 +1691,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:39.645600+00:00",
+      "last_success": "2026-12-16T16:39:56.988574+00:00",
       "error": ""
     },
     {
@@ -1732,7 +1700,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:38.479998+00:00",
+      "last_success": "2026-12-16T16:39:55.921852+00:00",
       "error": ""
     },
     {
@@ -1741,7 +1709,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:33.001356+00:00",
+      "last_success": "2026-12-16T16:39:50.629686+00:00",
       "error": ""
     },
     {
@@ -1750,7 +1718,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T13:47:37.524780+00:00",
+      "last_success": "2026-12-16T16:39:54.734944+00:00",
       "error": ""
     },
     {
@@ -1758,7 +1726,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 34,
+      "failures": 35,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1767,7 +1735,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 7,
+      "failures": 8,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1808,7 +1776,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Lebanon and Middle East (1), Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-16",
     "stories": [
