@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-16T07:16:19.086046+00:00  
+**Generated:** 2026-12-16T09:04:59.090565+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 59 · **High-signal candidates:** 0 · **Sources reporting:** 16
+**Distinct events:** 59 · **High-signal candidates:** 0 · **Sources reporting:** 15
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (1), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Energy Storage (2), Lebanon and Middle East (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -15,6 +15,12 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 **Lebanon and Middle East · Worth watching · Score 12 · pv magazine**
 
 Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment expands into new markets across the continent. The post Africa to add over 1.5 GW of batteries in 2026 app
+
+### [Sunshare unveils 5 kWh batteries for residential PV applications](https://www.pv-magazine.com/2026/12/16/sunshare-unveils-5-kwh-batteries-for-residential-pv-applications)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+The Chinese manufacturer has introduced two residential battery energy storage systems with an initial capacity of 5.024 kWh, expandable to 90 kWh in a parallel configuration. The systems feature up to 3.68 kW of backup power and an AI-based energy management platform. The post Sunshare unveils 5 kW
 
 ### [Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs](https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts)
 
@@ -34,6 +40,12 @@ SolarPower Europe expects the EU to add a record 69.2GW of new solar capacity in
 
 The South Korean government says a standards committee is reviewing 71 changes to the country's electrical rules, including new safety requirements for agrivoltaics, battery rooms and wind turbines. The post South Korea reviews electrical code changes for agrivoltaics, batteries appeared first on pv
 
+### [Johnson Controls unveils ammonia heat pump for industrial waste heat recovery](https://www.pv-magazine.com/2026/12/16/johnson-controls-unveils-ammonia-heat-pump-for-industrial-waste-heat-recovery)
+
+**Renewable Energy · Other developments · Score 9 · pv magazine**
+
+Johnson Controls has developed a standardized ammonia heat pump for waste heat recovery in the food and beverage industry. The system offers heating capacities ranging from 200 kW to 2 MW and can supply hot water at temperatures of up to 87.8 C. The post Johnson Controls unveils ammonia heat pump fo
+
 ### [LONGi to launch Hi-MO X12 in Europe in January](https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
@@ -46,29 +58,17 @@ The company’s new module series, which breaks with conventional module design 
 
 As the UK BESS market matures, the gap between investment assumptions and market reality is putting pressure on returns and forcing investors to rethink how value is managed across an asset's lifecycle, writes Oscar Cole of management and advisory firm Neptune Infrastructure Associates.
 
-### [Case study: Remote stowing and snowmelt modeling restores solar generation faster](https://www.pv-magazine.com/2026/12/15/case-study-remote-snow-stowing-and-melt-modeling-restore-6-mw-of-solar-10-days-faster-winter-storm)
+### [Energy storage and smart grids take centre stage in India’s renewables shift](https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
 
-A case study shows how pairing pre-storm tracker commands with National Lab of the Rockies snowmelt data prevented prolonged outages and unnecessary clearing costs across 405 East Coast sites. The post Case study: Remote stowing and snowmelt modeling restores solar generation faster appeared first o
+India’s electricity system is undergoing a fundamental transformation as the penetration of distributed renewable energy resources grows.
 
-### [Vertical bifacial PV improves match with electricity demand by 9.6%](https://www.pv-magazine.com/2026/12/15/vertical-bifacial-pv-improves-match-with-electricity-demand-by-9-6)
+### [Blog Review: Dec. 16](https://semiengineering.com/blog-review-dec-16-3)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-Finnish researchers have found that vertical east-west bifacial PV systems can improve electricity demand matching by 9.6% compared to conventional south-facing arrays. The vertical configuration could also increase electricity sales revenue by 11.8% in Germany and 16.9% in Finland under projected 2
-
-### [Cybersecurity and the architecture of modern grid equipment](https://www.pv-magazine.com/2026/12/16/cybersecurity-and-the-architecture-of-modern-grid-equipment)
-
-**Renewable Energy · Other developments · Score 8 · pv magazine**
-
-As software-driven inverters and energy storage systems take on a larger role in managing U.S. grid reliability, protecting critical infrastructure requires moving beyond hardware inspections to enforce continuous transparency, access governance, and third-party verification. The post Cybersecurity 
-
-### [Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds](https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/)
-
-**Power Systems · Other developments · Score 8 · POWER Magazine**
-
-Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money fir
+ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time. The post Blog Review: Dec. 16 appeared first on Semiconductor Engineering .
 
 ## Lebanon and Middle East — 2 distinct findings, 0 high-signal
 
@@ -86,9 +86,9 @@ Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026,
 
 Jordan Belloli on cooling towers, fluid coolers and plant upgrades, plus a nuclear restart returning 800+ MW to the grid. Visit the SPX team at Booth #2415.
 
-## Power Systems — 11 distinct findings, 0 high-signal
+## Power Systems — 9 distinct findings, 0 high-signal
 
-11 distinct power systems developments appeared in this time window. Highest-ranked topics: Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds; Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays; What a hydrogen storage project taught us about community engagement: Kit Carson CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct power systems developments appeared in this time window. Highest-ranked topics: Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds; Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays; What a hydrogen storage project taught us about community engagement: Kit Carson CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds](https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/)
 
@@ -108,9 +108,15 @@ The U.S. Department of Energy has issued a conditional loan commitment of $3 bil
 
 Utilities have a responsibility to not only address specific questions but to understand the concerns behind them, writes Kit Carson Electric Cooperative CEO Luis A. Reyes Jr. A technically accurate presentation can still fall short.
 
-## Renewable Energy — 25 distinct findings, 0 high-signal
+## Renewable Energy — 24 distinct findings, 0 high-signal
 
-25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Sunshare unveils 5 kWh batteries for residential PV applications; Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Sunshare unveils 5 kWh batteries for residential PV applications](https://www.pv-magazine.com/2026/12/16/sunshare-unveils-5-kwh-batteries-for-residential-pv-applications)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+The Chinese manufacturer has introduced two residential battery energy storage systems with an initial capacity of 5.024 kWh, expandable to 90 kWh in a parallel configuration. The systems feature up to 3.68 kW of backup power and an AI-based energy management platform. The post Sunshare unveils 5 kW
 
 ### [Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%](https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/)
 
@@ -124,15 +130,9 @@ SolarPower Europe expects the EU to add a record 69.2GW of new solar capacity in
 
 The South Korean government says a standards committee is reviewing 71 changes to the country's electrical rules, including new safety requirements for agrivoltaics, battery rooms and wind turbines. The post South Korea reviews electrical code changes for agrivoltaics, batteries appeared first on pv
 
-### [LONGi to launch Hi-MO X12 in Europe in January](https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january)
+## Energy Storage — 6 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-The company’s new module series, which breaks with conventional module design to increase power and efficiency, will make its European debut in Switzerland in January 2027. The post LONGi to launch Hi-MO X12 in Europe in January appeared first on pv magazine Global .
-
-## Energy Storage — 4 distinct findings, 0 high-signal
-
-4 distinct energy storage developments appeared in this time window. Highest-ranked topics: The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project; Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+6 distinct energy storage developments appeared in this time window. Highest-ranked topics: The investment case meets reality: Managing value in a maturing UK BESS market; Energy storage and smart grids take centre stage in India’s renewables shift; Aypa Power receives County approval for 9.2GWh California BESS project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [The investment case meets reality: Managing value in a maturing UK BESS market](https://www.energy-storage.news/the-investment-case-meets-reality-managing-value-in-a-maturing-uk-bess-market)
 
@@ -140,17 +140,17 @@ The company’s new module series, which breaks with conventional module design 
 
 As the UK BESS market matures, the gap between investment assumptions and market reality is putting pressure on returns and forcing investors to rethink how value is managed across an asset's lifecycle, writes Oscar Cole of management and advisory firm Neptune Infrastructure Associates.
 
+### [Energy storage and smart grids take centre stage in India’s renewables shift](https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift)
+
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
+
+India’s electricity system is undergoing a fundamental transformation as the penetration of distributed renewable energy resources grows.
+
 ### [Aypa Power receives County approval for 9.2GWh California BESS project](https://www.energy-storage.news/aypa-power-receives-county-approval-for-9-2gwh-california-bess-project)
 
 **Energy Storage · Other developments · Score 8 · Energy Storage News**
 
 Developer-operator Aypa Power has received approval for its 1,150MW/9,200MWh Euismod Energy Storage Project in Kern County, California, US.
-
-### [Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more](https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more)
-
-**Energy Storage · Other developments · Score 6 · Electrek**
-
-Leading today’s group is the newly launched Anker SOLIX Christmas Sale with exclusive deals, like the restocked 5kWh S5000 Portable Power Station down at $2,660 , while other deals start from $530. Right behind that is Segway’s MUXI and MUXI Pro Smart Cargo e-bikes at lows from $1,500 , as well as t
 
 ## Control and Automation — 1 distinct findings, 0 high-signal
 
@@ -178,9 +178,9 @@ Enphase's Raghu Belur details the 13.8- and 34.5-kV IQ SST demos, 900-V GaN BDS,
 
 After examining SCR operation in DC circuits, this installment of the course turns our attention to AC-powered systems, one of the main application areas for... The post Power Electronics Course with QSPICE (Episode 22): SCR Operation in AC Circuits appeared first on Power Electronics News .
 
-## Electronics — 12 distinct findings, 0 high-signal
+## Electronics — 13 distinct findings, 0 high-signal
 
-12 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; PCB Design with KiCad 10: From Schematic to Finished PCB; Where Battery-Free Edge Vision Works and Where the Physics Fails. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+13 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; Inside Apple’s Grenoble Technology Center: The Engineering Behind the iPhone; Where Battery-Free Edge Vision Works and Where the Physics Fails. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs](https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts)
 
@@ -188,11 +188,11 @@ After examining SCR operation in DC circuits, this installment of the course tur
 
 Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .
 
-### [PCB Design with KiCad 10: From Schematic to Finished PCB](https://www.eenewseurope.com/en/pcb-design-with-kicad-10/)
+### [Inside Apple’s Grenoble Technology Center: The Engineering Behind the iPhone](https://www.eenewseurope.com/en/inside-apples-grenoble-technology-center/)
 
-**Electronics · Other developments · Score 8 · eeNews Europe**
+**Electronics · Other developments · Score 7 · eeNews Europe**
 
-​Designing a circuit is one thing. Turning it into a printed circuit board (PCB) that can be manufactured and assembled is another. Where should you place your components? How wide should your copper tracks be? And what do you need to check before sending your design to a PCB manufacturer? Peter Dal
+From camera image sensors to invisible infrared lasers, some of the technology behind the iPhone has its roots in the French Alps. On December 9, Apple offered a closer look at its Grenoble Technology Center (GTC), a research and development facility specializing in custom silicon, optics, and sensi
 
 ### [Where Battery-Free Edge Vision Works and Where the Physics Fails](https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails)
 
@@ -202,19 +202,19 @@ Autonomy Over Streaming: Battery Maintenance-Free Edge Vision On a lab bench, ph
 
 ## Semiconductors — 2 distinct findings, 0 high-signal
 
-2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Technical Paper Roundup: Dec. 15; What Comes After AXI Bridges. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Blog Review: Dec. 16; Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Chip Industry Technical Paper Roundup: Dec. 15](https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15)
+### [Blog Review: Dec. 16](https://semiengineering.com/blog-review-dec-16-3)
 
-**Semiconductors · Other developments · Score 7 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF for LLM inference; faster processing-using-DRAM; microLED chiplet self-assembly; GPU hardware side channels. The post Chip Industry Technical Paper Roundup: Dec. 15 appeared first on Semicondu
+ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time. The post Blog Review: Dec. 16 appeared first on Semiconductor Engineering .
 
-### [What Comes After AXI Bridges](https://semiengineering.com/what-comes-after-axi-bridges)
+### [Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash](https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash)
 
 **Semiconductors · Other developments · Score 6 · Semiconductor Engineering**
 
-Simplifying and speeding up data movement in multi-die assemblies. The post What Comes After AXI Bridges appeared first on Semiconductor Engineering .
+Reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost. The post Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash appeared first on Semiconductor Engineering .
 
 ---
 

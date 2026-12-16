@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T07:16:19.086046+00:00",
+  "generated": "2026-12-16T09:04:59.090565+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-15T07:16:19.086046+00:00",
+  "window_start": "2026-12-15T09:04:59.090565+00:00",
   "stats": {
     "events": 59,
     "high": 0,
-    "sources_reporting": 16,
+    "sources_reporting": 15,
     "categories": 8,
-    "records_inserted": 15,
+    "records_inserted": 14,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -27,6 +27,22 @@
         "Energy Storage"
       ],
       "event_id": "e0c550ca7139",
+      "coverage": []
+    },
+    {
+      "title": "Sunshare unveils 5 kWh batteries for residential PV applications",
+      "url": "https://www.pv-magazine.com/2026/12/16/sunshare-unveils-5-kwh-batteries-for-residential-pv-applications",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-16T08:36:12+00:00",
+      "summary": "The Chinese manufacturer has introduced two residential battery energy storage systems with an initial capacity of 5.024 kWh, expandable to 90 kWh in a parallel configuration. The systems feature up to 3.68 kW of backup power and an AI-based energy management platform. The post Sunshare unveils 5 kWh batteries for residential PV applications appeared first on pv magazine Global .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "c94bb0f55d37",
       "coverage": []
     },
     {
@@ -77,6 +93,21 @@
       "coverage": []
     },
     {
+      "title": "Johnson Controls unveils ammonia heat pump for industrial waste heat recovery",
+      "url": "https://www.pv-magazine.com/2026/12/16/johnson-controls-unveils-ammonia-heat-pump-for-industrial-waste-heat-recovery",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-16T08:01:38+00:00",
+      "summary": "Johnson Controls has developed a standardized ammonia heat pump for waste heat recovery in the food and beverage industry. The system offers heating capacities ranging from 200 kW to 2 MW and can supply hot water at temperatures of up to 87.8 C. The post Johnson Controls unveils ammonia heat pump for industrial waste heat recovery appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "f4a08ffa4030",
+      "coverage": []
+    },
+    {
       "title": "LONGi to launch Hi-MO X12 in Europe in January",
       "url": "https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january",
       "source": "pv magazine",
@@ -107,69 +138,35 @@
       "coverage": []
     },
     {
-      "title": "Case study: Remote stowing and snowmelt modeling restores solar generation faster",
-      "url": "https://www.pv-magazine.com/2026/12/15/case-study-remote-snow-stowing-and-melt-modeling-restore-6-mw-of-solar-10-days-faster-winter-storm",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-15T08:47:21+00:00",
-      "summary": "A case study shows how pairing pre-storm tracker commands with National Lab of the Rockies snowmelt data prevented prolonged outages and unnecessary clearing costs across 405 East Coast sites. The post Case study: Remote stowing and snowmelt modeling restores solar generation faster appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "d102b2bf8e16",
-      "coverage": []
-    },
-    {
-      "title": "Vertical bifacial PV improves match with electricity demand by 9.6%",
-      "url": "https://www.pv-magazine.com/2026/12/15/vertical-bifacial-pv-improves-match-with-electricity-demand-by-9-6",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-15T08:31:46+00:00",
-      "summary": "Finnish researchers have found that vertical east-west bifacial PV systems can improve electricity demand matching by 9.6% compared to conventional south-facing arrays. The vertical configuration could also increase electricity sales revenue by 11.8% in Germany and 16.9% in Finland under projected 2030 market conditions. The post Vertical bifacial PV improves match with electricity demand by 9.6% appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Research"
-      ],
-      "event_id": "44cf1a4afff6",
-      "coverage": []
-    },
-    {
-      "title": "Cybersecurity and the architecture of modern grid equipment",
-      "url": "https://www.pv-magazine.com/2026/12/16/cybersecurity-and-the-architecture-of-modern-grid-equipment",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-16T06:59:27+00:00",
-      "summary": "As software-driven inverters and energy storage systems take on a larger role in managing U.S. grid reliability, protecting critical infrastructure requires moving beyond hardware inspections to enforce continuous transparency, access governance, and third-party verification. The post Cybersecurity and the architecture of modern grid equipment appeared first on pv magazine Global .",
+      "title": "Energy storage and smart grids take centre stage in India’s renewables shift",
+      "url": "https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift",
+      "source": "Energy Storage News",
+      "category": "Energy Storage",
+      "published": "2026-12-16T08:45:00+00:00",
+      "summary": "India’s electricity system is undergoing a fundamental transformation as the penetration of distributed renewable energy resources grows.",
       "score": 8,
       "priority": "Other developments",
       "interests": [
         "Power Systems",
         "Renewable Energy",
-        "Energy Storage",
-        "Power Electronics"
+        "Energy Storage"
       ],
-      "event_id": "9cb70515ff57",
+      "event_id": "6828200cff64",
       "coverage": []
     },
     {
-      "title": "Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds",
-      "url": "https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-16T01:28:18+00:00",
-      "summary": "Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money first allocated to the authority through the Infrastructure […] The post Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds appeared first on POWER Magazine .",
+      "title": "Blog Review: Dec. 16",
+      "url": "https://semiengineering.com/blog-review-dec-16-3",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-16T08:01:20+00:00",
+      "summary": "ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time. The post Blog Review: Dec. 16 appeared first on Semiconductor Engineering .",
       "score": 8,
       "priority": "Other developments",
       "interests": [
-        "Power Systems"
+        "Semiconductors"
       ],
-      "event_id": "d6cf47c09c57",
+      "event_id": "a030fa6c416f",
       "coverage": []
     }
   ],
@@ -248,7 +245,7 @@
     },
     {
       "name": "Power Systems",
-      "count": 11,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -439,47 +436,31 @@
           "interests": [],
           "event_id": "ca679c5be494",
           "coverage": []
-        },
-        {
-          "title": "Optimal Operation Strategy III: Transient Performance for the Optimal Cost",
-          "url": "https://arxiv.org/abs/2612.24036v1",
-          "source": "arXiv Search: Power Systems",
-          "category": "Power Systems",
-          "published": "2026-12-15T08:56:53+00:00",
-          "summary": "When does a better inverter transient lower a microgrid's operating cost? At fixed dispatch, we price the missed delivery at each device, the worst overshoot across devices, and system standby until settling. In a 180-ms fault, one setting settles .25~s sooner yet raises the event bill by EUR~.00116 because its peak increases. When dispatch can change, we select the least-cost schedule and damping that meet the operator's transient limits. In a four-inverter simulation, retuning reduces the worst overshoot of a 1.00-MW offer from .640 to .561~MW, below a .600-MW ceiling. The operator can buy .15~MW more from the cheaper generator and save EUR~8.71 in an hour with free tuning. We test 48 combinations of load, line impedance, fault duration, generation price and tuning fee. Over an illustrative 24-hour schedule with priced damping, joint selection costs EUR~2270.41. It saves EUR~75.00 (3.20\\%) against transient-screened economic dispatch at the installed damping ($k=.50$) and EUR~9.00 (0",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Power Electronics"
-          ],
-          "event_id": "273e44658728",
-          "coverage": []
-        },
-        {
-          "title": "Optimal Operation Strategy II: Restoring Microgrid Stability Margins at Minimum Cost",
-          "url": "https://arxiv.org/abs/2612.23985v1",
-          "source": "arXiv Search: Power Systems",
-          "category": "Power Systems",
-          "published": "2026-12-15T08:15:26+00:00",
-          "summary": "If requested active and reactive power setpoints leave too little transient stability margin, should a microgrid operator redispatch power, retune converter controls, or combine the two? Once several corrections meet the requirement, how much would the operator pay to make the smallest change from the requested operating point instead of selecting the least-cost feasible schedule? We propose an optimal operation strategy that jointly selects power setpoints and converter control settings to minimize the one-hour operating cost subject to the required stability margin. We compare it with redispatch alone, retuning alone, and the smallest feasible adjustment to the request. Recovery analysis screens each offer against a bus fault and a distributed load increase. Its pre-disturbance equilibrium and damping bid determine its one-hour cost. In a four-inverter study with 1,254 offers, the lower-damping microgrid fails to recover electrically at the requested dispatch after a 400-ms fault. Wi",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Power Electronics"
-          ],
-          "event_id": "f061e0b72a09",
-          "coverage": []
         }
       ],
-      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds; Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays; What a hydrogen storage project taught us about community engagement: Kit Carson CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct power systems developments appeared in this time window. Highest-ranked topics: Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds; Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays; What a hydrogen storage project taught us about community engagement: Kit Carson CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 25,
+      "count": 24,
       "high": 0,
       "top": [
+        {
+          "title": "Sunshare unveils 5 kWh batteries for residential PV applications",
+          "url": "https://www.pv-magazine.com/2026/12/16/sunshare-unveils-5-kwh-batteries-for-residential-pv-applications",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T08:36:12+00:00",
+          "summary": "The Chinese manufacturer has introduced two residential battery energy storage systems with an initial capacity of 5.024 kWh, expandable to 90 kWh in a parallel configuration. The systems feature up to 3.68 kW of backup power and an AI-based energy management platform. The post Sunshare unveils 5 kWh batteries for residential PV applications appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "c94bb0f55d37",
+          "coverage": []
+        },
         {
           "title": "Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%",
           "url": "https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/",
@@ -509,26 +490,27 @@
             "Energy Storage"
           ],
           "event_id": "777d945ea4e4",
-          "coverage": []
-        },
-        {
-          "title": "LONGi to launch Hi-MO X12 in Europe in January",
-          "url": "https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-15T10:00:00+00:00",
-          "summary": "The company’s new module series, which breaks with conventional module design to increase power and efficiency, will make its European debut in Switzerland in January 2027. The post LONGi to launch Hi-MO X12 in Europe in January appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "9c49c7513186",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Sunshare unveils 5 kWh batteries for residential PV applications",
+          "url": "https://www.pv-magazine.com/2026/12/16/sunshare-unveils-5-kwh-batteries-for-residential-pv-applications",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T08:36:12+00:00",
+          "summary": "The Chinese manufacturer has introduced two residential battery energy storage systems with an initial capacity of 5.024 kWh, expandable to 90 kWh in a parallel configuration. The systems feature up to 3.68 kW of backup power and an AI-based energy management platform. The post Sunshare unveils 5 kWh batteries for residential PV applications appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "c94bb0f55d37",
+          "coverage": []
+        },
+        {
           "title": "Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%",
           "url": "https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/",
           "source": "PV Tech",
@@ -560,6 +542,21 @@
           "coverage": []
         },
         {
+          "title": "Johnson Controls unveils ammonia heat pump for industrial waste heat recovery",
+          "url": "https://www.pv-magazine.com/2026/12/16/johnson-controls-unveils-ammonia-heat-pump-for-industrial-waste-heat-recovery",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T08:01:38+00:00",
+          "summary": "Johnson Controls has developed a standardized ammonia heat pump for waste heat recovery in the food and beverage industry. The system offers heating capacities ranging from 200 kW to 2 MW and can supply hot water at temperatures of up to 87.8 C. The post Johnson Controls unveils ammonia heat pump for industrial waste heat recovery appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "f4a08ffa4030",
+          "coverage": []
+        },
+        {
           "title": "LONGi to launch Hi-MO X12 in Europe in January",
           "url": "https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january",
           "source": "pv magazine",
@@ -575,36 +572,18 @@
           "coverage": []
         },
         {
-          "title": "Case study: Remote stowing and snowmelt modeling restores solar generation faster",
-          "url": "https://www.pv-magazine.com/2026/12/15/case-study-remote-snow-stowing-and-melt-modeling-restore-6-mw-of-solar-10-days-faster-winter-storm",
+          "title": "Modular 20 kW electrolyzer integrates hydrogen compression up to 200 bar",
+          "url": "https://www.pv-magazine.com/2026/12/16/modular-20-kw-electrolyzer-integrates-hydrogen-compression-up-to-200-bar",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-15T08:47:21+00:00",
-          "summary": "A case study shows how pairing pre-storm tracker commands with National Lab of the Rockies snowmelt data prevented prolonged outages and unnecessary clearing costs across 405 East Coast sites. The post Case study: Remote stowing and snowmelt modeling restores solar generation faster appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-16T07:33:07+00:00",
+          "summary": "Spain’s Hydros Power and Latvia’s ProtiumTech are developing a modular hydrogen production and compression system for industrial applications. A six-month pilot will assess energy consumption, pressure and flow stability, hydrogen purity, and equipment performance. The post Modular 20 kW electrolyzer integrates hydrogen compression up to 200 bar appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "d102b2bf8e16",
-          "coverage": []
-        },
-        {
-          "title": "Vertical bifacial PV improves match with electricity demand by 9.6%",
-          "url": "https://www.pv-magazine.com/2026/12/15/vertical-bifacial-pv-improves-match-with-electricity-demand-by-9-6",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-15T08:31:46+00:00",
-          "summary": "Finnish researchers have found that vertical east-west bifacial PV systems can improve electricity demand matching by 9.6% compared to conventional south-facing arrays. The vertical configuration could also increase electricity sales revenue by 11.8% in Germany and 16.9% in Finland under projected 2030 market conditions. The post Vertical bifacial PV improves match with electricity demand by 9.6% appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "44cf1a4afff6",
+          "event_id": "5425ed64cd7b",
           "coverage": []
         },
         {
@@ -656,20 +635,20 @@
           "coverage": []
         },
         {
-          "title": "Sharing energy storage across multiple inverters to optimize PV self-consumption",
-          "url": "https://www.pv-magazine.com/2026/12/15/sharing-energy-storage-across-multiple-inverters-to-optimize-pv-self-consumption",
+          "title": "When more inverter power means buying another battery rack",
+          "url": "https://www.pv-magazine.com/2026/12/16/when-more-inverter-power-means-buying-another-battery-rack",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-15T08:23:59+00:00",
-          "summary": "Italian inverter manufacturer Fimer has deployed an energy storage architecture that enables batteries connected to multiple hybrid inverters to store electricity generated across a 190 kW PV system. The solution combines AC- and DC-coupled operation through a distributed control algorithm, facilitating storage retrofits and modular capacity expansion. The post Sharing energy storage across multiple inverters to optimize PV self-consumption appeared first on pv magazine Global .",
-          "score": 8,
+          "published": "2026-12-16T07:19:02+00:00",
+          "summary": "The same two-hour battery package can deliver different levels of power at different sites. Sergey Syrvachev looks at what meter location, temperature, and reactive power requirements mean for buyers sizing string inverters. The post When more inverter power means buying another battery rack appeared first on pv magazine Global .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
             "Energy Storage",
             "Power Electronics"
           ],
-          "event_id": "41447e0eeae5",
+          "event_id": "b6a0b5768c8a",
           "coverage": []
         },
         {
@@ -688,49 +667,19 @@
           "coverage": []
         },
         {
-          "title": "German customs block €500,000 shipment of solar inverters",
-          "url": "https://www.pv-magazine.com/2026/12/15/german-customs-block-e500000-shipment-of-solar-inverters",
+          "title": "EU electric car registrations overtake gasoline cars for first time",
+          "url": "https://www.pv-magazine.com/2026/12/16/eu-electric-car-registrations-overtake-gasoline-cars-for-first-time",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-15T08:45:42+00:00",
-          "summary": "German customs authorities have halted the import of a shipment of solar inverters from Chinese manufacturer Sigenergy over missing regulatory documentation. The company says the required documents are available in electronic form. The post German customs block €500,000 shipment of solar inverters appeared first on pv magazine Global .",
-          "score": 7,
+          "published": "2026-12-16T07:46:51+00:00",
+          "summary": "Battery-electric vehicles accounted for 23% of new car registrations in the European Union in the 12 months to October 2026, surpassing gasoline cars at 22%. Germany and France accounted for 61% of the growth in electric car registrations. The post EU electric car registrations overtake gasoline cars for first time appeared first on pv magazine Global .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
-            "Power Electronics"
+            "Energy Storage"
           ],
-          "event_id": "db51f2b0a982",
-          "coverage": []
-        },
-        {
-          "title": "France scraps electricity tax exemption for collective self-consumption",
-          "url": "https://www.pv-magazine.com/2026/12/15/france-scraps-electricity-tax-exemption-for-collective-self-consumption",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-15T08:38:55+00:00",
-          "summary": "The French government has confirmed plans to end the electricity excise duty exemption for collective self-consumption projects. The measure could increase electricity costs for around 26,000 consumers by €0.0367/kWh from 2027. The post France scraps electricity tax exemption for collective self-consumption appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "a8397fdfada5",
-          "coverage": []
-        },
-        {
-          "title": "HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning",
-          "url": "https://arxiv.org/abs/2612.24001v1",
-          "source": "arXiv Search: Renewables and Storage",
-          "category": "Renewable Energy",
-          "published": "2026-12-15T08:32:05+00:00",
-          "summary": "Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery can be exploited for such understanding is untested. To fill this gap, we introduce HelioBench, a multispectral remote sensing vision-language benchmark for global PV assessment and energy reasoning. HelioBench contains 6,374 Sentinel-2 images, with 26,397 Question Answering (QA) pairs in the Instruct set and 7,138 QA pairs in the Bench set, and has three characteristics: 1) Global and long-term: the imagery spans six continents and covers observations from 2018 to 2026; 2) Type-diverse and multispectral: it covers major PV deployment types using 12-band imagery beyond conventional RGB inputs; and 3) Multi-task: 23 tasks evaluate five capabilities, from scene understanding and spatial grounding to temporal analysis and energy-benefi",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "cb0ccd27272b",
+          "event_id": "200a81980385",
           "coverage": []
         },
         {
@@ -914,11 +863,11 @@
           "coverage": []
         }
       ],
-      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Sunshare unveils 5 kWh batteries for residential PV applications; Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 4,
+      "count": 6,
       "high": 0,
       "top": [
         {
@@ -937,6 +886,23 @@
           "coverage": []
         },
         {
+          "title": "Energy storage and smart grids take centre stage in India’s renewables shift",
+          "url": "https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-16T08:45:00+00:00",
+          "summary": "India’s electricity system is undergoing a fundamental transformation as the penetration of distributed renewable energy resources grows.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "6828200cff64",
+          "coverage": []
+        },
+        {
           "title": "Aypa Power receives County approval for 9.2GWh California BESS project",
           "url": "https://www.energy-storage.news/aypa-power-receives-county-approval-for-9-2gwh-california-bess-project",
           "source": "Energy Storage News",
@@ -949,21 +915,6 @@
             "Energy Storage"
           ],
           "event_id": "f6bd7415e0b4",
-          "coverage": []
-        },
-        {
-          "title": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
-          "url": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-15T19:00:00+00:00",
-          "summary": "Leading today’s group is the newly launched Anker SOLIX Christmas Sale with exclusive deals, like the restocked 5kWh S5000 Portable Power Station down at $2,660 , while other deals start from $530. Right behind that is Segway’s MUXI and MUXI Pro Smart Cargo e-bikes at lows from $1,500 , as well as the EcoFlow TITAN Classic Power Station with 2x 400W solar panels at $3,419 . There’s also Worx’s Pegasus 2-in-1 Workbench and Sawhorse back at its 2026 low, the ongoing low for EGO’s Multi-Head 15-inch String Trimmer kit from Black Friday, and more waiting for you below. Of course, we have the deals from yesterday at the bottom of the page, like Monarc’s Tracer and Marker smart e-bike deals (which have a Christmas shipping deadline coming up tomorrow night), and others. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, c",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "05392063a9c2",
           "coverage": []
         }
       ],
@@ -984,6 +935,23 @@
           "coverage": []
         },
         {
+          "title": "Energy storage and smart grids take centre stage in India’s renewables shift",
+          "url": "https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-16T08:45:00+00:00",
+          "summary": "India’s electricity system is undergoing a fundamental transformation as the penetration of distributed renewable energy resources grows.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "6828200cff64",
+          "coverage": []
+        },
+        {
           "title": "Aypa Power receives County approval for 9.2GWh California BESS project",
           "url": "https://www.energy-storage.news/aypa-power-receives-county-approval-for-9-2gwh-california-bess-project",
           "source": "Energy Storage News",
@@ -996,6 +964,21 @@
             "Energy Storage"
           ],
           "event_id": "f6bd7415e0b4",
+          "coverage": []
+        },
+        {
+          "title": "Owner-operators complete c.600MWh of BESS projects in Belgium, Netherlands, Estonia and Latvia",
+          "url": "https://www.energy-storage.news/owner-operators-complete-c-600mwh-of-bess-projects-in-belgium-netherlands-estonia-and-latvia",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-16T07:49:46+00:00",
+          "summary": "TotalEnergies and Saft commission BESS in Belgium, NOP Agrowind and Alfen have done so in the Netherlands, alongside project completion news from Estonia and Latvia.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "bada8d75aa50",
           "coverage": []
         },
         {
@@ -1027,7 +1010,7 @@
           "coverage": []
         }
       ],
-      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project; Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: The investment case meets reality: Managing value in a maturing UK BESS market; Energy storage and smart grids take centre stage in India’s renewables shift; Aypa Power receives County approval for 9.2GWh California BESS project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Control and Automation",
@@ -1143,7 +1126,7 @@
     },
     {
       "name": "Electronics",
-      "count": 12,
+      "count": 13,
       "high": 0,
       "top": [
         {
@@ -1163,18 +1146,18 @@
           "coverage": []
         },
         {
-          "title": "PCB Design with KiCad 10: From Schematic to Finished PCB",
-          "url": "https://www.eenewseurope.com/en/pcb-design-with-kicad-10/",
+          "title": "Inside Apple’s Grenoble Technology Center: The Engineering Behind the iPhone",
+          "url": "https://www.eenewseurope.com/en/inside-apples-grenoble-technology-center/",
           "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-15T09:00:43+00:00",
-          "summary": "​Designing a circuit is one thing. Turning it into a printed circuit board (PCB) that can be manufactured and assembled is another. Where should you place your components? How wide should your copper tracks be? And what do you need to check before sending your design to a PCB manufacturer? Peter Dalmaris addresses these questions […] The post PCB Design with KiCad 10: From Schematic to Finished PCB appeared first on eeNews Europe .",
-          "score": 8,
+          "published": "2026-12-16T09:00:17+00:00",
+          "summary": "From camera image sensors to invisible infrared lasers, some of the technology behind the iPhone has its roots in the French Alps. On December 9, Apple offered a closer look at its Grenoble Technology Center (GTC), a research and development facility specializing in custom silicon, optics, and sensing hardware. For eeNews Europe readers, the facility […] The post Inside Apple’s Grenoble Technology Center: The Engineering Behind the iPhone appeared first on eeNews Europe .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Electronics"
           ],
-          "event_id": "1ce657d9e7f8",
+          "event_id": "4182ebb42e7d",
           "coverage": []
         },
         {
@@ -1212,18 +1195,18 @@
           "coverage": []
         },
         {
-          "title": "PCB Design with KiCad 10: From Schematic to Finished PCB",
-          "url": "https://www.eenewseurope.com/en/pcb-design-with-kicad-10/",
+          "title": "Inside Apple’s Grenoble Technology Center: The Engineering Behind the iPhone",
+          "url": "https://www.eenewseurope.com/en/inside-apples-grenoble-technology-center/",
           "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-15T09:00:43+00:00",
-          "summary": "​Designing a circuit is one thing. Turning it into a printed circuit board (PCB) that can be manufactured and assembled is another. Where should you place your components? How wide should your copper tracks be? And what do you need to check before sending your design to a PCB manufacturer? Peter Dalmaris addresses these questions […] The post PCB Design with KiCad 10: From Schematic to Finished PCB appeared first on eeNews Europe .",
-          "score": 8,
+          "published": "2026-12-16T09:00:17+00:00",
+          "summary": "From camera image sensors to invisible infrared lasers, some of the technology behind the iPhone has its roots in the French Alps. On December 9, Apple offered a closer look at its Grenoble Technology Center (GTC), a research and development facility specializing in custom silicon, optics, and sensing hardware. For eeNews Europe readers, the facility […] The post Inside Apple’s Grenoble Technology Center: The Engineering Behind the iPhone appeared first on eeNews Europe .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Electronics"
           ],
-          "event_id": "1ce657d9e7f8",
+          "event_id": "4182ebb42e7d",
           "coverage": []
         },
         {
@@ -1325,6 +1308,19 @@
           "coverage": []
         },
         {
+          "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
+          "url": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-16T09:00:00+00:00",
+          "summary": "The potential for a photonic memory is huge, especially when combined with photonic compute platforms for AI. The post Dutch Photonic Memory Startup Raises Pre-Seed appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "f931d067ac10",
+          "coverage": []
+        },
+        {
           "title": "The 24-Month Vehicle: Rethinking Automotive Development",
           "url": "https://www.eetimes.com/the-24-month-vehicle-rethinking-automotive-development",
           "source": "EE Times",
@@ -1366,7 +1362,7 @@
           "coverage": []
         }
       ],
-      "narrative": "12 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; PCB Design with KiCad 10: From Schematic to Finished PCB; Where Battery-Free Edge Vision Works and Where the Physics Fails. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "13 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; Inside Apple’s Grenoble Technology Center: The Engineering Behind the iPhone; Where Battery-Free Edge Vision Works and Where the Physics Fails. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1374,69 +1370,69 @@
       "high": 0,
       "top": [
         {
-          "title": "Chip Industry Technical Paper Roundup: Dec. 15",
-          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15",
+          "title": "Blog Review: Dec. 16",
+          "url": "https://semiengineering.com/blog-review-dec-16-3",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-15T08:01:52+00:00",
-          "summary": "Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF for LLM inference; faster processing-using-DRAM; microLED chiplet self-assembly; GPU hardware side channels. The post Chip Industry Technical Paper Roundup: Dec. 15 appeared first on Semiconductor Engineering .",
-          "score": 7,
+          "published": "2026-12-16T08:01:20+00:00",
+          "summary": "ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time. The post Blog Review: Dec. 16 appeared first on Semiconductor Engineering .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "8e945615e4fc",
+          "event_id": "a030fa6c416f",
           "coverage": []
         },
         {
-          "title": "What Comes After AXI Bridges",
-          "url": "https://semiengineering.com/what-comes-after-axi-bridges",
+          "title": "Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash",
+          "url": "https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-15T08:15:33+00:00",
-          "summary": "Simplifying and speeding up data movement in multi-die assemblies. The post What Comes After AXI Bridges appeared first on Semiconductor Engineering .",
+          "published": "2026-12-16T08:01:28+00:00",
+          "summary": "Reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost. The post Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash appeared first on Semiconductor Engineering .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "f3a86d72ad45",
+          "event_id": "9826205f5364",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Chip Industry Technical Paper Roundup: Dec. 15",
-          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15",
+          "title": "Blog Review: Dec. 16",
+          "url": "https://semiengineering.com/blog-review-dec-16-3",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-15T08:01:52+00:00",
-          "summary": "Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF for LLM inference; faster processing-using-DRAM; microLED chiplet self-assembly; GPU hardware side channels. The post Chip Industry Technical Paper Roundup: Dec. 15 appeared first on Semiconductor Engineering .",
-          "score": 7,
+          "published": "2026-12-16T08:01:20+00:00",
+          "summary": "ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time. The post Blog Review: Dec. 16 appeared first on Semiconductor Engineering .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "8e945615e4fc",
+          "event_id": "a030fa6c416f",
           "coverage": []
         },
         {
-          "title": "What Comes After AXI Bridges",
-          "url": "https://semiengineering.com/what-comes-after-axi-bridges",
+          "title": "Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash",
+          "url": "https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-15T08:15:33+00:00",
-          "summary": "Simplifying and speeding up data movement in multi-die assemblies. The post What Comes After AXI Bridges appeared first on Semiconductor Engineering .",
+          "published": "2026-12-16T08:01:28+00:00",
+          "summary": "Reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost. The post Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash appeared first on Semiconductor Engineering .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "f3a86d72ad45",
+          "event_id": "9826205f5364",
           "coverage": []
         }
       ],
-      "narrative": "2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Technical Paper Roundup: Dec. 15; What Comes After AXI Bridges. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Blog Review: Dec. 16; Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1446,7 +1442,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:24.832773+00:00",
+      "last_success": "2026-12-16T09:05:05.295782+00:00",
       "error": ""
     },
     {
@@ -1455,7 +1451,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:39.734052+00:00",
+      "last_success": "2026-12-16T09:05:19.951468+00:00",
       "error": ""
     },
     {
@@ -1464,7 +1460,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:20.949353+00:00",
+      "last_success": "2026-12-16T09:05:00.943639+00:00",
       "error": ""
     },
     {
@@ -1473,7 +1469,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:21.394727+00:00",
+      "last_success": "2026-12-16T09:05:01.542059+00:00",
       "error": ""
     },
     {
@@ -1482,7 +1478,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:21.245127+00:00",
+      "last_success": "2026-12-16T09:05:01.278020+00:00",
       "error": ""
     },
     {
@@ -1491,7 +1487,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:20.738366+00:00",
+      "last_success": "2026-12-16T09:05:00.735752+00:00",
       "error": ""
     },
     {
@@ -1500,7 +1496,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:20.597449+00:00",
+      "last_success": "2026-12-16T09:05:00.588963+00:00",
       "error": ""
     },
     {
@@ -1509,7 +1505,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:24.273158+00:00",
+      "last_success": "2026-12-16T09:05:04.803933+00:00",
       "error": ""
     },
     {
@@ -1518,7 +1514,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:19.402201+00:00",
+      "last_success": "2026-12-16T09:04:59.490749+00:00",
       "error": ""
     },
     {
@@ -1527,7 +1523,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:23.968033+00:00",
+      "last_success": "2026-12-16T09:05:04.445545+00:00",
       "error": ""
     },
     {
@@ -1536,7 +1532,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:23.508288+00:00",
+      "last_success": "2026-12-16T09:05:03.931719+00:00",
       "error": ""
     },
     {
@@ -1545,7 +1541,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:28.188720+00:00",
+      "last_success": "2026-12-16T09:05:06.104727+00:00",
       "error": ""
     },
     {
@@ -1554,7 +1550,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:28.099644+00:00",
+      "last_success": "2026-12-16T09:05:06.020924+00:00",
       "error": ""
     },
     {
@@ -1563,7 +1559,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:21.132633+00:00",
+      "last_success": "2026-12-16T09:05:01.055617+00:00",
       "error": ""
     },
     {
@@ -1572,7 +1568,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:32.515121+00:00",
+      "last_success": "2026-12-16T09:05:13.076286+00:00",
       "error": ""
     },
     {
@@ -1581,7 +1577,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:19.606000+00:00",
+      "last_success": "2026-12-16T09:04:59.690166+00:00",
       "error": ""
     },
     {
@@ -1590,7 +1586,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:28.541537+00:00",
+      "last_success": "2026-12-16T09:05:07.601400+00:00",
       "error": ""
     },
     {
@@ -1599,7 +1595,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:24.273137+00:00",
+      "last_success": "2026-12-16T09:05:04.803909+00:00",
       "error": ""
     },
     {
@@ -1608,7 +1604,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:22.990870+00:00",
+      "last_success": "2026-12-16T09:05:03.311018+00:00",
       "error": ""
     },
     {
@@ -1617,7 +1613,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:20.124315+00:00",
+      "last_success": "2026-12-16T09:05:00.004666+00:00",
       "error": ""
     },
     {
@@ -1626,7 +1622,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:36.382144+00:00",
+      "last_success": "2026-12-16T09:05:16.469830+00:00",
       "error": ""
     },
     {
@@ -1635,7 +1631,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:22.405626+00:00",
+      "last_success": "2026-12-16T09:05:02.680582+00:00",
       "error": ""
     },
     {
@@ -1644,7 +1640,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:20.381375+00:00",
+      "last_success": "2026-12-16T09:05:00.264131+00:00",
       "error": ""
     },
     {
@@ -1653,7 +1649,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:27.839919+00:00",
+      "last_success": "2026-12-16T09:05:05.668970+00:00",
       "error": ""
     },
     {
@@ -1662,7 +1658,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:19.497543+00:00",
+      "last_success": "2026-12-16T09:04:59.574467+00:00",
       "error": ""
     },
     {
@@ -1671,7 +1667,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:20.265731+00:00",
+      "last_success": "2026-12-16T09:05:00.141744+00:00",
       "error": ""
     },
     {
@@ -1680,7 +1676,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:22.691201+00:00",
+      "last_success": "2026-12-16T09:05:03.008033+00:00",
       "error": ""
     },
     {
@@ -1689,7 +1685,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:25.138398+00:00",
+      "last_success": "2026-12-16T09:05:05.596818+00:00",
       "error": ""
     },
     {
@@ -1698,7 +1694,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:24.272111+00:00",
+      "last_success": "2026-12-16T09:05:04.802868+00:00",
       "error": ""
     },
     {
@@ -1707,7 +1703,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:20.033751+00:00",
+      "last_success": "2026-12-16T09:04:59.922132+00:00",
       "error": ""
     },
     {
@@ -1716,7 +1712,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T07:16:23.248018+00:00",
+      "last_success": "2026-12-16T09:05:03.606570+00:00",
       "error": ""
     },
     {
@@ -1724,7 +1720,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 32,
+      "failures": 33,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1733,7 +1729,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 5,
+      "failures": 6,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1774,7 +1770,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (1), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Energy Storage (2), Lebanon and Middle East (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-16",
     "stories": [
