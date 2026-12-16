@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T01:52:29.191464+00:00",
+  "generated": "2026-12-16T07:16:19.086046+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-15T01:52:29.191464+00:00",
+  "window_start": "2026-12-15T07:16:19.086046+00:00",
   "stats": {
-    "events": 54,
+    "events": 59,
     "high": 0,
-    "sources_reporting": 13,
-    "categories": 7,
-    "records_inserted": 8,
+    "sources_reporting": 16,
+    "categories": 8,
+    "records_inserted": 15,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -140,6 +140,24 @@
       "coverage": []
     },
     {
+      "title": "Cybersecurity and the architecture of modern grid equipment",
+      "url": "https://www.pv-magazine.com/2026/12/16/cybersecurity-and-the-architecture-of-modern-grid-equipment",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-16T06:59:27+00:00",
+      "summary": "As software-driven inverters and energy storage systems take on a larger role in managing U.S. grid reliability, protecting critical infrastructure requires moving beyond hardware inspections to enforce continuous transparency, access governance, and third-party verification. The post Cybersecurity and the architecture of modern grid equipment appeared first on pv magazine Global .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage",
+        "Power Electronics"
+      ],
+      "event_id": "9cb70515ff57",
+      "coverage": []
+    },
+    {
       "title": "Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds",
       "url": "https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/",
       "source": "POWER Magazine",
@@ -153,26 +171,6 @@
       ],
       "event_id": "d6cf47c09c57",
       "coverage": []
-    },
-    {
-      "title": "Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays",
-      "url": "https://www.power-eng.com/energy-storage/batteries/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-the-holidays",
-      "source": "Power Engineering",
-      "category": "Power Systems",
-      "published": "2026-12-15T21:39:22+00:00",
-      "summary": "The U.S. Department of Energy has issued a conditional loan commitment of $3 billion to Hawaiian Electric Company for energy infrastructure projects in Hawaii.",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems"
-      ],
-      "event_id": "2f0d0fc16802",
-      "coverage": [
-        {
-          "source": "Renewable Energy World",
-          "url": "https://www.renewableenergyworld.com/energy-storage/battery/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-christmas"
-        }
-      ]
     }
   ],
   "categories": [
@@ -250,7 +248,7 @@
     },
     {
       "name": "Power Systems",
-      "count": 9,
+      "count": 11,
       "high": 0,
       "top": [
         {
@@ -441,13 +439,45 @@
           "interests": [],
           "event_id": "ca679c5be494",
           "coverage": []
+        },
+        {
+          "title": "Optimal Operation Strategy III: Transient Performance for the Optimal Cost",
+          "url": "https://arxiv.org/abs/2612.24036v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-15T08:56:53+00:00",
+          "summary": "When does a better inverter transient lower a microgrid's operating cost? At fixed dispatch, we price the missed delivery at each device, the worst overshoot across devices, and system standby until settling. In a 180-ms fault, one setting settles .25~s sooner yet raises the event bill by EUR~.00116 because its peak increases. When dispatch can change, we select the least-cost schedule and damping that meet the operator's transient limits. In a four-inverter simulation, retuning reduces the worst overshoot of a 1.00-MW offer from .640 to .561~MW, below a .600-MW ceiling. The operator can buy .15~MW more from the cheaper generator and save EUR~8.71 in an hour with free tuning. We test 48 combinations of load, line impedance, fault duration, generation price and tuning fee. Over an illustrative 24-hour schedule with priced damping, joint selection costs EUR~2270.41. It saves EUR~75.00 (3.20\\%) against transient-screened economic dispatch at the installed damping ($k=.50$) and EUR~9.00 (0",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Power Electronics"
+          ],
+          "event_id": "273e44658728",
+          "coverage": []
+        },
+        {
+          "title": "Optimal Operation Strategy II: Restoring Microgrid Stability Margins at Minimum Cost",
+          "url": "https://arxiv.org/abs/2612.23985v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-15T08:15:26+00:00",
+          "summary": "If requested active and reactive power setpoints leave too little transient stability margin, should a microgrid operator redispatch power, retune converter controls, or combine the two? Once several corrections meet the requirement, how much would the operator pay to make the smallest change from the requested operating point instead of selecting the least-cost feasible schedule? We propose an optimal operation strategy that jointly selects power setpoints and converter control settings to minimize the one-hour operating cost subject to the required stability margin. We compare it with redispatch alone, retuning alone, and the smallest feasible adjustment to the request. Recovery analysis screens each offer against a bus fault and a distributed load increase. Its pre-disturbance equilibrium and damping bid determine its one-hour cost. In a four-inverter study with 1,254 offers, the lower-damping microgrid fails to recover electrically at the requested dispatch after a 400-ms fault. Wi",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Power Electronics"
+          ],
+          "event_id": "f061e0b72a09",
+          "coverage": []
         }
       ],
-      "narrative": "9 distinct power systems developments appeared in this time window. Highest-ranked topics: Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds; Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays; What a hydrogen storage project taught us about community engagement: Kit Carson CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds; Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays; What a hydrogen storage project taught us about community engagement: Kit Carson CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 21,
+      "count": 25,
       "high": 0,
       "top": [
         {
@@ -578,6 +608,24 @@
           "coverage": []
         },
         {
+          "title": "Cybersecurity and the architecture of modern grid equipment",
+          "url": "https://www.pv-magazine.com/2026/12/16/cybersecurity-and-the-architecture-of-modern-grid-equipment",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T06:59:27+00:00",
+          "summary": "As software-driven inverters and energy storage systems take on a larger role in managing U.S. grid reliability, protecting critical infrastructure requires moving beyond hardware inspections to enforce continuous transparency, access governance, and third-party verification. The post Cybersecurity and the architecture of modern grid equipment appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage",
+            "Power Electronics"
+          ],
+          "event_id": "9cb70515ff57",
+          "coverage": []
+        },
+        {
           "title": "PV module imports to Brazil down 41% in first nine months to 7.6GW",
           "url": "https://www.pv-tech.org/brazil-module-imports-down-41-nine-months-7-6gw/",
           "source": "PV Tech",
@@ -668,6 +716,36 @@
             "Renewable Energy"
           ],
           "event_id": "a8397fdfada5",
+          "coverage": []
+        },
+        {
+          "title": "HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning",
+          "url": "https://arxiv.org/abs/2612.24001v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Renewable Energy",
+          "published": "2026-12-15T08:32:05+00:00",
+          "summary": "Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery can be exploited for such understanding is untested. To fill this gap, we introduce HelioBench, a multispectral remote sensing vision-language benchmark for global PV assessment and energy reasoning. HelioBench contains 6,374 Sentinel-2 images, with 26,397 Question Answering (QA) pairs in the Instruct set and 7,138 QA pairs in the Bench set, and has three characteristics: 1) Global and long-term: the imagery spans six continents and covers observations from 2018 to 2026; 2) Type-diverse and multispectral: it covers major PV deployment types using 12-band imagery beyond conventional RGB inputs; and 3) Multi-task: 23 tasks evaluate five capabilities, from scene understanding and spatial grounding to temporal analysis and energy-benefi",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "cb0ccd27272b",
+          "coverage": []
+        },
+        {
+          "title": "Solar module prices on the rise in Brazil",
+          "url": "https://www.pv-magazine.com/2026/12/16/solar-module-prices-on-the-rise-in-brazil",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T07:09:06+00:00",
+          "summary": "Average solar module import prices in Brazil rose 18% year on year to $0.098/W in September, according to Brazilian consultancy Greener. The country imported 7.65 GW of solar modules in the first nine months of 2026, down 41% year on year. The post Solar module prices on the rise in Brazil appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "e8ca8e9ad042",
           "coverage": []
         },
         {
@@ -819,13 +897,28 @@
           ],
           "event_id": "755ea612e78d",
           "coverage": []
+        },
+        {
+          "title": "SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment",
+          "url": "https://arxiv.org/abs/2612.24096v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Renewable Energy",
+          "published": "2026-12-15T09:38:24+00:00",
+          "summary": "Short-term solar forecasting requires understanding how cloud dynamics influence subsequent changes in irradiance and photovoltaic power. Although multimodal self supervised learning exploits complementary visual and numerical observations, existing objectives often emphasize visual reconstruction or concurrent modal agreement rather than future solar state transitions. The joint embedding predictive architecture (JEPA) enables predictive learning of state transitions, yet identifying future targets that reflect the causal influence of cloud dynamics remains challenging. Variable delays between cloud evolution and solar responses further introduce supervision noise under fixed temporal correspondence. To address these challenges, we propose Solar Joint Embedding Predictive Architecture (SolarJEPA), a multimodal predictive framework for learning solar state evolution. SolarJEPA conditions latent prediction on cloud dynamics and jointly aligns cloud representations with subsequent solar ",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "9b49febfc182",
+          "coverage": []
         }
       ],
-      "narrative": "21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%; South Korea reviews electrical code changes for agrivoltaics, batteries; LONGi to launch Hi-MO X12 in Europe in January. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 7,
+      "count": 4,
       "high": 0,
       "top": [
         {
@@ -859,19 +952,18 @@
           "coverage": []
         },
         {
-          "title": "Energy Vault gets AEMO connection approval for 1GWh build-own-operate BESS project in NSW, Australia",
-          "url": "https://www.energy-storage.news/energy-vault-aemo-connection-approval-1gwh-stoney-creek-bess-nsw-australia",
-          "source": "Energy Storage News",
+          "title": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
+          "url": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more",
+          "source": "Electrek",
           "category": "Energy Storage",
-          "published": "2026-12-15T04:34:57+00:00",
-          "summary": "Energy Vault has secured grid connection approval for its 125MW/1,000MWh Stoney Creek BESS in New South Wales (NSW), Australia.",
-          "score": 8,
+          "published": "2026-12-15T19:00:00+00:00",
+          "summary": "Leading today’s group is the newly launched Anker SOLIX Christmas Sale with exclusive deals, like the restocked 5kWh S5000 Portable Power Station down at $2,660 , while other deals start from $530. Right behind that is Segway’s MUXI and MUXI Pro Smart Cargo e-bikes at lows from $1,500 , as well as the EcoFlow TITAN Classic Power Station with 2x 400W solar panels at $3,419 . There’s also Worx’s Pegasus 2-in-1 Workbench and Sawhorse back at its 2026 low, the ongoing low for EGO’s Multi-Head 15-inch String Trimmer kit from Black Friday, and more waiting for you below. Of course, we have the deals from yesterday at the bottom of the page, like Monarc’s Tracer and Marker smart e-bike deals (which have a Christmas shipping deadline coming up tomorrow night), and others. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, c",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Energy Storage"
+            "Renewable Energy"
           ],
-          "event_id": "e0991e9820dc",
+          "event_id": "05392063a9c2",
           "coverage": []
         }
       ],
@@ -907,22 +999,6 @@
           "coverage": []
         },
         {
-          "title": "Energy Vault gets AEMO connection approval for 1GWh build-own-operate BESS project in NSW, Australia",
-          "url": "https://www.energy-storage.news/energy-vault-aemo-connection-approval-1gwh-stoney-creek-bess-nsw-australia",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-15T04:34:57+00:00",
-          "summary": "Energy Vault has secured grid connection approval for its 125MW/1,000MWh Stoney Creek BESS in New South Wales (NSW), Australia.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "e0991e9820dc",
-          "coverage": []
-        },
-        {
           "title": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
           "url": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more",
           "source": "Electrek",
@@ -935,37 +1011,6 @@
             "Renewable Energy"
           ],
           "event_id": "05392063a9c2",
-          "coverage": []
-        },
-        {
-          "title": "Australia’s NEM BESS fleet earns AU$35.38 million in November as capture climbs to 50%",
-          "url": "https://www.energy-storage.news/australia-nem-bess-revenue-november-2026-nempulse",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-15T04:27:33+00:00",
-          "summary": "Australia's grid-scale BESS fleet earned an estimated AU$35.38 million (US$23.05 million) in the NEM in November 2026.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "19d06d310a25",
-          "coverage": []
-        },
-        {
-          "title": "Australia trims Cheaper Home Batteries Program subsidies for residential energy storage by AU$3.2 billion",
-          "url": "https://www.energy-storage.news/australia-trims-cheaper-home-batteries-program-by-au3-2-billion-in-myefo",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-15T04:23:58+00:00",
-          "summary": "The Australian government will cut AU$3.2 billion (US$2.08 billion) from its Cheaper Home Batteries Program, capping eligible system sizes and closing the scheme a year early.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "8e52042daf6d",
           "coverage": []
         },
         {
@@ -982,7 +1027,47 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project; Energy Vault gets AEMO connection approval for 1GWh build-own-operate BESS project in NSW, Australia. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: The investment case meets reality: Managing value in a maturing UK BESS market; Aypa Power receives County approval for 9.2GWh California BESS project; Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Control and Automation",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking",
+          "url": "https://arxiv.org/abs/2612.24270v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-15T11:29:25+00:00",
+          "summary": "State-space representations have been widely used to mathematically model the dynamics of systems. Embedding state-space modules within neural architectures, deep state space models (DSSMs), have demonstrated significant success in sequence modeling. Through the DSSM, in this paper, we propose a deep state space model predictive control (DSSMPC), a novel model predictive control (MPC) framework that pro- vides full-state prediction and optimal control for a quadrotor, a complex dynamical system, along with detailed discussions with a control-theoretic perspective on DSSMs. The prediction model is trained exclusively on trajectory data obtained from a closed- loop control system without incorporating any prior physical knowledge. By formulating an optimization problem based on the prediction model, DSSMPC provides optimal control inputs while ensuring constraint satisfaction. To the best of our knowl- edge, this is the first attempt to integrate DSSMs with MPC, providing a data-driven a",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "8a4c6746580d",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking",
+          "url": "https://arxiv.org/abs/2612.24270v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-15T11:29:25+00:00",
+          "summary": "State-space representations have been widely used to mathematically model the dynamics of systems. Embedding state-space modules within neural architectures, deep state space models (DSSMs), have demonstrated significant success in sequence modeling. Through the DSSM, in this paper, we propose a deep state space model predictive control (DSSMPC), a novel model predictive control (MPC) framework that pro- vides full-state prediction and optimal control for a quadrotor, a complex dynamical system, along with detailed discussions with a control-theoretic perspective on DSSMs. The prediction model is trained exclusively on trajectory data obtained from a closed- loop control system without incorporating any prior physical knowledge. By formulating an optimization problem based on the prediction model, DSSMPC provides optimal control inputs while ensuring constraint satisfaction. To the best of our knowl- edge, this is the first attempt to integrate DSSMs with MPC, providing a data-driven a",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "8a4c6746580d",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1058,7 +1143,7 @@
     },
     {
       "name": "Electronics",
-      "count": 11,
+      "count": 12,
       "high": 0,
       "top": [
         {
@@ -1093,16 +1178,19 @@
           "coverage": []
         },
         {
-          "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
-          "url": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone",
+          "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
+          "url": "https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-15T14:28:33+00:00",
-          "summary": "A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global reach and impact on China’s electronics sector. The post Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone” appeared first on EE Times .",
+          "published": "2026-12-16T06:40:19+00:00",
+          "summary": "Autonomy Over Streaming: Battery Maintenance-Free Edge Vision On a lab bench, photovoltaic-powered edge vision looks viable. Modern battery-powered vision nodes pair a low-power wireless MCU with a high-efficiency NPU to classify frames in tens of milliseconds for millijoules of compute. Put that AI camera in a real building, and inference compute isn’t what drains the […] The post Where Battery-Free Edge Vision Works and Where the Physics Fails appeared first on EE Times .",
           "score": 7,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "5ba984b9a7d7",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "77ea9d0e1492",
           "coverage": []
         }
       ],
@@ -1136,6 +1224,22 @@
             "Electronics"
           ],
           "event_id": "1ce657d9e7f8",
+          "coverage": []
+        },
+        {
+          "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
+          "url": "https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-16T06:40:19+00:00",
+          "summary": "Autonomy Over Streaming: Battery Maintenance-Free Edge Vision On a lab bench, photovoltaic-powered edge vision looks viable. Modern battery-powered vision nodes pair a low-power wireless MCU with a high-efficiency NPU to classify frames in tens of milliseconds for millijoules of compute. Put that AI camera in a real building, and inference compute isn’t what drains the […] The post Where Battery-Free Edge Vision Works and Where the Physics Fails appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "77ea9d0e1492",
           "coverage": []
         },
         {
@@ -1262,7 +1366,7 @@
           "coverage": []
         }
       ],
-      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; PCB Design with KiCad 10: From Schematic to Finished PCB; Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "12 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; PCB Design with KiCad 10: From Schematic to Finished PCB; Where Battery-Free Edge Vision Works and Where the Physics Fails. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1342,7 +1446,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:35.534712+00:00",
+      "last_success": "2026-12-16T07:16:24.832773+00:00",
       "error": ""
     },
     {
@@ -1351,7 +1455,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:47.734020+00:00",
+      "last_success": "2026-12-16T07:16:39.734052+00:00",
       "error": ""
     },
     {
@@ -1360,7 +1464,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:31.077967+00:00",
+      "last_success": "2026-12-16T07:16:20.949353+00:00",
       "error": ""
     },
     {
@@ -1369,7 +1473,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:31.904703+00:00",
+      "last_success": "2026-12-16T07:16:21.394727+00:00",
       "error": ""
     },
     {
@@ -1378,7 +1482,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:31.683924+00:00",
+      "last_success": "2026-12-16T07:16:21.245127+00:00",
       "error": ""
     },
     {
@@ -1387,7 +1491,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:30.723513+00:00",
+      "last_success": "2026-12-16T07:16:20.738366+00:00",
       "error": ""
     },
     {
@@ -1396,7 +1500,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:30.534994+00:00",
+      "last_success": "2026-12-16T07:16:20.597449+00:00",
       "error": ""
     },
     {
@@ -1405,7 +1509,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:34.834529+00:00",
+      "last_success": "2026-12-16T07:16:24.273158+00:00",
       "error": ""
     },
     {
@@ -1414,7 +1518,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:29.399115+00:00",
+      "last_success": "2026-12-16T07:16:19.402201+00:00",
       "error": ""
     },
     {
@@ -1423,7 +1527,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:34.552586+00:00",
+      "last_success": "2026-12-16T07:16:23.968033+00:00",
       "error": ""
     },
     {
@@ -1432,7 +1536,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:34.144638+00:00",
+      "last_success": "2026-12-16T07:16:23.508288+00:00",
       "error": ""
     },
     {
@@ -1441,7 +1545,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:36.841834+00:00",
+      "last_success": "2026-12-16T07:16:28.188720+00:00",
       "error": ""
     },
     {
@@ -1450,7 +1554,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:36.735197+00:00",
+      "last_success": "2026-12-16T07:16:28.099644+00:00",
       "error": ""
     },
     {
@@ -1459,7 +1563,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:31.405641+00:00",
+      "last_success": "2026-12-16T07:16:21.132633+00:00",
       "error": ""
     },
     {
@@ -1468,7 +1572,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:40.649768+00:00",
+      "last_success": "2026-12-16T07:16:32.515121+00:00",
       "error": ""
     },
     {
@@ -1477,7 +1581,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:29.580922+00:00",
+      "last_success": "2026-12-16T07:16:19.606000+00:00",
       "error": ""
     },
     {
@@ -1486,7 +1590,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:37.230161+00:00",
+      "last_success": "2026-12-16T07:16:28.541537+00:00",
       "error": ""
     },
     {
@@ -1495,7 +1599,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:34.834505+00:00",
+      "last_success": "2026-12-16T07:16:24.273137+00:00",
       "error": ""
     },
     {
@@ -1504,7 +1608,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:33.618209+00:00",
+      "last_success": "2026-12-16T07:16:22.990870+00:00",
       "error": ""
     },
     {
@@ -1513,7 +1617,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:29.942830+00:00",
+      "last_success": "2026-12-16T07:16:20.124315+00:00",
       "error": ""
     },
     {
@@ -1522,7 +1626,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:44.005815+00:00",
+      "last_success": "2026-12-16T07:16:36.382144+00:00",
       "error": ""
     },
     {
@@ -1531,7 +1635,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:33.033929+00:00",
+      "last_success": "2026-12-16T07:16:22.405626+00:00",
       "error": ""
     },
     {
@@ -1540,7 +1644,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:30.335000+00:00",
+      "last_success": "2026-12-16T07:16:20.381375+00:00",
       "error": ""
     },
     {
@@ -1549,7 +1653,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:36.519758+00:00",
+      "last_success": "2026-12-16T07:16:27.839919+00:00",
       "error": ""
     },
     {
@@ -1558,7 +1662,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:29.492090+00:00",
+      "last_success": "2026-12-16T07:16:19.497543+00:00",
       "error": ""
     },
     {
@@ -1567,7 +1671,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:30.221281+00:00",
+      "last_success": "2026-12-16T07:16:20.265731+00:00",
       "error": ""
     },
     {
@@ -1576,7 +1680,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:33.342858+00:00",
+      "last_success": "2026-12-16T07:16:22.691201+00:00",
       "error": ""
     },
     {
@@ -1585,7 +1689,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:36.458608+00:00",
+      "last_success": "2026-12-16T07:16:25.138398+00:00",
       "error": ""
     },
     {
@@ -1594,7 +1698,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:34.833566+00:00",
+      "last_success": "2026-12-16T07:16:24.272111+00:00",
       "error": ""
     },
     {
@@ -1603,7 +1707,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:29.856122+00:00",
+      "last_success": "2026-12-16T07:16:20.033751+00:00",
       "error": ""
     },
     {
@@ -1612,7 +1716,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T01:52:33.873590+00:00",
+      "last_success": "2026-12-16T07:16:23.248018+00:00",
       "error": ""
     },
     {
@@ -1620,7 +1724,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 31,
+      "failures": 32,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1629,7 +1733,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 4,
+      "failures": 5,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1670,7 +1774,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Lebanon and Middle East (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Lebanon and Middle East (1), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-16",
     "stories": [
