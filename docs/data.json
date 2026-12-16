@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T16:39:49.656061+00:00",
+  "generated": "2026-12-16T22:28:54.553535+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-15T16:39:49.656061+00:00",
+  "window_start": "2026-12-15T22:28:54.553535+00:00",
   "stats": {
-    "events": 62,
+    "events": 68,
     "high": 0,
-    "sources_reporting": 14,
+    "sources_reporting": 13,
     "categories": 6,
-    "records_inserted": 15,
+    "records_inserted": 21,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -44,22 +44,6 @@
         "Energy Storage"
       ],
       "event_id": "c94bb0f55d37",
-      "coverage": []
-    },
-    {
-      "title": "Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs",
-      "url": "https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-15T18:17:38+00:00",
-      "summary": "Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Electronics",
-        "Electronics"
-      ],
-      "event_id": "46dd474717e3",
       "coverage": []
     },
     {
@@ -173,12 +157,27 @@
       ],
       "event_id": "d538a3a46ea1",
       "coverage": []
+    },
+    {
+      "title": "Johnson Controls unveils ammonia heat pump for industrial waste heat recovery",
+      "url": "https://www.pv-magazine.com/2026/12/16/johnson-controls-unveils-ammonia-heat-pump-for-industrial-waste-heat-recovery",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-16T08:01:38+00:00",
+      "summary": "Johnson Controls has developed a standardized ammonia heat pump for waste heat recovery in the food and beverage industry. The system offers heating capacities ranging from 200 kW to 2 MW and can supply hot water at temperatures of up to 87.8 C. The post Johnson Controls unveils ammonia heat pump for industrial waste heat recovery appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "f4a08ffa4030",
+      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 12,
+      "count": 11,
       "high": 0,
       "top": [
         {
@@ -276,82 +275,46 @@
           "coverage": []
         },
         {
-          "title": "Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays",
-          "url": "https://www.power-eng.com/energy-storage/batteries/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-the-holidays",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-15T21:39:22+00:00",
-          "summary": "The U.S. Department of Energy has issued a conditional loan commitment of $3 billion to Hawaiian Electric Company for energy infrastructure projects in Hawaii.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "2f0d0fc16802",
-          "coverage": [
-            {
-              "source": "Renewable Energy World",
-              "url": "https://www.renewableenergyworld.com/energy-storage/battery/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-christmas"
-            }
-          ]
-        },
-        {
-          "title": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
-          "url": "https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-15T17:32:10+00:00",
-          "summary": "Utilities have a responsibility to not only address specific questions but to understand the concerns behind them, writes Kit Carson Electric Cooperative CEO Luis A. Reyes Jr. A technically accurate presentation can still fall short.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "c08b799c5c68",
-          "coverage": []
-        },
-        {
-          "title": "Standard Solar Acquires Virginia Community Solar Project from Apex",
-          "url": "https://www.powermag.com/standard-solar-acquires-virginia-community-solar-project-from-apex/",
+          "title": "Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power Demonstration",
+          "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-15T17:31:03+00:00",
-          "summary": "Maryland-headquartered Standard Solar, a developer, owner and operator of commercial and community solar assets, announced the acquisition of a 6.7-MW community solar project in Chesapeake, Virginia, from Apex Clean Energy. Standard Solar on Tuesday said the acquisition strengthens the company’s presence in Virginia and advances its national growth strategy. The company is actively pursuing project […] The post Standard Solar Acquires Virginia Community Solar Project from Apex appeared first on POWER Magazine .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bda568f50a95",
-          "coverage": []
-        },
-        {
-          "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
-          "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-15T19:19:27+00:00",
-          "summary": "Average pricing for utility-scale energy storage systems fell from $938/kW in Q3 2025 to $857/kW in Q3 2026, a year-over-year decline of 9%. But it’s unclear whether the pattern will hold for much longer.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "1015152ec2c6",
-          "coverage": []
-        },
-        {
-          "title": "ARPA-E Commits Up to $30 Million to Convert Solid Carbon Into Electricity",
-          "url": "https://www.powermag.com/arpa-e-commits-up-to-30-million-to-convert-solid-carbon-into-electricity/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-15T16:43:41+00:00",
-          "summary": "The U.S. Department of Energy’s (DOE) Advanced Research Projects Agency–Energy (ARPA-E) said it will earmark as much as $30 million in federal funding to develop compact fuel cell technologies that could convert solid carbon directly into electricity. The agency on December 15 said the “Solid fuel Oxidation Leveraging Increased power and energy Density by Design […] The post ARPA-E Commits Up to $30 Million to Convert Solid Carbon Into Electricity appeared first on POWER Magazine .",
+          "published": "2026-12-16T20:20:04+00:00",
+          "summary": "Radiant’s Kaleidos Development Unit (KDU), a helium-cooled, high-temperature gas reactor (HTGR) fueled by tristructural isotopic (TRISO) fuel, has achieved first criticality at Idaho National Laboratory’s (INL’s) Demonstration of Microreactor Experiments (DOME) facility—becoming the sixth advanced reactor to establish a self-sustaining nuclear chain reaction under Department of Energy (DOE) authorization since June 2026. The achievement, which […] The post Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power Demonstration appeared first on POWER Magazine .",
           "score": 6,
           "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "080880ac4fb7",
+          "coverage": []
+        },
+        {
+          "title": "Highland Electric Fleets adding edge compute to school bus yards",
+          "url": "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-16T18:20:43+00:00",
+          "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the company says.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "aaa5eb552c9a",
+          "coverage": []
+        },
+        {
+          "title": "Georgia PSC orders large load customers to cover additional fuel costs",
+          "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-16T16:14:20+00:00",
+          "summary": "“It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
+          "score": 5,
+          "priority": "Other developments",
           "interests": [],
-          "event_id": "1188d82decb1",
+          "event_id": "17c7ca8c8afa",
           "coverage": []
         },
         {
@@ -396,6 +359,19 @@
           "coverage": []
         },
         {
+          "title": "South Korea Plans to Close 60 Coal-Fired Units by 2040",
+          "url": "https://www.powermag.com/south-korea-plans-to-close-60-coal-fired-units-by-2040/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-16T16:50:42+00:00",
+          "summary": "South Korean officials said they plan to shut down 60 currently operating coal-fired power units by 2040. The Ministry of Climate, Energy and Environment (MCEE) on December 16 released what the group calls a road map for moving away from coal-fired power in the country. The plan outlined Wednesday expands on an earlier strategy to […] The post South Korea Plans to Close 60 Coal-Fired Units by 2040 appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "1ba0ab770888",
+          "coverage": []
+        },
+        {
           "title": "Energy Asset Manager Closes Harbert Power Fund at $1B Hard Cap",
           "url": "https://www.powermag.com/energy-asset-manager-closes-harbert-power-fund-at-1b-hard-cap/",
           "source": "POWER Magazine",
@@ -409,11 +385,11 @@
           "coverage": []
         }
       ],
-      "narrative": "12 distinct power systems developments appeared in this time window. Highest-ranked topics: As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO; newcleo Launches Advanced Modular Reactor Demonstration in Italy; Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO; newcleo Launches Advanced Modular Reactor Demonstration in Italy; Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 29,
+      "count": 32,
       "high": 0,
       "top": [
         {
@@ -595,6 +571,21 @@
             "Renewable Energy"
           ],
           "event_id": "f4a08ffa4030",
+          "coverage": []
+        },
+        {
+          "title": "Oh my, AMI: Rhode Island Energy completes three-year smart meter installation project",
+          "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/oh-my-ami-rhode-island-energy-completes-three-year-smart-meter-installation-project",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T20:08:20+00:00",
+          "summary": "Rhode Island Energy has completed a foundational piece of its grid modernization strategy, installing more than a half a million Landis+Gyr's Revelo smart meters.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "002b7c1b8141",
           "coverage": []
         },
         {
@@ -789,6 +780,37 @@
           "coverage": []
         },
         {
+          "title": "Enverus acquires power sector consulting firm Grid Strategies",
+          "url": "https://www.renewableenergyworld.com/energy-business/enverus-acquires-power-sector-consulting-firm-grid-strategies",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T16:43:35+00:00",
+          "summary": "he companies will combine Grid Strategies' regulatory intelligence and industry-trend scope with Enverus' proprietary power, transmission, gas, land, interconnection, and market datasets.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "819cb78825f5",
+          "coverage": []
+        },
+        {
+          "title": "Instant Solar Farms Are Coming For Your Fossil Fuels (Just Add Robots)",
+          "url": "https://cleantechnica.com/2026/12/16/ai-robots-solar-farms-fast-construction-worker-safety/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-16T16:36:19+00:00",
+          "summary": "AI-enabled robots are building solar farms faster than ever before, signaling that the US solar industry will continue to outpace other energy resources for new capacity additions to the nation's grid. The post Instant Solar Farms Are Coming For Your Fossil Fuels (Just Add Robots) appeared first on CleanTechnica .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "bcceafda0a47",
+          "coverage": []
+        },
+        {
           "title": "Geronimo Power begins commercial operations at 150MW Bee Hollow PV plant in Illinois",
           "url": "https://www.pv-tech.org/geronimo-power-150mw-bee-hollow-solar-plant-illinois/",
           "source": "PV Tech",
@@ -911,26 +933,24 @@
           "coverage": []
         },
         {
-          "title": "National Grid is seeking non-wires alternative solutions to relieve local distribution constraints",
-          "url": "https://www.renewableenergyworld.com/power-grid/distribution/national-grid-is-seeking-non-wires-alternative-solutions-to-relieve-local-distribution-constraints",
-          "source": "Renewable Energy World",
+          "title": "Rising costs, new risks",
+          "url": "https://www.pv-magazine.com/2026/12/16/rising-costs-new-risks",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-15T20:17:05+00:00",
-          "summary": "Through a recently issued request for proposals, National Grid is eyeing non-wires alternative solutions to relieve localized distribution constraints.",
-          "score": 5,
+          "published": "2026-12-16T17:00:00+00:00",
+          "summary": "Jesse Pichel and Lev Seleznov of Roth Capital Partners see a real path to extending the US investment tax credit (ITC) and 45X tax credits. But the window to get it done would be narrow and the cost of missing it is higher than many in the industry appreciate. Data center demand, trade enforcement and new Chinese export controls are also changing the market. The post Rising costs, new risks appeared first on pv magazine Global .",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "8830554c54f4",
+          "interests": [],
+          "event_id": "fa703d9a9523",
           "coverage": []
         }
       ],
-      "narrative": "29 distinct renewable energy developments appeared in this time window. Highest-ranked topics: First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements; Sunshare unveils 5 kWh batteries for residential PV applications; Moldova fast tracks grid connections for solar-plus-storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "32 distinct renewable energy developments appeared in this time window. Highest-ranked topics: First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements; Sunshare unveils 5 kWh batteries for residential PV applications; Moldova fast tracks grid connections for solar-plus-storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 6,
+      "count": 5,
       "high": 0,
       "top": [
         {
@@ -1047,21 +1067,6 @@
           "coverage": []
         },
         {
-          "title": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
-          "url": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-15T19:00:00+00:00",
-          "summary": "Leading today’s group is the newly launched Anker SOLIX Christmas Sale with exclusive deals, like the restocked 5kWh S5000 Portable Power Station down at $2,660 , while other deals start from $530. Right behind that is Segway’s MUXI and MUXI Pro Smart Cargo e-bikes at lows from $1,500 , as well as the EcoFlow TITAN Classic Power Station with 2x 400W solar panels at $3,419 . There’s also Worx’s Pegasus 2-in-1 Workbench and Sawhorse back at its 2026 low, the ongoing low for EGO’s Multi-Head 15-inch String Trimmer kit from Black Friday, and more waiting for you below. Of course, we have the deals from yesterday at the bottom of the page, like Monarc’s Tracer and Marker smart e-bike deals (which have a Christmas shipping deadline coming up tomorrow night), and others. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, c",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "05392063a9c2",
-          "coverage": []
-        },
-        {
           "title": "Tesla’s solid-state transformer got everybody’s attention; how does it compare to other SSTs?",
           "url": "https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts",
           "source": "Energy Storage News",
@@ -1077,7 +1082,7 @@
           "coverage": []
         }
       ],
-      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Energy storage and smart grids take centre stage in India’s renewables shift; US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment; Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Energy storage and smart grids take centre stage in India’s renewables shift; US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment; Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1155,25 +1160,9 @@
     },
     {
       "name": "Electronics",
-      "count": 11,
+      "count": 16,
       "high": 0,
       "top": [
-        {
-          "title": "Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs",
-          "url": "https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-15T18:17:38+00:00",
-          "summary": "Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "46dd474717e3",
-          "coverage": []
-        },
         {
           "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
           "url": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout",
@@ -1204,25 +1193,24 @@
           ],
           "event_id": "ef019802c164",
           "coverage": []
+        },
+        {
+          "title": "Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers",
+          "url": "https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-16T13:00:28+00:00",
+          "summary": "In this class taught by Chef de Cuisine Woodward, we'll be cooking up theme-appropriate (?) circuits for the Design Ideas kitchen. The post Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers appeared first on EDN .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "d67b49be5c2b",
+          "coverage": []
         }
       ],
       "items": [
-        {
-          "title": "Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs",
-          "url": "https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-15T18:17:38+00:00",
-          "summary": "Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "46dd474717e3",
-          "coverage": []
-        },
         {
           "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
           "url": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout",
@@ -1314,6 +1302,36 @@
           "coverage": []
         },
         {
+          "title": "Defense-grade FPGA shrinks package size",
+          "url": "https://www.edn.com/defense-grade-fpga-shrinks-package-size",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-16T19:35:36+00:00",
+          "summary": "Altera’s AGRW008 FPGA is the smallest device in the Agilex 9 Direct RF family for wideband RF computing in aerospace and defense systems. The post Defense-grade FPGA shrinks package size appeared first on EDN .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "c83584b7280d",
+          "coverage": []
+        },
+        {
+          "title": "TSMC to Build $22.6B Fab in Texas",
+          "url": "https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-16T18:37:46+00:00",
+          "summary": "TSMC’s $22.6B Texas fab is pushing U.S. chipmaking deeper into AI-driven expansion alongside Samsung and SpaceX. The post TSMC to Build $22.6B Fab in Texas appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "fa5a084e3846",
+          "coverage": []
+        },
+        {
           "title": "3 IP questions CPO designers should resolve before production",
           "url": "https://www.edn.com/3-ip-questions-cpo-designers-should-resolve-before-production",
           "source": "EDN",
@@ -1342,16 +1360,31 @@
           "coverage": []
         },
         {
-          "title": "STM32Cube Innovation Challenge: Submission Deadline Extended",
-          "url": "https://www.eenewseurope.com/en/stm32cube-innovation-challenge-submission-deadline-extended/",
-          "source": "eeNews Europe",
+          "title": "Efinix expands FPGA lineup for edge AI",
+          "url": "https://www.edn.com/efinix-expands-fpga-lineup-for-edge-ai",
+          "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-15T21:23:31+00:00",
-          "summary": "The project submission deadline for the STM32Cube Innovation Challenge has been extended to February 14, 2027. This extension gives you more time to finish your project and showcase your skills. To submit a project, follow the instructions on the Contest Page. Eligible projects must use the STM32Cube ecosystem and incorporate an STM32C5 microcontroller. By entering […] The post STM32Cube Innovation Challenge: Submission Deadline Extended appeared first on eeNews Europe .",
-          "score": 6,
+          "published": "2026-12-16T19:34:52+00:00",
+          "summary": "The Efinix Ti70 joins the Titanium Edge family of FPGAs, bringing low-power programmable logic to imaging, vision, and edge AI applications. The post Efinix expands FPGA lineup for edge AI appeared first on EDN .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "153e284643eb",
+          "coverage": []
+        },
+        {
+          "title": "IBM Explains How Quantum Will Make Billions by 2030",
+          "url": "https://www.eetimes.com/ibm-explains-how-quantum-will-make-billions-by-2030",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-16T16:39:25+00:00",
+          "summary": "IBM targets $5B in quantum business by 2030, citing quantum advantage, fault tolerance, and client demand. The post IBM Explains How Quantum Will Make Billions by 2030 appeared first on EE Times .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "92c307dd79fa",
+          "event_id": "d217e14dce3b",
           "coverage": []
         },
         {
@@ -1366,9 +1399,48 @@
           "interests": [],
           "event_id": "f931d067ac10",
           "coverage": []
+        },
+        {
+          "title": "Wi-Fi 7 SoCs add Bluetooth and GNSS",
+          "url": "https://www.edn.com/wi-fi-7-socs-add-bluetooth-and-gnss",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-16T19:39:18+00:00",
+          "summary": "Talaria 7 SoCs from InnoPhase combine dual- or tri-band Wi-Fi 7 with Bluetooth 6.3 connectivity and software-defined GNSS. The post Wi-Fi 7 SoCs add Bluetooth and GNSS appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "d6b11b448425",
+          "coverage": []
+        },
+        {
+          "title": "Micron samples automotive-grade LPDDR6",
+          "url": "https://www.edn.com/micron-samples-automotive-grade-lpddr6",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-16T19:38:34+00:00",
+          "summary": "Micron’s automotive LPDDR6 memory uses its 1-gamma process to deliver high bandwidth and power efficiency for software-defined vehicles. The post Micron samples automotive-grade LPDDR6 appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "22e41785c2ad",
+          "coverage": []
+        },
+        {
+          "title": "Ethernet switch links multiple pressure scanners",
+          "url": "https://www.edn.com/ethernet-switch-links-multiple-pressure-scanners",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-16T19:37:31+00:00",
+          "summary": "Chell Instruments’ microDAQ-INT-8F connects up to eight 64-channel pressure scanners to simplify multipoint pressure measurements. The post Ethernet switch links multiple pressure scanners appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "cdfabd6687d8",
+          "coverage": []
         }
       ],
-      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "16 distinct electronics developments appeared in this time window. Highest-ranked topics: Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters; Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1448,7 +1520,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:56.647318+00:00",
+      "last_success": "2026-12-16T22:29:02.276917+00:00",
       "error": ""
     },
     {
@@ -1457,7 +1529,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T16:40:08.786503+00:00",
+      "last_success": "2026-12-16T22:29:14.603945+00:00",
       "error": ""
     },
     {
@@ -1466,7 +1538,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:51.918775+00:00",
+      "last_success": "2026-12-16T22:28:57.552858+00:00",
       "error": ""
     },
     {
@@ -1475,7 +1547,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:52.729501+00:00",
+      "last_success": "2026-12-16T22:28:58.320793+00:00",
       "error": ""
     },
     {
@@ -1484,7 +1556,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:52.454613+00:00",
+      "last_success": "2026-12-16T22:28:58.139246+00:00",
       "error": ""
     },
     {
@@ -1493,7 +1565,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:51.601718+00:00",
+      "last_success": "2026-12-16T22:28:57.245352+00:00",
       "error": ""
     },
     {
@@ -1502,7 +1574,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:51.441567+00:00",
+      "last_success": "2026-12-16T22:28:57.014405+00:00",
       "error": ""
     },
     {
@@ -1511,7 +1583,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:55.922710+00:00",
+      "last_success": "2026-12-16T22:29:01.582816+00:00",
       "error": ""
     },
     {
@@ -1520,7 +1592,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:50.068275+00:00",
+      "last_success": "2026-12-16T22:28:54.985713+00:00",
       "error": ""
     },
     {
@@ -1529,7 +1601,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:55.564993+00:00",
+      "last_success": "2026-12-16T22:29:01.224389+00:00",
       "error": ""
     },
     {
@@ -1538,7 +1610,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:55.046249+00:00",
+      "last_success": "2026-12-16T22:29:00.773879+00:00",
       "error": ""
     },
     {
@@ -1547,7 +1619,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:57.532558+00:00",
+      "last_success": "2026-12-16T22:29:03.388988+00:00",
       "error": ""
     },
     {
@@ -1556,7 +1628,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:57.439854+00:00",
+      "last_success": "2026-12-16T22:29:03.269642+00:00",
       "error": ""
     },
     {
@@ -1565,7 +1637,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:52.209371+00:00",
+      "last_success": "2026-12-16T22:28:57.760324+00:00",
       "error": ""
     },
     {
@@ -1574,7 +1646,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T16:40:01.521704+00:00",
+      "last_success": "2026-12-16T22:29:07.794520+00:00",
       "error": ""
     },
     {
@@ -1583,7 +1655,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:50.301728+00:00",
+      "last_success": "2026-12-16T22:28:55.336023+00:00",
       "error": ""
     },
     {
@@ -1592,7 +1664,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:57.995851+00:00",
+      "last_success": "2026-12-16T22:29:04.422808+00:00",
       "error": ""
     },
     {
@@ -1601,7 +1673,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:55.922695+00:00",
+      "last_success": "2026-12-16T22:29:01.582805+00:00",
       "error": ""
     },
     {
@@ -1610,7 +1682,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:54.404056+00:00",
+      "last_success": "2026-12-16T22:29:00.146495+00:00",
       "error": ""
     },
     {
@@ -1619,7 +1691,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:50.726030+00:00",
+      "last_success": "2026-12-16T22:28:55.711152+00:00",
       "error": ""
     },
     {
@@ -1628,7 +1700,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T16:40:05.196303+00:00",
+      "last_success": "2026-12-16T22:29:11.174368+00:00",
       "error": ""
     },
     {
@@ -1637,7 +1709,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:53.770733+00:00",
+      "last_success": "2026-12-16T22:28:59.489733+00:00",
       "error": ""
     },
     {
@@ -1646,7 +1718,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:51.161071+00:00",
+      "last_success": "2026-12-16T22:28:56.308488+00:00",
       "error": ""
     },
     {
@@ -1655,7 +1727,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:57.045058+00:00",
+      "last_success": "2026-12-16T22:29:03.044229+00:00",
       "error": ""
     },
     {
@@ -1664,7 +1736,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:50.160018+00:00",
+      "last_success": "2026-12-16T22:28:55.101700+00:00",
       "error": ""
     },
     {
@@ -1673,7 +1745,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:50.976682+00:00",
+      "last_success": "2026-12-16T22:28:56.021633+00:00",
       "error": ""
     },
     {
@@ -1682,7 +1754,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:54.104090+00:00",
+      "last_success": "2026-12-16T22:28:59.848941+00:00",
       "error": ""
     },
     {
@@ -1691,7 +1763,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:56.988574+00:00",
+      "last_success": "2026-12-16T22:29:02.894269+00:00",
       "error": ""
     },
     {
@@ -1700,7 +1772,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:55.921852+00:00",
+      "last_success": "2026-12-16T22:29:01.581971+00:00",
       "error": ""
     },
     {
@@ -1709,7 +1781,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:50.629686+00:00",
+      "last_success": "2026-12-16T22:28:55.603708+00:00",
       "error": ""
     },
     {
@@ -1718,7 +1790,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T16:39:54.734944+00:00",
+      "last_success": "2026-12-16T22:29:00.443841+00:00",
       "error": ""
     },
     {
@@ -1726,7 +1798,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 35,
+      "failures": 36,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1735,7 +1807,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 8,
+      "failures": 9,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1776,7 +1848,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-16",
     "stories": [

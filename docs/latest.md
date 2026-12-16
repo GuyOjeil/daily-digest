@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-16T16:39:49.656061+00:00  
+**Generated:** 2026-12-16T22:28:54.553535+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 62 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 68 · **High-signal candidates:** 0 · **Sources reporting:** 13
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -21,12 +21,6 @@ US and German researchers have developed a harmonized measurement framework addr
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
 The Chinese manufacturer has introduced two residential battery energy storage systems with an initial capacity of 5.024 kWh, expandable to 90 kWh in a parallel configuration. The systems feature up to 3.68 kW of backup power and an AI-based energy management platform. The post Sunshare unveils 5 kW
-
-### [Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs](https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts)
-
-**Electronics · Worth watching · Score 11 · EE Times**
-
-Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .
 
 ### [As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO](https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890)
 
@@ -70,9 +64,15 @@ India's Solar Energy Corp. (SECI) has launched two tenders for 12 GWh of pumped 
 
 An international research team has developed a tin oxide ink formulation that prevents nanoparticle agglomeration and ensures uniform deposition on flexible substrates. The researchers validated the ink on a pilot-scale production line operating at 8 m/min and demonstrated further performance gains 
 
-## Power Systems — 12 distinct findings, 0 high-signal
+### [Johnson Controls unveils ammonia heat pump for industrial waste heat recovery](https://www.pv-magazine.com/2026/12/16/johnson-controls-unveils-ammonia-heat-pump-for-industrial-waste-heat-recovery)
 
-12 distinct power systems developments appeared in this time window. Highest-ranked topics: As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO; newcleo Launches Advanced Modular Reactor Demonstration in Italy; Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Other developments · Score 9 · pv magazine**
+
+Johnson Controls has developed a standardized ammonia heat pump for waste heat recovery in the food and beverage industry. The system offers heating capacities ranging from 200 kW to 2 MW and can supply hot water at temperatures of up to 87.8 C. The post Johnson Controls unveils ammonia heat pump fo
+
+## Power Systems — 11 distinct findings, 0 high-signal
+
+11 distinct power systems developments appeared in this time window. Highest-ranked topics: As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO; newcleo Launches Advanced Modular Reactor Demonstration in Italy; Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO](https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890)
 
@@ -92,9 +92,9 @@ A European nuclear energy group that develops lead-cooled advanced modular react
 
 Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money fir
 
-## Renewable Energy — 29 distinct findings, 0 high-signal
+## Renewable Energy — 32 distinct findings, 0 high-signal
 
-29 distinct renewable energy developments appeared in this time window. Highest-ranked topics: First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements; Sunshare unveils 5 kWh batteries for residential PV applications; Moldova fast tracks grid connections for solar-plus-storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+32 distinct renewable energy developments appeared in this time window. Highest-ranked topics: First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements; Sunshare unveils 5 kWh batteries for residential PV applications; Moldova fast tracks grid connections for solar-plus-storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements](https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements)
 
@@ -114,9 +114,9 @@ The Chinese manufacturer has introduced two residential battery energy storage s
 
 Moldova is allowing grid connections for renewable energy installations paired with battery storage to be accelerated until the end of the year. The measure is not extended to solar installations without storage. The post Moldova fast tracks grid connections for solar-plus-storage projects appeared 
 
-## Energy Storage — 6 distinct findings, 0 high-signal
+## Energy Storage — 5 distinct findings, 0 high-signal
 
-6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Energy storage and smart grids take centre stage in India’s renewables shift; US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment; Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Energy storage and smart grids take centre stage in India’s renewables shift; US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment; Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Energy storage and smart grids take centre stage in India’s renewables shift](https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift)
 
@@ -152,15 +152,9 @@ Navitas plans to invest up to $100 million with X-FAB to expand Texas SiC produc
 
 As data center build-out for AI computation explodes, focus is increasing on the energy resources needed to support this growth. Energy storage solutions (ESS) form... The post Innovative Energy Storage Solutions for Data Centers appeared first on Power Electronics News .
 
-## Electronics — 11 distinct findings, 0 high-signal
+## Electronics — 16 distinct findings, 0 high-signal
 
-11 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs; Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs](https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts)
-
-**Electronics · Worth watching · Score 11 · EE Times**
-
-Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .
+16 distinct electronics developments appeared in this time window. Highest-ranked topics: Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters; Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout](https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout)
 
@@ -173,6 +167,12 @@ When a differential pair loses its balance, the symptoms show up late and expens
 **Electronics · Other developments · Score 7 · EE Times**
 
 The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency and resolution. Clock datasheets publish phase noise as a table of offsets, while conv
+
+### [Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers](https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers)
+
+**Electronics · Other developments · Score 7 · EDN**
+
+In this class taught by Chef de Cuisine Woodward, we'll be cooking up theme-appropriate (?) circuits for the Design Ideas kitchen. The post Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers appeared first on EDN .
 
 ## Semiconductors — 2 distinct findings, 0 high-signal
 
