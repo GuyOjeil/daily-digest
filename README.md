@@ -1,20 +1,14 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-17T19:30:29.309429+00:00  
+**Generated:** 2026-12-17T23:18:23.999726+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 82 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 75 · **High-signal candidates:** 0 · **Sources reporting:** 13
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Systems (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
-
-### [DOE issues emergency orders to keep two more coal plants online over the winter](https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter)
-
-**Power Systems · Worth watching · Score 13 · Power Engineering**
-
-U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plants open in Tennessee and Washington to ensure electricity reliability, effective December 2026 through March 2027.
 
 ### [UK unveils 10-year plan to decouple electricity prices from gas costs](https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs)
 
@@ -22,9 +16,9 @@ U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plant
 
 The UK government has proposed reforms to curb windfall profits for gas-fired generators and introduce location-based criteria for renewable energy auctions. The measures aim to reduce wholesale electricity costs, ease grid constraints, and improve market efficiency. The post UK unveils 10-year plan
 
-### [Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project](https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project)
+### [Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project](https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project)
 
-**Power Systems · Worth watching · Score 11 · Power Engineering**
+**Renewable Energy · Worth watching · Score 10 · Renewable Energy World**
 
 The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.
 
@@ -70,21 +64,15 @@ New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates 
 
 Solar accounts for more than 80% of annual renewables capacity additions. Deployment and generation statistics reveal increased role solar plays in UK electricity system, accounting for 12.3% of total generation from July to September. The post Solar drives generation record for UK renewables appear
 
-## Power Systems — 11 distinct findings, 0 high-signal
+### [Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation](https://www.pv-magazine.com/2026/12/17/ecoforest-unveils-25-kw-propane-geothermal-heat-pump-for-indoor-installation)
 
-11 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE issues emergency orders to keep two more coal plants online over the winter; Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project; This could be the most consequential part of BAAJA. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-### [DOE issues emergency orders to keep two more coal plants online over the winter](https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter)
+Spanish heating technology manufacturer Ecoforest has introduced a new water-to-water heat pump using R290 refrigerant, with heating capacities ranging from 3.9 kW to 25 kW. The inverter-driven system reportedly delivers cooling capacities of up to 24.4 kW and domestic hot water temperatures of up t
 
-**Power Systems · Worth watching · Score 13 · Power Engineering**
+## Power Systems — 10 distinct findings, 0 high-signal
 
-U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plants open in Tennessee and Washington to ensure electricity reliability, effective December 2026 through March 2027.
-
-### [Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project](https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project)
-
-**Power Systems · Worth watching · Score 11 · Power Engineering**
-
-The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.
+10 distinct power systems developments appeared in this time window. Highest-ranked topics: This could be the most consequential part of BAAJA; New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal; Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [This could be the most consequential part of BAAJA](https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834)
 
@@ -92,9 +80,21 @@ The U.S. Department of Energy's Office of Energy Dominance Financing has committ
 
 The permitting reform law’s consolidated grid planning requirements could speed interconnection times, writes Gaurav Sen at Aurora Energy Research.
 
+### [New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal](https://www.powermag.com/new-jersey-awards-five-energy-storage-projects-tops-1-gw-state-goal/)
+
+**Power Systems · Other developments · Score 8 · POWER Magazine**
+
+The New Jersey Board of Public Utilities (BPU) announced five energy storage projects as winners in Tranche 2 of the Garden State Energy Storage Program. The agency detailed the awards on December 16. The group said Tranche 2 provides energy storage incentive awards over a 15-year period. Tranche 2 
+
+### [Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise](https://www.powermag.com/grid-strategies-joins-enverus-adding-power-grid-and-regulatory-expertise/)
+
+**Power Systems · Other developments · Score 8 · POWER Magazine**
+
+Grid Strategies, a consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and Federal Energy Regulatory Commission (FERC) and state regulatory policy, has officially joined energy performance group Enverus. The companies will combine Grid Strategies’ sc
+
 ## Renewable Energy — 29 distinct findings, 0 high-signal
 
-29 distinct renewable energy developments appeared in this time window. Highest-ranked topics: UK unveils 10-year plan to decouple electricity prices from gas costs; Canada funds AI charging, grid codes and community solar projects; Dracula Technologies launches organic PV integration program for connected devices. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+29 distinct renewable energy developments appeared in this time window. Highest-ranked topics: UK unveils 10-year plan to decouple electricity prices from gas costs; Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project; Canada funds AI charging, grid codes and community solar projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [UK unveils 10-year plan to decouple electricity prices from gas costs](https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs)
 
@@ -102,21 +102,21 @@ The permitting reform law’s consolidated grid planning requirements could spee
 
 The UK government has proposed reforms to curb windfall profits for gas-fired generators and introduce location-based criteria for renewable energy auctions. The measures aim to reduce wholesale electricity costs, ease grid constraints, and improve market efficiency. The post UK unveils 10-year plan
 
+### [Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project](https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project)
+
+**Renewable Energy · Worth watching · Score 10 · Renewable Energy World**
+
+The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.
+
 ### [Canada funds AI charging, grid codes and community solar projects](https://www.pv-magazine.com/2026/12/17/canada-funds-ai-charging-grid-codes-and-community-solar-projects)
 
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
 
 Canada's federal government says four projects will share nearly CAD 5 million ($3.45 million) to modernize the grid, including AI-managed EV charging in Ontario and a community-owned solar pilot in British Columbia. The post Canada funds AI charging, grid codes and community solar projects appeared
 
-### [Dracula Technologies launches organic PV integration program for connected devices](https://www.pv-magazine.com/2026/12/17/dracula-technologies-launches-organic-pv-integration-program-for-connected-devices)
+## Energy Storage — 7 distinct findings, 0 high-signal
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-The French manufacturer is offering device makers light monitoring, energy consumption analysis and module sizing services, alongside power management design and prototyping. The initiative aims to simplify the development of battery-free connected products. The post Dracula Technologies launches or
-
-## Energy Storage — 8 distinct findings, 0 high-signal
-
-8 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031](https://www.energy-storage.news/us-energy-storage-sector-has-another-record-breaking-quarter-10-annual-growth-forecast-through-2031)
 
@@ -158,9 +158,9 @@ PCIM India 2026 exhibitors showed high-voltage IGBT modules and gate drivers for
 
 Navitas CMO Llew Vaughan-Edmunds discusses Navitas 2.0, the Claros IVR acquisition, and the grid-to-xPU power roadmap. The post Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path appeared first on Power Electronics News .
 
-## Electronics — 20 distinct findings, 0 high-signal
+## Electronics — 15 distinct findings, 0 high-signal
 
-20 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; De-Risk Electronics Design with Material Characterization; Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+15 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; De-Risk Electronics Design with Material Characterization; Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [TSMC Texas fab confirmed with $22.6 billion investment](https://www.eenewseurope.com/en/tsmc-texas-fab-confirmed/)
 

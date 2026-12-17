@@ -1,31 +1,18 @@
 {
-  "generated": "2026-12-17T19:30:29.309429+00:00",
+  "generated": "2026-12-17T23:18:23.999726+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-16T19:30:29.309429+00:00",
+  "window_start": "2026-12-16T23:18:23.999726+00:00",
   "stats": {
-    "events": 82,
+    "events": 75,
     "high": 0,
-    "sources_reporting": 14,
+    "sources_reporting": 13,
     "categories": 6,
-    "records_inserted": 48,
+    "records_inserted": 7,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
-    {
-      "title": "DOE issues emergency orders to keep two more coal plants online over the winter",
-      "url": "https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter",
-      "source": "Power Engineering",
-      "category": "Power Systems",
-      "published": "2026-12-16T22:45:19+00:00",
-      "summary": "U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plants open in Tennessee and Washington to ensure electricity reliability, effective December 2026 through March 2027.",
-      "score": 13,
-      "priority": "Worth watching",
-      "interests": [],
-      "event_id": "9bf748fa7c71",
-      "coverage": []
-    },
     {
       "title": "UK unveils 10-year plan to decouple electricity prices from gas costs",
       "url": "https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs",
@@ -44,28 +31,19 @@
     },
     {
       "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
-      "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
-      "source": "Power Engineering",
-      "category": "Power Systems",
-      "published": "2026-12-16T22:48:27+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
+      "source": "Renewable Energy World",
+      "category": "Renewable Energy",
+      "published": "2026-12-17T15:37:00+00:00",
       "summary": "The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.",
-      "score": 11,
+      "score": 10,
       "priority": "Worth watching",
       "interests": [
         "Power Systems",
         "Renewable Energy"
       ],
       "event_id": "a4386d4aa1f3",
-      "coverage": [
-        {
-          "source": "Power Engineering",
-          "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project"
-        },
-        {
-          "source": "Renewable Energy World",
-          "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project"
-        }
-      ]
+      "coverage": []
     },
     {
       "title": "TSMC Texas fab confirmed with $22.6 billion investment",
@@ -175,52 +153,30 @@
       ],
       "event_id": "e9ab5118e6de",
       "coverage": []
+    },
+    {
+      "title": "Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation",
+      "url": "https://www.pv-magazine.com/2026/12/17/ecoforest-unveils-25-kw-propane-geothermal-heat-pump-for-indoor-installation",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-17T08:43:54+00:00",
+      "summary": "Spanish heating technology manufacturer Ecoforest has introduced a new water-to-water heat pump using R290 refrigerant, with heating capacities ranging from 3.9 kW to 25 kW. The inverter-driven system reportedly delivers cooling capacities of up to 24.4 kW and domestic hot water temperatures of up to 75 C without auxiliary heating. The post Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Power Electronics"
+      ],
+      "event_id": "62072df9a0d0",
+      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 11,
+      "count": 10,
       "high": 0,
       "top": [
-        {
-          "title": "DOE issues emergency orders to keep two more coal plants online over the winter",
-          "url": "https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-16T22:45:19+00:00",
-          "summary": "U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plants open in Tennessee and Washington to ensure electricity reliability, effective December 2026 through March 2027.",
-          "score": 13,
-          "priority": "Worth watching",
-          "interests": [],
-          "event_id": "9bf748fa7c71",
-          "coverage": []
-        },
-        {
-          "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
-          "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-16T22:48:27+00:00",
-          "summary": "The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "a4386d4aa1f3",
-          "coverage": [
-            {
-              "source": "Power Engineering",
-              "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project"
-            },
-            {
-              "source": "Renewable Energy World",
-              "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project"
-            }
-          ]
-        },
         {
           "title": "This could be the most consequential part of BAAJA",
           "url": "https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834",
@@ -235,47 +191,40 @@
           ],
           "event_id": "6f4c9be91b2c",
           "coverage": []
-        }
-      ],
-      "items": [
+        },
         {
-          "title": "DOE issues emergency orders to keep two more coal plants online over the winter",
-          "url": "https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter",
-          "source": "Power Engineering",
+          "title": "New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal",
+          "url": "https://www.powermag.com/new-jersey-awards-five-energy-storage-projects-tops-1-gw-state-goal/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-16T22:45:19+00:00",
-          "summary": "U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plants open in Tennessee and Washington to ensure electricity reliability, effective December 2026 through March 2027.",
-          "score": 13,
-          "priority": "Worth watching",
-          "interests": [],
-          "event_id": "9bf748fa7c71",
+          "published": "2026-12-17T16:02:54+00:00",
+          "summary": "The New Jersey Board of Public Utilities (BPU) announced five energy storage projects as winners in Tranche 2 of the Garden State Energy Storage Program. The agency detailed the awards on December 16. The group said Tranche 2 provides energy storage incentive awards over a 15-year period. Tranche 2 was open to projects of at […] The post New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal appeared first on POWER Magazine .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "44ac97bf020e",
           "coverage": []
         },
         {
-          "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
-          "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
-          "source": "Power Engineering",
+          "title": "Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise",
+          "url": "https://www.powermag.com/grid-strategies-joins-enverus-adding-power-grid-and-regulatory-expertise/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-16T22:48:27+00:00",
-          "summary": "The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.",
-          "score": 11,
-          "priority": "Worth watching",
+          "published": "2026-12-17T15:24:23+00:00",
+          "summary": "Grid Strategies, a consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and Federal Energy Regulatory Commission (FERC) and state regulatory policy, has officially joined energy performance group Enverus. The companies will combine Grid Strategies’ scope of regulatory intelligence and industry trends with Enverus’ proprietary power transmission, gas, land, interconnection, and market datasets. […] The post Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise appeared first on POWER Magazine .",
+          "score": 8,
+          "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy"
+            "Power Systems"
           ],
-          "event_id": "a4386d4aa1f3",
-          "coverage": [
-            {
-              "source": "Power Engineering",
-              "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project"
-            },
-            {
-              "source": "Renewable Energy World",
-              "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project"
-            }
-          ]
-        },
+          "event_id": "6c7c8be07e25",
+          "coverage": []
+        }
+      ],
+      "items": [
         {
           "title": "This could be the most consequential part of BAAJA",
           "url": "https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834",
@@ -323,6 +272,21 @@
           "coverage": []
         },
         {
+          "title": "Poland’s PGE, Ocean Winds Collaborating to Install Additional 1.3-GW Offshore Wind in Baltic Sea",
+          "url": "https://www.powermag.com/polands-pge-ocean-winds-collaborating-to-install-additional-1-3-gw-offshore-wind-in-baltic-sea/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-17T21:28:21+00:00",
+          "summary": "Polish state-owned offshore developer PGE Baltica and Ocean Winds are going to jointly develop, construction and operate what could be one of the biggest wind energy sites ever in the Baltic Sea. Baltica 9+ is envisioned as a 1.3-GW offshore wind power complex and follows years forging other collaborations to build projects in the Baltic […] The post Poland’s PGE, Ocean Winds Collaborating to Install Additional 1.3-GW Offshore Wind in Baltic Sea appeared first on POWER Magazine .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "91150124dd9e",
+          "coverage": []
+        },
+        {
           "title": "Rehlko’s UK Energy Storage Push Closing in on 1 GWh as Europe Intensifies Battery Buildout",
           "url": "https://www.powermag.com/rehlkos-uk-energy-storage-push-closing-in-on-1-gwh-as-europe-intensifies-battery-buildout/",
           "source": "POWER Magazine",
@@ -367,6 +331,19 @@
           "coverage": []
         },
         {
+          "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI",
+          "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-17T20:26:52+00:00",
+          "summary": "Six months after its Ward 250 high-temperature gas-cooled reactor (HTGR) achieved criticality in Utah, Valar Atomics has secured Department of Energy (DOE) authorization to conduct unrestricted operations within the reactor’s approved safety basis, following the completion of a power testing program that the company said validated key elements of its nuclear safety analysis. The advanced […] The post Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "383551cae850",
+          "coverage": []
+        },
+        {
           "title": "States file FERC complaint over PJM governance, citing permitting reform law",
           "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137",
           "source": "Utility Dive",
@@ -396,24 +373,9 @@
           ],
           "event_id": "74d9605b10eb",
           "coverage": []
-        },
-        {
-          "title": "Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power Demonstration",
-          "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-16T20:20:04+00:00",
-          "summary": "Radiant’s Kaleidos Development Unit (KDU), a helium-cooled, high-temperature gas reactor (HTGR) fueled by tristructural isotopic (TRISO) fuel, has achieved first criticality at Idaho National Laboratory’s (INL’s) Demonstration of Microreactor Experiments (DOME) facility—becoming the sixth advanced reactor to establish a self-sustaining nuclear chain reaction under Department of Energy (DOE) authorization since June 2026. The achievement, which […] The post Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power Demonstration appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Research"
-          ],
-          "event_id": "080880ac4fb7",
-          "coverage": []
         }
       ],
-      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE issues emergency orders to keep two more coal plants online over the winter; Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project; This could be the most consequential part of BAAJA. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct power systems developments appeared in this time window. Highest-ranked topics: This could be the most consequential part of BAAJA; New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal; Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
@@ -437,6 +399,22 @@
           "coverage": []
         },
         {
+          "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
+          "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-17T15:37:00+00:00",
+          "summary": "The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "a4386d4aa1f3",
+          "coverage": []
+        },
+        {
           "title": "Canada funds AI charging, grid codes and community solar projects",
           "url": "https://www.pv-magazine.com/2026/12/17/canada-funds-ai-charging-grid-codes-and-community-solar-projects",
           "source": "pv magazine",
@@ -451,22 +429,6 @@
             "Energy Storage"
           ],
           "event_id": "492a94ac6010",
-          "coverage": []
-        },
-        {
-          "title": "Dracula Technologies launches organic PV integration program for connected devices",
-          "url": "https://www.pv-magazine.com/2026/12/17/dracula-technologies-launches-organic-pv-integration-program-for-connected-devices",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-17T14:10:00+00:00",
-          "summary": "The French manufacturer is offering device makers light monitoring, energy consumption analysis and module sizing services, alongside power management design and prototyping. The initiative aims to simplify the development of battery-free connected products. The post Dracula Technologies launches organic PV integration program for connected devices appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "2bd1f49c052d",
           "coverage": []
         }
       ],
@@ -485,6 +447,22 @@
             "Renewable Energy"
           ],
           "event_id": "d5182c3bf08f",
+          "coverage": []
+        },
+        {
+          "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
+          "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-17T15:37:00+00:00",
+          "summary": "The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "a4386d4aa1f3",
           "coverage": []
         },
         {
@@ -692,21 +670,6 @@
             "Renewable Energy"
           ],
           "event_id": "3c47d9895b13",
-          "coverage": []
-        },
-        {
-          "title": "Oh my, AMI: Rhode Island Energy completes three-year smart meter installation project",
-          "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/oh-my-ami-rhode-island-energy-completes-three-year-smart-meter-installation-project",
-          "source": "Renewable Energy World",
-          "category": "Renewable Energy",
-          "published": "2026-12-16T20:08:20+00:00",
-          "summary": "Rhode Island Energy has completed a foundational piece of its grid modernization strategy, installing more than a half a million Landis+Gyr's Revelo smart meters.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "002b7c1b8141",
           "coverage": []
         },
         {
@@ -922,11 +885,11 @@
           "coverage": []
         }
       ],
-      "narrative": "29 distinct renewable energy developments appeared in this time window. Highest-ranked topics: UK unveils 10-year plan to decouple electricity prices from gas costs; Canada funds AI charging, grid codes and community solar projects; Dracula Technologies launches organic PV integration program for connected devices. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "29 distinct renewable energy developments appeared in this time window. Highest-ranked topics: UK unveils 10-year plan to decouple electricity prices from gas costs; Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project; Canada funds AI charging, grid codes and community solar projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 8,
+      "count": 7,
       "high": 0,
       "top": [
         {
@@ -1043,23 +1006,6 @@
           "coverage": []
         },
         {
-          "title": "Octopus Energy snaps up two solar farms in its $2B US clean energy push",
-          "url": "https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-16T22:35:13+00:00",
-          "summary": "Octopus Energy just bought 250 megawatts (MW) of solar in California and Illinois, and the smaller of the two solar farms comes with a first for the UK energy company – its first US battery storage investment. more…",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "f9ec516f2556",
-          "coverage": []
-        },
-        {
           "title": "Chinese energy storage players Dyness, Hithium target market segments with C&I, LDES and PV-storage products",
           "url": "https://www.energy-storage.news/chinese-energy-storage-players-dyness-hithium-target-market-segments-with-ci-ldes-and-pv-storage-products",
           "source": "Energy Storage News",
@@ -1106,7 +1052,7 @@
           "coverage": []
         }
       ],
-      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1247,7 +1193,7 @@
     },
     {
       "name": "Electronics",
-      "count": 20,
+      "count": 15,
       "high": 0,
       "top": [
         {
@@ -1414,21 +1360,6 @@
           "coverage": []
         },
         {
-          "title": "Defense-grade FPGA shrinks package size",
-          "url": "https://www.edn.com/defense-grade-fpga-shrinks-package-size",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-16T19:35:36+00:00",
-          "summary": "Altera’s AGRW008 FPGA is the smallest device in the Agilex 9 Direct RF family for wideband RF computing in aerospace and defense systems. The post Defense-grade FPGA shrinks package size appeared first on EDN .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "c83584b7280d",
-          "coverage": []
-        },
-        {
           "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
           "url": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai",
           "source": "EE Times",
@@ -1511,21 +1442,6 @@
           "coverage": []
         },
         {
-          "title": "Efinix expands FPGA lineup for edge AI",
-          "url": "https://www.edn.com/efinix-expands-fpga-lineup-for-edge-ai",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-16T19:34:52+00:00",
-          "summary": "The Efinix Ti70 joins the Titanium Edge family of FPGAs, bringing low-power programmable logic to imaging, vision, and edge AI applications. The post Efinix expands FPGA lineup for edge AI appeared first on EDN .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "153e284643eb",
-          "coverage": []
-        },
-        {
           "title": "Can thousands of slow optical links beat a few very fast ones?",
           "url": "https://www.edn.com/can-thousands-of-slow-optical-links-beat-a-few-very-fast-ones",
           "source": "EDN",
@@ -1537,48 +1453,9 @@
           "interests": [],
           "event_id": "a61c650efb90",
           "coverage": []
-        },
-        {
-          "title": "Wi-Fi 7 SoCs add Bluetooth and GNSS",
-          "url": "https://www.edn.com/wi-fi-7-socs-add-bluetooth-and-gnss",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-16T19:39:18+00:00",
-          "summary": "Talaria 7 SoCs from InnoPhase combine dual- or tri-band Wi-Fi 7 with Bluetooth 6.3 connectivity and software-defined GNSS. The post Wi-Fi 7 SoCs add Bluetooth and GNSS appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "d6b11b448425",
-          "coverage": []
-        },
-        {
-          "title": "Micron samples automotive-grade LPDDR6",
-          "url": "https://www.edn.com/micron-samples-automotive-grade-lpddr6",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-16T19:38:34+00:00",
-          "summary": "Micron’s automotive LPDDR6 memory uses its 1-gamma process to deliver high bandwidth and power efficiency for software-defined vehicles. The post Micron samples automotive-grade LPDDR6 appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "22e41785c2ad",
-          "coverage": []
-        },
-        {
-          "title": "Ethernet switch links multiple pressure scanners",
-          "url": "https://www.edn.com/ethernet-switch-links-multiple-pressure-scanners",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-16T19:37:31+00:00",
-          "summary": "Chell Instruments’ microDAQ-INT-8F connects up to eight 64-channel pressure scanners to simplify multipoint pressure measurements. The post Ethernet switch links multiple pressure scanners appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "cdfabd6687d8",
-          "coverage": []
         }
       ],
-      "narrative": "20 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; De-Risk Electronics Design with Material Characterization; Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "15 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; De-Risk Electronics Design with Material Characterization; Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1779,7 +1656,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:36.206550+00:00",
+      "last_success": "2026-12-17T23:18:31.029236+00:00",
       "error": ""
     },
     {
@@ -1788,7 +1665,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:48.209297+00:00",
+      "last_success": "2026-12-17T23:18:42.648211+00:00",
       "error": ""
     },
     {
@@ -1797,7 +1674,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:31.312241+00:00",
+      "last_success": "2026-12-17T23:18:26.621405+00:00",
       "error": ""
     },
     {
@@ -1806,7 +1683,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:32.080178+00:00",
+      "last_success": "2026-12-17T23:18:27.278334+00:00",
       "error": ""
     },
     {
@@ -1815,7 +1692,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:31.900066+00:00",
+      "last_success": "2026-12-17T23:18:27.081249+00:00",
       "error": ""
     },
     {
@@ -1824,7 +1701,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:30.880381+00:00",
+      "last_success": "2026-12-17T23:18:26.159592+00:00",
       "error": ""
     },
     {
@@ -1833,7 +1710,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:30.723430+00:00",
+      "last_success": "2026-12-17T23:18:25.987553+00:00",
       "error": ""
     },
     {
@@ -1842,7 +1719,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:35.572441+00:00",
+      "last_success": "2026-12-17T23:18:30.385850+00:00",
       "error": ""
     },
     {
@@ -1851,7 +1728,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:29.507436+00:00",
+      "last_success": "2026-12-17T23:18:24.466625+00:00",
       "error": ""
     },
     {
@@ -1860,7 +1737,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:35.180443+00:00",
+      "last_success": "2026-12-17T23:18:30.022456+00:00",
       "error": ""
     },
     {
@@ -1869,7 +1746,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:34.716923+00:00",
+      "last_success": "2026-12-17T23:18:29.601390+00:00",
       "error": ""
     },
     {
@@ -1878,7 +1755,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:37.475125+00:00",
+      "last_success": "2026-12-17T23:18:32.232430+00:00",
       "error": ""
     },
     {
@@ -1887,7 +1764,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:37.409911+00:00",
+      "last_success": "2026-12-17T23:18:32.147579+00:00",
       "error": ""
     },
     {
@@ -1896,7 +1773,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:31.577855+00:00",
+      "last_success": "2026-12-17T23:18:26.915974+00:00",
       "error": ""
     },
     {
@@ -1905,7 +1782,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:41.229834+00:00",
+      "last_success": "2026-12-17T23:18:35.916028+00:00",
       "error": ""
     },
     {
@@ -1914,7 +1791,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:29.689450+00:00",
+      "last_success": "2026-12-17T23:18:24.664807+00:00",
       "error": ""
     },
     {
@@ -1923,7 +1800,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:37.892330+00:00",
+      "last_success": "2026-12-17T23:18:32.611801+00:00",
       "error": ""
     },
     {
@@ -1932,7 +1809,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:35.572419+00:00",
+      "last_success": "2026-12-17T23:18:30.385835+00:00",
       "error": ""
     },
     {
@@ -1941,7 +1818,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:34.056029+00:00",
+      "last_success": "2026-12-17T23:18:28.975852+00:00",
       "error": ""
     },
     {
@@ -1950,7 +1827,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:30.054719+00:00",
+      "last_success": "2026-12-17T23:18:25.127233+00:00",
       "error": ""
     },
     {
@@ -1959,7 +1836,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:44.664247+00:00",
+      "last_success": "2026-12-17T23:18:39.266300+00:00",
       "error": ""
     },
     {
@@ -1968,7 +1845,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:33.402568+00:00",
+      "last_success": "2026-12-17T23:18:28.303078+00:00",
       "error": ""
     },
     {
@@ -1977,7 +1854,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:30.504535+00:00",
+      "last_success": "2026-12-17T23:18:25.625917+00:00",
       "error": ""
     },
     {
@@ -1986,7 +1863,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:37.103601+00:00",
+      "last_success": "2026-12-17T23:18:31.789831+00:00",
       "error": ""
     },
     {
@@ -1995,7 +1872,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:29.564938+00:00",
+      "last_success": "2026-12-17T23:18:24.555568+00:00",
       "error": ""
     },
     {
@@ -2004,7 +1881,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:30.232317+00:00",
+      "last_success": "2026-12-17T23:18:25.378871+00:00",
       "error": ""
     },
     {
@@ -2013,7 +1890,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:33.752230+00:00",
+      "last_success": "2026-12-17T23:18:28.697194+00:00",
       "error": ""
     },
     {
@@ -2022,7 +1899,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:37.040308+00:00",
+      "last_success": "2026-12-17T23:18:31.640783+00:00",
       "error": ""
     },
     {
@@ -2031,7 +1908,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:35.571468+00:00",
+      "last_success": "2026-12-17T23:18:30.385013+00:00",
       "error": ""
     },
     {
@@ -2040,7 +1917,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:29.976250+00:00",
+      "last_success": "2026-12-17T23:18:24.949265+00:00",
       "error": ""
     },
     {
@@ -2049,7 +1926,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T19:30:34.363280+00:00",
+      "last_success": "2026-12-17T23:18:29.297499+00:00",
       "error": ""
     },
     {
@@ -2057,7 +1934,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 40,
+      "failures": 41,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -2066,7 +1943,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 13,
+      "failures": 14,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -2107,7 +1984,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Systems (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-17",
     "stories": [
