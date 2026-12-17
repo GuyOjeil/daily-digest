@@ -1,18 +1,31 @@
 {
-  "generated": "2026-12-16T22:28:54.553535+00:00",
+  "generated": "2026-12-17T01:15:39.429112+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-15T22:28:54.553535+00:00",
+  "window_start": "2026-12-16T01:15:39.429112+00:00",
   "stats": {
-    "events": 68,
+    "events": 70,
     "high": 0,
-    "sources_reporting": 13,
+    "sources_reporting": 14,
     "categories": 6,
-    "records_inserted": 21,
+    "records_inserted": 6,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "DOE issues emergency orders to keep two more coal plants online over the winter",
+      "url": "https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter",
+      "source": "Power Engineering",
+      "category": "Power Systems",
+      "published": "2026-12-16T22:45:19+00:00",
+      "summary": "U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plants open in Tennessee and Washington to ensure electricity reliability, effective December 2026 through March 2027.",
+      "score": 13,
+      "priority": "Worth watching",
+      "interests": [],
+      "event_id": "9bf748fa7c71",
+      "coverage": []
+    },
     {
       "title": "First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements",
       "url": "https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements",
@@ -28,6 +41,22 @@
         "Research"
       ],
       "event_id": "22ba41c03c7d",
+      "coverage": []
+    },
+    {
+      "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
+      "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
+      "source": "Power Engineering",
+      "category": "Power Systems",
+      "published": "2026-12-16T22:48:27+00:00",
+      "summary": "The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy"
+      ],
+      "event_id": "5c9f91cc3e9c",
       "coverage": []
     },
     {
@@ -141,45 +170,43 @@
       ],
       "event_id": "7a61f7cd78e8",
       "coverage": []
-    },
-    {
-      "title": "Roll-to-roll printed tin oxide layers enable 19.52%-efficient perovskite solar cells",
-      "url": "https://www.pv-magazine.com/2026/12/16/roll-to-roll-printed-tin-oxide-layers-enable-19-52-efficient-perovskite-solar-cells",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-16T09:54:10+00:00",
-      "summary": "An international research team has developed a tin oxide ink formulation that prevents nanoparticle agglomeration and ensures uniform deposition on flexible substrates. The researchers validated the ink on a pilot-scale production line operating at 8 m/min and demonstrated further performance gains through interface engineering. The post Roll-to-roll printed tin oxide layers enable 19.52%-efficient perovskite solar cells appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Research"
-      ],
-      "event_id": "d538a3a46ea1",
-      "coverage": []
-    },
-    {
-      "title": "Johnson Controls unveils ammonia heat pump for industrial waste heat recovery",
-      "url": "https://www.pv-magazine.com/2026/12/16/johnson-controls-unveils-ammonia-heat-pump-for-industrial-waste-heat-recovery",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-16T08:01:38+00:00",
-      "summary": "Johnson Controls has developed a standardized ammonia heat pump for waste heat recovery in the food and beverage industry. The system offers heating capacities ranging from 200 kW to 2 MW and can supply hot water at temperatures of up to 87.8 C. The post Johnson Controls unveils ammonia heat pump for industrial waste heat recovery appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "f4a08ffa4030",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 11,
+      "count": 13,
       "high": 0,
       "top": [
+        {
+          "title": "DOE issues emergency orders to keep two more coal plants online over the winter",
+          "url": "https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-16T22:45:19+00:00",
+          "summary": "U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plants open in Tennessee and Washington to ensure electricity reliability, effective December 2026 through March 2027.",
+          "score": 13,
+          "priority": "Worth watching",
+          "interests": [],
+          "event_id": "9bf748fa7c71",
+          "coverage": []
+        },
+        {
+          "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
+          "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-16T22:48:27+00:00",
+          "summary": "The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "5c9f91cc3e9c",
+          "coverage": []
+        },
         {
           "title": "As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO",
           "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890",
@@ -195,39 +222,38 @@
           ],
           "event_id": "3796b9ac5adf",
           "coverage": []
-        },
-        {
-          "title": "newcleo Launches Advanced Modular Reactor Demonstration in Italy",
-          "url": "https://www.powermag.com/newcleo-launches-advanced-modular-reactor-demonstration-in-italy/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-16T13:02:33+00:00",
-          "summary": "A European nuclear energy group that develops lead-cooled advanced modular reactors (AMRs) and nuclear fuel said it has finished assembling the primary system of PRECURSOR, its 10-MWt non-nuclear reactor prototype at the ENEA Brasimone Research Center near Bologna, Italy. Paris, France-headquarted newcleo on December 16 said it has begun melting the lead that will act […] The post newcleo Launches Advanced Modular Reactor Demonstration in Italy appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Research"
-          ],
-          "event_id": "6ef32fe98603",
-          "coverage": []
-        },
-        {
-          "title": "Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds",
-          "url": "https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-16T01:28:18+00:00",
-          "summary": "Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money first allocated to the authority through the Infrastructure […] The post Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds appeared first on POWER Magazine .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "d6cf47c09c57",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "DOE issues emergency orders to keep two more coal plants online over the winter",
+          "url": "https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-16T22:45:19+00:00",
+          "summary": "U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plants open in Tennessee and Washington to ensure electricity reliability, effective December 2026 through March 2027.",
+          "score": 13,
+          "priority": "Worth watching",
+          "interests": [],
+          "event_id": "9bf748fa7c71",
+          "coverage": []
+        },
+        {
+          "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
+          "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-16T22:48:27+00:00",
+          "summary": "The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "5c9f91cc3e9c",
+          "coverage": []
+        },
         {
           "title": "As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO",
           "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890",
@@ -385,7 +411,7 @@
           "coverage": []
         }
       ],
-      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO; newcleo Launches Advanced Modular Reactor Demonstration in Italy; Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "13 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE issues emergency orders to keep two more coal plants online over the winter; Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project; As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
@@ -950,9 +976,26 @@
     },
     {
       "name": "Energy Storage",
-      "count": 5,
+      "count": 6,
       "high": 0,
       "top": [
+        {
+          "title": "Octopus Energy snaps up two solar farms in its $2B US clean energy push",
+          "url": "https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-16T22:35:13+00:00",
+          "summary": "Octopus Energy just bought 250 megawatts (MW) of solar in California and Illinois, and the smaller of the two solar farms comes with a first for the UK energy company – its first US battery storage investment. more…",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "f9ec516f2556",
+          "coverage": []
+        },
         {
           "title": "Energy storage and smart grids take centre stage in India’s renewables shift",
           "url": "https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift",
@@ -985,24 +1028,26 @@
           ],
           "event_id": "38eb9ad80a07",
           "coverage": []
-        },
-        {
-          "title": "Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark",
-          "url": "https://www.energy-storage.news/qair-decade-battman-progress-bess-construction-poland-france-denmark",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-16T08:49:44+00:00",
-          "summary": "IPPs Qair, Decade Energy, BattMan Energy and European Energy have progressed projects towards construction with supply deals, investment decisions and financings, spanning three countries and 1.75GWh of combined capacity.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "668ae0a73658",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Octopus Energy snaps up two solar farms in its $2B US clean energy push",
+          "url": "https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-16T22:35:13+00:00",
+          "summary": "Octopus Energy just bought 250 megawatts (MW) of solar in California and Illinois, and the smaller of the two solar farms comes with a first for the UK energy company – its first US battery storage investment. more…",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "f9ec516f2556",
+          "coverage": []
+        },
         {
           "title": "Energy storage and smart grids take centre stage in India’s renewables shift",
           "url": "https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift",
@@ -1082,7 +1127,7 @@
           "coverage": []
         }
       ],
-      "narrative": "5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Energy storage and smart grids take centre stage in India’s renewables shift; US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment; Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Octopus Energy snaps up two solar farms in its $2B US clean energy push; Energy storage and smart grids take centre stage in India’s renewables shift; US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1160,7 +1205,7 @@
     },
     {
       "name": "Electronics",
-      "count": 16,
+      "count": 15,
       "high": 0,
       "top": [
         {
@@ -1345,21 +1390,6 @@
           "coverage": []
         },
         {
-          "title": "Broadcom Bets on a Bigger Market for Custom AI Chips",
-          "url": "https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-15T23:00:00+00:00",
-          "summary": "OpenAI’s Jalapeño shows why inference could drive growth in Broadcom’s custom accelerator business. The post Broadcom Bets on a Bigger Market for Custom AI Chips appeared first on EE Times .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "17b88a8d81a0",
-          "coverage": []
-        },
-        {
           "title": "Efinix expands FPGA lineup for edge AI",
           "url": "https://www.edn.com/efinix-expands-fpga-lineup-for-edge-ai",
           "source": "EDN",
@@ -1440,7 +1470,7 @@
           "coverage": []
         }
       ],
-      "narrative": "16 distinct electronics developments appeared in this time window. Highest-ranked topics: Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters; Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "15 distinct electronics developments appeared in this time window. Highest-ranked topics: Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters; Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1520,7 +1550,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:02.276917+00:00",
+      "last_success": "2026-12-17T01:15:45.954893+00:00",
       "error": ""
     },
     {
@@ -1529,7 +1559,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:14.603945+00:00",
+      "last_success": "2026-12-17T01:15:57.839622+00:00",
       "error": ""
     },
     {
@@ -1538,7 +1568,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:57.552858+00:00",
+      "last_success": "2026-12-17T01:15:41.874552+00:00",
       "error": ""
     },
     {
@@ -1547,7 +1577,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:58.320793+00:00",
+      "last_success": "2026-12-17T01:15:42.623860+00:00",
       "error": ""
     },
     {
@@ -1556,7 +1586,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:58.139246+00:00",
+      "last_success": "2026-12-17T01:15:42.367346+00:00",
       "error": ""
     },
     {
@@ -1565,7 +1595,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:57.245352+00:00",
+      "last_success": "2026-12-17T01:15:41.620747+00:00",
       "error": ""
     },
     {
@@ -1574,7 +1604,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:57.014405+00:00",
+      "last_success": "2026-12-17T01:15:41.418191+00:00",
       "error": ""
     },
     {
@@ -1583,7 +1613,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:01.582816+00:00",
+      "last_success": "2026-12-17T01:15:45.408974+00:00",
       "error": ""
     },
     {
@@ -1592,7 +1622,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:54.985713+00:00",
+      "last_success": "2026-12-17T01:15:39.981799+00:00",
       "error": ""
     },
     {
@@ -1601,7 +1631,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:01.224389+00:00",
+      "last_success": "2026-12-17T01:15:45.138682+00:00",
       "error": ""
     },
     {
@@ -1610,7 +1640,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:00.773879+00:00",
+      "last_success": "2026-12-17T01:15:44.766236+00:00",
       "error": ""
     },
     {
@@ -1619,7 +1649,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:03.388988+00:00",
+      "last_success": "2026-12-17T01:15:46.860783+00:00",
       "error": ""
     },
     {
@@ -1628,7 +1658,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:03.269642+00:00",
+      "last_success": "2026-12-17T01:15:46.745522+00:00",
       "error": ""
     },
     {
@@ -1637,7 +1667,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:57.760324+00:00",
+      "last_success": "2026-12-17T01:15:42.258439+00:00",
       "error": ""
     },
     {
@@ -1646,7 +1676,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:07.794520+00:00",
+      "last_success": "2026-12-17T01:15:51.185686+00:00",
       "error": ""
     },
     {
@@ -1655,7 +1685,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:55.336023+00:00",
+      "last_success": "2026-12-17T01:15:40.212093+00:00",
       "error": ""
     },
     {
@@ -1664,7 +1694,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:04.422808+00:00",
+      "last_success": "2026-12-17T01:15:47.218358+00:00",
       "error": ""
     },
     {
@@ -1673,7 +1703,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:01.582805+00:00",
+      "last_success": "2026-12-17T01:15:45.408949+00:00",
       "error": ""
     },
     {
@@ -1682,7 +1712,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:00.146495+00:00",
+      "last_success": "2026-12-17T01:15:44.226552+00:00",
       "error": ""
     },
     {
@@ -1691,7 +1721,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:55.711152+00:00",
+      "last_success": "2026-12-17T01:15:40.527115+00:00",
       "error": ""
     },
     {
@@ -1700,7 +1730,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:11.174368+00:00",
+      "last_success": "2026-12-17T01:15:54.534185+00:00",
       "error": ""
     },
     {
@@ -1709,7 +1739,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:59.489733+00:00",
+      "last_success": "2026-12-17T01:15:43.653248+00:00",
       "error": ""
     },
     {
@@ -1718,7 +1748,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:56.308488+00:00",
+      "last_success": "2026-12-17T01:15:40.869001+00:00",
       "error": ""
     },
     {
@@ -1727,7 +1757,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:03.044229+00:00",
+      "last_success": "2026-12-17T01:15:46.302088+00:00",
       "error": ""
     },
     {
@@ -1736,7 +1766,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:55.101700+00:00",
+      "last_success": "2026-12-17T01:15:40.073448+00:00",
       "error": ""
     },
     {
@@ -1745,7 +1775,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:56.021633+00:00",
+      "last_success": "2026-12-17T01:15:40.678083+00:00",
       "error": ""
     },
     {
@@ -1754,7 +1784,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:59.848941+00:00",
+      "last_success": "2026-12-17T01:15:43.965525+00:00",
       "error": ""
     },
     {
@@ -1763,7 +1793,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:02.894269+00:00",
+      "last_success": "2026-12-17T01:15:46.255701+00:00",
       "error": ""
     },
     {
@@ -1772,7 +1802,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:01.581971+00:00",
+      "last_success": "2026-12-17T01:15:45.407999+00:00",
       "error": ""
     },
     {
@@ -1781,7 +1811,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-16T22:28:55.603708+00:00",
+      "last_success": "2026-12-17T01:15:40.429539+00:00",
       "error": ""
     },
     {
@@ -1790,7 +1820,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-16T22:29:00.443841+00:00",
+      "last_success": "2026-12-17T01:15:44.480987+00:00",
       "error": ""
     },
     {
@@ -1798,7 +1828,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 36,
+      "failures": 37,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1807,7 +1837,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 9,
+      "failures": 10,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1848,44 +1878,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Systems (4). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "stories": [
       {
-        "title": "Africa to add over 1.5 GW of batteries in 2026",
-        "url": "https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026",
-        "source": "pv magazine",
-        "category": "Lebanon and Middle East",
-        "published": "2026-12-15T15:48:56+00:00"
+        "title": "DOE issues emergency orders to keep two more coal plants online over the winter",
+        "url": "https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter",
+        "source": "Power Engineering",
+        "category": "Power Systems",
+        "published": "2026-12-16T22:45:19+00:00"
       },
       {
-        "title": "Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs",
-        "url": "https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts",
-        "source": "EE Times",
-        "category": "Electronics",
-        "published": "2026-12-15T18:17:38+00:00"
-      },
-      {
-        "title": "Europe to add record 69.2GW of solar PV in 2026, but to miss 2030 target by 5%",
-        "url": "https://www.pv-tech.org/europe-add-record-69-gw-solar-pv-2026-miss-2030-target/",
-        "source": "PV Tech",
-        "category": "Renewable Energy",
-        "published": "2026-12-15T11:45:20+00:00"
-      },
-      {
-        "title": "South Korea reviews electrical code changes for agrivoltaics, batteries",
-        "url": "https://www.pv-magazine.com/2026/12/15/south-korea-reviews-electrical-code-changes-for-agrivoltaics-batteries",
+        "title": "First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements",
+        "url": "https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-15T09:44:05+00:00"
+        "published": "2026-12-16T09:38:01+00:00"
       },
       {
-        "title": "LONGi to launch Hi-MO X12 in Europe in January",
-        "url": "https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january",
+        "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
+        "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
+        "source": "Power Engineering",
+        "category": "Power Systems",
+        "published": "2026-12-16T22:48:27+00:00"
+      },
+      {
+        "title": "Sunshare unveils 5 kWh batteries for residential PV applications",
+        "url": "https://www.pv-magazine.com/2026/12/16/sunshare-unveils-5-kwh-batteries-for-residential-pv-applications",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-15T10:00:00+00:00"
+        "published": "2026-12-16T08:36:12+00:00"
+      },
+      {
+        "title": "As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO",
+        "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890",
+        "source": "Utility Dive",
+        "category": "Power Systems",
+        "published": "2026-12-16T16:21:23+00:00"
       }
     ]
   }

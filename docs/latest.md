@@ -1,20 +1,32 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-16T22:28:54.553535+00:00  
+**Generated:** 2026-12-17T01:15:39.429112+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 68 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 70 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Systems (4). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [DOE issues emergency orders to keep two more coal plants online over the winter](https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter)
+
+**Power Systems · Worth watching · Score 13 · Power Engineering**
+
+U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plants open in Tennessee and Washington to ensure electricity reliability, effective December 2026 through March 2027.
 
 ### [First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements](https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements)
 
 **Renewable Energy · Worth watching · Score 12 · pv magazine**
 
 US and German researchers have developed a harmonized measurement framework addressing key challenges in the performance characterization of industrial-scale tandem solar cells. Their findings highlight the importance of device stability, spectral tuning, and electrical contacting in ensuring reliab
+
+### [Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project](https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project)
+
+**Power Systems · Worth watching · Score 11 · Power Engineering**
+
+The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.
 
 ### [Sunshare unveils 5 kWh batteries for residential PV applications](https://www.pv-magazine.com/2026/12/16/sunshare-unveils-5-kwh-batteries-for-residential-pv-applications)
 
@@ -58,39 +70,27 @@ SAGAY CITY, Philippines — Vietnamese energy developer VinEnergo broke ground N
 
 India's Solar Energy Corp. (SECI) has launched two tenders for 12 GWh of pumped storage and 4.8 GWh of battery storage, including a 1.2 GW solar-plus-storage project in the high-altitude Himalayan region. The post India tenders 1.5 GW of pumped storage and 1.2 GW of solar-plus-storage appeared first
 
-### [Roll-to-roll printed tin oxide layers enable 19.52%-efficient perovskite solar cells](https://www.pv-magazine.com/2026/12/16/roll-to-roll-printed-tin-oxide-layers-enable-19-52-efficient-perovskite-solar-cells)
+## Power Systems — 13 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+13 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE issues emergency orders to keep two more coal plants online over the winter; Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project; As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-An international research team has developed a tin oxide ink formulation that prevents nanoparticle agglomeration and ensures uniform deposition on flexible substrates. The researchers validated the ink on a pilot-scale production line operating at 8 m/min and demonstrated further performance gains 
+### [DOE issues emergency orders to keep two more coal plants online over the winter](https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter)
 
-### [Johnson Controls unveils ammonia heat pump for industrial waste heat recovery](https://www.pv-magazine.com/2026/12/16/johnson-controls-unveils-ammonia-heat-pump-for-industrial-waste-heat-recovery)
+**Power Systems · Worth watching · Score 13 · Power Engineering**
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+U.S. Secretary of Energy Chris Wright issued emergency orders to keep coal plants open in Tennessee and Washington to ensure electricity reliability, effective December 2026 through March 2027.
 
-Johnson Controls has developed a standardized ammonia heat pump for waste heat recovery in the food and beverage industry. The system offers heating capacities ranging from 200 kW to 2 MW and can supply hot water at temperatures of up to 87.8 C. The post Johnson Controls unveils ammonia heat pump fo
+### [Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project](https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project)
 
-## Power Systems — 11 distinct findings, 0 high-signal
+**Power Systems · Worth watching · Score 11 · Power Engineering**
 
-11 distinct power systems developments appeared in this time window. Highest-ranked topics: As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO; newcleo Launches Advanced Modular Reactor Demonstration in Italy; Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.
 
 ### [As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO](https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890)
 
 **Power Systems · Worth watching · Score 10 · Utility Dive**
 
 Power demand is growing faster than the systems designed to manage it, but electric vehicle charging offers utilities a unique value proposition, writes EVgo CEO Badar Khan.
-
-### [newcleo Launches Advanced Modular Reactor Demonstration in Italy](https://www.powermag.com/newcleo-launches-advanced-modular-reactor-demonstration-in-italy/)
-
-**Power Systems · Other developments · Score 9 · POWER Magazine**
-
-A European nuclear energy group that develops lead-cooled advanced modular reactors (AMRs) and nuclear fuel said it has finished assembling the primary system of PRECURSOR, its 10-MWt non-nuclear reactor prototype at the ENEA Brasimone Research Center near Bologna, Italy. Paris, France-headquarted n
-
-### [Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds](https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/)
-
-**Power Systems · Other developments · Score 8 · POWER Magazine**
-
-Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money fir
 
 ## Renewable Energy — 32 distinct findings, 0 high-signal
 
@@ -114,9 +114,15 @@ The Chinese manufacturer has introduced two residential battery energy storage s
 
 Moldova is allowing grid connections for renewable energy installations paired with battery storage to be accelerated until the end of the year. The measure is not extended to solar installations without storage. The post Moldova fast tracks grid connections for solar-plus-storage projects appeared 
 
-## Energy Storage — 5 distinct findings, 0 high-signal
+## Energy Storage — 6 distinct findings, 0 high-signal
 
-5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Energy storage and smart grids take centre stage in India’s renewables shift; US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment; Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Octopus Energy snaps up two solar farms in its $2B US clean energy push; Energy storage and smart grids take centre stage in India’s renewables shift; US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Octopus Energy snaps up two solar farms in its $2B US clean energy push](https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push)
+
+**Energy Storage · Other developments · Score 8 · Electrek**
+
+Octopus Energy just bought 250 megawatts (MW) of solar in California and Illinois, and the smaller of the two solar farms comes with a first for the UK energy company – its first US battery storage investment. more…
 
 ### [Energy storage and smart grids take centre stage in India’s renewables shift](https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift)
 
@@ -129,12 +135,6 @@ India’s electricity system is undergoing a fundamental transformation as the p
 **Energy Storage · Other developments · Score 7 · Energy Storage News**
 
 This edition of news in brief spans the US energy storage market from large-scale to residential, but the common theme is perhaps utility participation.
-
-### [Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark](https://www.energy-storage.news/qair-decade-battman-progress-bess-construction-poland-france-denmark)
-
-**Energy Storage · Other developments · Score 7 · Energy Storage News**
-
-IPPs Qair, Decade Energy, BattMan Energy and European Energy have progressed projects towards construction with supply deals, investment decisions and financings, spanning three countries and 1.75GWh of combined capacity.
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
@@ -152,9 +152,9 @@ Navitas plans to invest up to $100 million with X-FAB to expand Texas SiC produc
 
 As data center build-out for AI computation explodes, focus is increasing on the energy resources needed to support this growth. Energy storage solutions (ESS) form... The post Innovative Energy Storage Solutions for Data Centers appeared first on Power Electronics News .
 
-## Electronics — 16 distinct findings, 0 high-signal
+## Electronics — 15 distinct findings, 0 high-signal
 
-16 distinct electronics developments appeared in this time window. Highest-ranked topics: Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters; Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+15 distinct electronics developments appeared in this time window. Highest-ranked topics: Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters; Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout](https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout)
 
