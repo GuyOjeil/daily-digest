@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-17T08:58:40.113519+00:00",
+  "generated": "2026-12-17T12:18:52.394538+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-16T08:58:40.113519+00:00",
+  "window_start": "2026-12-16T12:18:52.394538+00:00",
   "stats": {
-    "events": 79,
+    "events": 82,
     "high": 0,
     "sources_reporting": 15,
     "categories": 6,
-    "records_inserted": 36,
+    "records_inserted": 16,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -27,23 +27,6 @@
       "coverage": []
     },
     {
-      "title": "First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements",
-      "url": "https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-16T09:38:01+00:00",
-      "summary": "US and German researchers have developed a harmonized measurement framework addressing key challenges in the performance characterization of industrial-scale tandem solar cells. Their findings highlight the importance of device stability, spectral tuning, and electrical contacting in ensuring reliable and reproducible efficiency benchmarks. The post First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements appeared first on pv magazine Global .",
-      "score": 12,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Semiconductors",
-        "Research"
-      ],
-      "event_id": "22ba41c03c7d",
-      "coverage": []
-    },
-    {
       "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
       "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
       "source": "Power Engineering",
@@ -57,6 +40,36 @@
         "Renewable Energy"
       ],
       "event_id": "5c9f91cc3e9c",
+      "coverage": []
+    },
+    {
+      "title": "Irish solar capture rates plummet to record low of 81% in 2026",
+      "url": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-17T12:01:19+00:00",
+      "summary": "New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will become a problem. But is the Irish market sufficiently equipped? More storage and electrification combined with competitive dynamic tariffs to incentivize load shifting could make better use of solar. The post Irish solar capture rates plummet to record low of 81% in 2026 appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "950282e12ed1",
+      "coverage": []
+    },
+    {
+      "title": "Solar drives generation record for UK renewables",
+      "url": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-17T11:58:56+00:00",
+      "summary": "Solar accounts for more than 80% of annual renewables capacity additions. Deployment and generation statistics reveal increased role solar plays in UK electricity system, accounting for 12.3% of total generation from July to September. The post Solar drives generation record for UK renewables appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "e9ab5118e6de",
       "coverage": []
     },
     {
@@ -89,23 +102,6 @@
         "Energy Storage"
       ],
       "event_id": "3796b9ac5adf",
-      "coverage": []
-    },
-    {
-      "title": "Moldova fast tracks grid connections for solar-plus-storage projects",
-      "url": "https://www.pv-magazine.com/2026/12/16/moldova-fast-tracks-grid-connections-for-solar-plus-storage-projects",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-16T11:23:58+00:00",
-      "summary": "Moldova is allowing grid connections for renewable energy installations paired with battery storage to be accelerated until the end of the year. The measure is not extended to solar installations without storage. The post Moldova fast tracks grid connections for solar-plus-storage projects appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "5774a88b5ed2",
       "coverage": []
     },
     {
@@ -175,7 +171,7 @@
   "categories": [
     {
       "name": "Power Systems",
-      "count": 13,
+      "count": 11,
       "high": 0,
       "top": [
         {
@@ -357,34 +353,6 @@
           "coverage": []
         },
         {
-          "title": "Fusion Energy Group, Colorado Utility Join to Develop Commercial Nuclear Power Plant",
-          "url": "https://www.powermag.com/fusion-energy-group-colorado-utility-join-to-develop-commercial-nuclear-power-plant/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-16T12:00:27+00:00",
-          "summary": "Xcimer Energy, a laser fusion energy developer, and northern Colorado energy provider Platte River Power Authority (PRPA) have confirmed they are jointly working on the framework for a commercial laser fusion power plant in Colorado. Denver-headquartered Xcimer on December 16 said the agreement with PRPA marks the first collaboration between a U.S. electric utility and […] The post Fusion Energy Group, Colorado Utility Join to Develop Commercial Nuclear Power Plant appeared first on POWER Magazine .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "bb4a82f72f38",
-          "coverage": []
-        },
-        {
-          "title": "Centrax brings gas turbine power solutions to POWERGEN",
-          "url": "https://www.power-eng.com/events/centrax-brings-gas-turbine-power-solutions-to-powergen",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-16T11:00:00+00:00",
-          "summary": "Steven Jones on reliability, load growth, data center demand and flexible gas turbine generation for the U.S. market. Visit the team at Booth #2401 in Salt Lake City.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "a240721fa216",
-          "coverage": []
-        },
-        {
           "title": "South Korea Plans to Close 60 Coal-Fired Units by 2040",
           "url": "https://www.powermag.com/south-korea-plans-to-close-60-coal-fired-units-by-2040/",
           "source": "POWER Magazine",
@@ -411,28 +379,41 @@
           "coverage": []
         }
       ],
-      "narrative": "13 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE issues emergency orders to keep two more coal plants online over the winter; Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project; As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE issues emergency orders to keep two more coal plants online over the winter; Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project; As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 37,
+      "count": 36,
       "high": 0,
       "top": [
         {
-          "title": "First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements",
-          "url": "https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements",
+          "title": "Irish solar capture rates plummet to record low of 81% in 2026",
+          "url": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-16T09:38:01+00:00",
-          "summary": "US and German researchers have developed a harmonized measurement framework addressing key challenges in the performance characterization of industrial-scale tandem solar cells. Their findings highlight the importance of device stability, spectral tuning, and electrical contacting in ensuring reliable and reproducible efficiency benchmarks. The post First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements appeared first on pv magazine Global .",
-          "score": 12,
+          "published": "2026-12-17T12:01:19+00:00",
+          "summary": "New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will become a problem. But is the Irish market sufficiently equipped? More storage and electrification combined with competitive dynamic tariffs to incentivize load shifting could make better use of solar. The post Irish solar capture rates plummet to record low of 81% in 2026 appeared first on pv magazine Global .",
+          "score": 10,
           "priority": "Worth watching",
           "interests": [
-            "Renewable Energy",
-            "Semiconductors",
-            "Research"
+            "Renewable Energy"
           ],
-          "event_id": "22ba41c03c7d",
+          "event_id": "950282e12ed1",
+          "coverage": []
+        },
+        {
+          "title": "Solar drives generation record for UK renewables",
+          "url": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-17T11:58:56+00:00",
+          "summary": "Solar accounts for more than 80% of annual renewables capacity additions. Deployment and generation statistics reveal increased role solar plays in UK electricity system, accounting for 12.3% of total generation from July to September. The post Solar drives generation record for UK renewables appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "e9ab5118e6de",
           "coverage": []
         },
         {
@@ -449,42 +430,38 @@
             "Power Electronics"
           ],
           "event_id": "62072df9a0d0",
-          "coverage": []
-        },
-        {
-          "title": "Moldova fast tracks grid connections for solar-plus-storage projects",
-          "url": "https://www.pv-magazine.com/2026/12/16/moldova-fast-tracks-grid-connections-for-solar-plus-storage-projects",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-16T11:23:58+00:00",
-          "summary": "Moldova is allowing grid connections for renewable energy installations paired with battery storage to be accelerated until the end of the year. The measure is not extended to solar installations without storage. The post Moldova fast tracks grid connections for solar-plus-storage projects appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "5774a88b5ed2",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements",
-          "url": "https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements",
+          "title": "Irish solar capture rates plummet to record low of 81% in 2026",
+          "url": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-16T09:38:01+00:00",
-          "summary": "US and German researchers have developed a harmonized measurement framework addressing key challenges in the performance characterization of industrial-scale tandem solar cells. Their findings highlight the importance of device stability, spectral tuning, and electrical contacting in ensuring reliable and reproducible efficiency benchmarks. The post First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements appeared first on pv magazine Global .",
-          "score": 12,
+          "published": "2026-12-17T12:01:19+00:00",
+          "summary": "New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will become a problem. But is the Irish market sufficiently equipped? More storage and electrification combined with competitive dynamic tariffs to incentivize load shifting could make better use of solar. The post Irish solar capture rates plummet to record low of 81% in 2026 appeared first on pv magazine Global .",
+          "score": 10,
           "priority": "Worth watching",
           "interests": [
-            "Renewable Energy",
-            "Semiconductors",
-            "Research"
+            "Renewable Energy"
           ],
-          "event_id": "22ba41c03c7d",
+          "event_id": "950282e12ed1",
+          "coverage": []
+        },
+        {
+          "title": "Solar drives generation record for UK renewables",
+          "url": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-17T11:58:56+00:00",
+          "summary": "Solar accounts for more than 80% of annual renewables capacity additions. Deployment and generation statistics reveal increased role solar plays in UK electricity system, accounting for 12.3% of total generation from July to September. The post Solar drives generation record for UK renewables appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "e9ab5118e6de",
           "coverage": []
         },
         {
@@ -501,23 +478,6 @@
             "Power Electronics"
           ],
           "event_id": "62072df9a0d0",
-          "coverage": []
-        },
-        {
-          "title": "Moldova fast tracks grid connections for solar-plus-storage projects",
-          "url": "https://www.pv-magazine.com/2026/12/16/moldova-fast-tracks-grid-connections-for-solar-plus-storage-projects",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-16T11:23:58+00:00",
-          "summary": "Moldova is allowing grid connections for renewable energy installations paired with battery storage to be accelerated until the end of the year. The measure is not extended to solar installations without storage. The post Moldova fast tracks grid connections for solar-plus-storage projects appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "5774a88b5ed2",
           "coverage": []
         },
         {
@@ -634,19 +594,19 @@
           "coverage": []
         },
         {
-          "title": "Roll-to-roll printed tin oxide layers enable 19.52%-efficient perovskite solar cells",
-          "url": "https://www.pv-magazine.com/2026/12/16/roll-to-roll-printed-tin-oxide-layers-enable-19-52-efficient-perovskite-solar-cells",
-          "source": "pv magazine",
+          "title": "SECI tenders for 1.2GW/4.8GWh solar-plus-BESS in Ladakh",
+          "url": "https://www.pv-tech.org/seci-invites-bids-1-2gw-4-8gwh-solar-plus-bess-ladakh/",
+          "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-16T09:54:10+00:00",
-          "summary": "An international research team has developed a tin oxide ink formulation that prevents nanoparticle agglomeration and ensures uniform deposition on flexible substrates. The researchers validated the ink on a pilot-scale production line operating at 8 m/min and demonstrated further performance gains through interface engineering. The post Roll-to-roll printed tin oxide layers enable 19.52%-efficient perovskite solar cells appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-17T10:40:11+00:00",
+          "summary": "India's SECI has invited bids for 1,200MW of solar projects integrated with 1,200MW/4,800MWh BESS in Ladakh.",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
-            "Research"
+            "Energy Storage"
           ],
-          "event_id": "d538a3a46ea1",
+          "event_id": "91ec10d486d8",
           "coverage": []
         },
         {
@@ -791,53 +751,6 @@
           "coverage": []
         },
         {
-          "title": "US ROUND-UP: Headwater, BlueWave and Linea secure finance for solar projects",
-          "url": "https://www.pv-tech.org/us-round-up-headwater-bluewave-and-linea-secure-finance-for-solar-projects/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-16T11:46:32+00:00",
-          "summary": "US developers Headwater, BlueWave and Linea Energy have announced new financing deals supporting renewables portfolio expansion.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "587aa4da2eb3",
-          "coverage": []
-        },
-        {
-          "title": "Inside ComEd’s response to landmark climate projections",
-          "url": "https://www.renewableenergyworld.com/power-grid/inside-comeds-response-to-landmark-climate-projections",
-          "source": "Renewable Energy World",
-          "category": "Renewable Energy",
-          "published": "2026-12-16T11:00:00+00:00",
-          "summary": "ComEd has issued a landmark climate study with the U.S. Department of Energy’s Argonne National Laboratory outlining how severe weather will impact grid investments.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Research"
-          ],
-          "event_id": "387cf5b370cc",
-          "coverage": []
-        },
-        {
-          "title": "Zambia explores financing options to unlock rural productive electricity use",
-          "url": "https://www.pv-magazine.com/2026/12/16/zambia-explores-financing-options-to-unlock-rural-productive-electricity-use",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-16T09:51:29+00:00",
-          "summary": "The latest in a series of articles on mini-grid viability in rural Africa looks at how subsidies, enterprise support and lease-to-own arrangements can help bridge the affordability gap of productive-use appliances at Zambia's rural mini-grids. The post Zambia explores financing options to unlock rural productive electricity use appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "758ba215a6ca",
-          "coverage": []
-        },
-        {
           "title": "German energy transition monitor downgrades renewable power, grid outlook",
           "url": "https://www.pv-magazine.com/2026/12/17/german-energy-transition-monitor-downgrades-renewable-power-grid-outlook",
           "source": "pv magazine",
@@ -883,6 +796,36 @@
             "Energy Storage"
           ],
           "event_id": "8a5987c0a1bf",
+          "coverage": []
+        },
+        {
+          "title": "EU warns member states over transposing building energy rules",
+          "url": "https://www.pv-magazine.com/2026/12/17/eu-warns-member-states-over-transposing-building-energy-rules",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-17T10:11:07+00:00",
+          "summary": "The European Commission has issued reasoned opinions to ten EU member states for failing to fully transpose the revised Energy Performance of Buildings Directive, which includes requirements for solar installations on buildings. The post EU warns member states over transposing building energy rules appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "9a1e35bb5d56",
+          "coverage": []
+        },
+        {
+          "title": "Onyx completes 16.64 kW solar glass installation at historic building in Spain",
+          "url": "https://www.pv-magazine.com/2026/12/17/onyx-completes-16-64-kw-solar-glass-installation-at-historic-building-in-spain",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-17T09:15:40+00:00",
+          "summary": "The Spanish BIPV specialist has supplied 491 square meters of semitransparent photovoltaic glass for the renovation of an 18th-century building in Toledo, Spain. The installation features 216 amorphous silicon modules across four skylights, with a combined capacity of 16.64 kW and visible light transmittance of 16.3%. The post Onyx completes 16.64 kW solar glass installation at historic building in Spain appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "770c43d67cfc",
           "coverage": []
         },
         {
@@ -1024,18 +967,16 @@
           "coverage": []
         },
         {
-          "title": "Premier Energies takes equity stake in Heliene, renews US solar manufacturing push",
-          "url": "https://www.pv-tech.org/premier-energies-takes-equity-stake-in-heliene-renews-us-solar-manufacturing-push/",
-          "source": "PV Tech",
+          "title": "What will BAAJA mean for the energy sector in 2027?",
+          "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/what-will-baaja-mean-for-the-energy-sector-in-2027",
+          "source": "Renewable Energy World",
           "category": "Renewable Energy",
-          "published": "2026-12-16T11:57:31+00:00",
-          "summary": "Premier has partnered with Heliene, taking an equity stake and providing technical and manufacturing support for solar module operations.",
-          "score": 5,
+          "published": "2026-12-17T11:00:00+00:00",
+          "summary": "The Bipartisan American Affordability and Jobs Act (BAAJA) was signed into law on December 3, 2026. It has been billed as the most comprehensive federal permitting reform in decades, and the legislation will have a major impact on the energy sector in 2027 and beyond.",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bf0b3e645a1d",
+          "interests": [],
+          "event_id": "b580dbe960df",
           "coverage": []
         },
         {
@@ -1052,11 +993,11 @@
           "coverage": []
         }
       ],
-      "narrative": "37 distinct renewable energy developments appeared in this time window. Highest-ranked topics: First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements; Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation; Moldova fast tracks grid connections for solar-plus-storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "36 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Irish solar capture rates plummet to record low of 81% in 2026; Solar drives generation record for UK renewables; Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 4,
+      "count": 6,
       "high": 0,
       "top": [
         {
@@ -1155,6 +1096,37 @@
             "Energy Storage"
           ],
           "event_id": "38eb9ad80a07",
+          "coverage": []
+        },
+        {
+          "title": "Chinese energy storage players Dyness, Hithium target market segments with C&I, LDES and PV-storage products",
+          "url": "https://www.energy-storage.news/chinese-energy-storage-players-dyness-hithium-target-market-segments-with-ci-ldes-and-pv-storage-products",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-17T09:39:05+00:00",
+          "summary": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "e514b8c2f8b6",
+          "coverage": []
+        },
+        {
+          "title": "‘A shock absorber’: XL Batteries makes the case for its long-duration organic flow batteries in data centre applications",
+          "url": "https://www.energy-storage.news/a-shock-absorber-xl-batteries-makes-the-case-for-its-long-duration-organic-flow-batteries-in-data-centre-applications",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-17T10:05:39+00:00",
+          "summary": "Energy-Storage.news speaks with Roger Lin of XL Batteries at RE+ 2026.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "b142ddf0c2f6",
           "coverage": []
         },
         {
@@ -1173,13 +1145,29 @@
           "coverage": []
         }
       ],
-      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Western Australia picks Preferred Proponent for 500MWh state-supported flow battery; Octopus Energy snaps up two solar farms in its $2B US clean energy push; US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Western Australia picks Preferred Proponent for 500MWh state-supported flow battery; Octopus Energy snaps up two solar farms in its $2B US clean energy push; US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
-      "count": 2,
+      "count": 4,
       "high": 0,
       "top": [
+        {
+          "title": "PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways",
+          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-gate-drivers-6-5-kv-modules-and-the-long-road-to-indian-railways",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-17T11:00:00+00:00",
+          "summary": "PCIM India 2026 exhibitors showed high-voltage IGBT modules and gate drivers for Indian Railways traction converters. The post PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways appeared first on Power Electronics News .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "3b86b83d5544",
+          "coverage": []
+        },
         {
           "title": "Navitas and X-FAB Strengthen Domestic SiC Supply",
           "url": "https://www.powerelectronicsnews.com/navitas-and-x-fab-strengthen-domestic-sic-supply",
@@ -1197,24 +1185,40 @@
           "coverage": []
         },
         {
-          "title": "Innovative Energy Storage Solutions for Data Centers",
-          "url": "https://www.powerelectronicsnews.com/innovative-energy-storage-solutions-for-data-centers",
+          "title": "High-Reliability Capacitors for Improved Automotive Thermal Management",
+          "url": "https://www.powerelectronicsnews.com/high-reliability-capacitors-for-improved-automotive-thermal-management",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-16T13:00:00+00:00",
-          "summary": "As data center build-out for AI computation explodes, focus is increasing on the energy resources needed to support this growth. Energy storage solutions (ESS) form... The post Innovative Energy Storage Solutions for Data Centers appeared first on Power Electronics News .",
+          "published": "2026-12-17T09:00:00+00:00",
+          "summary": "Electric water pumps, electric oil pumps, and cooling fans are essential actuators in automotive thermal management systems. As vehicle electrification advances, thermal management is expanding... The post High-Reliability Capacitors for Improved Automotive Thermal Management appeared first on Power Electronics News .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Energy Storage",
-            "Power Electronics"
+            "Power Electronics",
+            "Electronics"
           ],
-          "event_id": "06d2207fb0a6",
+          "event_id": "29a7ccf8bf90",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways",
+          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-gate-drivers-6-5-kv-modules-and-the-long-road-to-indian-railways",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-17T11:00:00+00:00",
+          "summary": "PCIM India 2026 exhibitors showed high-voltage IGBT modules and gate drivers for Indian Railways traction converters. The post PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways appeared first on Power Electronics News .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "3b86b83d5544",
+          "coverage": []
+        },
+        {
           "title": "Navitas and X-FAB Strengthen Domestic SiC Supply",
           "url": "https://www.powerelectronicsnews.com/navitas-and-x-fab-strengthen-domestic-sic-supply",
           "source": "Power Electronics News",
@@ -1228,6 +1232,22 @@
             "Semiconductors"
           ],
           "event_id": "69c0bcd8d348",
+          "coverage": []
+        },
+        {
+          "title": "High-Reliability Capacitors for Improved Automotive Thermal Management",
+          "url": "https://www.powerelectronicsnews.com/high-reliability-capacitors-for-improved-automotive-thermal-management",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-17T09:00:00+00:00",
+          "summary": "Electric water pumps, electric oil pumps, and cooling fans are essential actuators in automotive thermal management systems. As vehicle electrification advances, thermal management is expanding... The post High-Reliability Capacitors for Improved Automotive Thermal Management appeared first on Power Electronics News .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "29a7ccf8bf90",
           "coverage": []
         },
         {
@@ -1247,13 +1267,28 @@
           "coverage": []
         }
       ],
-      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Navitas and X-FAB Strengthen Domestic SiC Supply; Innovative Energy Storage Solutions for Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways; Navitas and X-FAB Strengthen Domestic SiC Supply; High-Reliability Capacitors for Improved Automotive Thermal Management. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 14,
+      "count": 16,
       "high": 0,
       "top": [
+        {
+          "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
+          "url": "https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-17T10:23:34+00:00",
+          "summary": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "ad94ef9a82f0",
+          "coverage": []
+        },
         {
           "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
           "url": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout",
@@ -1270,39 +1305,38 @@
           "coverage": []
         },
         {
-          "title": "From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters",
-          "url": "https://www.eetimes.com/from-phase-noise-to-jitter-choosing-a-clock-source-for-high-speed-data-converters",
+          "title": "From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP",
+          "url": "https://www.eetimes.com/from-sensors-to-decisions-building-deterministic-edge-intelligence-with-dsp",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-16T15:00:00+00:00",
-          "summary": "The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency and resolution. Clock datasheets publish phase noise as a table of offsets, while converter datasheets specify jitter in femtoseconds. This brief […] The post From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "ef019802c164",
-          "coverage": []
-        },
-        {
-          "title": "Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers",
-          "url": "https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-16T13:00:28+00:00",
-          "summary": "In this class taught by Chef de Cuisine Woodward, we'll be cooking up theme-appropriate (?) circuits for the Design Ideas kitchen. The post Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers appeared first on EDN .",
+          "published": "2026-12-17T09:37:25+00:00",
+          "summary": "Join us and explore how Analog Devices' digital signal processors bridge the gap between physical sensor inputs and real-time decisions. The post From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP appeared first on EE Times .",
           "score": 7,
           "priority": "Other developments",
           "interests": [
             "Electronics"
           ],
-          "event_id": "d67b49be5c2b",
+          "event_id": "37e958bc0557",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
+          "url": "https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-17T10:23:34+00:00",
+          "summary": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "ad94ef9a82f0",
+          "coverage": []
+        },
+        {
           "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
           "url": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout",
           "source": "EE Times",
@@ -1315,6 +1349,21 @@
             "Electronics"
           ],
           "event_id": "60a977533dd5",
+          "coverage": []
+        },
+        {
+          "title": "From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP",
+          "url": "https://www.eetimes.com/from-sensors-to-decisions-building-deterministic-edge-intelligence-with-dsp",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-17T09:37:25+00:00",
+          "summary": "Join us and explore how Analog Devices' digital signal processors bridge the gap between physical sensor inputs and real-time decisions. The post From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "37e958bc0557",
           "coverage": []
         },
         {
@@ -1349,31 +1398,31 @@
           "coverage": []
         },
         {
-          "title": "SGS Wins Top Security Platform Award",
-          "url": "https://www.eetimes.com/sgs-wins-top-security-platform-award",
+          "title": "Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal",
+          "url": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-16T10:04:59+00:00",
-          "summary": "SGS combines global cybersecurity resources with local testing expertise to help Taiwanese companies meet evolving international product security requirements. The post SGS Wins Top Security Platform Award appeared first on EE Times .",
-          "score": 7,
+          "published": "2026-12-17T10:57:10+00:00",
+          "summary": "Micron will produce LPDDR5X memory chips for Apple’s in-house cellular modems at its Virginia fab. The post Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal appeared first on EE Times .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "cb65de445e8e",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "110b6ff9178a",
           "coverage": []
         },
         {
-          "title": "Inside Apple’s Grenoble Technology Center: The Engineering Behind the iPhone",
-          "url": "https://www.eenewseurope.com/en/inside-apples-grenoble-technology-center/",
+          "title": "SoftBank Looks Beyond Connectivity With AI Infrastructure Strategy",
+          "url": "https://www.eenewseurope.com/en/softbank-looks-beyond-connectivity-with-ai-infrastructure-strategy/",
           "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-16T09:00:17+00:00",
-          "summary": "From camera image sensors to invisible infrared lasers, some of the technology behind the iPhone has its roots in the French Alps. On December 9, Apple offered a closer look at its Grenoble Technology Center (GTC), a research and development facility specializing in custom silicon, optics, and sensing hardware. For eeNews Europe readers, the facility […] The post Inside Apple’s Grenoble Technology Center: The Engineering Behind the iPhone appeared first on eeNews Europe .",
-          "score": 7,
+          "published": "2026-12-17T09:00:37+00:00",
+          "summary": "Can telecommunications operators become major providers of AI infrastructure and services? Japan’s SoftBank is betting on that possibility as it prepares to present its AI infrastructure strategy at MWC27 Barcelona. Under its new “AI INNOVENDOR” concept, SoftBank plans to offer technologies it has developed and tested within its own operations to telecommunications carriers worldwide. For […] The post SoftBank Looks Beyond Connectivity With AI Infrastructure Strategy appeared first on eeNews Europe .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "4182ebb42e7d",
+          "interests": [],
+          "event_id": "dc11c7c3ac12",
           "coverage": []
         },
         {
@@ -1407,16 +1456,31 @@
           "coverage": []
         },
         {
-          "title": "3 IP questions CPO designers should resolve before production",
-          "url": "https://www.edn.com/3-ip-questions-cpo-designers-should-resolve-before-production",
-          "source": "EDN",
+          "title": "Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S)",
+          "url": "https://www.eetimes.com/building-smarter-more-secure-automation-networks-with-single-pair-ethernet-10base-t1s",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-16T10:49:42+00:00",
-          "summary": "Here are three typical questions regarding IP use in co-packaged optics (CPO) that design teams must answer sooner than later. The post 3 IP questions CPO designers should resolve before production appeared first on EDN .",
-          "score": 6,
+          "published": "2026-12-17T10:04:28+00:00",
+          "summary": "Join this webinar to explore how NXP is helping advance building automation with its next-generation Single Pair Ethernet solution. The post Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S) appeared first on EE Times .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "3c90200b1b35",
+          "event_id": "d40b8132d254",
+          "coverage": []
+        },
+        {
+          "title": "Leading edge silicon tech at IEDM, ISSCC",
+          "url": "https://www.eenewseurope.com/en/leading-edge-silicon-tech-at-iedm-isscc/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-17T09:59:48+00:00",
+          "summary": "The critical role of silicon in the AI revolution is highlighted by a key conference this week followed by another in February. The International Electron Devices Meeting (IEDM) 2026 this week in San Francisco highlights the theme of ‘Devices at the Heart of the Intelligence Revolution’ with 280 presentations. This includes new approaches to on-chip […] The post Leading edge silicon tech at IEDM, ISSCC appeared first on eeNews Europe .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "bbf180c77d01",
           "coverage": []
         },
         {
@@ -1445,19 +1509,6 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "d217e14dce3b",
-          "coverage": []
-        },
-        {
-          "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
-          "url": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-16T09:00:00+00:00",
-          "summary": "The potential for a photonic memory is huge, especially when combined with photonic compute platforms for AI. The post Dutch Photonic Memory Startup Raises Pre-Seed appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "f931d067ac10",
           "coverage": []
         },
         {
@@ -1500,7 +1551,7 @@
           "coverage": []
         }
       ],
-      "narrative": "14 distinct electronics developments appeared in this time window. Highest-ranked topics: Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters; Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "16 distinct electronics developments appeared in this time window. Highest-ranked topics: Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications; Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout; From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1701,7 +1752,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:46.902225+00:00",
+      "last_success": "2026-12-17T12:19:00.197116+00:00",
       "error": ""
     },
     {
@@ -1710,7 +1761,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:58.337794+00:00",
+      "last_success": "2026-12-17T12:19:12.678834+00:00",
       "error": ""
     },
     {
@@ -1719,7 +1770,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:42.884545+00:00",
+      "last_success": "2026-12-17T12:18:55.210851+00:00",
       "error": ""
     },
     {
@@ -1728,7 +1779,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:43.295451+00:00",
+      "last_success": "2026-12-17T12:18:55.940098+00:00",
       "error": ""
     },
     {
@@ -1737,7 +1788,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:43.155301+00:00",
+      "last_success": "2026-12-17T12:18:55.700519+00:00",
       "error": ""
     },
     {
@@ -1746,7 +1797,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:42.669804+00:00",
+      "last_success": "2026-12-17T12:18:54.762939+00:00",
       "error": ""
     },
     {
@@ -1755,7 +1806,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:42.477161+00:00",
+      "last_success": "2026-12-17T12:18:54.425691+00:00",
       "error": ""
     },
     {
@@ -1764,7 +1815,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:46.351051+00:00",
+      "last_success": "2026-12-17T12:18:59.558778+00:00",
       "error": ""
     },
     {
@@ -1773,7 +1824,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:40.903298+00:00",
+      "last_success": "2026-12-17T12:18:52.809239+00:00",
       "error": ""
     },
     {
@@ -1782,7 +1833,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:46.049627+00:00",
+      "last_success": "2026-12-17T12:18:59.239915+00:00",
       "error": ""
     },
     {
@@ -1791,7 +1842,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:45.588736+00:00",
+      "last_success": "2026-12-17T12:18:58.699105+00:00",
       "error": ""
     },
     {
@@ -1800,7 +1851,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:47.871236+00:00",
+      "last_success": "2026-12-17T12:19:01.260035+00:00",
       "error": ""
     },
     {
@@ -1809,7 +1860,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:47.792547+00:00",
+      "last_success": "2026-12-17T12:19:01.144066+00:00",
       "error": ""
     },
     {
@@ -1818,7 +1869,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:43.029504+00:00",
+      "last_success": "2026-12-17T12:18:55.468076+00:00",
       "error": ""
     },
     {
@@ -1827,7 +1878,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:51.591430+00:00",
+      "last_success": "2026-12-17T12:19:05.305366+00:00",
       "error": ""
     },
     {
@@ -1836,7 +1887,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:41.279522+00:00",
+      "last_success": "2026-12-17T12:18:53.001040+00:00",
       "error": ""
     },
     {
@@ -1845,7 +1896,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:48.261571+00:00",
+      "last_success": "2026-12-17T12:19:01.904190+00:00",
       "error": ""
     },
     {
@@ -1854,7 +1905,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:46.351030+00:00",
+      "last_success": "2026-12-17T12:18:59.558745+00:00",
       "error": ""
     },
     {
@@ -1863,7 +1914,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:44.990715+00:00",
+      "last_success": "2026-12-17T12:18:58.030612+00:00",
       "error": ""
     },
     {
@@ -1872,7 +1923,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:41.920664+00:00",
+      "last_success": "2026-12-17T12:18:53.416112+00:00",
       "error": ""
     },
     {
@@ -1881,7 +1932,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:55.031841+00:00",
+      "last_success": "2026-12-17T12:19:09.250145+00:00",
       "error": ""
     },
     {
@@ -1890,7 +1941,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:44.322116+00:00",
+      "last_success": "2026-12-17T12:18:57.240905+00:00",
       "error": ""
     },
     {
@@ -1899,7 +1950,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:42.151071+00:00",
+      "last_success": "2026-12-17T12:18:53.842155+00:00",
       "error": ""
     },
     {
@@ -1908,7 +1959,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:47.554262+00:00",
+      "last_success": "2026-12-17T12:19:00.906525+00:00",
       "error": ""
     },
     {
@@ -1917,7 +1968,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:41.139861+00:00",
+      "last_success": "2026-12-17T12:18:52.881229+00:00",
       "error": ""
     },
     {
@@ -1926,7 +1977,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:42.030897+00:00",
+      "last_success": "2026-12-17T12:18:53.638155+00:00",
       "error": ""
     },
     {
@@ -1935,7 +1986,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:44.646244+00:00",
+      "last_success": "2026-12-17T12:18:57.741788+00:00",
       "error": ""
     },
     {
@@ -1944,7 +1995,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:47.478253+00:00",
+      "last_success": "2026-12-17T12:19:00.692669+00:00",
       "error": ""
     },
     {
@@ -1953,7 +2004,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:46.350054+00:00",
+      "last_success": "2026-12-17T12:18:59.557726+00:00",
       "error": ""
     },
     {
@@ -1962,7 +2013,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:41.838099+00:00",
+      "last_success": "2026-12-17T12:18:53.290604+00:00",
       "error": ""
     },
     {
@@ -1971,7 +2022,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T08:58:45.291772+00:00",
+      "last_success": "2026-12-17T12:18:58.394567+00:00",
       "error": ""
     },
     {
@@ -1979,7 +2030,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 38,
+      "failures": 39,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1988,7 +2039,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 11,
+      "failures": 12,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
