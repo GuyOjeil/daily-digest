@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-18T11:56:26.566706+00:00  
+**Generated:** 2026-12-18T19:27:37.033737+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 72 · **High-signal candidates:** 0 · **Sources reporting:** 15
+**Distinct events:** 55 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Electronics (2), Semiconductors (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -22,11 +22,11 @@ Japan's New Energy and Industrial Technology Development Organization (NEDO) say
 
 Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance
 
-### [UK unveils 10-year plan to decouple electricity prices from gas costs](https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs)
+### [STMicroelectronics Launches ST Lumiere Optical Platform](https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Power Electronics · Worth watching · Score 10 · Power Electronics News**
 
-The UK government has proposed reforms to curb windfall profits for gas-fired generators and introduce location-based criteria for renewable energy auctions. The measures aim to reduce wholesale electricity costs, ease grid constraints, and improve market efficiency. The post UK unveils 10-year plan
+ST Lumiere combines four semiconductor technologies and Almae’s InP lasers to advance optical interconnects for AI data centers. The post STMicroelectronics Launches ST Lumiere Optical Platform appeared first on Power Electronics News .
 
 ### [New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy](https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/)
 
@@ -34,67 +34,67 @@ The UK government has proposed reforms to curb windfall profits for gas-fired ge
 
 AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans
 
-### [Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project](https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project)
+### [Chip Industry Week In Review](https://semiengineering.com/chip-industry-week-in-review-168)
 
-**Renewable Energy · Worth watching · Score 10 · Renewable Energy World**
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.
+IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; soaring memory demand; RISC-V goes global. The post Chip Industry Week In Review appeared first on S
 
-### [TSMC Texas fab confirmed with $22.6 billion investment](https://www.eenewseurope.com/en/tsmc-texas-fab-confirmed/)
+### [Are home batteries the answer to grid strain? — This Week in Cleantech](https://www.renewableenergyworld.com/energy-storage/battery/are-home-batteries-the-answer-to-grid-strain-this-week-in-cleantech)
 
-**Electronics · Worth watching · Score 10 · eeNews Europe**
+**Renewable Energy · Other developments · Score 8 · Renewable Energy World**
 
-TSMC has confirmed plans to invest $22.6 billion in an advanced semiconductor manufacturing facility in Brazos County, Texas. The TSMC Texas fab will use the Taiwanese foundry’s 2 nm process technology, extending its leading-edge US manufacturing operations beyond Arizona. The company confirmed the 
+On this episode of the This Week in Cleantech podcast, Chris Bentley from NPR discusses Ann Arbor nonprofit Sustainable Energy Utility's plans to install free solar and backup batteries on 72 homes in a neighborhood with frequent outages.
 
-### [Canada funds AI charging, grid codes and community solar projects](https://www.pv-magazine.com/2026/12/17/canada-funds-ai-charging-grid-codes-and-community-solar-projects)
+### [New York, other states sue Trump administration over $1.22B offshore wind buyback](https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Power Systems · Other developments · Score 8 · Utility Dive**
 
-Canada's federal government says four projects will share nearly CAD 5 million ($3.45 million) to modernize the grid, including AI-managed EV charging in Ontario and a community-owned solar pilot in British Columbia. The post Canada funds AI charging, grid codes and community solar projects appeared
+The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.
 
-### [Dracula Technologies launches organic PV integration program for connected devices](https://www.pv-magazine.com/2026/12/17/dracula-technologies-launches-organic-pv-integration-program-for-connected-devices)
+### [Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility](https://www.powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Power Electronics · Other developments · Score 8 · Power Electronics News**
 
-The French manufacturer is offering device makers light monitoring, energy consumption analysis and module sizing services, alongside power management design and prototyping. The initiative aims to simplify the development of battery-free connected products. The post Dracula Technologies launches or
+Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips. The post Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility appeared first on Power Electronics News .
 
-### [Malaysia extends residential solar rebates, launches PV incentive scheme for religious and welfare organizations](https://www.pv-magazine.com/2026/12/17/malaysia-extends-residential-solar-rebates-launches-pv-incentive-scheme-for-religious-and-welfare-organizations)
+### [UK government pauses grid connection offers beyond 2030](https://www.pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Renewable Energy · Other developments · Score 8 · pv magazine**
 
-Malaysia has extended its SuRIA Home residential solar rebate programme until March 2027 and launched a MYR 150 million incentive scheme for rooftop PV at places of worship and welfare organizations. The measures build on the country's Solar ATAP framework, which has accelerated residential solar ad
+The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains significantly above deployment targets, raising concerns about unnecessary network inve
 
-### [US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031](https://www.energy-storage.news/us-energy-storage-sector-has-another-record-breaking-quarter-10-annual-growth-forecast-through-2031)
+### [Sodium-ion battery storage enters China’s data center market](https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market)
 
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
+**Renewable Energy · Other developments · Score 8 · pv magazine**
 
-The US energy storage market deployed the most gigawatts in a quarter so far in Q3 2026 and Q4 looks set to break more records.
+Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response. The post Sodium-ion battery storage enters China’s data center market appeared first on pv magazine Global .
 
-## Power Systems — 12 distinct findings, 0 high-signal
+## Power Systems — 8 distinct findings, 0 high-signal
 
-12 distinct power systems developments appeared in this time window. Highest-ranked topics: This could be the most consequential part of BAAJA; New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal; Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct power systems developments appeared in this time window. Highest-ranked topics: New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy; Construction begins on large gas plant with carbon capture, possibly a first in the US. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [This could be the most consequential part of BAAJA](https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834)
+### [New York, other states sue Trump administration over $1.22B offshore wind buyback](https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319)
 
-**Power Systems · Other developments · Score 9 · Utility Dive**
+**Power Systems · Other developments · Score 8 · Utility Dive**
 
-The permitting reform law’s consolidated grid planning requirements could speed interconnection times, writes Gaurav Sen at Aurora Energy Research.
+The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.
 
-### [New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal](https://www.powermag.com/new-jersey-awards-five-energy-storage-projects-tops-1-gw-state-goal/)
+### [Powering Progress With Renewable Energy](https://spectrum.ieee.org/wei-jen-lee-renewable-energy)
 
-**Power Systems · Other developments · Score 8 · POWER Magazine**
+**Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
 
-The New Jersey Board of Public Utilities (BPU) announced five energy storage projects as winners in Tranche 2 of the Garden State Energy Storage Program. The agency detailed the awards on December 16. The group said Tranche 2 provides energy storage incentive awards over a 15-year period. Tranche 2 
+We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arl
 
-### [Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise](https://www.powermag.com/grid-strategies-joins-enverus-adding-power-grid-and-regulatory-expertise/)
+### [Construction begins on large gas plant with carbon capture, possibly a first in the US](https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295)
 
-**Power Systems · Other developments · Score 8 · POWER Magazine**
+**Power Systems · Other developments · Score 7 · Utility Dive**
 
-Grid Strategies, a consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and Federal Energy Regulatory Commission (FERC) and state regulatory policy, has officially joined energy performance group Enverus. The companies will combine Grid Strategies’ sc
+The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies analysis.
 
-## Renewable Energy — 33 distinct findings, 0 high-signal
+## Renewable Energy — 30 distinct findings, 0 high-signal
 
-33 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Japan funds perovskite control and battery inspection startup studies; Australian clean energy finance agency commits AUD 670 million to renewables; UK unveils 10-year plan to decouple electricity prices from gas costs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+30 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Japan funds perovskite control and battery inspection startup studies; Australian clean energy finance agency commits AUD 670 million to renewables; New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Japan funds perovskite control and battery inspection startup studies](https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies)
 
@@ -108,27 +108,15 @@ Japan's New Energy and Industrial Technology Development Organization (NEDO) say
 
 Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance
 
-### [UK unveils 10-year plan to decouple electricity prices from gas costs](https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs)
+### [New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy](https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · CleanTechnica**
 
-The UK government has proposed reforms to curb windfall profits for gas-fired generators and introduce location-based criteria for renewable energy auctions. The measures aim to reduce wholesale electricity costs, ease grid constraints, and improve market efficiency. The post UK unveils 10-year plan
+AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans
 
-## Energy Storage — 7 distinct findings, 0 high-signal
+## Energy Storage — 4 distinct findings, 0 high-signal
 
-7 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031](https://www.energy-storage.news/us-energy-storage-sector-has-another-record-breaking-quarter-10-annual-growth-forecast-through-2031)
-
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
-
-The US energy storage market deployed the most gigawatts in a quarter so far in Q3 2026 and Q4 looks set to break more records.
-
-### [Developer Arevon raises US$566 million for in-construction California BESS project](https://www.energy-storage.news/developer-arevon-raises-us566-million-for-in-construction-california-bess-project)
-
-**Energy Storage · Other developments · Score 9 · Energy Storage News**
-
-Renewables, energy storage and hybrid project developer Arevon has closed financing worth US$566 million for a 1GWh California battery storage project.
+4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says; EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline; Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says](https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says)
 
@@ -136,15 +124,33 @@ Renewables, energy storage and hybrid project developer Arevon has closed financ
 
 This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.
 
-## Power Electronics — 4 distinct findings, 0 high-signal
+### [EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline](https://www.energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline)
 
-4 distinct power electronics developments appeared in this time window. Highest-ranked topics: Infineon, CUMI Join Forces on Indian Silicon Carbide Production; Power Integrations Introduces Compact Gate Driver for Railway Systems; Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Energy Storage · Other developments · Score 7 · Energy Storage News**
 
-### [Infineon, CUMI Join Forces on Indian Silicon Carbide Production](https://www.powerelectronicsnews.com/infineon-cumi-join-forces-on-indian-silicon-carbide-production)
+A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.
 
-**Power Electronics · Other developments · Score 7 · Power Electronics News**
+### [Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh](https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh)
 
-CUMI plans a $141 million SiC wafer facility in India, with Infineon providing manufacturing expertise and becoming a key customer. The post Infineon, CUMI Join Forces on Indian Silicon Carbide Production appeared first on Power Electronics News .
+**Energy Storage · Other developments · Score 7 · Energy Storage News**
+
+SECI has invited bids to develop 1,200MW of solar integrated with 1,200MW/4,800MWh of battery storage at Pang in Leh district, Ladakh.
+
+## Power Electronics — 3 distinct findings, 0 high-signal
+
+3 distinct power electronics developments appeared in this time window. Highest-ranked topics: STMicroelectronics Launches ST Lumiere Optical Platform; Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility; Power Integrations Introduces Compact Gate Driver for Railway Systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [STMicroelectronics Launches ST Lumiere Optical Platform](https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform)
+
+**Power Electronics · Worth watching · Score 10 · Power Electronics News**
+
+ST Lumiere combines four semiconductor technologies and Almae’s InP lasers to advance optical interconnects for AI data centers. The post STMicroelectronics Launches ST Lumiere Optical Platform appeared first on Power Electronics News .
+
+### [Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility](https://www.powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility)
+
+**Power Electronics · Other developments · Score 8 · Power Electronics News**
+
+Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips. The post Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility appeared first on Power Electronics News .
 
 ### [Power Integrations Introduces Compact Gate Driver for Railway Systems](https://www.powerelectronicsnews.com/power-integrations-introduces-compact-gate-driver-for-railway-systems)
 
@@ -152,21 +158,9 @@ CUMI plans a $141 million SiC wafer facility in India, with Infineon providing m
 
 The new EN50155-qualified 1SP0330V2M1R gate driver drives 4.5 kV and 6.5 kV IGBTs in railway inverter systems. The post Power Integrations Introduces Compact Gate Driver for Railway Systems appeared first on Power Electronics News .
 
-### [Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path](https://www.powerelectronicsnews.com/power-corner-navitas-on-claros-ivrs-and-the-6-v-to-core-path)
+## Electronics — 9 distinct findings, 0 high-signal
 
-**Power Electronics · Other developments · Score 6 · Power Electronics News**
-
-Navitas CMO Llew Vaughan-Edmunds discusses Navitas 2.0, the Claros IVR acquisition, and the grid-to-xPU power roadmap. The post Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path appeared first on Power Electronics News .
-
-## Electronics — 14 distinct findings, 0 high-signal
-
-14 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; Micron and Wolfspeed strike $600m SiC deal for AI packaging; De-Risk Electronics Design with Material Characterization. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [TSMC Texas fab confirmed with $22.6 billion investment](https://www.eenewseurope.com/en/tsmc-texas-fab-confirmed/)
-
-**Electronics · Worth watching · Score 10 · eeNews Europe**
-
-TSMC has confirmed plans to invest $22.6 billion in an advanced semiconductor manufacturing facility in Brazos County, Texas. The TSMC Texas fab will use the Taiwanese foundry’s 2 nm process technology, extending its leading-edge US manufacturing operations beyond Arizona. The company confirmed the 
+9 distinct electronics developments appeared in this time window. Highest-ranked topics: Micron and Wolfspeed strike $600m SiC deal for AI packaging; The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Micron and Wolfspeed strike $600m SiC deal for AI packaging](https://www.eenewseurope.com/en/micron-and-wolfspeed-strike-600m-sic-deal-for-ai-packaging/)
 
@@ -174,11 +168,17 @@ TSMC has confirmed plans to invest $22.6 billion in an advanced semiconductor ma
 
 Micron and Wolfspeed have announced a $600 million strategic collaboration to develop next-generation semiconductor technologies for AI data centers and expand US manufacturing capabilities. The multi-year agreement includes a $200 million equity investment in Wolfspeed by Micron. The collaboration 
 
-### [De-Risk Electronics Design with Material Characterization](https://www.eetimes.com/de-risk-electronics-design-with-material-characterization)
+### [The Hidden Cost of Idle Qubits](https://www.eetimes.com/the-hidden-cost-of-idle-qubits)
 
-**Electronics · Other developments · Score 8 · EE Times**
+**Electronics · Other developments · Score 7 · EE Times**
 
-Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia
+Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times .
+
+### [Lyten opens European battery R&D and testing center to industry](https://www.eenewseurope.com/en/lyten-opens-european-battery-rd-and-testing-center-to-industry/)
+
+**Electronics · Other developments · Score 7 · eeNews Europe**
+
+Lyten has launched Lyten Open Labs, a comprehensive battery research, development and testing service for the European battery industry. The initiative opens up capacity at the company’s 50,000-square-meter R&D center in Västerås, Sweden, to external customers. For European battery developers, autom
 
 ## Semiconductors — 1 distinct findings, 0 high-signal
 
@@ -189,16 +189,6 @@ Precise Validation for Your Electronics Design. Discover how material characteri
 **Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
 IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; soaring memory demand; RISC-V goes global. The post Chip Industry Week In Review appeared first on S
-
-## Research — 1 distinct findings, 0 high-signal
-
-1 distinct research developments appeared in this time window. Highest-ranked topics: CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model](https://arxiv.org/abs/2612.28519v1)
-
-**Research · Other developments · Score 3 · arXiv Search: Control**
-
-JEPA-based world models have emerged as a promising approach to visual planning by learning environment dynamics in latent space. However, translating predicted dynamics into control actions often relies on computationally expensive online planning, such as Model Predictive Control (MPC), limiting t
 
 ---
 
