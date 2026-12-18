@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-18T19:27:37.033737+00:00",
+  "generated": "2026-12-18T23:18:08.891301+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-17T19:27:37.033737+00:00",
+  "window_start": "2026-12-17T23:18:08.891301+00:00",
   "stats": {
-    "events": 55,
+    "events": 60,
     "high": 0,
     "sources_reporting": 14,
     "categories": 6,
-    "records_inserted": 34,
+    "records_inserted": 13,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -48,6 +48,22 @@
       "coverage": []
     },
     {
+      "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+      "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T22:04:56+00:00",
+      "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniques primarily target malicious logic introduced at the Register-Transfer Level (RTL) or gate-level netlist. Recently, a new threat... » read more The post Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF) appeared first on Semiconductor Engineering .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Electronics",
+        "Research"
+      ],
+      "event_id": "baa948650c5d",
+      "coverage": []
+    },
+    {
       "title": "STMicroelectronics Launches ST Lumiere Optical Platform",
       "url": "https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform",
       "source": "Power Electronics News",
@@ -81,6 +97,37 @@
       "coverage": []
     },
     {
+      "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
+      "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T22:37:50+00:00",
+      "summary": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and distributed Bragg gratings to achieve ultra-low crosstalk without compromising insertion loss.” Find the technical paper here. Mason, S., Ahn,... » read more The post Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "1ef6e52a75f3",
+      "coverage": []
+    },
+    {
+      "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+      "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T21:49:00+00:00",
+      "summary": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "a6fbd1582097",
+      "coverage": []
+    },
+    {
       "title": "Chip Industry Week In Review",
       "url": "https://semiengineering.com/chip-industry-week-in-review-168",
       "source": "Semiconductor Engineering",
@@ -93,6 +140,21 @@
         "Semiconductors"
       ],
       "event_id": "f5b3dbe9d078",
+      "coverage": []
+    },
+    {
+      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
+      "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T22:53:25+00:00",
+      "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a... » read more The post Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT) appeared first on Semiconductor Engineering .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "5b20a087f713",
       "coverage": []
     },
     {
@@ -111,77 +173,12 @@
       ],
       "event_id": "ff5e317650cf",
       "coverage": []
-    },
-    {
-      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
-      "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319",
-      "source": "Utility Dive",
-      "category": "Power Systems",
-      "published": "2026-12-18T16:12:41+00:00",
-      "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "4e362d0e77b9",
-      "coverage": []
-    },
-    {
-      "title": "Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility",
-      "url": "https://www.powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility",
-      "source": "Power Electronics News",
-      "category": "Power Electronics",
-      "published": "2026-12-18T15:00:00+00:00",
-      "summary": "Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips. The post Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility appeared first on Power Electronics News .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Power Electronics",
-        "Electronics",
-        "Semiconductors"
-      ],
-      "event_id": "a7e2bb5bf669",
-      "coverage": []
-    },
-    {
-      "title": "UK government pauses grid connection offers beyond 2030",
-      "url": "https://www.pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-18T14:08:53+00:00",
-      "summary": "The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains significantly above deployment targets, raising concerns about unnecessary network investment. The post UK government pauses grid connection offers beyond 2030 appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "50797a323f00",
-      "coverage": []
-    },
-    {
-      "title": "Sodium-ion battery storage enters China’s data center market",
-      "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-18T13:22:54+00:00",
-      "summary": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response. The post Sodium-ion battery storage enters China’s data center market appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "b16092ad8ef5",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 8,
+      "count": 7,
       "high": 0,
       "top": [
         {
@@ -275,18 +272,16 @@
           "coverage": []
         },
         {
-          "title": "Poland’s PGE, Ocean Winds Collaborating to Install Additional 1.3-GW Offshore Wind in Baltic Sea",
-          "url": "https://www.powermag.com/polands-pge-ocean-winds-collaborating-to-install-additional-1-3-gw-offshore-wind-in-baltic-sea/",
+          "title": "Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore",
+          "url": "https://www.powermag.com/data-center-giant-equinix-exploring-ammonia-to-power-through-amogy-support-in-singapore/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-17T21:28:21+00:00",
-          "summary": "Polish state-owned offshore developer PGE Baltica and Ocean Winds are going to jointly develop, construction and operate what could be one of the biggest wind energy sites ever in the Baltic Sea. Baltica 9+ is envisioned as a 1.3-GW offshore wind power complex and follows years forging other collaborations to build projects in the Baltic […] The post Poland’s PGE, Ocean Winds Collaborating to Install Additional 1.3-GW Offshore Wind in Baltic Sea appeared first on POWER Magazine .",
-          "score": 7,
+          "published": "2026-12-18T21:38:12+00:00",
+          "summary": "Digital compute mathematically is all about the ones and zeroes. Some data center power developers want to match that with NH3 . That’s the chemical symbol for ammonia, and ammonia-to-power technology firm Amogy is starting a pilot project to deploy its solution in Singapore. Digital infrastructure developer Equinix is supporting the work to learn how […] The post Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore appeared first on POWER Magazine .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "91150124dd9e",
+          "interests": [],
+          "event_id": "c29e17b964b3",
           "coverage": []
         },
         {
@@ -300,19 +295,6 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "ec2fdfb1bc46",
-          "coverage": []
-        },
-        {
-          "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI",
-          "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-17T20:26:52+00:00",
-          "summary": "Six months after its Ward 250 high-temperature gas-cooled reactor (HTGR) achieved criticality in Utah, Valar Atomics has secured Department of Energy (DOE) authorization to conduct unrestricted operations within the reactor’s approved safety basis, following the completion of a power testing program that the company said validated key elements of its nuclear safety analysis. The advanced […] The post Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "383551cae850",
           "coverage": []
         },
         {
@@ -342,11 +324,11 @@
           "coverage": []
         }
       ],
-      "narrative": "8 distinct power systems developments appeared in this time window. Highest-ranked topics: New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy; Construction begins on large gas plant with carbon capture, possibly a first in the US. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct power systems developments appeared in this time window. Highest-ranked topics: New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy; Construction begins on large gas plant with carbon capture, possibly a first in the US. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 30,
+      "count": 31,
       "high": 0,
       "top": [
         {
@@ -862,6 +844,19 @@
           "coverage": []
         },
         {
+          "title": "Data centers, distributed energy, cyberattacks, and more: Here’s what the energy industry is expecting in 2027",
+          "url": "https://www.renewableenergyworld.com/power-grid/data-centers-distributed-energy-cyberattacks-and-more-heres-what-the-energy-industry-is-expecting-in-2027",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T21:06:46+00:00",
+          "summary": "Dozens of energy industry professionals share their expectations for 2027 and beyond.",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "aadd015ac5db",
+          "coverage": []
+        },
+        {
           "title": "Crux raises US$100 million in Series C funding",
           "url": "https://www.pv-tech.org/crux-raises-us100-million-in-series-c-funding/",
           "source": "PV Tech",
@@ -875,7 +870,7 @@
           "coverage": []
         }
       ],
-      "narrative": "30 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Japan funds perovskite control and battery inspection startup studies; Australian clean energy finance agency commits AUD 670 million to renewables; New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "31 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Japan funds perovskite control and battery inspection startup studies; Australian clean energy finance agency commits AUD 670 million to renewables; New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -1104,7 +1099,7 @@
     },
     {
       "name": "Electronics",
-      "count": 9,
+      "count": 10,
       "high": 0,
       "top": [
         {
@@ -1213,6 +1208,21 @@
           "coverage": []
         },
         {
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-18T21:00:00+00:00",
+          "summary": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "27cda3883fb1",
+          "coverage": []
+        },
+        {
           "title": "Equipping your electronics workbench in Elektor Lab Talk #53",
           "url": "https://www.eenewseurope.com/en/electronics-workbench-elektor-lab-talk-53/",
           "source": "eeNews Europe",
@@ -1282,31 +1292,110 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Micron and Wolfspeed strike $600m SiC deal for AI packaging; The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: Micron and Wolfspeed strike $600m SiC deal for AI packaging; The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
-      "count": 1,
+      "count": 5,
       "high": 0,
       "top": [
         {
-          "title": "Chip Industry Week In Review",
-          "url": "https://semiengineering.com/chip-industry-week-in-review-168",
+          "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+          "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-18T08:01:34+00:00",
-          "summary": "IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; soaring memory demand; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering .",
+          "published": "2026-12-18T22:04:56+00:00",
+          "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniques primarily target malicious logic introduced at the Register-Transfer Level (RTL) or gate-level netlist. Recently, a new threat... » read more The post Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Research"
+          ],
+          "event_id": "baa948650c5d",
+          "coverage": []
+        },
+        {
+          "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
+          "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T22:37:50+00:00",
+          "summary": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and distributed Bragg gratings to achieve ultra-low crosstalk without compromising insertion loss.” Find the technical paper here. Mason, S., Ahn,... » read more The post Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford) appeared first on Semiconductor Engineering .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
-            "Semiconductors"
+            "Research"
           ],
-          "event_id": "f5b3dbe9d078",
+          "event_id": "1ef6e52a75f3",
+          "coverage": []
+        },
+        {
+          "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+          "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T21:49:00+00:00",
+          "summary": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "a6fbd1582097",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+          "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T22:04:56+00:00",
+          "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniques primarily target malicious logic introduced at the Register-Transfer Level (RTL) or gate-level netlist. Recently, a new threat... » read more The post Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Research"
+          ],
+          "event_id": "baa948650c5d",
+          "coverage": []
+        },
+        {
+          "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
+          "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T22:37:50+00:00",
+          "summary": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and distributed Bragg gratings to achieve ultra-low crosstalk without compromising insertion loss.” Find the technical paper here. Mason, S., Ahn,... » read more The post Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "1ef6e52a75f3",
+          "coverage": []
+        },
+        {
+          "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+          "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T21:49:00+00:00",
+          "summary": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "a6fbd1582097",
+          "coverage": []
+        },
+        {
           "title": "Chip Industry Week In Review",
           "url": "https://semiengineering.com/chip-industry-week-in-review-168",
           "source": "Semiconductor Engineering",
@@ -1320,9 +1409,24 @@
           ],
           "event_id": "f5b3dbe9d078",
           "coverage": []
+        },
+        {
+          "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
+          "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T22:53:25+00:00",
+          "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a... » read more The post Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT) appeared first on Semiconductor Engineering .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "5b20a087f713",
+          "coverage": []
         }
       ],
-      "narrative": "1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Week In Review. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "5 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF); Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford); Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1332,7 +1436,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:44.209474+00:00",
+      "last_success": "2026-12-18T23:18:15.679627+00:00",
       "error": ""
     },
     {
@@ -1341,7 +1445,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:55.845492+00:00",
+      "last_success": "2026-12-18T23:18:26.896862+00:00",
       "error": ""
     },
     {
@@ -1350,7 +1454,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:39.517854+00:00",
+      "last_success": "2026-12-18T23:18:11.357814+00:00",
       "error": ""
     },
     {
@@ -1359,7 +1463,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:40.071463+00:00",
+      "last_success": "2026-12-18T23:18:12.113766+00:00",
       "error": ""
     },
     {
@@ -1368,7 +1472,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:39.914693+00:00",
+      "last_success": "2026-12-18T23:18:11.845468+00:00",
       "error": ""
     },
     {
@@ -1377,7 +1481,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:39.147886+00:00",
+      "last_success": "2026-12-18T23:18:11.057059+00:00",
       "error": ""
     },
     {
@@ -1386,7 +1490,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:38.957725+00:00",
+      "last_success": "2026-12-18T23:18:10.880085+00:00",
       "error": ""
     },
     {
@@ -1395,7 +1499,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:43.586379+00:00",
+      "last_success": "2026-12-18T23:18:15.167213+00:00",
       "error": ""
     },
     {
@@ -1404,7 +1508,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:37.614583+00:00",
+      "last_success": "2026-12-18T23:18:09.206158+00:00",
       "error": ""
     },
     {
@@ -1413,7 +1517,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:43.247788+00:00",
+      "last_success": "2026-12-18T23:18:14.856083+00:00",
       "error": ""
     },
     {
@@ -1422,7 +1526,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:42.739769+00:00",
+      "last_success": "2026-12-18T23:18:14.528705+00:00",
       "error": ""
     },
     {
@@ -1431,7 +1535,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:45.076391+00:00",
+      "last_success": "2026-12-18T23:18:16.475744+00:00",
       "error": ""
     },
     {
@@ -1440,7 +1544,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:44.962957+00:00",
+      "last_success": "2026-12-18T23:18:16.377926+00:00",
       "error": ""
     },
     {
@@ -1449,7 +1553,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:39.783060+00:00",
+      "last_success": "2026-12-18T23:18:11.607009+00:00",
       "error": ""
     },
     {
@@ -1458,7 +1562,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:48.854821+00:00",
+      "last_success": "2026-12-18T23:18:20.177597+00:00",
       "error": ""
     },
     {
@@ -1467,7 +1571,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:37.865023+00:00",
+      "last_success": "2026-12-18T23:18:09.896114+00:00",
       "error": ""
     },
     {
@@ -1476,7 +1580,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:45.518578+00:00",
+      "last_success": "2026-12-18T23:18:16.828518+00:00",
       "error": ""
     },
     {
@@ -1485,7 +1589,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:43.586361+00:00",
+      "last_success": "2026-12-18T23:18:15.167190+00:00",
       "error": ""
     },
     {
@@ -1494,7 +1598,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:42.039959+00:00",
+      "last_success": "2026-12-18T23:18:13.949009+00:00",
       "error": ""
     },
     {
@@ -1503,7 +1607,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:38.340308+00:00",
+      "last_success": "2026-12-18T23:18:10.254184+00:00",
       "error": ""
     },
     {
@@ -1512,7 +1616,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:52.426630+00:00",
+      "last_success": "2026-12-18T23:18:23.463222+00:00",
       "error": ""
     },
     {
@@ -1521,7 +1625,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:41.217817+00:00",
+      "last_success": "2026-12-18T23:18:13.387108+00:00",
       "error": ""
     },
     {
@@ -1530,7 +1634,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:38.728295+00:00",
+      "last_success": "2026-12-18T23:18:10.583201+00:00",
       "error": ""
     },
     {
@@ -1539,7 +1643,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:44.738917+00:00",
+      "last_success": "2026-12-18T23:18:16.095005+00:00",
       "error": ""
     },
     {
@@ -1548,7 +1652,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:37.742709+00:00",
+      "last_success": "2026-12-18T23:18:09.293822+00:00",
       "error": ""
     },
     {
@@ -1557,7 +1661,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:38.559892+00:00",
+      "last_success": "2026-12-18T23:18:10.411072+00:00",
       "error": ""
     },
     {
@@ -1566,7 +1670,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:41.649489+00:00",
+      "last_success": "2026-12-18T23:18:13.658236+00:00",
       "error": ""
     },
     {
@@ -1575,7 +1679,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:44.640105+00:00",
+      "last_success": "2026-12-18T23:18:16.016750+00:00",
       "error": ""
     },
     {
@@ -1584,7 +1688,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:43.585375+00:00",
+      "last_success": "2026-12-18T23:18:15.166284+00:00",
       "error": ""
     },
     {
@@ -1593,7 +1697,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:38.182328+00:00",
+      "last_success": "2026-12-18T23:18:10.181241+00:00",
       "error": ""
     },
     {
@@ -1602,7 +1706,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T19:27:42.390262+00:00",
+      "last_success": "2026-12-18T23:18:14.200123+00:00",
       "error": ""
     },
     {
@@ -1610,7 +1714,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 44,
+      "failures": 45,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1619,7 +1723,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 17,
+      "failures": 18,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1660,7 +1764,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Electronics (2), Semiconductors (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (4), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-18",
     "stories": [

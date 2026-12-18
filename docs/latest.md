@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-18T19:27:37.033737+00:00  
+**Generated:** 2026-12-18T23:18:08.891301+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 55 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 60 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Electronics (2), Semiconductors (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (4), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -22,6 +22,12 @@ Japan's New Energy and Industrial Technology Development Organization (NEDO) say
 
 Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance
 
+### [Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)](https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf)
+
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+
+Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniq
+
 ### [STMicroelectronics Launches ST Lumiere Optical Platform](https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform)
 
 **Power Electronics · Worth watching · Score 10 · Power Electronics News**
@@ -34,11 +40,29 @@ ST Lumiere combines four semiconductor technologies and Almae’s InP lasers to 
 
 AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans
 
+### [Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)](https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford)
+
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+
+A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and di
+
+### [Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)](https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec)
+
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+
+Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bo
+
 ### [Chip Industry Week In Review](https://semiengineering.com/chip-industry-week-in-review-168)
 
 **Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
 IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; soaring memory demand; RISC-V goes global. The post Chip Industry Week In Review appeared first on S
+
+### [Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)](https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit)
+
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
+
+Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address
 
 ### [Are home batteries the answer to grid strain? — This Week in Cleantech](https://www.renewableenergyworld.com/energy-storage/battery/are-home-batteries-the-answer-to-grid-strain-this-week-in-cleantech)
 
@@ -46,33 +70,9 @@ IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, part
 
 On this episode of the This Week in Cleantech podcast, Chris Bentley from NPR discusses Ann Arbor nonprofit Sustainable Energy Utility's plans to install free solar and backup batteries on 72 homes in a neighborhood with frequent outages.
 
-### [New York, other states sue Trump administration over $1.22B offshore wind buyback](https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319)
+## Power Systems — 7 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 8 · Utility Dive**
-
-The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.
-
-### [Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility](https://www.powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility)
-
-**Power Electronics · Other developments · Score 8 · Power Electronics News**
-
-Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips. The post Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility appeared first on Power Electronics News .
-
-### [UK government pauses grid connection offers beyond 2030](https://www.pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030)
-
-**Renewable Energy · Other developments · Score 8 · pv magazine**
-
-The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains significantly above deployment targets, raising concerns about unnecessary network inve
-
-### [Sodium-ion battery storage enters China’s data center market](https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market)
-
-**Renewable Energy · Other developments · Score 8 · pv magazine**
-
-Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response. The post Sodium-ion battery storage enters China’s data center market appeared first on pv magazine Global .
-
-## Power Systems — 8 distinct findings, 0 high-signal
-
-8 distinct power systems developments appeared in this time window. Highest-ranked topics: New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy; Construction begins on large gas plant with carbon capture, possibly a first in the US. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct power systems developments appeared in this time window. Highest-ranked topics: New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy; Construction begins on large gas plant with carbon capture, possibly a first in the US. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [New York, other states sue Trump administration over $1.22B offshore wind buyback](https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319)
 
@@ -92,9 +92,9 @@ We rely on electricity to power appliances, computers, heating and cooling syste
 
 The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies analysis.
 
-## Renewable Energy — 30 distinct findings, 0 high-signal
+## Renewable Energy — 31 distinct findings, 0 high-signal
 
-30 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Japan funds perovskite control and battery inspection startup studies; Australian clean energy finance agency commits AUD 670 million to renewables; New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+31 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Japan funds perovskite control and battery inspection startup studies; Australian clean energy finance agency commits AUD 670 million to renewables; New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Japan funds perovskite control and battery inspection startup studies](https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies)
 
@@ -158,9 +158,9 @@ Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor man
 
 The new EN50155-qualified 1SP0330V2M1R gate driver drives 4.5 kV and 6.5 kV IGBTs in railway inverter systems. The post Power Integrations Introduces Compact Gate Driver for Railway Systems appeared first on Power Electronics News .
 
-## Electronics — 9 distinct findings, 0 high-signal
+## Electronics — 10 distinct findings, 0 high-signal
 
-9 distinct electronics developments appeared in this time window. Highest-ranked topics: Micron and Wolfspeed strike $600m SiC deal for AI packaging; The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct electronics developments appeared in this time window. Highest-ranked topics: Micron and Wolfspeed strike $600m SiC deal for AI packaging; The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Micron and Wolfspeed strike $600m SiC deal for AI packaging](https://www.eenewseurope.com/en/micron-and-wolfspeed-strike-600m-sic-deal-for-ai-packaging/)
 
@@ -180,15 +180,27 @@ Idle qubit errors and slow measurement can erase gate-fidelity gains; design qua
 
 Lyten has launched Lyten Open Labs, a comprehensive battery research, development and testing service for the European battery industry. The initiative opens up capacity at the company’s 50,000-square-meter R&D center in Västerås, Sweden, to external customers. For European battery developers, autom
 
-## Semiconductors — 1 distinct findings, 0 high-signal
+## Semiconductors — 5 distinct findings, 0 high-signal
 
-1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Week In Review. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+5 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF); Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford); Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Chip Industry Week In Review](https://semiengineering.com/chip-industry-week-in-review-168)
+### [Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)](https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf)
+
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+
+Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniq
+
+### [Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)](https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford)
 
 **Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; soaring memory demand; RISC-V goes global. The post Chip Industry Week In Review appeared first on S
+A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and di
+
+### [Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)](https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec)
+
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+
+Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bo
 
 ---
 
