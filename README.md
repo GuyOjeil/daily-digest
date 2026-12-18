@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-18T08:56:07.495116+00:00  
+**Generated:** 2026-12-18T11:56:26.566706+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 71 · **High-signal candidates:** 0 · **Sources reporting:** 15
+**Distinct events:** 72 · **High-signal candidates:** 0 · **Sources reporting:** 15
 
 ## Executive brief
 
 The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [Japan funds perovskite control and battery inspection startup studies](https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries. The post Japan funds perovskite control a
 
 ### [Australian clean energy finance agency commits AUD 670 million to renewables](https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables)
 
@@ -64,12 +70,6 @@ Malaysia has extended its SuRIA Home residential solar rebate programme until Ma
 
 The US energy storage market deployed the most gigawatts in a quarter so far in Q3 2026 and Q4 looks set to break more records.
 
-### [Irish solar capture rates plummet to record low of 81% in 2026](https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026)
-
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will become a problem. But is the Irish market sufficiently equipped? More storage and e
-
 ## Power Systems — 12 distinct findings, 0 high-signal
 
 12 distinct power systems developments appeared in this time window. Highest-ranked topics: This could be the most consequential part of BAAJA; New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal; Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
@@ -92,9 +92,15 @@ The New Jersey Board of Public Utilities (BPU) announced five energy storage pro
 
 Grid Strategies, a consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and Federal Energy Regulatory Commission (FERC) and state regulatory policy, has officially joined energy performance group Enverus. The companies will combine Grid Strategies’ sc
 
-## Renewable Energy — 27 distinct findings, 0 high-signal
+## Renewable Energy — 33 distinct findings, 0 high-signal
 
-27 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian clean energy finance agency commits AUD 670 million to renewables; UK unveils 10-year plan to decouple electricity prices from gas costs; New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+33 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Japan funds perovskite control and battery inspection startup studies; Australian clean energy finance agency commits AUD 670 million to renewables; UK unveils 10-year plan to decouple electricity prices from gas costs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Japan funds perovskite control and battery inspection startup studies](https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries. The post Japan funds perovskite control a
 
 ### [Australian clean energy finance agency commits AUD 670 million to renewables](https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables)
 
@@ -108,15 +114,9 @@ Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 mi
 
 The UK government has proposed reforms to curb windfall profits for gas-fired generators and introduce location-based criteria for renewable energy auctions. The measures aim to reduce wholesale electricity costs, ease grid constraints, and improve market efficiency. The post UK unveils 10-year plan
 
-### [New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy](https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/)
+## Energy Storage — 7 distinct findings, 0 high-signal
 
-**Renewable Energy · Worth watching · Score 10 · CleanTechnica**
-
-AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans
-
-## Energy Storage — 8 distinct findings, 0 high-signal
-
-8 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031](https://www.energy-storage.news/us-energy-storage-sector-has-another-record-breaking-quarter-10-annual-growth-forecast-through-2031)
 
@@ -130,25 +130,15 @@ The US energy storage market deployed the most gigawatts in a quarter so far in 
 
 Renewables, energy storage and hybrid project developer Arevon has closed financing worth US$566 million for a 1GWh California battery storage project.
 
-### [Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity](https://www.energy-storage.news/statkraft-verano-advance-chile-solar-plus-storage-projects-1gwh-bess-capacity)
+### [Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says](https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says)
 
 **Energy Storage · Other developments · Score 8 · Energy Storage News**
 
-Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).
+This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.
 
-## Control and Automation — 1 distinct findings, 0 high-signal
+## Power Electronics — 4 distinct findings, 0 high-signal
 
-1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control](https://arxiv.org/abs/2612.28455v1)
-
-**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
-
-Real-time time-optimal control is challenging due to the computational burden of direct time minimization. In autonomous racing, practical alternatives such as Model Predictive Contouring Control (MPCC) have shown strong performance, but their cost tuning remains largely heuristic. In this work, we 
-
-## Power Electronics — 5 distinct findings, 0 high-signal
-
-5 distinct power electronics developments appeared in this time window. Highest-ranked topics: Infineon, CUMI Join Forces on Indian Silicon Carbide Production; PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways; Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+4 distinct power electronics developments appeared in this time window. Highest-ranked topics: Infineon, CUMI Join Forces on Indian Silicon Carbide Production; Power Integrations Introduces Compact Gate Driver for Railway Systems; Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Infineon, CUMI Join Forces on Indian Silicon Carbide Production](https://www.powerelectronicsnews.com/infineon-cumi-join-forces-on-indian-silicon-carbide-production)
 
@@ -156,11 +146,11 @@ Real-time time-optimal control is challenging due to the computational burden of
 
 CUMI plans a $141 million SiC wafer facility in India, with Infineon providing manufacturing expertise and becoming a key customer. The post Infineon, CUMI Join Forces on Indian Silicon Carbide Production appeared first on Power Electronics News .
 
-### [PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways](https://www.powerelectronicsnews.com/pcim-india-2026-gate-drivers-6-5-kv-modules-and-the-long-road-to-indian-railways)
+### [Power Integrations Introduces Compact Gate Driver for Railway Systems](https://www.powerelectronicsnews.com/power-integrations-introduces-compact-gate-driver-for-railway-systems)
 
-**Power Electronics · Other developments · Score 7 · Power Electronics News**
+**Power Electronics · Other developments · Score 6 · Power Electronics News**
 
-PCIM India 2026 exhibitors showed high-voltage IGBT modules and gate drivers for Indian Railways traction converters. The post PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways appeared first on Power Electronics News .
+The new EN50155-qualified 1SP0330V2M1R gate driver drives 4.5 kV and 6.5 kV IGBTs in railway inverter systems. The post Power Integrations Introduces Compact Gate Driver for Railway Systems appeared first on Power Electronics News .
 
 ### [Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path](https://www.powerelectronicsnews.com/power-corner-navitas-on-claros-ivrs-and-the-6-v-to-core-path)
 
@@ -168,9 +158,9 @@ PCIM India 2026 exhibitors showed high-voltage IGBT modules and gate drivers for
 
 Navitas CMO Llew Vaughan-Edmunds discusses Navitas 2.0, the Claros IVR acquisition, and the grid-to-xPU power roadmap. The post Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path appeared first on Power Electronics News .
 
-## Electronics — 16 distinct findings, 0 high-signal
+## Electronics — 14 distinct findings, 0 high-signal
 
-16 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; De-Risk Electronics Design with Material Characterization; Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+14 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; Micron and Wolfspeed strike $600m SiC deal for AI packaging; De-Risk Electronics Design with Material Characterization. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [TSMC Texas fab confirmed with $22.6 billion investment](https://www.eenewseurope.com/en/tsmc-texas-fab-confirmed/)
 
@@ -178,17 +168,17 @@ Navitas CMO Llew Vaughan-Edmunds discusses Navitas 2.0, the Claros IVR acquisiti
 
 TSMC has confirmed plans to invest $22.6 billion in an advanced semiconductor manufacturing facility in Brazos County, Texas. The TSMC Texas fab will use the Taiwanese foundry’s 2 nm process technology, extending its leading-edge US manufacturing operations beyond Arizona. The company confirmed the 
 
+### [Micron and Wolfspeed strike $600m SiC deal for AI packaging](https://www.eenewseurope.com/en/micron-and-wolfspeed-strike-600m-sic-deal-for-ai-packaging/)
+
+**Electronics · Other developments · Score 8 · eeNews Europe**
+
+Micron and Wolfspeed have announced a $600 million strategic collaboration to develop next-generation semiconductor technologies for AI data centers and expand US manufacturing capabilities. The multi-year agreement includes a $200 million equity investment in Wolfspeed by Micron. The collaboration 
+
 ### [De-Risk Electronics Design with Material Characterization](https://www.eetimes.com/de-risk-electronics-design-with-material-characterization)
 
 **Electronics · Other developments · Score 8 · EE Times**
 
 Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia
-
-### [Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications](https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications)
-
-**Electronics · Other developments · Score 8 · EE Times**
-
-Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .
 
 ## Semiconductors — 1 distinct findings, 0 high-signal
 

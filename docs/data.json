@@ -1,18 +1,35 @@
 {
-  "generated": "2026-12-18T08:56:07.495116+00:00",
+  "generated": "2026-12-18T11:56:26.566706+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-17T08:56:07.495116+00:00",
+  "window_start": "2026-12-17T11:56:26.566706+00:00",
   "stats": {
-    "events": 71,
+    "events": 72,
     "high": 0,
     "sources_reporting": 15,
-    "categories": 8,
-    "records_inserted": 30,
+    "categories": 7,
+    "records_inserted": 18,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "Japan funds perovskite control and battery inspection startup studies",
+      "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-18T10:01:00+00:00",
+      "summary": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries. The post Japan funds perovskite control and battery inspection startup studies appeared first on pv magazine Global .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage",
+        "Control and Automation"
+      ],
+      "event_id": "020633a3e029",
+      "coverage": []
+    },
     {
       "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
       "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
@@ -156,21 +173,6 @@
         "Energy Storage"
       ],
       "event_id": "694d2af96d6c",
-      "coverage": []
-    },
-    {
-      "title": "Irish solar capture rates plummet to record low of 81% in 2026",
-      "url": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-17T12:01:19+00:00",
-      "summary": "New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will become a problem. But is the Irish market sufficiently equipped? More storage and electrification combined with competitive dynamic tariffs to incentivize load shifting could make better use of solar. The post Irish solar capture rates plummet to record low of 81% in 2026 appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "950282e12ed1",
       "coverage": []
     }
   ],
@@ -336,19 +338,6 @@
           "coverage": []
         },
         {
-          "title": "Güntner introduces all-in-one fluid cooling system at POWERGEN 2027",
-          "url": "https://www.power-eng.com/events/guntner-introduces-all-in-one-fluid-cooling-system-at-powergen-2027",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-17T11:00:00+00:00",
-          "summary": "Güntner's Robert Tucker previews a fluid cooler with a built-in circulation skid: one factory-tested platform, one power hookup, less on-site work.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "13ac9bd5e10a",
-          "coverage": []
-        },
-        {
           "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI",
           "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
           "source": "POWER Magazine",
@@ -393,6 +382,19 @@
           "coverage": []
         },
         {
+          "title": "Aggreko on bridging power and integrated energy solutions ahead of POWERGEN 2027",
+          "url": "https://www.power-eng.com/events/aggreko-on-bridging-power-and-integrated-energy-solutions-ahead-of-powergen-2027",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-18T11:00:00+00:00",
+          "summary": "David McLeish on why long lead times and data center demand push customers to temporary power. Visit the team at Booth #2504 in Salt Lake City.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "a1c71ebcc590",
+          "coverage": []
+        },
+        {
           "title": "Decentralized Software-based EMT Stability Enhancement for Power-electronics-rich Microgrids",
           "url": "https://arxiv.org/abs/2612.28620v1",
           "source": "arXiv Search: Power Systems",
@@ -413,9 +415,26 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 27,
+      "count": 33,
       "high": 0,
       "top": [
+        {
+          "title": "Japan funds perovskite control and battery inspection startup studies",
+          "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T10:01:00+00:00",
+          "summary": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries. The post Japan funds perovskite control and battery inspection startup studies appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage",
+            "Control and Automation"
+          ],
+          "event_id": "020633a3e029",
+          "coverage": []
+        },
         {
           "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
           "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
@@ -448,26 +467,26 @@
           ],
           "event_id": "d5182c3bf08f",
           "coverage": []
-        },
-        {
-          "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
-          "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T00:07:20+00:00",
-          "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans for Energy Innovation (CTEI),   ... [continued] The post New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy appeared first on CleanTechnica .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "099d714c547b",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Japan funds perovskite control and battery inspection startup studies",
+          "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T10:01:00+00:00",
+          "summary": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries. The post Japan funds perovskite control and battery inspection startup studies appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage",
+            "Control and Automation"
+          ],
+          "event_id": "020633a3e029",
+          "coverage": []
+        },
         {
           "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
           "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
@@ -613,6 +632,91 @@
           "coverage": []
         },
         {
+          "title": "Making the most of every ray: the next chapter of solar and energy storage",
+          "url": "https://www.pv-tech.org/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T11:41:49+00:00",
+          "summary": "As renewable energy enters a new phase, the convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "0a6c353265c6",
+          "coverage": [
+            {
+              "source": "Energy Storage News",
+              "url": "https://www.energy-storage.news/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage"
+            }
+          ]
+        },
+        {
+          "title": "India’s MNRE proposes ALMM regime for solar inverters",
+          "url": "https://www.pv-tech.org/indias-mnre-proposes-almm-regime-solar-inverters/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T11:28:34+00:00",
+          "summary": "India’s MNRE has proposed an ALMM for solar inverters, which would restrict covered projects to inverters cleared by the ministry.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Power Electronics"
+          ],
+          "event_id": "c799674f1f28",
+          "coverage": []
+        },
+        {
+          "title": "Strategic procurement for renewable energy: Four lessons on how supply chain strategy drives project economics",
+          "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/strategic-procurement-for-renewable-energy-four-lessons-on-how-supply-chain-strategy-drives-project-economics",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T11:00:00+00:00",
+          "summary": "The choices we make about when to buy, what to standardize, which suppliers to commit to, and how to structure agreements determine schedule certainty, margin, and risk exposure just as surely as module efficiency or inverter topology, writes contributor Varun Harnathka of storage EPC Pfister Energy.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Power Electronics"
+          ],
+          "event_id": "b568c35aec06",
+          "coverage": []
+        },
+        {
+          "title": "Recurrent Energy begins commercial operations at Arizona solar and BESS projects",
+          "url": "https://www.pv-tech.org/recurrent-energy-begins-commercial-operations-arizona-solar-bess-projects/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T10:14:01+00:00",
+          "summary": "Canadian Solar subsidiary Recurrent Energy has commissioned its 150MWac Papago solar project and 600MWh Desert Bloom BESS in Arizona.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "bed3486dce1a",
+          "coverage": []
+        },
+        {
+          "title": "Statkraft signs PPA for Cambridgeshire solar farm",
+          "url": "https://www.pv-magazine.com/2026/12/18/statkraft-signs-cfd-ppa-for-cambridgeshire-solar-farm",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T09:14:29+00:00",
+          "summary": "Deal with UK developer is Statkraft’s 18th contracts for difference (CfD) power purchase agreement (PPA) in the United Kingdom. The agreement could be used to mitigate negative pricing impact on CfD-backed project. The post Statkraft signs PPA for Cambridgeshire solar farm appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "6e45e93ea0fa",
+          "coverage": []
+        },
+        {
           "title": "Scaling up offshore PV: French companies SolarinBlue and Offsolar merge operations",
           "url": "https://www.pv-magazine.com/2026/12/18/scaling-up-offshore-pv-french-companies-solarinblue-and-offsolar-merge-operations",
           "source": "pv magazine",
@@ -656,22 +760,6 @@
             "Renewable Energy"
           ],
           "event_id": "d633c1acb222",
-          "coverage": []
-        },
-        {
-          "title": "SECI tenders for 1.2GW/4.8GWh solar-plus-BESS in Ladakh",
-          "url": "https://www.pv-tech.org/seci-invites-bids-1-2gw-4-8gwh-solar-plus-bess-ladakh/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-17T10:40:11+00:00",
-          "summary": "India's SECI has invited bids for 1,200MW of solar projects integrated with 1,200MW/4,800MWh BESS in Ladakh.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "91ec10d486d8",
           "coverage": []
         },
         {
@@ -720,6 +808,36 @@
           "coverage": []
         },
         {
+          "title": "Poland’s solar capacity to overtake coal in 2027",
+          "url": "https://www.pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T11:03:32+00:00",
+          "summary": "Analysis by GlobalData forecasts Poland's solar capacity to grow at a compound annual growth rate of around 8% to 2035, with growth to be led by larger-scale market segments. The post Poland’s solar capacity to overtake coal in 2027 appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "32ce870c3e27",
+          "coverage": []
+        },
+        {
+          "title": "UK startup raises £2.4 million for AI-powered solar forecasting",
+          "url": "https://www.pv-magazine.com/2026/12/18/uk-startup-raises-2-4-million-for-ai-powered-solar-forecasting",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T09:24:20+00:00",
+          "summary": "SKAIY founders say its forecasting technology, combining ground-based sky cameras and AI to predict changes in solar generation up to an hour ahead, is currently being installed across more than 500 MW of solar capacity. The post UK startup raises £2.4 million for AI-powered solar forecasting appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "21263758d9c4",
+          "coverage": []
+        },
+        {
           "title": "China solar module export prices steady despite destocking pressures, upstream weakness",
           "url": "https://www.pv-magazine.com/2026/12/18/china-solar-module-export-prices-steady-despite-destocking-pressures-upstream-weakness",
           "source": "pv magazine",
@@ -750,33 +868,18 @@
           "coverage": []
         },
         {
-          "title": "EU warns member states over transposing building energy rules",
-          "url": "https://www.pv-magazine.com/2026/12/17/eu-warns-member-states-over-transposing-building-energy-rules",
+          "title": "Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland",
+          "url": "https://www.pv-magazine.com/2026/12/18/ampyr-distributed-energy-acquires-controlling-stake-in-ortus-energy-ireland",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-17T10:11:07+00:00",
-          "summary": "The European Commission has issued reasoned opinions to ten EU member states for failing to fully transpose the revised Energy Performance of Buildings Directive, which includes requirements for solar installations on buildings. The post EU warns member states over transposing building energy rules appeared first on pv magazine Global .",
-          "score": 6,
+          "published": "2026-12-18T10:36:35+00:00",
+          "summary": "Ampyr Distributed Energy plans to establish a dedicated Irish business for funded power purchase agreements using Ortus’ knowledge of the Irish C&I market. The post Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland appeared first on pv magazine Global .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "9a1e35bb5d56",
-          "coverage": []
-        },
-        {
-          "title": "Onyx completes 16.64 kW solar glass installation at historic building in Spain",
-          "url": "https://www.pv-magazine.com/2026/12/17/onyx-completes-16-64-kw-solar-glass-installation-at-historic-building-in-spain",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-17T09:15:40+00:00",
-          "summary": "The Spanish BIPV specialist has supplied 491 square meters of semitransparent photovoltaic glass for the renovation of an 18th-century building in Toledo, Spain. The installation features 216 amorphous silicon modules across four skylights, with a combined capacity of 16.64 kW and visible light transmittance of 16.3%. The post Onyx completes 16.64 kW solar glass installation at historic building in Spain appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "770c43d67cfc",
+          "event_id": "95e0c0b90a2e",
           "coverage": []
         },
         {
@@ -870,24 +973,24 @@
           "coverage": []
         },
         {
-          "title": "What will BAAJA mean for the energy sector in 2027?",
-          "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/what-will-baaja-mean-for-the-energy-sector-in-2027",
-          "source": "Renewable Energy World",
+          "title": "Crux raises US$100 million in Series C funding",
+          "url": "https://www.pv-tech.org/crux-raises-us100-million-in-series-c-funding/",
+          "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-17T11:00:00+00:00",
-          "summary": "The Bipartisan American Affordability and Jobs Act (BAAJA) was signed into law on December 3, 2026. It has been billed as the most comprehensive federal permitting reform in decades, and the legislation will have a major impact on the energy sector in 2027 and beyond.",
+          "published": "2026-12-18T10:30:17+00:00",
+          "summary": "Crux raised US$100 million in Series C funding led by G2 Venture Partners and CalSTRS to expand US energy financing.",
           "score": 4,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "b580dbe960df",
+          "event_id": "716d7d205ae2",
           "coverage": []
         }
       ],
-      "narrative": "27 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian clean energy finance agency commits AUD 670 million to renewables; UK unveils 10-year plan to decouple electricity prices from gas costs; New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "33 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Japan funds perovskite control and battery inspection startup studies; Australian clean energy finance agency commits AUD 670 million to renewables; UK unveils 10-year plan to decouple electricity prices from gas costs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 8,
+      "count": 7,
       "high": 0,
       "top": [
         {
@@ -923,19 +1026,19 @@
           "coverage": []
         },
         {
-          "title": "Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity",
-          "url": "https://www.energy-storage.news/statkraft-verano-advance-chile-solar-plus-storage-projects-1gwh-bess-capacity",
+          "title": "Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says",
+          "url": "https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says",
           "source": "Energy Storage News",
           "category": "Energy Storage",
-          "published": "2026-12-17T13:12:04+00:00",
-          "summary": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).",
+          "published": "2026-12-18T10:03:27+00:00",
+          "summary": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.",
           "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
+            "Power Systems",
             "Energy Storage"
           ],
-          "event_id": "ac9b75de8b09",
+          "event_id": "40a641acf035",
           "coverage": []
         }
       ],
@@ -973,6 +1076,22 @@
           "coverage": []
         },
         {
+          "title": "Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says",
+          "url": "https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-18T10:03:27+00:00",
+          "summary": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "40a641acf035",
+          "coverage": []
+        },
+        {
           "title": "Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity",
           "url": "https://www.energy-storage.news/statkraft-verano-advance-chile-solar-plus-storage-projects-1gwh-bess-capacity",
           "source": "Energy Storage News",
@@ -989,20 +1108,18 @@
           "coverage": []
         },
         {
-          "title": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage",
-          "url": "https://www.energy-storage.news/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage",
+          "title": "EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline",
+          "url": "https://www.energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline",
           "source": "Energy Storage News",
           "category": "Energy Storage",
-          "published": "2026-12-18T08:46:07+00:00",
-          "summary": "The convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
+          "published": "2026-12-18T09:54:17+00:00",
+          "summary": "A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.",
           "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "16b4105ea9cf",
+          "event_id": "b28dd5210a5a",
           "coverage": []
         },
         {
@@ -1022,22 +1139,6 @@
           "coverage": []
         },
         {
-          "title": "Chinese energy storage players Dyness, Hithium target market segments with C&I, LDES and PV-storage products",
-          "url": "https://www.energy-storage.news/chinese-energy-storage-players-dyness-hithium-target-market-segments-with-ci-ldes-and-pv-storage-products",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-17T09:39:05+00:00",
-          "summary": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "e514b8c2f8b6",
-          "coverage": []
-        },
-        {
           "title": "Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Poland and France",
           "url": "https://www.energy-storage.news/flower-r-power-and-ze-energy-secure-offtake-for-400mw-of-bess-in-germany-poland-and-france",
           "source": "Energy Storage News",
@@ -1051,68 +1152,13 @@
           ],
           "event_id": "3ebd7ccfe30e",
           "coverage": []
-        },
-        {
-          "title": "‘A shock absorber’: XL Batteries makes the case for its long-duration organic flow batteries in data centre applications",
-          "url": "https://www.energy-storage.news/a-shock-absorber-xl-batteries-makes-the-case-for-its-long-duration-organic-flow-batteries-in-data-centre-applications",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-17T10:05:39+00:00",
-          "summary": "Energy-Storage.news speaks with Roger Lin of XL Batteries at RE+ 2026.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "b142ddf0c2f6",
-          "coverage": []
         }
       ],
-      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Control and Automation",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control",
-          "url": "https://arxiv.org/abs/2612.28455v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-17T11:55:16+00:00",
-          "summary": "Real-time time-optimal control is challenging due to the computational burden of direct time minimization. In autonomous racing, practical alternatives such as Model Predictive Contouring Control (MPCC) have shown strong performance, but their cost tuning remains largely heuristic. In this work, we develop and experimentally validate real-time periodic MPC schemes for time-optimal autonomous racing. Starting from the minimum-time formulation of a complete multi-lap race, we exploit the approximately repetitive behavior of its optimal solution and describe it through a periodic time-optimal control problem. The resulting orbit is then used to define an economic MPC and a tracking MPC whose quadratic cost is tuned to make its feedback law locally first-order equivalent to that of the economic MPC. Simulation and hardware experiments on a miniature autonomous racing platform compare the proposed controllers with MPCC, showing real-time feasibility, competitive lap-time performance, and im",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "38606d58aedc",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control",
-          "url": "https://arxiv.org/abs/2612.28455v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-17T11:55:16+00:00",
-          "summary": "Real-time time-optimal control is challenging due to the computational burden of direct time minimization. In autonomous racing, practical alternatives such as Model Predictive Contouring Control (MPCC) have shown strong performance, but their cost tuning remains largely heuristic. In this work, we develop and experimentally validate real-time periodic MPC schemes for time-optimal autonomous racing. Starting from the minimum-time formulation of a complete multi-lap race, we exploit the approximately repetitive behavior of its optimal solution and describe it through a periodic time-optimal control problem. The resulting orbit is then used to define an economic MPC and a tracking MPC whose quadratic cost is tuned to make its feedback law locally first-order equivalent to that of the economic MPC. Simulation and hardware experiments on a miniature autonomous racing platform compare the proposed controllers with MPCC, showing real-time feasibility, competitive lap-time performance, and im",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "38606d58aedc",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
-      "count": 5,
+      "count": 4,
       "high": 0,
       "top": [
         {
@@ -1132,19 +1178,18 @@
           "coverage": []
         },
         {
-          "title": "PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways",
-          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-gate-drivers-6-5-kv-modules-and-the-long-road-to-indian-railways",
+          "title": "Power Integrations Introduces Compact Gate Driver for Railway Systems",
+          "url": "https://www.powerelectronicsnews.com/power-integrations-introduces-compact-gate-driver-for-railway-systems",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-17T11:00:00+00:00",
-          "summary": "PCIM India 2026 exhibitors showed high-voltage IGBT modules and gate drivers for Indian Railways traction converters. The post PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways appeared first on Power Electronics News .",
-          "score": 7,
+          "published": "2026-12-18T11:00:00+00:00",
+          "summary": "The new EN50155-qualified 1SP0330V2M1R gate driver drives 4.5 kV and 6.5 kV IGBTs in railway inverter systems. The post Power Integrations Introduces Compact Gate Driver for Railway Systems appeared first on Power Electronics News .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Power Electronics",
-            "Electronics"
+            "Power Electronics"
           ],
-          "event_id": "3b86b83d5544",
+          "event_id": "a2e46d9812c2",
           "coverage": []
         },
         {
@@ -1182,19 +1227,18 @@
           "coverage": []
         },
         {
-          "title": "PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways",
-          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-gate-drivers-6-5-kv-modules-and-the-long-road-to-indian-railways",
+          "title": "Power Integrations Introduces Compact Gate Driver for Railway Systems",
+          "url": "https://www.powerelectronicsnews.com/power-integrations-introduces-compact-gate-driver-for-railway-systems",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-17T11:00:00+00:00",
-          "summary": "PCIM India 2026 exhibitors showed high-voltage IGBT modules and gate drivers for Indian Railways traction converters. The post PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways appeared first on Power Electronics News .",
-          "score": 7,
+          "published": "2026-12-18T11:00:00+00:00",
+          "summary": "The new EN50155-qualified 1SP0330V2M1R gate driver drives 4.5 kV and 6.5 kV IGBTs in railway inverter systems. The post Power Integrations Introduces Compact Gate Driver for Railway Systems appeared first on Power Electronics News .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Power Electronics",
-            "Electronics"
+            "Power Electronics"
           ],
-          "event_id": "3b86b83d5544",
+          "event_id": "a2e46d9812c2",
           "coverage": []
         },
         {
@@ -1211,22 +1255,6 @@
             "Power Electronics"
           ],
           "event_id": "94642805cd57",
-          "coverage": []
-        },
-        {
-          "title": "High-Reliability Capacitors for Improved Automotive Thermal Management",
-          "url": "https://www.powerelectronicsnews.com/high-reliability-capacitors-for-improved-automotive-thermal-management",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-17T09:00:00+00:00",
-          "summary": "Electric water pumps, electric oil pumps, and cooling fans are essential actuators in automotive thermal management systems. As vehicle electrification advances, thermal management is expanding... The post High-Reliability Capacitors for Improved Automotive Thermal Management appeared first on Power Electronics News .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "29a7ccf8bf90",
           "coverage": []
         },
         {
@@ -1245,11 +1273,11 @@
           "coverage": []
         }
       ],
-      "narrative": "5 distinct power electronics developments appeared in this time window. Highest-ranked topics: Infineon, CUMI Join Forces on Indian Silicon Carbide Production; PCIM India 2026: Gate Drivers, 6.5 kV Modules, and the Long Road to Indian Railways; Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct power electronics developments appeared in this time window. Highest-ranked topics: Infineon, CUMI Join Forces on Indian Silicon Carbide Production; Power Integrations Introduces Compact Gate Driver for Railway Systems; Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 16,
+      "count": 14,
       "high": 0,
       "top": [
         {
@@ -1268,6 +1296,22 @@
           "coverage": []
         },
         {
+          "title": "Micron and Wolfspeed strike $600m SiC deal for AI packaging",
+          "url": "https://www.eenewseurope.com/en/micron-and-wolfspeed-strike-600m-sic-deal-for-ai-packaging/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-18T09:24:57+00:00",
+          "summary": "Micron and Wolfspeed have announced a $600 million strategic collaboration to develop next-generation semiconductor technologies for AI data centers and expand US manufacturing capabilities. The multi-year agreement includes a $200 million equity investment in Wolfspeed by Micron. The collaboration highlights the growing role of silicon carbide (SiC) in advanced semiconductor packaging, creating new opportunities for […] The post Micron and Wolfspeed strike $600m SiC deal for AI packaging appeared first on eeNews Europe .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "7e7de3867617",
+          "coverage": []
+        },
+        {
           "title": "De-Risk Electronics Design with Material Characterization",
           "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization",
           "source": "EE Times",
@@ -1280,21 +1324,6 @@
             "Electronics"
           ],
           "event_id": "f62c5676860e",
-          "coverage": []
-        },
-        {
-          "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
-          "url": "https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-17T10:23:34+00:00",
-          "summary": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "ad94ef9a82f0",
           "coverage": []
         }
       ],
@@ -1315,6 +1344,22 @@
           "coverage": []
         },
         {
+          "title": "Micron and Wolfspeed strike $600m SiC deal for AI packaging",
+          "url": "https://www.eenewseurope.com/en/micron-and-wolfspeed-strike-600m-sic-deal-for-ai-packaging/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-18T09:24:57+00:00",
+          "summary": "Micron and Wolfspeed have announced a $600 million strategic collaboration to develop next-generation semiconductor technologies for AI data centers and expand US manufacturing capabilities. The multi-year agreement includes a $200 million equity investment in Wolfspeed by Micron. The collaboration highlights the growing role of silicon carbide (SiC) in advanced semiconductor packaging, creating new opportunities for […] The post Micron and Wolfspeed strike $600m SiC deal for AI packaging appeared first on eeNews Europe .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "7e7de3867617",
+          "coverage": []
+        },
+        {
           "title": "De-Risk Electronics Design with Material Characterization",
           "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization",
           "source": "EE Times",
@@ -1330,18 +1375,18 @@
           "coverage": []
         },
         {
-          "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
-          "url": "https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications",
-          "source": "EE Times",
+          "title": "Renesas Aras acquisition takes chipmaker into PLM software",
+          "url": "https://www.eenewseurope.com/en/renesas-aras-acquisition-plm/",
+          "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-17T10:23:34+00:00",
-          "summary": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .",
-          "score": 8,
+          "published": "2026-12-18T10:43:37+00:00",
+          "summary": "Renesas Electronics has agreed to buy Aras, the Andover, Massachusetts-based developer of product lifecycle management (PLM) software, from private investment firm GI Partners for US$2.25 billion in cash. The Renesas Aras acquisition takes the Japanese chipmaker a step further from silicon into engineering software, following its US$5.9 billion purchase of PCB design tool supplier Altium in 2024. […] The post Renesas Aras acquisition takes chipmaker into PLM software appeared first on eeNews Europe .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Electronics"
           ],
-          "event_id": "ad94ef9a82f0",
+          "event_id": "68ae93e64a96",
           "coverage": []
         },
         {
@@ -1358,18 +1403,16 @@
           "coverage": []
         },
         {
-          "title": "From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP",
-          "url": "https://www.eetimes.com/from-sensors-to-decisions-building-deterministic-edge-intelligence-with-dsp",
-          "source": "EE Times",
+          "title": "Equipping your electronics workbench in Elektor Lab Talk #53",
+          "url": "https://www.eenewseurope.com/en/electronics-workbench-elektor-lab-talk-53/",
+          "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-17T09:37:25+00:00",
-          "summary": "Join us and explore how Analog Devices' digital signal processors bridge the gap between physical sensor inputs and real-time decisions. The post From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP appeared first on EE Times .",
-          "score": 7,
+          "published": "2026-12-18T11:44:06+00:00",
+          "summary": "What is worth buying for your electronics workbench, and where should you buy it? Elektor Lab Talk #53 will bring together Brian Tristam Williams, Jens Nickel and Saad Imtiaz on Tuesday, 22 December 2026, at 16:00 CET for a live discussion about electronic modules, development boards, tools, test equipment and suppliers. Register now A €25 […] The post Equipping your electronics workbench in Elektor Lab Talk #53 appeared first on eeNews Europe .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "37e958bc0557",
+          "interests": [],
+          "event_id": "57e02931d4fa",
           "coverage": []
         },
         {
@@ -1385,34 +1428,6 @@
             "Semiconductors"
           ],
           "event_id": "023a7a3a72aa",
-          "coverage": []
-        },
-        {
-          "title": "Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal",
-          "url": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-17T10:57:10+00:00",
-          "summary": "Micron will produce LPDDR5X memory chips for Apple’s in-house cellular modems at its Virginia fab. The post Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal appeared first on EE Times .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "110b6ff9178a",
-          "coverage": []
-        },
-        {
-          "title": "SoftBank Looks Beyond Connectivity With AI Infrastructure Strategy",
-          "url": "https://www.eenewseurope.com/en/softbank-looks-beyond-connectivity-with-ai-infrastructure-strategy/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-17T09:00:37+00:00",
-          "summary": "Can telecommunications operators become major providers of AI infrastructure and services? Japan’s SoftBank is betting on that possibility as it prepares to present its AI infrastructure strategy at MWC27 Barcelona. Under its new “AI INNOVENDOR” concept, SoftBank plans to offer technologies it has developed and tested within its own operations to telecommunications carriers worldwide. For […] The post SoftBank Looks Beyond Connectivity With AI Infrastructure Strategy appeared first on eeNews Europe .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "dc11c7c3ac12",
           "coverage": []
         },
         {
@@ -1483,31 +1498,16 @@
           "coverage": []
         },
         {
-          "title": "Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S)",
-          "url": "https://www.eetimes.com/building-smarter-more-secure-automation-networks-with-single-pair-ethernet-10base-t1s",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-17T10:04:28+00:00",
-          "summary": "Join this webinar to explore how NXP is helping advance building automation with its next-generation Single Pair Ethernet solution. The post Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S) appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "d40b8132d254",
-          "coverage": []
-        },
-        {
-          "title": "Leading edge silicon tech at IEDM, ISSCC",
-          "url": "https://www.eenewseurope.com/en/leading-edge-silicon-tech-at-iedm-isscc/",
+          "title": "Siemens brings virtual SoC development to Google Cloud",
+          "url": "https://www.eenewseurope.com/en/siemens-brings-virtual-soc-development-to-google-cloud/",
           "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-17T09:59:48+00:00",
-          "summary": "The critical role of silicon in the AI revolution is highlighted by a key conference this week followed by another in February. The International Electron Devices Meeting (IEDM) 2026 this week in San Francisco highlights the theme of ‘Devices at the Heart of the Intelligence Revolution’ with 280 presentations. This includes new approaches to on-chip […] The post Leading edge silicon tech at IEDM, ISSCC appeared first on eeNews Europe .",
-          "score": 5,
+          "published": "2026-12-18T11:38:39+00:00",
+          "summary": "Siemens has announced support for its Innexis Architecture Native Acceleration (ANA) software on Google Cloud, enabling engineering teams to develop and validate embedded software before physical hardware becomes available. The integration targets increasingly complex physical AI applications, including software-defined vehicles, robotics and autonomous machines. For embedded systems developers and automotive manufacturers, the move offers a […] The post Siemens brings virtual SoC development to Google Cloud appeared first on eeNews Europe .",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "bbf180c77d01",
+          "interests": [],
+          "event_id": "23c28b5ed7ea",
           "coverage": []
         },
         {
@@ -1524,7 +1524,7 @@
           "coverage": []
         }
       ],
-      "narrative": "16 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; De-Risk Electronics Design with Material Characterization; Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "14 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; Micron and Wolfspeed strike $600m SiC deal for AI packaging; De-Risk Electronics Design with Material Characterization. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1614,7 +1614,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:14.766746+00:00",
+      "last_success": "2026-12-18T11:56:33.184401+00:00",
       "error": ""
     },
     {
@@ -1623,7 +1623,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:40.146626+00:00",
+      "last_success": "2026-12-18T11:56:45.140942+00:00",
       "error": ""
     },
     {
@@ -1632,7 +1632,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:10.216362+00:00",
+      "last_success": "2026-12-18T11:56:28.582847+00:00",
       "error": ""
     },
     {
@@ -1641,7 +1641,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:10.915918+00:00",
+      "last_success": "2026-12-18T11:56:29.159268+00:00",
       "error": ""
     },
     {
@@ -1650,7 +1650,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:10.751642+00:00",
+      "last_success": "2026-12-18T11:56:28.941725+00:00",
       "error": ""
     },
     {
@@ -1659,7 +1659,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:09.874525+00:00",
+      "last_success": "2026-12-18T11:56:28.330687+00:00",
       "error": ""
     },
     {
@@ -1668,7 +1668,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:09.657366+00:00",
+      "last_success": "2026-12-18T11:56:28.165680+00:00",
       "error": ""
     },
     {
@@ -1677,7 +1677,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:14.092626+00:00",
+      "last_success": "2026-12-18T11:56:32.550092+00:00",
       "error": ""
     },
     {
@@ -1686,7 +1686,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:08.338407+00:00",
+      "last_success": "2026-12-18T11:56:26.890421+00:00",
       "error": ""
     },
     {
@@ -1695,7 +1695,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:13.761989+00:00",
+      "last_success": "2026-12-18T11:56:32.180081+00:00",
       "error": ""
     },
     {
@@ -1704,7 +1704,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:13.258408+00:00",
+      "last_success": "2026-12-18T11:56:31.721479+00:00",
       "error": ""
     },
     {
@@ -1713,7 +1713,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:15.606820+00:00",
+      "last_success": "2026-12-18T11:56:34.009747+00:00",
       "error": ""
     },
     {
@@ -1722,7 +1722,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:15.491930+00:00",
+      "last_success": "2026-12-18T11:56:33.923504+00:00",
       "error": ""
     },
     {
@@ -1731,7 +1731,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:10.481589+00:00",
+      "last_success": "2026-12-18T11:56:28.800597+00:00",
       "error": ""
     },
     {
@@ -1740,7 +1740,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:33.222780+00:00",
+      "last_success": "2026-12-18T11:56:38.211355+00:00",
       "error": ""
     },
     {
@@ -1749,7 +1749,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:08.515494+00:00",
+      "last_success": "2026-12-18T11:56:27.126854+00:00",
       "error": ""
     },
     {
@@ -1758,7 +1758,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:16.030055+00:00",
+      "last_success": "2026-12-18T11:56:34.751709+00:00",
       "error": ""
     },
     {
@@ -1767,7 +1767,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:14.092617+00:00",
+      "last_success": "2026-12-18T11:56:32.550082+00:00",
       "error": ""
     },
     {
@@ -1776,7 +1776,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:12.675955+00:00",
+      "last_success": "2026-12-18T11:56:31.077517+00:00",
       "error": ""
     },
     {
@@ -1785,7 +1785,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:08.886605+00:00",
+      "last_success": "2026-12-18T11:56:27.541849+00:00",
       "error": ""
     },
     {
@@ -1794,7 +1794,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:36.670124+00:00",
+      "last_success": "2026-12-18T11:56:41.695441+00:00",
       "error": ""
     },
     {
@@ -1803,7 +1803,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:12.040504+00:00",
+      "last_success": "2026-12-18T11:56:30.301341+00:00",
       "error": ""
     },
     {
@@ -1812,7 +1812,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:09.353426+00:00",
+      "last_success": "2026-12-18T11:56:27.955097+00:00",
       "error": ""
     },
     {
@@ -1821,7 +1821,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:15.274860+00:00",
+      "last_success": "2026-12-18T11:56:33.736341+00:00",
       "error": ""
     },
     {
@@ -1830,7 +1830,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:08.419176+00:00",
+      "last_success": "2026-12-18T11:56:27.004384+00:00",
       "error": ""
     },
     {
@@ -1839,7 +1839,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:09.119654+00:00",
+      "last_success": "2026-12-18T11:56:27.788102+00:00",
       "error": ""
     },
     {
@@ -1848,7 +1848,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:12.365775+00:00",
+      "last_success": "2026-12-18T11:56:30.751505+00:00",
       "error": ""
     },
     {
@@ -1857,7 +1857,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:15.161612+00:00",
+      "last_success": "2026-12-18T11:56:33.618294+00:00",
       "error": ""
     },
     {
@@ -1866,7 +1866,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:14.091813+00:00",
+      "last_success": "2026-12-18T11:56:32.549391+00:00",
       "error": ""
     },
     {
@@ -1875,7 +1875,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:08.784192+00:00",
+      "last_success": "2026-12-18T11:56:27.416977+00:00",
       "error": ""
     },
     {
@@ -1884,7 +1884,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T08:56:12.955636+00:00",
+      "last_success": "2026-12-18T11:56:31.392500+00:00",
       "error": ""
     },
     {
@@ -1892,7 +1892,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 42,
+      "failures": 43,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1901,7 +1901,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 15,
+      "failures": 16,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
