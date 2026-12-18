@@ -1,18 +1,35 @@
 {
-  "generated": "2026-12-17T23:18:23.999726+00:00",
+  "generated": "2026-12-18T08:56:07.495116+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-16T23:18:23.999726+00:00",
+  "window_start": "2026-12-17T08:56:07.495116+00:00",
   "stats": {
-    "events": 75,
+    "events": 71,
     "high": 0,
-    "sources_reporting": 13,
-    "categories": 6,
-    "records_inserted": 7,
+    "sources_reporting": 15,
+    "categories": 8,
+    "records_inserted": 30,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
+      "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance agency commits AUD 670 million to renewables appeared first on pv magazine Global .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "92af998862bb",
+      "coverage": []
+    },
     {
       "title": "UK unveils 10-year plan to decouple electricity prices from gas costs",
       "url": "https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs",
@@ -27,6 +44,23 @@
         "Renewable Energy"
       ],
       "event_id": "d5182c3bf08f",
+      "coverage": []
+    },
+    {
+      "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
+      "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
+      "source": "CleanTechnica",
+      "category": "Renewable Energy",
+      "published": "2026-12-18T00:07:20+00:00",
+      "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans for Energy Innovation (CTEI),   ... [continued] The post New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy appeared first on CleanTechnica .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "099d714c547b",
       "coverage": []
     },
     {
@@ -138,43 +172,12 @@
       ],
       "event_id": "950282e12ed1",
       "coverage": []
-    },
-    {
-      "title": "Solar drives generation record for UK renewables",
-      "url": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-17T11:58:56+00:00",
-      "summary": "Solar accounts for more than 80% of annual renewables capacity additions. Deployment and generation statistics reveal increased role solar plays in UK electricity system, accounting for 12.3% of total generation from July to September. The post Solar drives generation record for UK renewables appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "e9ab5118e6de",
-      "coverage": []
-    },
-    {
-      "title": "Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation",
-      "url": "https://www.pv-magazine.com/2026/12/17/ecoforest-unveils-25-kw-propane-geothermal-heat-pump-for-indoor-installation",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-17T08:43:54+00:00",
-      "summary": "Spanish heating technology manufacturer Ecoforest has introduced a new water-to-water heat pump using R290 refrigerant, with heating capacities ranging from 3.9 kW to 25 kW. The inverter-driven system reportedly delivers cooling capacities of up to 24.4 kW and domestic hot water temperatures of up to 75 C without auxiliary heating. The post Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Power Electronics"
-      ],
-      "event_id": "62072df9a0d0",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 10,
+      "count": 12,
       "high": 0,
       "top": [
         {
@@ -318,6 +321,21 @@
           "coverage": []
         },
         {
+          "title": "The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence",
+          "url": "https://arxiv.org/abs/2612.28845v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-17T14:52:52+00:00",
+          "summary": "Foundation models (FMs) introduce a paradigm shift from task-specific learning toward reusable representations that can be adapted across tasks, domains, and operating conditions. This survey provides a comprehensive review of the evolution of FMs from cross-domain learning to grid-native intelligence. The first part establishes the technical foundations of modern FMs, covering input representations, embeddings, backbone architectures, pretraining, fine-tuning, and inference-time adaptation. The second part examines their application and specialization in power systems, organizing power- and energy-domain studies into five categories: general language and multimodal FMs, general time-series FMs, energy-domain FMs, grid foundation models, and FM-enabled systems. The reviewed models are analyzed in terms of their architectures, data representations, training strategies, capabilities, and limitations. Drawing on 183 references, including 68 FM-related studies in power and energy systems, ",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "cedb3e054eed",
+          "coverage": []
+        },
+        {
           "title": "Güntner introduces all-in-one fluid cooling system at POWERGEN 2027",
           "url": "https://www.power-eng.com/events/guntner-introduces-all-in-one-fluid-cooling-system-at-powergen-2027",
           "source": "Power Engineering",
@@ -373,15 +391,48 @@
           ],
           "event_id": "74d9605b10eb",
           "coverage": []
+        },
+        {
+          "title": "Decentralized Software-based EMT Stability Enhancement for Power-electronics-rich Microgrids",
+          "url": "https://arxiv.org/abs/2612.28620v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Power Systems",
+          "published": "2026-12-17T13:12:41+00:00",
+          "summary": "This paper presents a module deployed at inverter-based resources (IBRs) to enhance the stability of its host microgrid at the electromagnetic transient (EMT) timescale without communication. Such a module is termed the Stability Enhancement Module (SEM). The proposed SEM is a separate software module that complements existing IBR controllers. It enhances the system-level stability by passivating IBR closed-loop dynamics seen by its host microgrid. This module uses the local IBR state-space model and requires no communication among the IBRs in the microgrid, information about the microgrid network dynamics, or additional power electronic hardware. The effectiveness of the proposed approach is tested in two networked microgrids. Simulations show that instability may occur when two stable microgrids are interconnected. The results further show that the proposed SEM can effectively stabilize the two networked microgrids without communication or additional hardware. The proposed SEM provid",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Power Electronics"
+          ],
+          "event_id": "9547695ed376",
+          "coverage": []
         }
       ],
-      "narrative": "10 distinct power systems developments appeared in this time window. Highest-ranked topics: This could be the most consequential part of BAAJA; New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal; Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "12 distinct power systems developments appeared in this time window. Highest-ranked topics: This could be the most consequential part of BAAJA; New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal; Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 29,
+      "count": 27,
       "high": 0,
       "top": [
+        {
+          "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
+          "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance agency commits AUD 670 million to renewables appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "92af998862bb",
+          "coverage": []
+        },
         {
           "title": "UK unveils 10-year plan to decouple electricity prices from gas costs",
           "url": "https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs",
@@ -399,28 +450,12 @@
           "coverage": []
         },
         {
-          "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
-          "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
-          "source": "Renewable Energy World",
+          "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
+          "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
+          "source": "CleanTechnica",
           "category": "Renewable Energy",
-          "published": "2026-12-17T15:37:00+00:00",
-          "summary": "The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "a4386d4aa1f3",
-          "coverage": []
-        },
-        {
-          "title": "Canada funds AI charging, grid codes and community solar projects",
-          "url": "https://www.pv-magazine.com/2026/12/17/canada-funds-ai-charging-grid-codes-and-community-solar-projects",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-17T15:30:00+00:00",
-          "summary": "Canada's federal government says four projects will share nearly CAD 5 million ($3.45 million) to modernize the grid, including AI-managed EV charging in Ontario and a community-owned solar pilot in British Columbia. The post Canada funds AI charging, grid codes and community solar projects appeared first on pv magazine Global .",
+          "published": "2026-12-18T00:07:20+00:00",
+          "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans for Energy Innovation (CTEI),   ... [continued] The post New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy appeared first on CleanTechnica .",
           "score": 10,
           "priority": "Worth watching",
           "interests": [
@@ -428,11 +463,28 @@
             "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "492a94ac6010",
+          "event_id": "099d714c547b",
           "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
+          "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance agency commits AUD 670 million to renewables appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "92af998862bb",
+          "coverage": []
+        },
         {
           "title": "UK unveils 10-year plan to decouple electricity prices from gas costs",
           "url": "https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs",
@@ -447,6 +499,23 @@
             "Renewable Energy"
           ],
           "event_id": "d5182c3bf08f",
+          "coverage": []
+        },
+        {
+          "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
+          "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T00:07:20+00:00",
+          "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans for Energy Innovation (CTEI),   ... [continued] The post New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy appeared first on CleanTechnica .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "099d714c547b",
           "coverage": []
         },
         {
@@ -544,84 +613,49 @@
           "coverage": []
         },
         {
-          "title": "Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation",
-          "url": "https://www.pv-magazine.com/2026/12/17/ecoforest-unveils-25-kw-propane-geothermal-heat-pump-for-indoor-installation",
+          "title": "Scaling up offshore PV: French companies SolarinBlue and Offsolar merge operations",
+          "url": "https://www.pv-magazine.com/2026/12/18/scaling-up-offshore-pv-french-companies-solarinblue-and-offsolar-merge-operations",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-17T08:43:54+00:00",
-          "summary": "Spanish heating technology manufacturer Ecoforest has introduced a new water-to-water heat pump using R290 refrigerant, with heating capacities ranging from 3.9 kW to 25 kW. The inverter-driven system reportedly delivers cooling capacities of up to 24.4 kW and domestic hot water temperatures of up to 75 C without auxiliary heating. The post Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Power Electronics"
-          ],
-          "event_id": "62072df9a0d0",
-          "coverage": []
-        },
-        {
-          "title": "Solar takes off at Glasgow Airport",
-          "url": "https://www.pv-magazine.com/2026/12/17/solar-takes-off-at-glasgow-airport",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-17T08:53:02+00:00",
-          "summary": "Glasgow Airport in Scotland has completed a 10 MW solar installation expected to cover up to 25% of its electricity demand. The project was delivered under a power purchase agreement (PPA), with no upfront capital investment required from the airport. The post Solar takes off at Glasgow Airport appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-18T07:58:08+00:00",
+          "summary": "French offshore solar developers SolarinBlue and Offsolar are merging their operations to scale up floating PV deployment in France and international markets. The combined entity will operate under the SolarinBlue name, bringing together projects in ports, lagoons and coastal areas. The post Scaling up offshore PV: French companies SolarinBlue and Offsolar merge operations appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "6c46ab1a13e7",
+          "event_id": "e95f4caeb2ad",
           "coverage": []
         },
         {
-          "title": "Japanese utility enters battery retrofit market for curtailed solar",
-          "url": "https://www.pv-magazine.com/2026/12/17/japanese-utility-enters-battery-retrofit-market-for-curtailed-solar",
+          "title": "Statkraft approves 400 MW/1.6 GWh battery in Chile",
+          "url": "https://www.pv-magazine.com/2026/12/18/statkraft-approves-400-mw-1-6-gwh-battery-in-chile",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "Kyushu Electric Power says it will help solar plant owners on feed-in tariffs (FIT) to switch to Japan's feed-in premium (FIP) scheme and add batteries. It is entering a market that independent developers have been building as regional curtailment rises. The post Japanese utility enters battery retrofit market for curtailed solar appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "c671d5747fcd",
-          "coverage": []
-        },
-        {
-          "title": "Japan offers 50% subsidies for solar panel recycling projects",
-          "url": "https://www.pv-magazine.com/2026/12/17/japan-offers-50-subsidies-for-solar-panel-recycling-projects",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-17T07:08:49+00:00",
-          "summary": "Japan's Ministry of the Environment has opened a third funding round for recycling technologies covering solar panels, batteries and wind power equipment. The initiative complements legislation enacted earlier this year to strengthen the country's photovoltaic waste management framework. The post Japan offers 50% subsidies for solar panel recycling projects appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-18T07:30:00+00:00",
+          "summary": "Norwegian energy company Statkraft has approved a $300 million investment in a 400 MW/1.6 GWh battery energy storage system (BESS) paired with 116 MW of solar PV in Chile's Antofagasta region, with commercial operations scheduled for 2029. The post Statkraft approves 400 MW/1.6 GWh battery in Chile appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "e608b92f2502",
+          "event_id": "4170eff5b141",
           "coverage": []
         },
         {
-          "title": "EPFL researchers push perovskite solar cell stability to new heights",
-          "url": "https://www.pv-magazine.com/2026/12/17/epfl-researchers-push-perovskite-solar-cell-stability-to-new-heights",
+          "title": "French solar groups challenge plans to terminate legacy contracts",
+          "url": "https://www.pv-magazine.com/2026/12/18/french-solar-groups-challenge-plans-to-terminate-legacy-contracts",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-17T06:44:04+00:00",
-          "summary": "Swiss scientists have developed a crystallization strategy using octafluoronaphthalene to produce phase-pure FAPbI₃ absorbers with reduced structural strain. The resulting devices retained approximately 97% of their initial efficiency after more than 2,400 hours of operation at 85 C under maximum power point tracking. The post EPFL researchers push perovskite solar cell stability to new heights appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-18T07:00:00+00:00",
+          "summary": "French solar industry groups are preparing legal action against plans to end long-standing solar contracts, while a separate industry initiative has identified more than 1,600 affected projects. The post French solar groups challenge plans to terminate legacy contracts appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Research"
+            "Renewable Energy"
           ],
-          "event_id": "b569984aabd3",
+          "event_id": "d633c1acb222",
           "coverage": []
         },
         {
@@ -638,38 +672,6 @@
             "Energy Storage"
           ],
           "event_id": "91ec10d486d8",
-          "coverage": []
-        },
-        {
-          "title": "Regulator tightens Brazil distributed solar rules and battery exports",
-          "url": "https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-17T08:45:00+00:00",
-          "summary": "Brazil's electricity regulator has set a June 2027 deadline for regularizing unauthorized expansions of distributed generation systems, while restricting the export of grid-charged battery energy and introducing new grid transparency requirements. The post Regulator tightens Brazil distributed solar rules and battery exports appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "795b72dbe2a3",
-          "coverage": []
-        },
-        {
-          "title": "South Korea extends agrivoltaic farmland permits from 8 to 23 years",
-          "url": "https://www.pv-magazine.com/2026/12/17/south-korea-extends-agrivoltaic-farmland-permits-from-8-to-23-years",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-17T06:16:15+00:00",
-          "summary": "South Korea has amended its farmland regulations to facilitate the development of solar projects alongside agricultural activities. The new rules introduce longer authorization periods, aiming to improve project economics and provide farmers with additional income opportunities. The post South Korea extends agrivoltaic farmland permits from 8 to 23 years appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "3c47d9895b13",
           "coverage": []
         },
         {
@@ -718,51 +720,18 @@
           "coverage": []
         },
         {
-          "title": "German energy transition monitor downgrades renewable power, grid outlook",
-          "url": "https://www.pv-magazine.com/2026/12/17/german-energy-transition-monitor-downgrades-renewable-power-grid-outlook",
+          "title": "China solar module export prices steady despite destocking pressures, upstream weakness",
+          "url": "https://www.pv-magazine.com/2026/12/18/china-solar-module-export-prices-steady-despite-destocking-pressures-upstream-weakness",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-17T07:30:00+00:00",
-          "summary": "Germany's monitoring commission warns that shortages of grid connections, uncertainty over future dispatchable power capacity and stalled hydrogen development threaten the country's energy transition goals. The post German energy transition monitor downgrades renewable power, grid outlook appeared first on pv magazine Global .",
-          "score": 7,
+          "published": "2026-12-18T07:51:03+00:00",
+          "summary": "In a new weekly update for pv magazine , OPIS, a Dow Jones company, provides a quick look at the main price trends in the global PV industry. The post China solar module export prices steady despite destocking pressures, upstream weakness appeared first on pv magazine Global .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "5d348c48aa2a",
-          "coverage": []
-        },
-        {
-          "title": "Italy installs 6.3 GW of solar in first 11 months of 2026",
-          "url": "https://www.pv-magazine.com/2026/12/17/italy-installs-6-3-gw-of-solar-in-first-11-months-of-2026",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-17T06:45:00+00:00",
-          "summary": "Italy added 6.32 GW of solar capacity from January to November 2026, nearly matching the 6.4 GW installed throughout 2025, according to grid operator Terna. The country's cumulative installed solar capacity reached 49.8 GW. The post Italy installs 6.3 GW of solar in first 11 months of 2026 appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "b1d5678e49d8",
-          "coverage": []
-        },
-        {
-          "title": "European Energy plans 600 MW of renewables and storage for Australian data center",
-          "url": "https://www.pv-magazine.com/2026/12/17/european-energy-plans-600-mw-of-renewables-and-storage-for-australian-data-center",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-17T06:00:00+00:00",
-          "summary": "European Energy Australia has signed an exclusivity agreement with data center developer AirTrunk to develop 400 MW of solar and wind generation and 200 MW of battery storage for its MEL3 campus in Victoria, Australia. The post European Energy plans 600 MW of renewables and storage for Australian data center appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "8a5987c0a1bf",
+          "event_id": "188b063ac8fd",
           "coverage": []
         },
         {
@@ -811,34 +780,63 @@
           "coverage": []
         },
         {
-          "title": "Chery’s Trajectory now Beyond Cars Into AI, Robotics, Flying Taxis, Grid Storage",
-          "url": "https://cleantechnica.com/2026/12/16/chery-expands-beyond-cars-into-ai-robotics-flying-taxis-and-grid-storage/",
-          "source": "CleanTechnica",
+          "title": "Sichuan leads Asia’s November irradiance gains after missing out in October",
+          "url": "https://www.pv-magazine.com/2026/12/18/sichuan-leads-asias-november-irradiance-gains-after-missing-out-in-october",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-17T03:12:06+00:00",
-          "summary": "CHERY is extending its technology development beyond passenger vehicles into robotics, autonomous driving, electric aviation and energy infrastructure, using its automotive engineering capabilities to support applications across multiple industries. At its Global Innovation Conference in Wuhu, China, Chery presented CheryMind, a foundation model for physical artificial intelligence, and its independently   ... [continued] The post Chery’s Trajectory now Beyond Cars Into AI, Robotics, Flying Taxis, Grid Storage appeared first on CleanTechnica .",
-          "score": 6,
+          "published": "2026-12-18T08:34:43+00:00",
+          "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that central and northern China recorded irradiance levels well above average last month, with the largest positive anomaly over the Sichuan Basin. The post Sichuan leads Asia’s November irradiance gains after missing out in October appeared first on pv magazine Global .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Energy Storage"
+            "Renewable Energy"
           ],
-          "event_id": "4c93ba3fc56b",
+          "event_id": "4b9a8695db51",
           "coverage": []
         },
         {
-          "title": "Sierra Club Denounces Unlawful Louisiana PSC Approval of Meta Gas Plants",
-          "url": "https://cleantechnica.com/2026/12/16/sierra-club-denounces-unlawful-louisiana-psc-approval-of-meta-gas-plants/",
-          "source": "CleanTechnica",
+          "title": "Silver prices expected to consolidate in early 2027 as solar demand weakens",
+          "url": "https://www.pv-magazine.com/2026/12/18/silver-prices-expected-to-consolidate-in-early-2027-as-solar-demand-weakens",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-17T02:38:57+00:00",
-          "summary": "Entergy’s seven new gas plants, transmission lines, and fuel costs could increase customer prices BATON ROUGE, Louisiana — Today the Louisiana Public Service Commission (PSC) unlawfully approved a massive, polluting, and expensive gas buildout proposed by Entergy to serve one customer: Meta. This decision green-lights the financial structure, construction, and   ... [continued] The post Sierra Club Denounces Unlawful Louisiana PSC Approval of Meta Gas Plants appeared first on CleanTechnica .",
-          "score": 6,
+          "published": "2026-12-18T08:14:08+00:00",
+          "summary": "Silver prices are expected to consolidate in the first half of 2027 before potentially recovering later in the year, as a stronger US dollar, elevated Treasury yields and easing physical market tightness weigh on the precious metal. Meanwhile, declining silver consumption in solar cells could help bring the global silver market back into a small surplus next year. The post Silver prices expected to consolidate in early 2027 as solar demand weakens appeared first on pv magazine Global .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
+            "Renewable Energy"
           ],
-          "event_id": "bc5f6537f5e7",
+          "event_id": "dbf2ab875045",
+          "coverage": []
+        },
+        {
+          "title": "Japanese-Korean consortium offers industrial heat pump for plastic resin drying",
+          "url": "https://www.pv-magazine.com/2026/12/18/japanese-korean-consortium-offers-industrial-heat-pump-for-plastic-resin-drying",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T06:45:22+00:00",
+          "summary": "A consortium of Japanese companies has developed a heat recovery heat pump capable of producing hot air at temperatures of up to 80 C for plastic resin drying. The system reportedly achieves a coefficient of performance of 4.0. Commercial orders are expected to begin in January 2027. The post Japanese-Korean consortium offers industrial heat pump for plastic resin drying appeared first on pv magazine Global .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "85b6bf6b9143",
+          "coverage": []
+        },
+        {
+          "title": "Recovery remains elusive",
+          "url": "https://www.pv-magazine.com/2026/12/18/recovery-remains-elusive",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T05:00:00+00:00",
+          "summary": "Polysilicon prices in China remain stable. OPIS’ China Mono Premium assessment, covering polysilicon used in n-type ingot production, stood at CNY 38.786 ($5.82)/kg, or $0.081/W, on Nov. 10, unchanged for six consecutive weeks. Manufacturers maintained... The post Recovery remains elusive appeared first on pv magazine Global .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "f1751a9feaca",
           "coverage": []
         },
         {
@@ -885,11 +883,11 @@
           "coverage": []
         }
       ],
-      "narrative": "29 distinct renewable energy developments appeared in this time window. Highest-ranked topics: UK unveils 10-year plan to decouple electricity prices from gas costs; Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project; Canada funds AI charging, grid codes and community solar projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "27 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian clean energy finance agency commits AUD 670 million to renewables; UK unveils 10-year plan to decouple electricity prices from gas costs; New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 7,
+      "count": 8,
       "high": 0,
       "top": [
         {
@@ -991,18 +989,36 @@
           "coverage": []
         },
         {
-          "title": "Western Australia picks Preferred Proponent for 500MWh state-supported flow battery",
-          "url": "https://www.energy-storage.news/western-australia-picks-preferred-proponent-for-500mwh-state-supported-flow-battery",
+          "title": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage",
+          "url": "https://www.energy-storage.news/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage",
           "source": "Energy Storage News",
           "category": "Energy Storage",
-          "published": "2026-12-17T05:34:26+00:00",
-          "summary": "The government of Western Australia has selected its Preferred Proponent to develop, own and operate Australia’s largest planned flow battery energy storage project.",
-          "score": 8,
+          "published": "2026-12-18T08:46:07+00:00",
+          "summary": "The convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
+            "Power Systems",
+            "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "8abb12547e61",
+          "event_id": "16b4105ea9cf",
+          "coverage": []
+        },
+        {
+          "title": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh",
+          "url": "https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-18T08:32:32+00:00",
+          "summary": "SECI has invited bids to develop 1,200MW of solar integrated with 1,200MW/4,800MWh of battery storage at Pang in Leh district, Ladakh.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "dda356cf8df9",
           "coverage": []
         },
         {
@@ -1052,7 +1068,47 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Control and Automation",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control",
+          "url": "https://arxiv.org/abs/2612.28455v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-17T11:55:16+00:00",
+          "summary": "Real-time time-optimal control is challenging due to the computational burden of direct time minimization. In autonomous racing, practical alternatives such as Model Predictive Contouring Control (MPCC) have shown strong performance, but their cost tuning remains largely heuristic. In this work, we develop and experimentally validate real-time periodic MPC schemes for time-optimal autonomous racing. Starting from the minimum-time formulation of a complete multi-lap race, we exploit the approximately repetitive behavior of its optimal solution and describe it through a periodic time-optimal control problem. The resulting orbit is then used to define an economic MPC and a tracking MPC whose quadratic cost is tuned to make its feedback law locally first-order equivalent to that of the economic MPC. Simulation and hardware experiments on a miniature autonomous racing platform compare the proposed controllers with MPCC, showing real-time feasibility, competitive lap-time performance, and im",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "38606d58aedc",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control",
+          "url": "https://arxiv.org/abs/2612.28455v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-17T11:55:16+00:00",
+          "summary": "Real-time time-optimal control is challenging due to the computational burden of direct time minimization. In autonomous racing, practical alternatives such as Model Predictive Contouring Control (MPCC) have shown strong performance, but their cost tuning remains largely heuristic. In this work, we develop and experimentally validate real-time periodic MPC schemes for time-optimal autonomous racing. Starting from the minimum-time formulation of a complete multi-lap race, we exploit the approximately repetitive behavior of its optimal solution and describe it through a periodic time-optimal control problem. The resulting orbit is then used to define an economic MPC and a tracking MPC whose quadratic cost is tuned to make its feedback law locally first-order equivalent to that of the economic MPC. Simulation and hardware experiments on a miniature autonomous racing platform compare the proposed controllers with MPCC, showing real-time feasibility, competitive lap-time performance, and im",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "38606d58aedc",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1193,7 +1249,7 @@
     },
     {
       "name": "Electronics",
-      "count": 15,
+      "count": 16,
       "high": 0,
       "top": [
         {
@@ -1360,6 +1416,19 @@
           "coverage": []
         },
         {
+          "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
+          "url": "https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-18T08:45:00+00:00",
+          "summary": "Quantum systems are starting to go from labs to the enterprise, and that's when CIOs start to care. The post IBM, IonQ Make the Case for Enterprise Quantum Computing appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "bc40c1396829",
+          "coverage": []
+        },
+        {
           "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
           "url": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai",
           "source": "EE Times",
@@ -1455,198 +1524,87 @@
           "coverage": []
         }
       ],
-      "narrative": "15 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; De-Risk Electronics Design with Material Characterization; Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "16 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; De-Risk Electronics Design with Material Characterization; Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
-      "count": 9,
+      "count": 1,
       "high": 0,
       "top": [
         {
-          "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
-          "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy",
+          "title": "Chip Industry Week In Review",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-168",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-17T08:06:08+00:00",
-          "summary": "Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history. The post The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y appeared first on Semiconductor Engineering .",
+          "published": "2026-12-18T08:01:34+00:00",
+          "summary": "IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; soaring memory demand; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "8d242075d570",
-          "coverage": []
-        },
-        {
-          "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges",
-          "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-17T08:01:31+00:00",
-          "summary": "Finer features, simpler patterning, and new design possibilities could reshape the AI chip race, but bringing them into high-volume manufacturing will require changes across the semiconductor ecosystem. The post High-NA EUV: The Next Generation Of AI Chipmaking Emerges appeared first on Semiconductor Engineering .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "09065c1c02a3",
-          "coverage": []
-        },
-        {
-          "title": "High-NA EUV: Up In Stitches",
-          "url": "https://semiengineering.com/high-na-euv-up-in-stitches",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-17T08:07:26+00:00",
-          "summary": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge. The post High-NA EUV: Up In Stitches appeared first on Semiconductor Engineering .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "8094bd165cb5",
+          "event_id": "f5b3dbe9d078",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
-          "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy",
+          "title": "Chip Industry Week In Review",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-168",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-17T08:06:08+00:00",
-          "summary": "Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history. The post The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y appeared first on Semiconductor Engineering .",
+          "published": "2026-12-18T08:01:34+00:00",
+          "summary": "IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; soaring memory demand; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "8d242075d570",
-          "coverage": []
-        },
-        {
-          "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges",
-          "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-17T08:01:31+00:00",
-          "summary": "Finer features, simpler patterning, and new design possibilities could reshape the AI chip race, but bringing them into high-volume manufacturing will require changes across the semiconductor ecosystem. The post High-NA EUV: The Next Generation Of AI Chipmaking Emerges appeared first on Semiconductor Engineering .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "09065c1c02a3",
-          "coverage": []
-        },
-        {
-          "title": "High-NA EUV: Up In Stitches",
-          "url": "https://semiengineering.com/high-na-euv-up-in-stitches",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-17T08:07:26+00:00",
-          "summary": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge. The post High-NA EUV: Up In Stitches appeared first on Semiconductor Engineering .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "8094bd165cb5",
-          "coverage": []
-        },
-        {
-          "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
-          "url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-17T08:01:54+00:00",
-          "summary": "Combining GPU-accelerated TCAD simulation, AI-driven workflows, and multiscale multiphysics analysis to expand design space exploration, accelerate process development, and co-optimize device and package performance. The post Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems appeared first on Semiconductor Engineering .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "0a5770af348f",
-          "coverage": []
-        },
-        {
-          "title": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance",
-          "url": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-17T08:01:46+00:00",
-          "summary": "The center of gravity has moved from the SoC to the chiplet, and the question now is how to build at industrial scale. The post Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance appeared first on Semiconductor Engineering .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "4c8fc457ddca",
-          "coverage": []
-        },
-        {
-          "title": "TCAD-Aware SPICE Model Extraction With Utmost IV: From Manufacturing to Surrogate Circuit Modeling",
-          "url": "https://semiengineering.com/tcad-aware-spice-model-extraction-with-utmost-iv-from-manufacturing-to-surrogate-circuit-modeling",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-17T08:01:04+00:00",
-          "summary": "TCAD simulation and machine learning accelerate SPICE model extraction, enable pre-silicon PDK development, and support circuit performance optimization and yield analysis. The post TCAD-Aware SPICE Model Extraction With Utmost IV: From Manufacturing to Surrogate Circuit Modeling appeared first on Semiconductor Engineering .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "88171536307c",
-          "coverage": []
-        },
-        {
-          "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
-          "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-17T08:03:18+00:00",
-          "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers AI Data Centers appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "d3d759c347f8",
-          "coverage": []
-        },
-        {
-          "title": "Does Photonics Have a Moore’s Law?",
-          "url": "https://semiengineering.com/does-photonics-have-a-moores-law",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-17T08:02:12+00:00",
-          "summary": "Electronics has scaled feature sizes. What can photonics scale? The post Does Photonics Have a Moore’s Law? appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "b0cad0840926",
-          "coverage": []
-        },
-        {
-          "title": "Leading-Edge Processes For The AI Era",
-          "url": "https://semiengineering.com/leading-edge-processes-for-the-ai-era",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-17T08:01:06+00:00",
-          "summary": "The articles readers shared most in 2026 reveal groundbreaking changes behind sub-2nm devices, optical-electronic integration, copper-copper hybrid bonding, backside power delivery, and more. The post Leading-Edge Processes For The AI Era appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "d172854210b7",
+          "event_id": "f5b3dbe9d078",
           "coverage": []
         }
       ],
-      "narrative": "9 distinct semiconductors developments appeared in this time window. Highest-ranked topics: The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y; High-NA EUV: The Next Generation Of AI Chipmaking Emerges; High-NA EUV: Up In Stitches. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Week In Review. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Research",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model",
+          "url": "https://arxiv.org/abs/2612.28519v1",
+          "source": "arXiv Search: Control",
+          "category": "Research",
+          "published": "2026-12-17T12:18:45+00:00",
+          "summary": "JEPA-based world models have emerged as a promising approach to visual planning by learning environment dynamics in latent space. However, translating predicted dynamics into control actions often relies on computationally expensive online planning, such as Model Predictive Control (MPC), limiting their applicability on resource-constrained platforms. In this work, we propose CoWM, a lightweight action-coherent world model that enables budget-adaptive planning by replacing iterative proposal-distribution optimization with learned action proposal generation and parallel future evaluation. CoWM integrates a flow-matching-based Action Head and an action-conditioned Latent Head within a shared diffusion transformer (DiT), promoting compatibility between generated actions and their predicted futures through shared representations and estimated-action inputs during training. To accommodate varying computational budgets, CoWM introduces a budget-adaptive inference framework with three modes, ",
+          "score": 3,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "a3a3a95d55cc",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model",
+          "url": "https://arxiv.org/abs/2612.28519v1",
+          "source": "arXiv Search: Control",
+          "category": "Research",
+          "published": "2026-12-17T12:18:45+00:00",
+          "summary": "JEPA-based world models have emerged as a promising approach to visual planning by learning environment dynamics in latent space. However, translating predicted dynamics into control actions often relies on computationally expensive online planning, such as Model Predictive Control (MPC), limiting their applicability on resource-constrained platforms. In this work, we propose CoWM, a lightweight action-coherent world model that enables budget-adaptive planning by replacing iterative proposal-distribution optimization with learned action proposal generation and parallel future evaluation. CoWM integrates a flow-matching-based Action Head and an action-conditioned Latent Head within a shared diffusion transformer (DiT), promoting compatibility between generated actions and their predicted futures through shared representations and estimated-action inputs during training. To accommodate varying computational budgets, CoWM introduces a budget-adaptive inference framework with three modes, ",
+          "score": 3,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "a3a3a95d55cc",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct research developments appeared in this time window. Highest-ranked topics: CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1656,7 +1614,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:31.029236+00:00",
+      "last_success": "2026-12-18T08:56:14.766746+00:00",
       "error": ""
     },
     {
@@ -1665,7 +1623,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:42.648211+00:00",
+      "last_success": "2026-12-18T08:56:40.146626+00:00",
       "error": ""
     },
     {
@@ -1674,7 +1632,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:26.621405+00:00",
+      "last_success": "2026-12-18T08:56:10.216362+00:00",
       "error": ""
     },
     {
@@ -1683,7 +1641,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:27.278334+00:00",
+      "last_success": "2026-12-18T08:56:10.915918+00:00",
       "error": ""
     },
     {
@@ -1692,7 +1650,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:27.081249+00:00",
+      "last_success": "2026-12-18T08:56:10.751642+00:00",
       "error": ""
     },
     {
@@ -1701,7 +1659,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:26.159592+00:00",
+      "last_success": "2026-12-18T08:56:09.874525+00:00",
       "error": ""
     },
     {
@@ -1710,7 +1668,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:25.987553+00:00",
+      "last_success": "2026-12-18T08:56:09.657366+00:00",
       "error": ""
     },
     {
@@ -1719,7 +1677,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:30.385850+00:00",
+      "last_success": "2026-12-18T08:56:14.092626+00:00",
       "error": ""
     },
     {
@@ -1728,7 +1686,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:24.466625+00:00",
+      "last_success": "2026-12-18T08:56:08.338407+00:00",
       "error": ""
     },
     {
@@ -1737,7 +1695,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:30.022456+00:00",
+      "last_success": "2026-12-18T08:56:13.761989+00:00",
       "error": ""
     },
     {
@@ -1746,7 +1704,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:29.601390+00:00",
+      "last_success": "2026-12-18T08:56:13.258408+00:00",
       "error": ""
     },
     {
@@ -1755,7 +1713,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:32.232430+00:00",
+      "last_success": "2026-12-18T08:56:15.606820+00:00",
       "error": ""
     },
     {
@@ -1764,7 +1722,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:32.147579+00:00",
+      "last_success": "2026-12-18T08:56:15.491930+00:00",
       "error": ""
     },
     {
@@ -1773,7 +1731,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:26.915974+00:00",
+      "last_success": "2026-12-18T08:56:10.481589+00:00",
       "error": ""
     },
     {
@@ -1782,7 +1740,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:35.916028+00:00",
+      "last_success": "2026-12-18T08:56:33.222780+00:00",
       "error": ""
     },
     {
@@ -1791,7 +1749,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:24.664807+00:00",
+      "last_success": "2026-12-18T08:56:08.515494+00:00",
       "error": ""
     },
     {
@@ -1800,7 +1758,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:32.611801+00:00",
+      "last_success": "2026-12-18T08:56:16.030055+00:00",
       "error": ""
     },
     {
@@ -1809,7 +1767,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:30.385835+00:00",
+      "last_success": "2026-12-18T08:56:14.092617+00:00",
       "error": ""
     },
     {
@@ -1818,7 +1776,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:28.975852+00:00",
+      "last_success": "2026-12-18T08:56:12.675955+00:00",
       "error": ""
     },
     {
@@ -1827,7 +1785,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:25.127233+00:00",
+      "last_success": "2026-12-18T08:56:08.886605+00:00",
       "error": ""
     },
     {
@@ -1836,7 +1794,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:39.266300+00:00",
+      "last_success": "2026-12-18T08:56:36.670124+00:00",
       "error": ""
     },
     {
@@ -1845,7 +1803,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:28.303078+00:00",
+      "last_success": "2026-12-18T08:56:12.040504+00:00",
       "error": ""
     },
     {
@@ -1854,7 +1812,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:25.625917+00:00",
+      "last_success": "2026-12-18T08:56:09.353426+00:00",
       "error": ""
     },
     {
@@ -1863,7 +1821,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:31.789831+00:00",
+      "last_success": "2026-12-18T08:56:15.274860+00:00",
       "error": ""
     },
     {
@@ -1872,7 +1830,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:24.555568+00:00",
+      "last_success": "2026-12-18T08:56:08.419176+00:00",
       "error": ""
     },
     {
@@ -1881,7 +1839,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:25.378871+00:00",
+      "last_success": "2026-12-18T08:56:09.119654+00:00",
       "error": ""
     },
     {
@@ -1890,7 +1848,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:28.697194+00:00",
+      "last_success": "2026-12-18T08:56:12.365775+00:00",
       "error": ""
     },
     {
@@ -1899,7 +1857,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:31.640783+00:00",
+      "last_success": "2026-12-18T08:56:15.161612+00:00",
       "error": ""
     },
     {
@@ -1908,7 +1866,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:30.385013+00:00",
+      "last_success": "2026-12-18T08:56:14.091813+00:00",
       "error": ""
     },
     {
@@ -1917,7 +1875,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:24.949265+00:00",
+      "last_success": "2026-12-18T08:56:08.784192+00:00",
       "error": ""
     },
     {
@@ -1926,7 +1884,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-17T23:18:29.297499+00:00",
+      "last_success": "2026-12-18T08:56:12.955636+00:00",
       "error": ""
     },
     {
@@ -1934,7 +1892,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 41,
+      "failures": 42,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1943,7 +1901,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 14,
+      "failures": 15,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1986,42 +1944,42 @@
   ],
   "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "stories": [
       {
-        "title": "DOE issues emergency orders to keep two more coal plants online over the winter",
-        "url": "https://www.power-eng.com/coal/doe-issues-emergency-orders-to-keep-two-more-coal-plants-online-over-the-winter",
-        "source": "Power Engineering",
-        "category": "Power Systems",
-        "published": "2026-12-16T22:45:19+00:00"
-      },
-      {
-        "title": "First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements",
-        "url": "https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements",
+        "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
+        "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-16T09:38:01+00:00"
+        "published": "2026-12-18T08:00:00+00:00"
+      },
+      {
+        "title": "UK unveils 10-year plan to decouple electricity prices from gas costs",
+        "url": "https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-17T14:48:26+00:00"
+      },
+      {
+        "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
+        "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
+        "source": "CleanTechnica",
+        "category": "Renewable Energy",
+        "published": "2026-12-18T00:07:20+00:00"
       },
       {
         "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
-        "url": "https://www.power-eng.com/renewables/geothermal/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
-        "source": "Power Engineering",
-        "category": "Power Systems",
-        "published": "2026-12-16T22:48:27+00:00"
-      },
-      {
-        "title": "Sunshare unveils 5 kWh batteries for residential PV applications",
-        "url": "https://www.pv-magazine.com/2026/12/16/sunshare-unveils-5-kwh-batteries-for-residential-pv-applications",
-        "source": "pv magazine",
+        "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
+        "source": "Renewable Energy World",
         "category": "Renewable Energy",
-        "published": "2026-12-16T08:36:12+00:00"
+        "published": "2026-12-17T15:37:00+00:00"
       },
       {
-        "title": "As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO",
-        "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890",
-        "source": "Utility Dive",
-        "category": "Power Systems",
-        "published": "2026-12-16T16:21:23+00:00"
+        "title": "TSMC Texas fab confirmed with $22.6 billion investment",
+        "url": "https://www.eenewseurope.com/en/tsmc-texas-fab-confirmed/",
+        "source": "eeNews Europe",
+        "category": "Electronics",
+        "published": "2026-12-17T15:31:27+00:00"
       }
     ]
   }

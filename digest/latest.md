@@ -1,8 +1,8 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-17T23:18:23.999726+00:00  
+**Generated:** 2026-12-18T08:56:07.495116+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 75 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 71 · **High-signal candidates:** 0 · **Sources reporting:** 15
 
 ## Executive brief
 
@@ -10,11 +10,23 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 ## Top stories
 
+### [Australian clean energy finance agency commits AUD 670 million to renewables](https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance
+
 ### [UK unveils 10-year plan to decouple electricity prices from gas costs](https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
 The UK government has proposed reforms to curb windfall profits for gas-fired generators and introduce location-based criteria for renewable energy auctions. The measures aim to reduce wholesale electricity costs, ease grid constraints, and improve market efficiency. The post UK unveils 10-year plan
+
+### [New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy](https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/)
+
+**Renewable Energy · Worth watching · Score 10 · CleanTechnica**
+
+AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans
 
 ### [Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project](https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project)
 
@@ -58,21 +70,9 @@ The US energy storage market deployed the most gigawatts in a quarter so far in 
 
 New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will become a problem. But is the Irish market sufficiently equipped? More storage and e
 
-### [Solar drives generation record for UK renewables](https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables)
+## Power Systems — 12 distinct findings, 0 high-signal
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Solar accounts for more than 80% of annual renewables capacity additions. Deployment and generation statistics reveal increased role solar plays in UK electricity system, accounting for 12.3% of total generation from July to September. The post Solar drives generation record for UK renewables appear
-
-### [Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation](https://www.pv-magazine.com/2026/12/17/ecoforest-unveils-25-kw-propane-geothermal-heat-pump-for-indoor-installation)
-
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Spanish heating technology manufacturer Ecoforest has introduced a new water-to-water heat pump using R290 refrigerant, with heating capacities ranging from 3.9 kW to 25 kW. The inverter-driven system reportedly delivers cooling capacities of up to 24.4 kW and domestic hot water temperatures of up t
-
-## Power Systems — 10 distinct findings, 0 high-signal
-
-10 distinct power systems developments appeared in this time window. Highest-ranked topics: This could be the most consequential part of BAAJA; New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal; Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+12 distinct power systems developments appeared in this time window. Highest-ranked topics: This could be the most consequential part of BAAJA; New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal; Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [This could be the most consequential part of BAAJA](https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834)
 
@@ -92,9 +92,15 @@ The New Jersey Board of Public Utilities (BPU) announced five energy storage pro
 
 Grid Strategies, a consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and Federal Energy Regulatory Commission (FERC) and state regulatory policy, has officially joined energy performance group Enverus. The companies will combine Grid Strategies’ sc
 
-## Renewable Energy — 29 distinct findings, 0 high-signal
+## Renewable Energy — 27 distinct findings, 0 high-signal
 
-29 distinct renewable energy developments appeared in this time window. Highest-ranked topics: UK unveils 10-year plan to decouple electricity prices from gas costs; Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project; Canada funds AI charging, grid codes and community solar projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+27 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Australian clean energy finance agency commits AUD 670 million to renewables; UK unveils 10-year plan to decouple electricity prices from gas costs; New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Australian clean energy finance agency commits AUD 670 million to renewables](https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance
 
 ### [UK unveils 10-year plan to decouple electricity prices from gas costs](https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs)
 
@@ -102,21 +108,15 @@ Grid Strategies, a consultancy in transmission planning, interconnection, load g
 
 The UK government has proposed reforms to curb windfall profits for gas-fired generators and introduce location-based criteria for renewable energy auctions. The measures aim to reduce wholesale electricity costs, ease grid constraints, and improve market efficiency. The post UK unveils 10-year plan
 
-### [Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project](https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project)
+### [New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy](https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/)
 
-**Renewable Energy · Worth watching · Score 10 · Renewable Energy World**
+**Renewable Energy · Worth watching · Score 10 · CleanTechnica**
 
-The U.S. Department of Energy's Office of Energy Dominance Financing has committed up to $4.3 billion for Fervo Energy’s Project Cape Expansion in Utah, aiming for one gigawatt of geothermal capacity.
+AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans
 
-### [Canada funds AI charging, grid codes and community solar projects](https://www.pv-magazine.com/2026/12/17/canada-funds-ai-charging-grid-codes-and-community-solar-projects)
+## Energy Storage — 8 distinct findings, 0 high-signal
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Canada's federal government says four projects will share nearly CAD 5 million ($3.45 million) to modernize the grid, including AI-managed EV charging in Ontario and a community-owned solar pilot in British Columbia. The post Canada funds AI charging, grid codes and community solar projects appeared
-
-## Energy Storage — 7 distinct findings, 0 high-signal
-
-7 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct energy storage developments appeared in this time window. Highest-ranked topics: US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031; Developer Arevon raises US$566 million for in-construction California BESS project; Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031](https://www.energy-storage.news/us-energy-storage-sector-has-another-record-breaking-quarter-10-annual-growth-forecast-through-2031)
 
@@ -135,6 +135,16 @@ Renewables, energy storage and hybrid project developer Arevon has closed financ
 **Energy Storage · Other developments · Score 8 · Energy Storage News**
 
 Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).
+
+## Control and Automation — 1 distinct findings, 0 high-signal
+
+1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control](https://arxiv.org/abs/2612.28455v1)
+
+**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+
+Real-time time-optimal control is challenging due to the computational burden of direct time minimization. In autonomous racing, practical alternatives such as Model Predictive Contouring Control (MPCC) have shown strong performance, but their cost tuning remains largely heuristic. In this work, we 
 
 ## Power Electronics — 5 distinct findings, 0 high-signal
 
@@ -158,9 +168,9 @@ PCIM India 2026 exhibitors showed high-voltage IGBT modules and gate drivers for
 
 Navitas CMO Llew Vaughan-Edmunds discusses Navitas 2.0, the Claros IVR acquisition, and the grid-to-xPU power roadmap. The post Electronica 2026: Navitas on Claros IVRs and the 6-V-to-Core Path appeared first on Power Electronics News .
 
-## Electronics — 15 distinct findings, 0 high-signal
+## Electronics — 16 distinct findings, 0 high-signal
 
-15 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; De-Risk Electronics Design with Material Characterization; Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+16 distinct electronics developments appeared in this time window. Highest-ranked topics: TSMC Texas fab confirmed with $22.6 billion investment; De-Risk Electronics Design with Material Characterization; Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [TSMC Texas fab confirmed with $22.6 billion investment](https://www.eenewseurope.com/en/tsmc-texas-fab-confirmed/)
 
@@ -180,27 +190,25 @@ Precise Validation for Your Electronics Design. Discover how material characteri
 
 Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .
 
-## Semiconductors — 9 distinct findings, 0 high-signal
+## Semiconductors — 1 distinct findings, 0 high-signal
 
-9 distinct semiconductors developments appeared in this time window. Highest-ranked topics: The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y; High-NA EUV: The Next Generation Of AI Chipmaking Emerges; High-NA EUV: Up In Stitches. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Week In Review. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y](https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history. The post The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y appeared first on Semiconductor Engineering .
-
-### [High-NA EUV: The Next Generation Of AI Chipmaking Emerges](https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges)
+### [Chip Industry Week In Review](https://semiengineering.com/chip-industry-week-in-review-168)
 
 **Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-Finer features, simpler patterning, and new design possibilities could reshape the AI chip race, but bringing them into high-volume manufacturing will require changes across the semiconductor ecosystem. The post High-NA EUV: The Next Generation Of AI Chipmaking Emerges appeared first on Semiconducto
+IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; soaring memory demand; RISC-V goes global. The post Chip Industry Week In Review appeared first on S
 
-### [High-NA EUV: Up In Stitches](https://semiengineering.com/high-na-euv-up-in-stitches)
+## Research — 1 distinct findings, 0 high-signal
 
-**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
+1 distinct research developments appeared in this time window. Highest-ranked topics: CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge. The post High-NA EUV: Up In Stitches appeared first on Semiconductor Engineering .
+### [CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model](https://arxiv.org/abs/2612.28519v1)
+
+**Research · Other developments · Score 3 · arXiv Search: Control**
+
+JEPA-based world models have emerged as a promising approach to visual planning by learning environment dynamics in latent space. However, translating predicted dynamics into control actions often relies on computationally expensive online planning, such as Model Predictive Control (MPC), limiting t
 
 ---
 
