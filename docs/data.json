@@ -1,18 +1,51 @@
 {
-  "generated": "2026-12-18T23:18:08.891301+00:00",
+  "generated": "2026-12-19T08:44:09.503953+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-17T23:18:08.891301+00:00",
+  "window_start": "2026-12-18T08:44:09.503953+00:00",
   "stats": {
-    "events": 60,
+    "events": 57,
     "high": 0,
     "sources_reporting": 14,
     "categories": 6,
-    "records_inserted": 13,
+    "records_inserted": 17,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+      "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-19T06:30:00+00:00",
+      "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appeared first on pv magazine Global .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Semiconductors"
+      ],
+      "event_id": "097c0aee3b00",
+      "coverage": []
+    },
+    {
+      "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+      "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T23:39:30+00:00",
+      "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more The post BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory) appeared first on Semiconductor Engineering .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "3c5e9f44f5ec",
+      "coverage": []
+    },
     {
       "title": "Japan funds perovskite control and battery inspection startup studies",
       "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies",
@@ -31,20 +64,37 @@
       "coverage": []
     },
     {
-      "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
-      "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance agency commits AUD 670 million to renewables appeared first on pv magazine Global .",
-      "score": 11,
+      "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
+      "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+      "source": "Power Electronics News",
+      "category": "Power Electronics",
+      "published": "2026-12-19T03:06:58+00:00",
+      "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
+      "score": 10,
       "priority": "Worth watching",
       "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
+        "Energy Storage",
+        "Power Electronics",
+        "Electronics"
       ],
-      "event_id": "92af998862bb",
+      "event_id": "41f81e07ece2",
+      "coverage": []
+    },
+    {
+      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+      "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T23:20:02+00:00",
+      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more The post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron) appeared first on Semiconductor Engineering .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Electronics",
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "b27d21294310",
       "coverage": []
     },
     {
@@ -80,20 +130,18 @@
       "coverage": []
     },
     {
-      "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
-      "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
-      "source": "CleanTechnica",
-      "category": "Renewable Energy",
-      "published": "2026-12-18T00:07:20+00:00",
-      "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans for Energy Innovation (CTEI),   ... [continued] The post New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy appeared first on CleanTechnica .",
-      "score": 10,
-      "priority": "Worth watching",
+      "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
+      "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-18T23:57:07+00:00",
+      "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also known as BAAJA or simply “the permitting bill,” addresses some of the biggest barriers to getting more […] The post Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment appeared first on POWER Magazine .",
+      "score": 9,
+      "priority": "Other developments",
       "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
+        "Power Systems"
       ],
-      "event_id": "099d714c547b",
+      "event_id": "920367dc3ebb",
       "coverage": []
     },
     {
@@ -126,61 +174,29 @@
       ],
       "event_id": "a6fbd1582097",
       "coverage": []
-    },
-    {
-      "title": "Chip Industry Week In Review",
-      "url": "https://semiengineering.com/chip-industry-week-in-review-168",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-18T08:01:34+00:00",
-      "summary": "IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; soaring memory demand; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Semiconductors"
-      ],
-      "event_id": "f5b3dbe9d078",
-      "coverage": []
-    },
-    {
-      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
-      "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-18T22:53:25+00:00",
-      "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a... » read more The post Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT) appeared first on Semiconductor Engineering .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Research"
-      ],
-      "event_id": "5b20a087f713",
-      "coverage": []
-    },
-    {
-      "title": "Are home batteries the answer to grid strain? — This Week in Cleantech",
-      "url": "https://www.renewableenergyworld.com/energy-storage/battery/are-home-batteries-the-answer-to-grid-strain-this-week-in-cleantech",
-      "source": "Renewable Energy World",
-      "category": "Renewable Energy",
-      "published": "2026-12-18T18:10:06+00:00",
-      "summary": "On this episode of the This Week in Cleantech podcast, Chris Bentley from NPR discusses Ann Arbor nonprofit Sustainable Energy Utility's plans to install free solar and backup batteries on 72 homes in a neighborhood with frequent outages.",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "ff5e317650cf",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 7,
+      "count": 8,
       "high": 0,
       "top": [
+        {
+          "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
+          "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-18T23:57:07+00:00",
+          "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also known as BAAJA or simply “the permitting bill,” addresses some of the biggest barriers to getting more […] The post Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "920367dc3ebb",
+          "coverage": []
+        },
         {
           "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
           "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319",
@@ -211,22 +227,24 @@
           ],
           "event_id": "db3b23ddd306",
           "coverage": []
-        },
-        {
-          "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
-          "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-18T15:13:01+00:00",
-          "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "7d5ad1008329",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
+          "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-18T23:57:07+00:00",
+          "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also known as BAAJA or simply “the permitting bill,” addresses some of the biggest barriers to getting more […] The post Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "920367dc3ebb",
+          "coverage": []
+        },
         {
           "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
           "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319",
@@ -324,13 +342,29 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct power systems developments appeared in this time window. Highest-ranked topics: New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy; Construction begins on large gas plant with carbon capture, possibly a first in the US. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 31,
+      "count": 25,
       "high": 0,
       "top": [
+        {
+          "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+          "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T06:30:00+00:00",
+          "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors"
+          ],
+          "event_id": "097c0aee3b00",
+          "coverage": []
+        },
         {
           "title": "Japan funds perovskite control and battery inspection startup studies",
           "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies",
@@ -349,42 +383,39 @@
           "coverage": []
         },
         {
-          "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
-          "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
+          "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
+          "url": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance agency commits AUD 670 million to renewables appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
+          "published": "2026-12-19T08:00:00+00:00",
+          "summary": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in Ireland thanks to funded PPA model appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
+            "Renewable Energy"
           ],
-          "event_id": "92af998862bb",
-          "coverage": []
-        },
-        {
-          "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
-          "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T00:07:20+00:00",
-          "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans for Energy Innovation (CTEI),   ... [continued] The post New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy appeared first on CleanTechnica .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "099d714c547b",
+          "event_id": "71f1201c52e4",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+          "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T06:30:00+00:00",
+          "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors"
+          ],
+          "event_id": "097c0aee3b00",
+          "coverage": []
+        },
+        {
           "title": "Japan funds perovskite control and battery inspection startup studies",
           "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies",
           "source": "pv magazine",
@@ -402,37 +433,18 @@
           "coverage": []
         },
         {
-          "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
-          "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
+          "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
+          "url": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS). The post Australian clean energy finance agency commits AUD 670 million to renewables appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
+          "published": "2026-12-19T08:00:00+00:00",
+          "summary": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in Ireland thanks to funded PPA model appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
+            "Renewable Energy"
           ],
-          "event_id": "92af998862bb",
-          "coverage": []
-        },
-        {
-          "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
-          "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T00:07:20+00:00",
-          "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans for Energy Innovation (CTEI),   ... [continued] The post New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy appeared first on CleanTechnica .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "099d714c547b",
+          "event_id": "71f1201c52e4",
           "coverage": []
         },
         {
@@ -616,52 +628,6 @@
           "coverage": []
         },
         {
-          "title": "Scaling up offshore PV: French companies SolarinBlue and Offsolar merge operations",
-          "url": "https://www.pv-magazine.com/2026/12/18/scaling-up-offshore-pv-french-companies-solarinblue-and-offsolar-merge-operations",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T07:58:08+00:00",
-          "summary": "French offshore solar developers SolarinBlue and Offsolar are merging their operations to scale up floating PV deployment in France and international markets. The combined entity will operate under the SolarinBlue name, bringing together projects in ports, lagoons and coastal areas. The post Scaling up offshore PV: French companies SolarinBlue and Offsolar merge operations appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "e95f4caeb2ad",
-          "coverage": []
-        },
-        {
-          "title": "Statkraft approves 400 MW/1.6 GWh battery in Chile",
-          "url": "https://www.pv-magazine.com/2026/12/18/statkraft-approves-400-mw-1-6-gwh-battery-in-chile",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T07:30:00+00:00",
-          "summary": "Norwegian energy company Statkraft has approved a $300 million investment in a 400 MW/1.6 GWh battery energy storage system (BESS) paired with 116 MW of solar PV in Chile's Antofagasta region, with commercial operations scheduled for 2029. The post Statkraft approves 400 MW/1.6 GWh battery in Chile appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "4170eff5b141",
-          "coverage": []
-        },
-        {
-          "title": "French solar groups challenge plans to terminate legacy contracts",
-          "url": "https://www.pv-magazine.com/2026/12/18/french-solar-groups-challenge-plans-to-terminate-legacy-contracts",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T07:00:00+00:00",
-          "summary": "French solar industry groups are preparing legal action against plans to end long-standing solar contracts, while a separate industry initiative has identified more than 1,600 affected projects. The post French solar groups challenge plans to terminate legacy contracts appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "d633c1acb222",
-          "coverage": []
-        },
-        {
           "title": "German Bundesrat approves 2027 renewables law and grid package",
           "url": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package",
           "source": "pv magazine",
@@ -675,6 +641,36 @@
             "Renewable Energy"
           ],
           "event_id": "5d3c9cd94cd9",
+          "coverage": []
+        },
+        {
+          "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
+          "url": "https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T07:00:00+00:00",
+          "summary": "MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels. The post Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "0738343ad8ad",
+          "coverage": []
+        },
+        {
+          "title": "Storage takes center stage in Italy",
+          "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T05:00:00+00:00",
+          "summary": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced negative prices at the national level, partly due to its slower pace of renewable energy deployment. The post Storage takes center stage in Italy appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "fd6e8f977319",
           "coverage": []
         },
         {
@@ -739,21 +735,6 @@
           "coverage": []
         },
         {
-          "title": "China solar module export prices steady despite destocking pressures, upstream weakness",
-          "url": "https://www.pv-magazine.com/2026/12/18/china-solar-module-export-prices-steady-despite-destocking-pressures-upstream-weakness",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T07:51:03+00:00",
-          "summary": "In a new weekly update for pv magazine , OPIS, a Dow Jones company, provides a quick look at the main price trends in the global PV industry. The post China solar module export prices steady despite destocking pressures, upstream weakness appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "188b063ac8fd",
-          "coverage": []
-        },
-        {
           "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
           "url": "https://www.pv-tech.org/manufacturing-roundup-midsummer-solarmax-tongwei-mission-solar/",
           "source": "PV Tech",
@@ -784,66 +765,6 @@
           "coverage": []
         },
         {
-          "title": "Sichuan leads Asia’s November irradiance gains after missing out in October",
-          "url": "https://www.pv-magazine.com/2026/12/18/sichuan-leads-asias-november-irradiance-gains-after-missing-out-in-october",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T08:34:43+00:00",
-          "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that central and northern China recorded irradiance levels well above average last month, with the largest positive anomaly over the Sichuan Basin. The post Sichuan leads Asia’s November irradiance gains after missing out in October appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "4b9a8695db51",
-          "coverage": []
-        },
-        {
-          "title": "Silver prices expected to consolidate in early 2027 as solar demand weakens",
-          "url": "https://www.pv-magazine.com/2026/12/18/silver-prices-expected-to-consolidate-in-early-2027-as-solar-demand-weakens",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T08:14:08+00:00",
-          "summary": "Silver prices are expected to consolidate in the first half of 2027 before potentially recovering later in the year, as a stronger US dollar, elevated Treasury yields and easing physical market tightness weigh on the precious metal. Meanwhile, declining silver consumption in solar cells could help bring the global silver market back into a small surplus next year. The post Silver prices expected to consolidate in early 2027 as solar demand weakens appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "dbf2ab875045",
-          "coverage": []
-        },
-        {
-          "title": "Japanese-Korean consortium offers industrial heat pump for plastic resin drying",
-          "url": "https://www.pv-magazine.com/2026/12/18/japanese-korean-consortium-offers-industrial-heat-pump-for-plastic-resin-drying",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T06:45:22+00:00",
-          "summary": "A consortium of Japanese companies has developed a heat recovery heat pump capable of producing hot air at temperatures of up to 80 C for plastic resin drying. The system reportedly achieves a coefficient of performance of 4.0. Commercial orders are expected to begin in January 2027. The post Japanese-Korean consortium offers industrial heat pump for plastic resin drying appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "85b6bf6b9143",
-          "coverage": []
-        },
-        {
-          "title": "Recovery remains elusive",
-          "url": "https://www.pv-magazine.com/2026/12/18/recovery-remains-elusive",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T05:00:00+00:00",
-          "summary": "Polysilicon prices in China remain stable. OPIS’ China Mono Premium assessment, covering polysilicon used in n-type ingot production, stood at CNY 38.786 ($5.82)/kg, or $0.081/W, on Nov. 10, unchanged for six consecutive weeks. Manufacturers maintained... The post Recovery remains elusive appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "f1751a9feaca",
-          "coverage": []
-        },
-        {
           "title": "Data centers, distributed energy, cyberattacks, and more: Here’s what the energy industry is expecting in 2027",
           "url": "https://www.renewableenergyworld.com/power-grid/data-centers-distributed-energy-cyberattacks-and-more-heres-what-the-energy-industry-is-expecting-in-2027",
           "source": "Renewable Energy World",
@@ -870,11 +791,11 @@
           "coverage": []
         }
       ],
-      "narrative": "31 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Japan funds perovskite control and battery inspection startup studies; Australian clean energy finance agency commits AUD 670 million to renewables; New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Celloraa Energy plans $325 million solar manufacturing investment in India; Japan funds perovskite control and battery inspection startup studies; 6 MW rooftop PV goes live in Ireland thanks to funded PPA model. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 4,
+      "count": 3,
       "high": 0,
       "top": [
         {
@@ -906,71 +827,6 @@
             "Energy Storage"
           ],
           "event_id": "b28dd5210a5a",
-          "coverage": []
-        },
-        {
-          "title": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh",
-          "url": "https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-18T08:32:32+00:00",
-          "summary": "SECI has invited bids to develop 1,200MW of solar integrated with 1,200MW/4,800MWh of battery storage at Pang in Leh district, Ladakh.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "dda356cf8df9",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says",
-          "url": "https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-18T10:03:27+00:00",
-          "summary": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "40a641acf035",
-          "coverage": []
-        },
-        {
-          "title": "EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline",
-          "url": "https://www.energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-18T09:54:17+00:00",
-          "summary": "A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "b28dd5210a5a",
-          "coverage": []
-        },
-        {
-          "title": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh",
-          "url": "https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-18T08:32:32+00:00",
-          "summary": "SECI has invited bids to develop 1,200MW of solar integrated with 1,200MW/4,800MWh of battery storage at Pang in Leh district, Ladakh.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "dda356cf8df9",
           "coverage": []
         },
         {
@@ -989,13 +845,78 @@
           "coverage": []
         }
       ],
-      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says; EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline; Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "items": [
+        {
+          "title": "Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says",
+          "url": "https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-18T10:03:27+00:00",
+          "summary": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "40a641acf035",
+          "coverage": []
+        },
+        {
+          "title": "EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline",
+          "url": "https://www.energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-18T09:54:17+00:00",
+          "summary": "A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "b28dd5210a5a",
+          "coverage": []
+        },
+        {
+          "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
+          "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-18T12:36:36+00:00",
+          "summary": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "ea39c23fd246",
+          "coverage": []
+        }
+      ],
+      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says; EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline; Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
-      "count": 3,
+      "count": 4,
       "high": 0,
       "top": [
+        {
+          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
+          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-19T03:06:58+00:00",
+          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage",
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "41f81e07ece2",
+          "coverage": []
+        },
         {
           "title": "STMicroelectronics Launches ST Lumiere Optical Platform",
           "url": "https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform",
@@ -1027,26 +948,28 @@
             "Semiconductors"
           ],
           "event_id": "a7e2bb5bf669",
-          "coverage": []
-        },
-        {
-          "title": "Power Integrations Introduces Compact Gate Driver for Railway Systems",
-          "url": "https://www.powerelectronicsnews.com/power-integrations-introduces-compact-gate-driver-for-railway-systems",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-18T11:00:00+00:00",
-          "summary": "The new EN50155-qualified 1SP0330V2M1R gate driver drives 4.5 kV and 6.5 kV IGBTs in railway inverter systems. The post Power Integrations Introduces Compact Gate Driver for Railway Systems appeared first on Power Electronics News .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "a2e46d9812c2",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
+          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-19T03:06:58+00:00",
+          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage",
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "41f81e07ece2",
+          "coverage": []
+        },
+        {
           "title": "STMicroelectronics Launches ST Lumiere Optical Platform",
           "url": "https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform",
           "source": "Power Electronics News",
@@ -1095,11 +1018,11 @@
           "coverage": []
         }
       ],
-      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: STMicroelectronics Launches ST Lumiere Optical Platform; Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility; Power Integrations Introduces Compact Gate Driver for Railway Systems. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights; STMicroelectronics Launches ST Lumiere Optical Platform; Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 10,
+      "count": 11,
       "high": 0,
       "top": [
         {
@@ -1236,6 +1159,19 @@
           "coverage": []
         },
         {
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-19T01:00:00+00:00",
+          "summary": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "dcbb5c4af5f2",
+          "coverage": []
+        },
+        {
           "title": "The FCC Is flipping the DC inverter supply chain",
           "url": "https://www.edn.com/the-fcc-is-flipping-the-dc-inverter-supply-chain",
           "source": "EDN",
@@ -1292,13 +1228,47 @@
           "coverage": []
         }
       ],
-      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: Micron and Wolfspeed strike $600m SiC deal for AI packaging; The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Micron and Wolfspeed strike $600m SiC deal for AI packaging; The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
-      "count": 5,
+      "count": 6,
       "high": 0,
       "top": [
+        {
+          "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+          "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T23:39:30+00:00",
+          "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more The post BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory) appeared first on Semiconductor Engineering .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "3c5e9f44f5ec",
+          "coverage": []
+        },
+        {
+          "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+          "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T23:20:02+00:00",
+          "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more The post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "b27d21294310",
+          "coverage": []
+        },
         {
           "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
           "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf",
@@ -1313,42 +1283,45 @@
             "Research"
           ],
           "event_id": "baa948650c5d",
-          "coverage": []
-        },
-        {
-          "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
-          "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-18T22:37:50+00:00",
-          "summary": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and distributed Bragg gratings to achieve ultra-low crosstalk without compromising insertion loss.” Find the technical paper here. Mason, S., Ahn,... » read more The post Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford) appeared first on Semiconductor Engineering .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Research"
-          ],
-          "event_id": "1ef6e52a75f3",
-          "coverage": []
-        },
-        {
-          "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
-          "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-18T21:49:00+00:00",
-          "summary": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "a6fbd1582097",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+          "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T23:39:30+00:00",
+          "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more The post BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory) appeared first on Semiconductor Engineering .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "3c5e9f44f5ec",
+          "coverage": []
+        },
+        {
+          "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+          "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T23:20:02+00:00",
+          "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more The post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "b27d21294310",
+          "coverage": []
+        },
+        {
           "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
           "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf",
           "source": "Semiconductor Engineering",
@@ -1393,21 +1366,6 @@
             "Research"
           ],
           "event_id": "a6fbd1582097",
-          "coverage": []
-        },
-        {
-          "title": "Chip Industry Week In Review",
-          "url": "https://semiengineering.com/chip-industry-week-in-review-168",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-18T08:01:34+00:00",
-          "summary": "IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; soaring memory demand; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "f5b3dbe9d078",
           "coverage": []
         },
         {
@@ -1426,7 +1384,7 @@
           "coverage": []
         }
       ],
-      "narrative": "5 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF); Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford); Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct semiconductors developments appeared in this time window. Highest-ranked topics: BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory); Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron); Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1436,7 +1394,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:15.679627+00:00",
+      "last_success": "2026-12-19T08:44:15.398491+00:00",
       "error": ""
     },
     {
@@ -1445,7 +1403,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:26.896862+00:00",
+      "last_success": "2026-12-19T08:44:27.428879+00:00",
       "error": ""
     },
     {
@@ -1454,7 +1412,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:11.357814+00:00",
+      "last_success": "2026-12-19T08:44:11.251110+00:00",
       "error": ""
     },
     {
@@ -1463,7 +1421,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:12.113766+00:00",
+      "last_success": "2026-12-19T08:44:11.769400+00:00",
       "error": ""
     },
     {
@@ -1472,7 +1430,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:11.845468+00:00",
+      "last_success": "2026-12-19T08:44:11.589949+00:00",
       "error": ""
     },
     {
@@ -1481,7 +1439,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:11.057059+00:00",
+      "last_success": "2026-12-19T08:44:11.020300+00:00",
       "error": ""
     },
     {
@@ -1490,7 +1448,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:10.880085+00:00",
+      "last_success": "2026-12-19T08:44:10.814298+00:00",
       "error": ""
     },
     {
@@ -1499,7 +1457,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:15.167213+00:00",
+      "last_success": "2026-12-19T08:44:14.761661+00:00",
       "error": ""
     },
     {
@@ -1508,7 +1466,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:09.206158+00:00",
+      "last_success": "2026-12-19T08:44:09.773958+00:00",
       "error": ""
     },
     {
@@ -1517,7 +1475,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:14.856083+00:00",
+      "last_success": "2026-12-19T08:44:14.467269+00:00",
       "error": ""
     },
     {
@@ -1526,7 +1484,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:14.528705+00:00",
+      "last_success": "2026-12-19T08:44:14.084819+00:00",
       "error": ""
     },
     {
@@ -1535,7 +1493,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:16.475744+00:00",
+      "last_success": "2026-12-19T08:44:16.784590+00:00",
       "error": ""
     },
     {
@@ -1544,7 +1502,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:16.377926+00:00",
+      "last_success": "2026-12-19T08:44:16.698097+00:00",
       "error": ""
     },
     {
@@ -1553,7 +1511,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:11.607009+00:00",
+      "last_success": "2026-12-19T08:44:11.475872+00:00",
       "error": ""
     },
     {
@@ -1562,7 +1520,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:20.177597+00:00",
+      "last_success": "2026-12-19T08:44:20.759089+00:00",
       "error": ""
     },
     {
@@ -1571,7 +1529,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:09.896114+00:00",
+      "last_success": "2026-12-19T08:44:09.939281+00:00",
       "error": ""
     },
     {
@@ -1580,7 +1538,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:16.828518+00:00",
+      "last_success": "2026-12-19T08:44:17.369684+00:00",
       "error": ""
     },
     {
@@ -1589,7 +1547,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:15.167190+00:00",
+      "last_success": "2026-12-19T08:44:14.761643+00:00",
       "error": ""
     },
     {
@@ -1598,7 +1556,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:13.949009+00:00",
+      "last_success": "2026-12-19T08:44:13.571660+00:00",
       "error": ""
     },
     {
@@ -1607,7 +1565,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:10.254184+00:00",
+      "last_success": "2026-12-19T08:44:10.277217+00:00",
       "error": ""
     },
     {
@@ -1616,7 +1574,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:23.463222+00:00",
+      "last_success": "2026-12-19T08:44:24.038041+00:00",
       "error": ""
     },
     {
@@ -1625,7 +1583,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:13.387108+00:00",
+      "last_success": "2026-12-19T08:44:13.059091+00:00",
       "error": ""
     },
     {
@@ -1634,7 +1592,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:10.583201+00:00",
+      "last_success": "2026-12-19T08:44:10.602308+00:00",
       "error": ""
     },
     {
@@ -1643,7 +1601,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:16.095005+00:00",
+      "last_success": "2026-12-19T08:44:16.286856+00:00",
       "error": ""
     },
     {
@@ -1652,7 +1610,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:09.293822+00:00",
+      "last_success": "2026-12-19T08:44:09.844241+00:00",
       "error": ""
     },
     {
@@ -1661,7 +1619,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:10.411072+00:00",
+      "last_success": "2026-12-19T08:44:10.445688+00:00",
       "error": ""
     },
     {
@@ -1670,7 +1628,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:13.658236+00:00",
+      "last_success": "2026-12-19T08:44:13.341197+00:00",
       "error": ""
     },
     {
@@ -1679,7 +1637,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:16.016750+00:00",
+      "last_success": "2026-12-19T08:44:16.195793+00:00",
       "error": ""
     },
     {
@@ -1688,7 +1646,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:15.166284+00:00",
+      "last_success": "2026-12-19T08:44:14.760717+00:00",
       "error": ""
     },
     {
@@ -1697,7 +1655,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:10.181241+00:00",
+      "last_success": "2026-12-19T08:44:10.202520+00:00",
       "error": ""
     },
     {
@@ -1706,7 +1664,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-18T23:18:14.200123+00:00",
+      "last_success": "2026-12-19T08:44:13.826687+00:00",
       "error": ""
     },
     {
@@ -1714,7 +1672,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 45,
+      "failures": 46,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1723,7 +1681,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 18,
+      "failures": 19,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1764,44 +1722,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (4), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (2), Power Electronics (2), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "stories": [
       {
-        "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
-        "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
+        "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+        "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-18T08:00:00+00:00"
+        "published": "2026-12-19T06:30:00+00:00"
       },
       {
-        "title": "UK unveils 10-year plan to decouple electricity prices from gas costs",
-        "url": "https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs",
+        "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+        "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-12-18T23:39:30+00:00"
+      },
+      {
+        "title": "Japan funds perovskite control and battery inspection startup studies",
+        "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-17T14:48:26+00:00"
+        "published": "2026-12-18T10:01:00+00:00"
       },
       {
-        "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
-        "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
-        "source": "CleanTechnica",
-        "category": "Renewable Energy",
-        "published": "2026-12-18T00:07:20+00:00"
+        "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
+        "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+        "source": "Power Electronics News",
+        "category": "Power Electronics",
+        "published": "2026-12-19T03:06:58+00:00"
       },
       {
-        "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
-        "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
-        "source": "Renewable Energy World",
-        "category": "Renewable Energy",
-        "published": "2026-12-17T15:37:00+00:00"
-      },
-      {
-        "title": "TSMC Texas fab confirmed with $22.6 billion investment",
-        "url": "https://www.eenewseurope.com/en/tsmc-texas-fab-confirmed/",
-        "source": "eeNews Europe",
-        "category": "Electronics",
-        "published": "2026-12-17T15:31:27+00:00"
+        "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+        "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-12-18T23:20:02+00:00"
       }
     ]
   }
