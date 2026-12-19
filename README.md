@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-19T08:44:09.503953+00:00  
+**Generated:** 2026-12-19T11:26:53.551360+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 57 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 45 · **High-signal candidates:** 0 · **Sources reporting:** 13
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (2), Power Electronics (2), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Semiconductors (4), Renewable Energy (3), Power Electronics (2), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031](https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. ene
 
 ### [Celloraa Energy plans $325 million solar manufacturing investment in India](https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat)
 
@@ -21,12 +27,6 @@ Celloraa Energy plans to invest more than $325 million in solar cell, ingot and 
 **Semiconductors · Worth watching · Score 11 · Semiconductor Engineering**
 
 Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional 
-
-### [Japan funds perovskite control and battery inspection startup studies](https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies)
-
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
-
-Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries. The post Japan funds perovskite control a
 
 ### [PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights](https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights)
 
@@ -52,6 +52,12 @@ Researchers at George Mason University and University of Florida published “Ta
 
 ST Lumiere combines four semiconductor technologies and Almae’s InP lasers to advance optical interconnects for AI data centers. The post STMicroelectronics Launches ST Lumiere Optical Platform appeared first on Power Electronics News .
 
+### [New metric assesses pole-mounted solar performance based on footprint](https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint)
+
+**Renewable Energy · Other developments · Score 9 · pv magazine**
+
+Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the 
+
 ### [Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment](https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/)
 
 **Power Systems · Other developments · Score 9 · POWER Magazine**
@@ -64,15 +70,9 @@ The Bipartisan American Affordability and Jobs Act will ease interconnection bot
 
 A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and di
 
-### [Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)](https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec)
+## Power Systems — 7 distinct findings, 0 high-signal
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bo
-
-## Power Systems — 8 distinct findings, 0 high-signal
-
-8 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment](https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/)
 
@@ -92,9 +92,15 @@ The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contes
 
 We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arl
 
-## Renewable Energy — 25 distinct findings, 0 high-signal
+## Renewable Energy — 20 distinct findings, 0 high-signal
 
-25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Celloraa Energy plans $325 million solar manufacturing investment in India; Japan funds perovskite control and battery inspection startup studies; 6 MW rooftop PV goes live in Ireland thanks to funded PPA model. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+20 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India; New metric assesses pole-mounted solar performance based on footprint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031](https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. ene
 
 ### [Celloraa Energy plans $325 million solar manufacturing investment in India](https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat)
 
@@ -102,33 +108,15 @@ We rely on electricity to power appliances, computers, heating and cooling syste
 
 Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appear
 
-### [Japan funds perovskite control and battery inspection startup studies](https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies)
+### [New metric assesses pole-mounted solar performance based on footprint](https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries. The post Japan funds perovskite control a
+Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the 
 
-### [6 MW rooftop PV goes live in Ireland thanks to funded PPA model](https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model)
+## Energy Storage — 1 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 8 · pv magazine**
-
-Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in Ireland thanks to funded PPA model appeared first on pv magazine Global .
-
-## Energy Storage — 3 distinct findings, 0 high-signal
-
-3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says; EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline; Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says](https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says)
-
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
-
-This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.
-
-### [EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline](https://www.energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline)
-
-**Energy Storage · Other developments · Score 7 · Energy Storage News**
-
-A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.
+1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation](https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation)
 
@@ -136,9 +124,9 @@ A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara i
 
 We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.
 
-## Power Electronics — 4 distinct findings, 0 high-signal
+## Power Electronics — 3 distinct findings, 0 high-signal
 
-4 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights; STMicroelectronics Launches ST Lumiere Optical Platform; Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights; STMicroelectronics Launches ST Lumiere Optical Platform; Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights](https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights)
 
@@ -158,15 +146,9 @@ ST Lumiere combines four semiconductor technologies and Almae’s InP lasers to 
 
 Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips. The post Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility appeared first on Power Electronics News .
 
-## Electronics — 11 distinct findings, 0 high-signal
+## Electronics — 8 distinct findings, 0 high-signal
 
-11 distinct electronics developments appeared in this time window. Highest-ranked topics: Micron and Wolfspeed strike $600m SiC deal for AI packaging; The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Micron and Wolfspeed strike $600m SiC deal for AI packaging](https://www.eenewseurope.com/en/micron-and-wolfspeed-strike-600m-sic-deal-for-ai-packaging/)
-
-**Electronics · Other developments · Score 8 · eeNews Europe**
-
-Micron and Wolfspeed have announced a $600 million strategic collaboration to develop next-generation semiconductor technologies for AI data centers and expand US manufacturing capabilities. The multi-year agreement includes a $200 million equity investment in Wolfspeed by Micron. The collaboration 
+8 distinct electronics developments appeared in this time window. Highest-ranked topics: The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry; Spain Creates One Semiconductor Company Every Month. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [The Hidden Cost of Idle Qubits](https://www.eetimes.com/the-hidden-cost-of-idle-qubits)
 
@@ -179,6 +161,12 @@ Idle qubit errors and slow measurement can erase gate-fidelity gains; design qua
 **Electronics · Other developments · Score 7 · eeNews Europe**
 
 Lyten has launched Lyten Open Labs, a comprehensive battery research, development and testing service for the European battery industry. The initiative opens up capacity at the company’s 50,000-square-meter R&D center in Västerås, Sweden, to external customers. For European battery developers, autom
+
+### [Spain Creates One Semiconductor Company Every Month](https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month)
+
+**Electronics · Other developments · Score 6 · EE Times**
+
+More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .
 
 ## Semiconductors — 6 distinct findings, 0 high-signal
 
