@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-19T18:59:41.632093+00:00  
+**Generated:** 2026-12-19T22:43:16.552208+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 25 · **High-signal candidates:** 0 · **Sources reporting:** 10
+**Distinct events:** 19 · **High-signal candidates:** 0 · **Sources reporting:** 8
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (3), Power Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Semiconductors (3), Power Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -40,12 +40,6 @@ Here’s a RoundUp of this week’s must-read articles – we’ll delve into th
 
 Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace
 
-### [Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)](https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf)
-
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
-
-Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniq
-
 ### [New metric assesses pole-mounted solar performance based on footprint](https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
@@ -58,21 +52,27 @@ Researchers have developed a performance metric that evaluates pole-mounted PV s
 
 The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also kno
 
-### [Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)](https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford)
+### [6 MW rooftop PV goes live in Ireland thanks to funded PPA model](https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model)
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+**Renewable Energy · Other developments · Score 8 · pv magazine**
 
-A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and di
+Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in Ireland thanks to funded PPA model appeared first on pv magazine Global .
 
-### [Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)](https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec)
+### [Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)](https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit)
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bo
+Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address
 
-## Power Systems — 4 distinct findings, 0 high-signal
+### [‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’](https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself)
 
-4 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; Powering Progress With Renewable Energy; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Other developments · Score 7 · pv magazine**
+
+This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork & Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of resilience, leadership and allyship. She advocates for greater gender diversity, equal o
+
+## Power Systems — 3 distinct findings, 0 high-signal
+
+3 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment](https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/)
 
@@ -80,11 +80,11 @@ Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bo
 
 The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also kno
 
-### [Powering Progress With Renewable Energy](https://spectrum.ieee.org/wei-jen-lee-renewable-energy)
+### [DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development](https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/)
 
-**Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
+**Power Systems · Other developments · Score 6 · POWER Magazine**
 
-We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arl
+The federal research reactor, whose development has already yielded insights for other advanced nuclear projects, will provide a dedicated experimental platform for microreactor applications, from industrial process heat and data center integration to autonomous operations. The U.S. Department of En
 
 ### [X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania](https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/)
 
@@ -92,9 +92,9 @@ We rely on electricity to power appliances, computers, heating and cooling syste
 
 Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy’s existing Beaver Valley plant in Pennsylvania. Documents filed with state regulators say the installation would feature X-Energy Xe-100 SMRs, which are 
 
-## Renewable Energy — 10 distinct findings, 0 high-signal
+## Renewable Energy — 9 distinct findings, 0 high-signal
 
-10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India; New metric assesses pole-mounted solar performance based on footprint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India; New metric assesses pole-mounted solar performance based on footprint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031](https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031)
 
@@ -134,15 +134,9 @@ Shipping containers are one of the most useful pieces of international standardi
 
 Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railw
 
-## Electronics — 3 distinct findings, 0 high-signal
+## Electronics — 2 distinct findings, 0 high-signal
 
-3 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain Creates One Semiconductor Company Every Month; The Post-Quantum Era Arrived Early. Is Your Silicon Ready?; ST InP lasers land second AWS deal after Almae agreement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Spain Creates One Semiconductor Company Every Month](https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month)
-
-**Electronics · Other developments · Score 6 · EE Times**
-
-More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .
+2 distinct electronics developments appeared in this time window. Highest-ranked topics: The Post-Quantum Era Arrived Early. Is Your Silicon Ready?; ST InP lasers land second AWS deal after Almae agreement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [The Post-Quantum Era Arrived Early. Is Your Silicon Ready?](https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready)
 
@@ -156,9 +150,9 @@ AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure
 
 STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity f
 
-## Semiconductors — 6 distinct findings, 0 high-signal
+## Semiconductors — 3 distinct findings, 0 high-signal
 
-6 distinct semiconductors developments appeared in this time window. Highest-ranked topics: BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory); Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron); Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct semiconductors developments appeared in this time window. Highest-ranked topics: BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory); Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron); Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)](https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory)
 
@@ -172,11 +166,11 @@ Researchers at ETH Zurich, Empa, and Emory University published a technical pape
 
 Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace
 
-### [Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)](https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf)
+### [Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)](https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit)
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniq
+Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address
 
 ---
 
