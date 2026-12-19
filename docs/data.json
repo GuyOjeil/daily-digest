@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-19T11:26:53.551360+00:00",
+  "generated": "2026-12-19T18:59:41.632093+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-18T11:26:53.551360+00:00",
+  "window_start": "2026-12-18T18:59:41.632093+00:00",
   "stats": {
-    "events": 45,
+    "events": 25,
     "high": 0,
-    "sources_reporting": 13,
+    "sources_reporting": 10,
     "categories": 6,
-    "records_inserted": 3,
+    "records_inserted": 9,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -114,22 +114,6 @@
       "coverage": []
     },
     {
-      "title": "STMicroelectronics Launches ST Lumiere Optical Platform",
-      "url": "https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform",
-      "source": "Power Electronics News",
-      "category": "Power Electronics",
-      "published": "2026-12-18T15:00:00+00:00",
-      "summary": "ST Lumiere combines four semiconductor technologies and Almae’s InP lasers to advance optical interconnects for AI data centers. The post STMicroelectronics Launches ST Lumiere Optical Platform appeared first on Power Electronics News .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Electronics",
-        "Semiconductors"
-      ],
-      "event_id": "727b2a49354c",
-      "coverage": []
-    },
-    {
       "title": "New metric assesses pole-mounted solar performance based on footprint",
       "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
       "source": "pv magazine",
@@ -174,12 +158,28 @@
       ],
       "event_id": "1ef6e52a75f3",
       "coverage": []
+    },
+    {
+      "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+      "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T21:49:00+00:00",
+      "summary": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "a6fbd1582097",
+      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 7,
+      "count": 4,
       "high": 0,
       "top": [
         {
@@ -198,21 +198,6 @@
           "coverage": []
         },
         {
-          "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
-          "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-18T16:12:41+00:00",
-          "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "4e362d0e77b9",
-          "coverage": []
-        },
-        {
           "title": "Powering Progress With Renewable Energy",
           "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
           "source": "IEEE Spectrum Energy",
@@ -226,6 +211,19 @@
             "Research"
           ],
           "event_id": "db3b23ddd306",
+          "coverage": []
+        },
+        {
+          "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+          "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-19T17:43:55+00:00",
+          "summary": "Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy’s existing Beaver Valley plant in Pennsylvania. Documents filed with state regulators say the installation would feature X-Energy Xe-100 SMRs, which are high-temperature, helium-cooled gas reactors. The SMRs could […] The post X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "8c889f2be3d4",
           "coverage": []
         }
       ],
@@ -246,21 +244,6 @@
           "coverage": []
         },
         {
-          "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
-          "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-18T16:12:41+00:00",
-          "summary": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "4e362d0e77b9",
-          "coverage": []
-        },
-        {
           "title": "Powering Progress With Renewable Energy",
           "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
           "source": "IEEE Spectrum Energy",
@@ -277,16 +260,16 @@
           "coverage": []
         },
         {
-          "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
-          "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295",
-          "source": "Utility Dive",
+          "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+          "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-18T15:13:01+00:00",
-          "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
-          "score": 7,
+          "published": "2026-12-19T17:43:55+00:00",
+          "summary": "Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy’s existing Beaver Valley plant in Pennsylvania. Documents filed with state regulators say the installation would feature X-Energy Xe-100 SMRs, which are high-temperature, helium-cooled gas reactors. The SMRs could […] The post X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania appeared first on POWER Magazine .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "7d5ad1008329",
+          "event_id": "8c889f2be3d4",
           "coverage": []
         },
         {
@@ -301,39 +284,13 @@
           "interests": [],
           "event_id": "c29e17b964b3",
           "coverage": []
-        },
-        {
-          "title": "Egypt Reaffirms Omterra to Handle Long-Term O&M for 14.4-GW Gas-fired Megaproject Turbines",
-          "url": "https://www.powermag.com/egypt-reaffirms-omterra-to-handle-long-term-om-for-14-4-gw-gas-fired-megaproject-turbines/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-18T17:17:44+00:00",
-          "summary": "The Egyptian Megaproject was and remains one of Omterra’s biggest power generation orders in history since it was developed in the mid to late 2010s. It also was constructed and commissioned in an almost unprecedented timeframe, reflecting the close partnership within the country. A decade later, the two parties are extending their Megaproject connection many […] The post Egypt Reaffirms Omterra to Handle Long-Term O&M for 14.4-GW Gas-fired Megaproject Turbines appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "ec2fdfb1bc46",
-          "coverage": []
-        },
-        {
-          "title": "Why Tonga Is Betting on Underwater Volcano Power",
-          "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-18T14:00:01+00:00",
-          "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds straight out of Jules Verne: an underwater power plant that harnesses heat from a subsea volcano. The proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator. The generator converts the fluid to electricity, which travels to shore via an undersea cable. Installed on the seabed, the technology won’t be disturbed by storms. Seattle-based startup Endurance Energy is developing the technology. In late 2027, Endurance plans to install a 2-megawatt system 40 to 50 kilometers from Tonga’s main island of Tongatapu, in the Tonga Volcanic Arc. If a",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "58b31395e20b",
-          "coverage": []
         }
       ],
-      "narrative": "7 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; Powering Progress With Renewable Energy; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 20,
+      "count": 10,
       "high": 0,
       "top": [
         {
@@ -452,134 +409,6 @@
           "coverage": []
         },
         {
-          "title": "Are home batteries the answer to grid strain? — This Week in Cleantech",
-          "url": "https://www.renewableenergyworld.com/energy-storage/battery/are-home-batteries-the-answer-to-grid-strain-this-week-in-cleantech",
-          "source": "Renewable Energy World",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T18:10:06+00:00",
-          "summary": "On this episode of the This Week in Cleantech podcast, Chris Bentley from NPR discusses Ann Arbor nonprofit Sustainable Energy Utility's plans to install free solar and backup batteries on 72 homes in a neighborhood with frequent outages.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "ff5e317650cf",
-          "coverage": []
-        },
-        {
-          "title": "UK government pauses grid connection offers beyond 2030",
-          "url": "https://www.pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T14:08:53+00:00",
-          "summary": "The UK government has intervened in Great Britain’s grid connections reform process, putting offers for projects scheduled to connect after 2030 on hold. Ministers said the volume of projects in the queue remains significantly above deployment targets, raising concerns about unnecessary network investment. The post UK government pauses grid connection offers beyond 2030 appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "50797a323f00",
-          "coverage": []
-        },
-        {
-          "title": "Sodium-ion battery storage enters China’s data center market",
-          "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T13:22:54+00:00",
-          "summary": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response. The post Sodium-ion battery storage enters China’s data center market appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "b16092ad8ef5",
-          "coverage": []
-        },
-        {
-          "title": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan",
-          "url": "https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T12:51:18+00:00",
-          "summary": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy and Thyssenkrupp Nucera has reported a sharp decline in annual revenue. The post The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Research"
-          ],
-          "event_id": "95909923df1e",
-          "coverage": []
-        },
-        {
-          "title": "Chinese PV Industry Brief: Shanghai, Hubei allocate 2,134.7 GWh of solar power in 2027 mechanism price auctions",
-          "url": "https://www.pv-magazine.com/2026/12/18/chinese-pv-industry-brief-shanghai-hubei-allocate-2134-7-gwh-of-solar-power-in-2027-mechanism-price-auctions",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T12:41:52+00:00",
-          "summary": "Shanghai and Hubei have awarded 2,134.7 GWh of solar electricity under their 2027 renewable energy mechanism price auctions, selecting a combined 86,565 PV projects. The clearing prices were CNY 0.390/kWh ($0.0574/kWh) in Shanghai and CNY 0.360/kWh ($0.0529/kWh) in Hubei. The post Chinese PV Industry Brief: Shanghai, Hubei allocate 2,134.7 GWh of solar power in 2027 mechanism price auctions appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "5abfe00352e6",
-          "coverage": []
-        },
-        {
-          "title": "Uniper’s first UK solar farm enters commercial operation in Staffordshire",
-          "url": "https://www.pv-magazine.com/2026/12/18/unipers-first-uk-solar-farm-enters-commercial-operation-in-staffordshire",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T12:33:31+00:00",
-          "summary": "The 21 MW Totmonslow solar farm is the first of two Uniper solar projects in the Midlands to enter commercial operations. The German energy company previously owned the last operational UK coal-fired power station Ratcliffe-on-Soar. The post Uniper’s first UK solar farm enters commercial operation in Staffordshire appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "0cfdc1c3bfa4",
-          "coverage": []
-        },
-        {
-          "title": "Making the most of every ray: the next chapter of solar and energy storage",
-          "url": "https://www.pv-tech.org/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T11:41:49+00:00",
-          "summary": "As renewable energy enters a new phase, the convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "0a6c353265c6",
-          "coverage": []
-        },
-        {
-          "title": "India’s MNRE proposes ALMM regime for solar inverters",
-          "url": "https://www.pv-tech.org/indias-mnre-proposes-almm-regime-solar-inverters/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T11:28:34+00:00",
-          "summary": "India’s MNRE has proposed an ALMM for solar inverters, which would restrict covered projects to inverters cleared by the ministry.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Power Electronics"
-          ],
-          "event_id": "c799674f1f28",
-          "coverage": []
-        },
-        {
           "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
           "url": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself",
           "source": "pv magazine",
@@ -595,19 +424,35 @@
           "coverage": []
         },
         {
-          "title": "German Bundesrat approves 2027 renewables law and grid package",
-          "url": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package",
-          "source": "pv magazine",
+          "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
+          "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
+          "source": "CleanTechnica",
           "category": "Renewable Energy",
-          "published": "2026-12-18T15:27:16+00:00",
-          "summary": "Germany's Bundesrat has approved the 2027 Renewable Energy Sources Act (EEG) and a separate grid connection package without seeking further mediation, clearing the way for both laws to take effect. Key provisions of the renewables law still require state aid approval from the European Commission. The post German Bundesrat approves 2027 renewables law and grid package appeared first on pv magazine Global .",
-          "score": 7,
+          "published": "2026-12-19T17:02:36+00:00",
+          "summary": "The Australian Renewable Energy Agency has approved AU$26 million to establish an electric freight corridor from Melbourne (Victoria) to Newcastle (New South Wales), a distance of over 1000 km, and one of Australia’s busiest trucking routes. Janus plans to use the money to establish 10 battery swapping stations equipped with   ... [continued] The post ARENA Funds Janus’ Battery Swapping Freight Corridor appeared first on CleanTechnica .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy"
+            "Renewable Energy",
+            "Energy Storage"
           ],
-          "event_id": "5d3c9cd94cd9",
+          "event_id": "5948198ba64a",
+          "coverage": []
+        },
+        {
+          "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
+          "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T14:45:32+00:00",
+          "summary": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels already installed on Earth. Reuters reported the curtailment on December 17, just as stories about   ... [continued] The post Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth. appeared first on CleanTechnica .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "55f36e535699",
           "coverage": []
         },
         {
@@ -641,52 +486,6 @@
           "coverage": []
         },
         {
-          "title": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
-          "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T16:40:36+00:00",
-          "summary": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed. The post France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "cd125de2937d",
-          "coverage": []
-        },
-        {
-          "title": "Google’s Data Centres Have 1 GW of Demand Response Deals. The Computing Still Comes First.",
-          "url": "https://cleantechnica.com/2026/12/18/googles-data-centres-have-1-gw-of-demand-response-deals-the-computing-still-comes-first/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T15:30:39+00:00",
-          "summary": "Google announced in March that it had signed 1 GW of data-centre demand-response capacity into electricity contracts with five US utilities. Selected machine-learning workloads can be delayed or moved when the grid is under strain, giving utilities a way to connect large new customers while power infrastructure catches up. It’s   ... [continued] The post Google’s Data Centres Have 1 GW of Demand Response Deals. The Computing Still Comes First. appeared first on CleanTechnica .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "0b12795e930f",
-          "coverage": []
-        },
-        {
-          "title": "Manufacturing round-up: Midsummer equipment order, SolarMax manufacturing plant and Mission Solar, Tongwei new modules",
-          "url": "https://www.pv-tech.org/manufacturing-roundup-midsummer-solarmax-tongwei-mission-solar/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-18T15:04:26+00:00",
-          "summary": "Solar manufacturing round-up: Midsummer secures CIGS equipment order, SolarMax builds US plant, Tongwei and Mission Solar ship new modules.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "af30703f39da",
-          "coverage": []
-        },
-        {
           "title": "Data centers, distributed energy, cyberattacks, and more: Here’s what the energy industry is expecting in 2027",
           "url": "https://www.renewableenergyworld.com/power-grid/data-centers-distributed-energy-cyberattacks-and-more-heres-what-the-energy-industry-is-expecting-in-2027",
           "source": "Renewable Energy World",
@@ -700,7 +499,7 @@
           "coverage": []
         }
       ],
-      "narrative": "20 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India; New metric assesses pole-mounted solar performance based on footprint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India; New metric assesses pole-mounted solar performance based on footprint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -708,184 +507,92 @@
       "high": 0,
       "top": [
         {
-          "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
-          "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation",
-          "source": "Energy Storage News",
+          "title": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+          "url": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was",
+          "source": "Electrek",
           "category": "Energy Storage",
-          "published": "2026-12-18T12:36:36+00:00",
-          "summary": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
-          "score": 5,
+          "published": "2026-12-19T14:40:00+00:00",
+          "summary": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative examples. But what if you want to run electricity to a shipping container in a remote location to power appliances or charge batteries? It’s a project I’ve done several times, and my latest effort was probably my simplest off-grid solar-powered container yet! more…",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Energy Storage"
+            "Power Systems",
+            "Renewable Energy"
           ],
-          "event_id": "ea39c23fd246",
+          "event_id": "b361d627fa94",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
-          "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation",
-          "source": "Energy Storage News",
+          "title": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+          "url": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was",
+          "source": "Electrek",
           "category": "Energy Storage",
-          "published": "2026-12-18T12:36:36+00:00",
-          "summary": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
-          "score": 5,
+          "published": "2026-12-19T14:40:00+00:00",
+          "summary": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative examples. But what if you want to run electricity to a shipping container in a remote location to power appliances or charge batteries? It’s a project I’ve done several times, and my latest effort was probably my simplest off-grid solar-powered container yet! more…",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Energy Storage"
+            "Power Systems",
+            "Renewable Energy"
           ],
-          "event_id": "ea39c23fd246",
+          "event_id": "b361d627fa94",
           "coverage": []
         }
       ],
-      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
+          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-19T03:06:58+00:00",
+          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage",
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "41f81e07ece2",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
+          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-19T03:06:58+00:00",
+          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage",
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "41f81e07ece2",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Electronics",
       "count": 3,
       "high": 0,
       "top": [
         {
-          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
-          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-19T03:06:58+00:00",
-          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Energy Storage",
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "41f81e07ece2",
-          "coverage": []
-        },
-        {
-          "title": "STMicroelectronics Launches ST Lumiere Optical Platform",
-          "url": "https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-18T15:00:00+00:00",
-          "summary": "ST Lumiere combines four semiconductor technologies and Almae’s InP lasers to advance optical interconnects for AI data centers. The post STMicroelectronics Launches ST Lumiere Optical Platform appeared first on Power Electronics News .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "727b2a49354c",
-          "coverage": []
-        },
-        {
-          "title": "Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility",
-          "url": "https://www.powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-18T15:00:00+00:00",
-          "summary": "Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips. The post Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility appeared first on Power Electronics News .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "a7e2bb5bf669",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
-          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-19T03:06:58+00:00",
-          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Energy Storage",
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "41f81e07ece2",
-          "coverage": []
-        },
-        {
-          "title": "STMicroelectronics Launches ST Lumiere Optical Platform",
-          "url": "https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-18T15:00:00+00:00",
-          "summary": "ST Lumiere combines four semiconductor technologies and Almae’s InP lasers to advance optical interconnects for AI data centers. The post STMicroelectronics Launches ST Lumiere Optical Platform appeared first on Power Electronics News .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "727b2a49354c",
-          "coverage": []
-        },
-        {
-          "title": "Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility",
-          "url": "https://www.powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-18T15:00:00+00:00",
-          "summary": "Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips. The post Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility appeared first on Power Electronics News .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "a7e2bb5bf669",
-          "coverage": []
-        }
-      ],
-      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights; STMicroelectronics Launches ST Lumiere Optical Platform; Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Electronics",
-      "count": 8,
-      "high": 0,
-      "top": [
-        {
-          "title": "The Hidden Cost of Idle Qubits",
-          "url": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-18T16:44:45+00:00",
-          "summary": "Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "c208a2a4bf0f",
-          "coverage": []
-        },
-        {
-          "title": "Lyten opens European battery R&D and testing center to industry",
-          "url": "https://www.eenewseurope.com/en/lyten-opens-european-battery-rd-and-testing-center-to-industry/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-18T11:57:38+00:00",
-          "summary": "Lyten has launched Lyten Open Labs, a comprehensive battery research, development and testing service for the European battery industry. The initiative opens up capacity at the company’s 50,000-square-meter R&D center in Västerås, Sweden, to external customers. For European battery developers, automotive OEMs and component suppliers, the service offers an opportunity to accelerate product development and […] The post Lyten opens European battery R&D and testing center to industry appeared first on eeNews Europe .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "246a633a1eed",
-          "coverage": []
-        },
-        {
           "title": "Spain Creates One Semiconductor Company Every Month",
           "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month",
           "source": "EE Times",
@@ -898,64 +605,6 @@
             "Semiconductors"
           ],
           "event_id": "27cda3883fb1",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "The Hidden Cost of Idle Qubits",
-          "url": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-18T16:44:45+00:00",
-          "summary": "Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "c208a2a4bf0f",
-          "coverage": []
-        },
-        {
-          "title": "Lyten opens European battery R&D and testing center to industry",
-          "url": "https://www.eenewseurope.com/en/lyten-opens-european-battery-rd-and-testing-center-to-industry/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-18T11:57:38+00:00",
-          "summary": "Lyten has launched Lyten Open Labs, a comprehensive battery research, development and testing service for the European battery industry. The initiative opens up capacity at the company’s 50,000-square-meter R&D center in Västerås, Sweden, to external customers. For European battery developers, automotive OEMs and component suppliers, the service offers an opportunity to accelerate product development and […] The post Lyten opens European battery R&D and testing center to industry appeared first on eeNews Europe .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "246a633a1eed",
-          "coverage": []
-        },
-        {
-          "title": "Spain Creates One Semiconductor Company Every Month",
-          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-18T21:00:00+00:00",
-          "summary": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "27cda3883fb1",
-          "coverage": []
-        },
-        {
-          "title": "Equipping your electronics workbench in Elektor Lab Talk #53",
-          "url": "https://www.eenewseurope.com/en/electronics-workbench-elektor-lab-talk-53/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-18T11:44:06+00:00",
-          "summary": "What is worth buying for your electronics workbench, and where should you buy it? Elektor Lab Talk #53 will bring together Brian Tristam Williams, Jens Nickel and Saad Imtiaz on Tuesday, 22 December 2026, at 16:00 CET for a live discussion about electronic modules, development boards, tools, test equipment and suppliers. Register now A €25 […] The post Equipping your electronics workbench in Elektor Lab Talk #53 appeared first on eeNews Europe .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "57e02931d4fa",
           "coverage": []
         },
         {
@@ -972,50 +621,63 @@
           "coverage": []
         },
         {
-          "title": "The FCC Is flipping the DC inverter supply chain",
-          "url": "https://www.edn.com/the-fcc-is-flipping-the-dc-inverter-supply-chain",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-18T14:40:34+00:00",
-          "summary": "New rules block foreign inverters, but the deeper supply chain risk sits in the layers beneath them, writes Shaun Walsh, CMO at Peak Nano. The post The FCC Is flipping the DC inverter supply chain appeared first on EDN .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "7d89609be02a",
-          "coverage": []
-        },
-        {
-          "title": "Recursive differential equations",
-          "url": "https://www.edn.com/recursive-differential-equations",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-18T13:00:10+00:00",
-          "summary": "This analysis method is applicable to any circuit translatable into first-order differential equation(s), then placeable into a software loop. The post Recursive differential equations appeared first on EDN .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "a3b6f6c4fa26",
-          "coverage": []
-        },
-        {
-          "title": "Siemens brings virtual SoC development to Google Cloud",
-          "url": "https://www.eenewseurope.com/en/siemens-brings-virtual-soc-development-to-google-cloud/",
+          "title": "ST InP lasers land second AWS deal after Almae agreement",
+          "url": "https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/",
           "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-18T11:38:39+00:00",
-          "summary": "Siemens has announced support for its Innexis Architecture Native Acceleration (ANA) software on Google Cloud, enabling engineering teams to develop and validate embedded software before physical hardware becomes available. The integration targets increasingly complex physical AI applications, including software-defined vehicles, robotics and autonomous machines. For embedded systems developers and automotive manufacturers, the move offers a […] The post Siemens brings virtual SoC development to Google Cloud appeared first on eeNews Europe .",
+          "published": "2026-12-19T11:28:45+00:00",
+          "summary": "STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity from Almae Technologies, a photonics company based in France. On the […] The post ST InP lasers land second AWS deal after Almae agreement appeared first on eeNews Europe .",
           "score": 4,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "23c28b5ed7ea",
+          "event_id": "a5f5cfc43103",
           "coverage": []
         }
       ],
-      "narrative": "8 distinct electronics developments appeared in this time window. Highest-ranked topics: The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry; Spain Creates One Semiconductor Company Every Month. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "items": [
+        {
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-18T21:00:00+00:00",
+          "summary": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "27cda3883fb1",
+          "coverage": []
+        },
+        {
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-19T01:00:00+00:00",
+          "summary": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "dcbb5c4af5f2",
+          "coverage": []
+        },
+        {
+          "title": "ST InP lasers land second AWS deal after Almae agreement",
+          "url": "https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-19T11:28:45+00:00",
+          "summary": "STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity from Almae Technologies, a photonics company based in France. On the […] The post ST InP lasers land second AWS deal after Almae agreement appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "a5f5cfc43103",
+          "coverage": []
+        }
+      ],
+      "narrative": "3 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain Creates One Semiconductor Company Every Month; The Post-Quantum Era Arrived Early. Is Your Silicon Ready?; ST InP lasers land second AWS deal after Almae agreement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1181,7 +843,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:01.044503+00:00",
+      "last_success": "2026-12-19T18:59:46.777775+00:00",
       "error": ""
     },
     {
@@ -1190,7 +852,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:12.824427+00:00",
+      "last_success": "2026-12-19T18:59:59.530585+00:00",
       "error": ""
     },
     {
@@ -1199,7 +861,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:56.487860+00:00",
+      "last_success": "2026-12-19T18:59:43.118993+00:00",
       "error": ""
     },
     {
@@ -1208,7 +870,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:57.192368+00:00",
+      "last_success": "2026-12-19T18:59:43.501698+00:00",
       "error": ""
     },
     {
@@ -1217,7 +879,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:56.966545+00:00",
+      "last_success": "2026-12-19T18:59:43.393656+00:00",
       "error": ""
     },
     {
@@ -1226,7 +888,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:56.212324+00:00",
+      "last_success": "2026-12-19T18:59:42.905990+00:00",
       "error": ""
     },
     {
@@ -1235,7 +897,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:55.921239+00:00",
+      "last_success": "2026-12-19T18:59:42.780684+00:00",
       "error": ""
     },
     {
@@ -1244,7 +906,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:00.349555+00:00",
+      "last_success": "2026-12-19T18:59:46.235987+00:00",
       "error": ""
     },
     {
@@ -1253,7 +915,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:54.044852+00:00",
+      "last_success": "2026-12-19T18:59:41.852526+00:00",
       "error": ""
     },
     {
@@ -1262,7 +924,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:59.999687+00:00",
+      "last_success": "2026-12-19T18:59:45.953006+00:00",
       "error": ""
     },
     {
@@ -1271,7 +933,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:59.565724+00:00",
+      "last_success": "2026-12-19T18:59:45.584782+00:00",
       "error": ""
     },
     {
@@ -1280,7 +942,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:02.133919+00:00",
+      "last_success": "2026-12-19T18:59:47.323445+00:00",
       "error": ""
     },
     {
@@ -1289,7 +951,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:01.994123+00:00",
+      "last_success": "2026-12-19T18:59:47.273710+00:00",
       "error": ""
     },
     {
@@ -1298,7 +960,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:56.776570+00:00",
+      "last_success": "2026-12-19T18:59:43.230730+00:00",
       "error": ""
     },
     {
@@ -1307,7 +969,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:06.037878+00:00",
+      "last_success": "2026-12-19T18:59:52.030818+00:00",
       "error": ""
     },
     {
@@ -1316,7 +978,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:54.428221+00:00",
+      "last_success": "2026-12-19T18:59:41.995691+00:00",
       "error": ""
     },
     {
@@ -1325,7 +987,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:02.662393+00:00",
+      "last_success": "2026-12-19T18:59:48.074117+00:00",
       "error": ""
     },
     {
@@ -1334,7 +996,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:00.349537+00:00",
+      "last_success": "2026-12-19T18:59:46.235968+00:00",
       "error": ""
     },
     {
@@ -1343,7 +1005,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:59.051868+00:00",
+      "last_success": "2026-12-19T18:59:45.093336+00:00",
       "error": ""
     },
     {
@@ -1352,7 +1014,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:54.927167+00:00",
+      "last_success": "2026-12-19T18:59:42.299872+00:00",
       "error": ""
     },
     {
@@ -1361,7 +1023,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:09.391429+00:00",
+      "last_success": "2026-12-19T18:59:55.784060+00:00",
       "error": ""
     },
     {
@@ -1370,7 +1032,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:58.372783+00:00",
+      "last_success": "2026-12-19T18:59:44.584365+00:00",
       "error": ""
     },
     {
@@ -1379,7 +1041,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:55.406503+00:00",
+      "last_success": "2026-12-19T18:59:42.504139+00:00",
       "error": ""
     },
     {
@@ -1388,7 +1050,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:01.619178+00:00",
+      "last_success": "2026-12-19T18:59:47.047708+00:00",
       "error": ""
     },
     {
@@ -1397,7 +1059,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:54.188877+00:00",
+      "last_success": "2026-12-19T18:59:41.890881+00:00",
       "error": ""
     },
     {
@@ -1406,7 +1068,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:55.160386+00:00",
+      "last_success": "2026-12-19T18:59:42.407720+00:00",
       "error": ""
     },
     {
@@ -1415,7 +1077,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:58.763785+00:00",
+      "last_success": "2026-12-19T18:59:44.837746+00:00",
       "error": ""
     },
     {
@@ -1424,7 +1086,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:01.464965+00:00",
+      "last_success": "2026-12-19T18:59:47.016358+00:00",
       "error": ""
     },
     {
@@ -1433,7 +1095,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T11:27:00.348633+00:00",
+      "last_success": "2026-12-19T18:59:46.235026+00:00",
       "error": ""
     },
     {
@@ -1442,7 +1104,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:54.750698+00:00",
+      "last_success": "2026-12-19T18:59:42.179467+00:00",
       "error": ""
     },
     {
@@ -1451,7 +1113,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T11:26:59.317324+00:00",
+      "last_success": "2026-12-19T18:59:45.322268+00:00",
       "error": ""
     },
     {
@@ -1459,7 +1121,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 47,
+      "failures": 48,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1468,7 +1130,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 20,
+      "failures": 21,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1509,7 +1171,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (4), Renewable Energy (3), Power Electronics (2), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (3), Power Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-19",
     "stories": [

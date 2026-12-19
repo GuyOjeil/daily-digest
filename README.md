@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-19T11:26:53.551360+00:00  
+**Generated:** 2026-12-19T18:59:41.632093+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 45 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 25 · **High-signal candidates:** 0 · **Sources reporting:** 10
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Semiconductors (4), Renewable Energy (3), Power Electronics (2), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (3), Power Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -46,12 +46,6 @@ Researchers at Google and Micron Technology published a technical paper titled �
 
 Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniq
 
-### [STMicroelectronics Launches ST Lumiere Optical Platform](https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform)
-
-**Power Electronics · Worth watching · Score 10 · Power Electronics News**
-
-ST Lumiere combines four semiconductor technologies and Almae’s InP lasers to advance optical interconnects for AI data centers. The post STMicroelectronics Launches ST Lumiere Optical Platform appeared first on Power Electronics News .
-
 ### [New metric assesses pole-mounted solar performance based on footprint](https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
@@ -70,9 +64,15 @@ The Bipartisan American Affordability and Jobs Act will ease interconnection bot
 
 A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and di
 
-## Power Systems — 7 distinct findings, 0 high-signal
+### [Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)](https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec)
 
-7 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; New York, other states sue Trump administration over $1.22B offshore wind buyback; Powering Progress With Renewable Energy. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+
+Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bo
+
+## Power Systems — 4 distinct findings, 0 high-signal
+
+4 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; Powering Progress With Renewable Energy; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment](https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/)
 
@@ -80,21 +80,21 @@ A new technical paper titled “High-performance wavelength division multiplexer
 
 The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also kno
 
-### [New York, other states sue Trump administration over $1.22B offshore wind buyback](https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319)
-
-**Power Systems · Other developments · Score 8 · Utility Dive**
-
-The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.
-
 ### [Powering Progress With Renewable Energy](https://spectrum.ieee.org/wei-jen-lee-renewable-energy)
 
 **Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
 
 We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arl
 
-## Renewable Energy — 20 distinct findings, 0 high-signal
+### [X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania](https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/)
 
-20 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India; New metric assesses pole-mounted solar performance based on footprint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Power Systems · Other developments · Score 6 · POWER Magazine**
+
+Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy’s existing Beaver Valley plant in Pennsylvania. Documents filed with state regulators say the installation would feature X-Energy Xe-100 SMRs, which are 
+
+## Renewable Energy — 10 distinct findings, 0 high-signal
+
+10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India; New metric assesses pole-mounted solar performance based on footprint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031](https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031)
 
@@ -116,17 +116,17 @@ Researchers have developed a performance metric that evaluates pole-mounted PV s
 
 ## Energy Storage — 1 distinct findings, 0 high-signal
 
-1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct energy storage developments appeared in this time window. Highest-ranked topics: I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation](https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation)
+### [I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was](https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was)
 
-**Energy Storage · Other developments · Score 5 · Energy Storage News**
+**Energy Storage · Other developments · Score 6 · Electrek**
 
-We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.
+Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative e
 
-## Power Electronics — 3 distinct findings, 0 high-signal
+## Power Electronics — 1 distinct findings, 0 high-signal
 
-3 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights; STMicroelectronics Launches ST Lumiere Optical Platform; Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights](https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights)
 
@@ -134,39 +134,27 @@ We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following 
 
 Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railw
 
-### [STMicroelectronics Launches ST Lumiere Optical Platform](https://www.powerelectronicsnews.com/stmicroelectronics-launches-st-lumiere-optical-platform)
+## Electronics — 3 distinct findings, 0 high-signal
 
-**Power Electronics · Worth watching · Score 10 · Power Electronics News**
-
-ST Lumiere combines four semiconductor technologies and Almae’s InP lasers to advance optical interconnects for AI data centers. The post STMicroelectronics Launches ST Lumiere Optical Platform appeared first on Power Electronics News .
-
-### [Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility](https://www.powerelectronicsnews.com/renesas-to-convert-sharp-lcd-plant-into-power-semiconductor-facility)
-
-**Power Electronics · Other developments · Score 8 · Power Electronics News**
-
-Renesas will convert Sharp’s Kameyama facility into a 300 mm semiconductor manufacturing site targeting power and analog chips. The post Renesas to Convert Sharp LCD Plant into Power Semiconductor Facility appeared first on Power Electronics News .
-
-## Electronics — 8 distinct findings, 0 high-signal
-
-8 distinct electronics developments appeared in this time window. Highest-ranked topics: The Hidden Cost of Idle Qubits; Lyten opens European battery R&D and testing center to industry; Spain Creates One Semiconductor Company Every Month. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [The Hidden Cost of Idle Qubits](https://www.eetimes.com/the-hidden-cost-of-idle-qubits)
-
-**Electronics · Other developments · Score 7 · EE Times**
-
-Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times .
-
-### [Lyten opens European battery R&D and testing center to industry](https://www.eenewseurope.com/en/lyten-opens-european-battery-rd-and-testing-center-to-industry/)
-
-**Electronics · Other developments · Score 7 · eeNews Europe**
-
-Lyten has launched Lyten Open Labs, a comprehensive battery research, development and testing service for the European battery industry. The initiative opens up capacity at the company’s 50,000-square-meter R&D center in Västerås, Sweden, to external customers. For European battery developers, autom
+3 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain Creates One Semiconductor Company Every Month; The Post-Quantum Era Arrived Early. Is Your Silicon Ready?; ST InP lasers land second AWS deal after Almae agreement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Spain Creates One Semiconductor Company Every Month](https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month)
 
 **Electronics · Other developments · Score 6 · EE Times**
 
 More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .
+
+### [The Post-Quantum Era Arrived Early. Is Your Silicon Ready?](https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready)
+
+**Electronics · Other developments · Score 5 · EE Times**
+
+AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times .
+
+### [ST InP lasers land second AWS deal after Almae agreement](https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/)
+
+**Electronics · Other developments · Score 4 · eeNews Europe**
+
+STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity f
 
 ## Semiconductors — 6 distinct findings, 0 high-signal
 
