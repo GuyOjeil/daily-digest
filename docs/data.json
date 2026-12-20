@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-19T22:43:16.552208+00:00",
+  "generated": "2026-12-20T08:48:26.186327+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-18T22:43:16.552208+00:00",
+  "window_start": "2026-12-19T08:48:26.186327+00:00",
   "stats": {
-    "events": 19,
+    "events": 9,
     "high": 0,
-    "sources_reporting": 8,
-    "categories": 6,
-    "records_inserted": 1,
+    "sources_reporting": 5,
+    "categories": 4,
+    "records_inserted": 5,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -31,73 +31,6 @@
       "coverage": []
     },
     {
-      "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
-      "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-19T06:30:00+00:00",
-      "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appeared first on pv magazine Global .",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Semiconductors"
-      ],
-      "event_id": "097c0aee3b00",
-      "coverage": []
-    },
-    {
-      "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
-      "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-18T23:39:30+00:00",
-      "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more The post BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory) appeared first on Semiconductor Engineering .",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Semiconductors",
-        "Research"
-      ],
-      "event_id": "3c5e9f44f5ec",
-      "coverage": []
-    },
-    {
-      "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
-      "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
-      "source": "Power Electronics News",
-      "category": "Power Electronics",
-      "published": "2026-12-19T03:06:58+00:00",
-      "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Energy Storage",
-        "Power Electronics",
-        "Electronics"
-      ],
-      "event_id": "41f81e07ece2",
-      "coverage": []
-    },
-    {
-      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
-      "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-18T23:20:02+00:00",
-      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more The post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron) appeared first on Semiconductor Engineering .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Electronics",
-        "Semiconductors",
-        "Research"
-      ],
-      "event_id": "b27d21294310",
-      "coverage": []
-    },
-    {
       "title": "New metric assesses pole-mounted solar performance based on footprint",
       "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
       "source": "pv magazine",
@@ -114,51 +47,6 @@
       "coverage": []
     },
     {
-      "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
-      "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-18T23:57:07+00:00",
-      "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also known as BAAJA or simply “the permitting bill,” addresses some of the biggest barriers to getting more […] The post Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment appeared first on POWER Magazine .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems"
-      ],
-      "event_id": "920367dc3ebb",
-      "coverage": []
-    },
-    {
-      "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
-      "url": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-19T08:00:00+00:00",
-      "summary": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in Ireland thanks to funded PPA model appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "71f1201c52e4",
-      "coverage": []
-    },
-    {
-      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
-      "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-18T22:53:25+00:00",
-      "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a... » read more The post Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT) appeared first on Semiconductor Engineering .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Research"
-      ],
-      "event_id": "5b20a087f713",
-      "coverage": []
-    },
-    {
       "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
       "url": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself",
       "source": "pv magazine",
@@ -172,29 +60,101 @@
       ],
       "event_id": "0d6b19d519c5",
       "coverage": []
+    },
+    {
+      "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
+      "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-19T19:35:13+00:00",
+      "summary": "The federal research reactor, whose development has already yielded insights for other advanced nuclear projects, will provide a dedicated experimental platform for microreactor applications, from industrial process heat and data center integration to autonomous operations. The U.S. Department of Energy’s (DOE’s) long-anticipated Microreactor Applications Research Validation and Evaluation (MARVEL) microreactor achieved first criticality at Idaho […] The post DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development appeared first on POWER Magazine .",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [],
+      "event_id": "164d2f03a4b8",
+      "coverage": []
+    },
+    {
+      "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+      "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-19T17:43:55+00:00",
+      "summary": "Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy’s existing Beaver Valley plant in Pennsylvania. Documents filed with state regulators say the installation would feature X-Energy Xe-100 SMRs, which are high-temperature, helium-cooled gas reactors. The SMRs could […] The post X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania appeared first on POWER Magazine .",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [],
+      "event_id": "8c889f2be3d4",
+      "coverage": []
+    },
+    {
+      "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
+      "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
+      "source": "CleanTechnica",
+      "category": "Renewable Energy",
+      "published": "2026-12-19T17:02:36+00:00",
+      "summary": "The Australian Renewable Energy Agency has approved AU$26 million to establish an electric freight corridor from Melbourne (Victoria) to Newcastle (New South Wales), a distance of over 1000 km, and one of Australia’s busiest trucking routes. Janus plans to use the money to establish 10 battery swapping stations equipped with   ... [continued] The post ARENA Funds Janus’ Battery Swapping Freight Corridor appeared first on CleanTechnica .",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "5948198ba64a",
+      "coverage": []
+    },
+    {
+      "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
+      "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
+      "source": "CleanTechnica",
+      "category": "Renewable Energy",
+      "published": "2026-12-19T14:45:32+00:00",
+      "summary": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels already installed on Earth. Reuters reported the curtailment on December 17, just as stories about   ... [continued] The post Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth. appeared first on CleanTechnica .",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Research"
+      ],
+      "event_id": "55f36e535699",
+      "coverage": []
+    },
+    {
+      "title": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+      "url": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was",
+      "source": "Electrek",
+      "category": "Energy Storage",
+      "published": "2026-12-19T14:40:00+00:00",
+      "summary": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative examples. But what if you want to run electricity to a shipping container in a remote location to power appliances or charge batteries? It’s a project I’ve done several times, and my latest effort was probably my simplest off-grid solar-powered container yet! more…",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy"
+      ],
+      "event_id": "b361d627fa94",
+      "coverage": []
+    },
+    {
+      "title": "ST InP lasers land second AWS deal after Almae agreement",
+      "url": "https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/",
+      "source": "eeNews Europe",
+      "category": "Electronics",
+      "published": "2026-12-19T11:28:45+00:00",
+      "summary": "STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity from Almae Technologies, a photonics company based in France. On the […] The post ST InP lasers land second AWS deal after Almae agreement appeared first on eeNews Europe .",
+      "score": 4,
+      "priority": "Other developments",
+      "interests": [],
+      "event_id": "a5f5cfc43103",
+      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 3,
+      "count": 2,
       "high": 0,
       "top": [
-        {
-          "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
-          "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-18T23:57:07+00:00",
-          "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also known as BAAJA or simply “the permitting bill,” addresses some of the biggest barriers to getting more […] The post Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "920367dc3ebb",
-          "coverage": []
-        },
         {
           "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
           "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
@@ -224,21 +184,6 @@
       ],
       "items": [
         {
-          "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
-          "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-18T23:57:07+00:00",
-          "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also known as BAAJA or simply “the permitting bill,” addresses some of the biggest barriers to getting more […] The post Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment appeared first on POWER Magazine .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "920367dc3ebb",
-          "coverage": []
-        },
-        {
           "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
           "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
           "source": "POWER Magazine",
@@ -265,11 +210,11 @@
           "coverage": []
         }
       ],
-      "narrative": "3 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 9,
+      "count": 5,
       "high": 0,
       "top": [
         {
@@ -290,73 +235,6 @@
           "coverage": []
         },
         {
-          "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
-          "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T06:30:00+00:00",
-          "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Semiconductors"
-          ],
-          "event_id": "097c0aee3b00",
-          "coverage": []
-        },
-        {
-          "title": "New metric assesses pole-mounted solar performance based on footprint",
-          "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T09:28:00+00:00",
-          "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt. The post New metric assesses pole-mounted solar performance based on footprint appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "5f6089bdfd33",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
-          "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T09:30:00+00:00",
-          "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031 appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "eb70a2111084",
-          "coverage": []
-        },
-        {
-          "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
-          "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T06:30:00+00:00",
-          "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Semiconductors"
-          ],
-          "event_id": "097c0aee3b00",
-          "coverage": []
-        },
-        {
           "title": "New metric assesses pole-mounted solar performance based on footprint",
           "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
           "source": "pv magazine",
@@ -373,18 +251,53 @@
           "coverage": []
         },
         {
-          "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
-          "url": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model",
+          "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
+          "url": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-19T08:00:00+00:00",
-          "summary": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in Ireland thanks to funded PPA model appeared first on pv magazine Global .",
-          "score": 8,
+          "published": "2026-12-19T09:10:00+00:00",
+          "summary": "This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork & Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of resilience, leadership and allyship. She advocates for greater gender diversity, equal opportunities and inclusive training to empower more women in technical and leadership roles across renewable energy. The post ‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’ appeared first on pv magazine Global .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "71f1201c52e4",
+          "event_id": "0d6b19d519c5",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+          "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T09:30:00+00:00",
+          "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031 appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "eb70a2111084",
+          "coverage": []
+        },
+        {
+          "title": "New metric assesses pole-mounted solar performance based on footprint",
+          "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T09:28:00+00:00",
+          "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt. The post New metric assesses pole-mounted solar performance based on footprint appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "5f6089bdfd33",
           "coverage": []
         },
         {
@@ -433,39 +346,9 @@
           ],
           "event_id": "55f36e535699",
           "coverage": []
-        },
-        {
-          "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
-          "url": "https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T07:00:00+00:00",
-          "summary": "MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels. The post Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "0738343ad8ad",
-          "coverage": []
-        },
-        {
-          "title": "Storage takes center stage in Italy",
-          "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T05:00:00+00:00",
-          "summary": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced negative prices at the national level, partly due to its slower pace of renewable energy deployment. The post Storage takes center stage in Italy appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "fd6e8f977319",
-          "coverage": []
         }
       ],
-      "narrative": "9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India; New metric assesses pole-mounted solar performance based on footprint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "5 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; New metric assesses pole-mounted solar performance based on footprint; ‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -510,68 +393,11 @@
       "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
-      "name": "Power Electronics",
+      "name": "Electronics",
       "count": 1,
       "high": 0,
       "top": [
         {
-          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
-          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-19T03:06:58+00:00",
-          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Energy Storage",
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "41f81e07ece2",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
-          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-19T03:06:58+00:00",
-          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Energy Storage",
-            "Power Electronics",
-            "Electronics"
-          ],
-          "event_id": "41f81e07ece2",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Electronics",
-      "count": 2,
-      "high": 0,
-      "top": [
-        {
-          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
-          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-19T01:00:00+00:00",
-          "summary": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "dcbb5c4af5f2",
-          "coverage": []
-        },
-        {
           "title": "ST InP lasers land second AWS deal after Almae agreement",
           "url": "https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/",
           "source": "eeNews Europe",
@@ -587,19 +413,6 @@
       ],
       "items": [
         {
-          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
-          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-19T01:00:00+00:00",
-          "summary": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "dcbb5c4af5f2",
-          "coverage": []
-        },
-        {
           "title": "ST InP lasers land second AWS deal after Almae agreement",
           "url": "https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/",
           "source": "eeNews Europe",
@@ -613,115 +426,7 @@
           "coverage": []
         }
       ],
-      "narrative": "2 distinct electronics developments appeared in this time window. Highest-ranked topics: The Post-Quantum Era Arrived Early. Is Your Silicon Ready?; ST InP lasers land second AWS deal after Almae agreement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Semiconductors",
-      "count": 3,
-      "high": 0,
-      "top": [
-        {
-          "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
-          "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-18T23:39:30+00:00",
-          "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more The post BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory) appeared first on Semiconductor Engineering .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "3c5e9f44f5ec",
-          "coverage": []
-        },
-        {
-          "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
-          "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-18T23:20:02+00:00",
-          "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more The post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron) appeared first on Semiconductor Engineering .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Electronics",
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "b27d21294310",
-          "coverage": []
-        },
-        {
-          "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
-          "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-18T22:53:25+00:00",
-          "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a... » read more The post Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT) appeared first on Semiconductor Engineering .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Research"
-          ],
-          "event_id": "5b20a087f713",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
-          "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-18T23:39:30+00:00",
-          "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more The post BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory) appeared first on Semiconductor Engineering .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "3c5e9f44f5ec",
-          "coverage": []
-        },
-        {
-          "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
-          "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-18T23:20:02+00:00",
-          "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more The post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron) appeared first on Semiconductor Engineering .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Electronics",
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "b27d21294310",
-          "coverage": []
-        },
-        {
-          "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
-          "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-18T22:53:25+00:00",
-          "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a... » read more The post Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT) appeared first on Semiconductor Engineering .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Research"
-          ],
-          "event_id": "5b20a087f713",
-          "coverage": []
-        }
-      ],
-      "narrative": "3 distinct semiconductors developments appeared in this time window. Highest-ranked topics: BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory); Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron); Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct electronics developments appeared in this time window. Highest-ranked topics: ST InP lasers land second AWS deal after Almae agreement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -731,7 +436,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:23.217479+00:00",
+      "last_success": "2026-12-20T08:48:33.213301+00:00",
       "error": ""
     },
     {
@@ -740,7 +445,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:34.795428+00:00",
+      "last_success": "2026-12-20T08:48:44.518201+00:00",
       "error": ""
     },
     {
@@ -749,7 +454,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:18.829346+00:00",
+      "last_success": "2026-12-20T08:48:28.808099+00:00",
       "error": ""
     },
     {
@@ -758,7 +463,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:19.390622+00:00",
+      "last_success": "2026-12-20T08:48:29.352448+00:00",
       "error": ""
     },
     {
@@ -767,7 +472,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:19.246491+00:00",
+      "last_success": "2026-12-20T08:48:29.173418+00:00",
       "error": ""
     },
     {
@@ -776,7 +481,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:18.619304+00:00",
+      "last_success": "2026-12-20T08:48:28.561786+00:00",
       "error": ""
     },
     {
@@ -785,7 +490,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:18.450573+00:00",
+      "last_success": "2026-12-20T08:48:28.345315+00:00",
       "error": ""
     },
     {
@@ -794,7 +499,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:22.533287+00:00",
+      "last_success": "2026-12-20T08:48:32.526765+00:00",
       "error": ""
     },
     {
@@ -803,7 +508,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:16.898338+00:00",
+      "last_success": "2026-12-20T08:48:26.607327+00:00",
       "error": ""
     },
     {
@@ -812,7 +517,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:22.258793+00:00",
+      "last_success": "2026-12-20T08:48:32.213086+00:00",
       "error": ""
     },
     {
@@ -821,7 +526,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:21.802421+00:00",
+      "last_success": "2026-12-20T08:48:31.754528+00:00",
       "error": ""
     },
     {
@@ -830,7 +535,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:24.011752+00:00",
+      "last_success": "2026-12-20T08:48:33.979770+00:00",
       "error": ""
     },
     {
@@ -839,7 +544,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:23.926332+00:00",
+      "last_success": "2026-12-20T08:48:33.889215+00:00",
       "error": ""
     },
     {
@@ -848,7 +553,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:19.082396+00:00",
+      "last_success": "2026-12-20T08:48:29.031243+00:00",
       "error": ""
     },
     {
@@ -857,7 +562,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:27.818708+00:00",
+      "last_success": "2026-12-20T08:48:37.774996+00:00",
       "error": ""
     },
     {
@@ -866,7 +571,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:17.173851+00:00",
+      "last_success": "2026-12-20T08:48:26.886984+00:00",
       "error": ""
     },
     {
@@ -875,7 +580,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:24.440351+00:00",
+      "last_success": "2026-12-20T08:48:34.371510+00:00",
       "error": ""
     },
     {
@@ -884,7 +589,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:22.533278+00:00",
+      "last_success": "2026-12-20T08:48:32.526735+00:00",
       "error": ""
     },
     {
@@ -893,7 +598,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:21.230574+00:00",
+      "last_success": "2026-12-20T08:48:31.209817+00:00",
       "error": ""
     },
     {
@@ -902,7 +607,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:17.554349+00:00",
+      "last_success": "2026-12-20T08:48:27.325317+00:00",
       "error": ""
     },
     {
@@ -911,7 +616,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:31.272586+00:00",
+      "last_success": "2026-12-20T08:48:41.127640+00:00",
       "error": ""
     },
     {
@@ -920,7 +625,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:20.493504+00:00",
+      "last_success": "2026-12-20T08:48:30.554758+00:00",
       "error": ""
     },
     {
@@ -929,7 +634,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:18.074845+00:00",
+      "last_success": "2026-12-20T08:48:27.848460+00:00",
       "error": ""
     },
     {
@@ -938,7 +643,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:23.733453+00:00",
+      "last_success": "2026-12-20T08:48:33.623131+00:00",
       "error": ""
     },
     {
@@ -947,7 +652,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:17.018565+00:00",
+      "last_success": "2026-12-20T08:48:26.725482+00:00",
       "error": ""
     },
     {
@@ -956,7 +661,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:17.815571+00:00",
+      "last_success": "2026-12-20T08:48:27.586810+00:00",
       "error": ""
     },
     {
@@ -965,7 +670,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:20.924099+00:00",
+      "last_success": "2026-12-20T08:48:30.943784+00:00",
       "error": ""
     },
     {
@@ -974,7 +679,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:23.636799+00:00",
+      "last_success": "2026-12-20T08:48:33.505378+00:00",
       "error": ""
     },
     {
@@ -983,7 +688,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:22.532510+00:00",
+      "last_success": "2026-12-20T08:48:32.525765+00:00",
       "error": ""
     },
     {
@@ -992,7 +697,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:17.443835+00:00",
+      "last_success": "2026-12-20T08:48:27.191888+00:00",
       "error": ""
     },
     {
@@ -1001,7 +706,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-19T22:43:21.530469+00:00",
+      "last_success": "2026-12-20T08:48:31.470409+00:00",
       "error": ""
     },
     {
@@ -1009,7 +714,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 49,
+      "failures": 50,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -1018,7 +723,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 22,
+      "failures": 23,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1059,44 +764,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Semiconductors (3), Power Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "stories": [
       {
-        "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
-        "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
+        "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+        "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-19T06:30:00+00:00"
+        "published": "2026-12-19T09:30:00+00:00"
       },
       {
-        "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
-        "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
-        "source": "Semiconductor Engineering",
-        "category": "Semiconductors",
-        "published": "2026-12-18T23:39:30+00:00"
-      },
-      {
-        "title": "Japan funds perovskite control and battery inspection startup studies",
-        "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies",
+        "title": "New metric assesses pole-mounted solar performance based on footprint",
+        "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-18T10:01:00+00:00"
+        "published": "2026-12-19T09:28:00+00:00"
       },
       {
-        "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
-        "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
-        "source": "Power Electronics News",
-        "category": "Power Electronics",
-        "published": "2026-12-19T03:06:58+00:00"
+        "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
+        "url": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-19T09:10:00+00:00"
       },
       {
-        "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
-        "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
-        "source": "Semiconductor Engineering",
-        "category": "Semiconductors",
-        "published": "2026-12-18T23:20:02+00:00"
+        "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
+        "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
+        "source": "POWER Magazine",
+        "category": "Power Systems",
+        "published": "2026-12-19T19:35:13+00:00"
+      },
+      {
+        "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+        "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+        "source": "POWER Magazine",
+        "category": "Power Systems",
+        "published": "2026-12-19T17:43:55+00:00"
       }
     ]
   }
