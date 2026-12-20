@@ -1,66 +1,18 @@
 {
-  "generated": "2026-12-20T08:48:26.186327+00:00",
+  "generated": "2026-12-20T11:35:33.535227+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-19T08:48:26.186327+00:00",
+  "window_start": "2026-12-19T11:35:33.535227+00:00",
   "stats": {
-    "events": 9,
+    "events": 5,
     "high": 0,
-    "sources_reporting": 5,
-    "categories": 4,
-    "records_inserted": 5,
+    "sources_reporting": 3,
+    "categories": 3,
+    "records_inserted": 0,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
-    {
-      "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
-      "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-19T09:30:00+00:00",
-      "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031 appeared first on pv magazine Global .",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "eb70a2111084",
-      "coverage": []
-    },
-    {
-      "title": "New metric assesses pole-mounted solar performance based on footprint",
-      "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-19T09:28:00+00:00",
-      "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt. The post New metric assesses pole-mounted solar performance based on footprint appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Research"
-      ],
-      "event_id": "5f6089bdfd33",
-      "coverage": []
-    },
-    {
-      "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
-      "url": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-19T09:10:00+00:00",
-      "summary": "This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork & Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of resilience, leadership and allyship. She advocates for greater gender diversity, equal opportunities and inclusive training to empower more women in technical and leadership roles across renewable energy. The post ‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’ appeared first on pv magazine Global .",
-      "score": 7,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "0d6b19d519c5",
-      "coverage": []
-    },
     {
       "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
       "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
@@ -134,19 +86,6 @@
       ],
       "event_id": "b361d627fa94",
       "coverage": []
-    },
-    {
-      "title": "ST InP lasers land second AWS deal after Almae agreement",
-      "url": "https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/",
-      "source": "eeNews Europe",
-      "category": "Electronics",
-      "published": "2026-12-19T11:28:45+00:00",
-      "summary": "STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity from Almae Technologies, a photonics company based in France. On the […] The post ST InP lasers land second AWS deal after Almae agreement appeared first on eeNews Europe .",
-      "score": 4,
-      "priority": "Other developments",
-      "interests": [],
-      "event_id": "a5f5cfc43103",
-      "coverage": []
     }
   ],
   "categories": [
@@ -214,107 +153,9 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 5,
+      "count": 2,
       "high": 0,
       "top": [
-        {
-          "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
-          "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T09:30:00+00:00",
-          "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031 appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "eb70a2111084",
-          "coverage": []
-        },
-        {
-          "title": "New metric assesses pole-mounted solar performance based on footprint",
-          "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T09:28:00+00:00",
-          "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt. The post New metric assesses pole-mounted solar performance based on footprint appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "5f6089bdfd33",
-          "coverage": []
-        },
-        {
-          "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
-          "url": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T09:10:00+00:00",
-          "summary": "This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork & Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of resilience, leadership and allyship. She advocates for greater gender diversity, equal opportunities and inclusive training to empower more women in technical and leadership roles across renewable energy. The post ‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’ appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "0d6b19d519c5",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
-          "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T09:30:00+00:00",
-          "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031 appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "eb70a2111084",
-          "coverage": []
-        },
-        {
-          "title": "New metric assesses pole-mounted solar performance based on footprint",
-          "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T09:28:00+00:00",
-          "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt. The post New metric assesses pole-mounted solar performance based on footprint appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "5f6089bdfd33",
-          "coverage": []
-        },
-        {
-          "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
-          "url": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-19T09:10:00+00:00",
-          "summary": "This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork & Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of resilience, leadership and allyship. She advocates for greater gender diversity, equal opportunities and inclusive training to empower more women in technical and leadership roles across renewable energy. The post ‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’ appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "0d6b19d519c5",
-          "coverage": []
-        },
         {
           "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
           "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
@@ -348,7 +189,41 @@
           "coverage": []
         }
       ],
-      "narrative": "5 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; New metric assesses pole-mounted solar performance based on footprint; ‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "items": [
+        {
+          "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
+          "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T17:02:36+00:00",
+          "summary": "The Australian Renewable Energy Agency has approved AU$26 million to establish an electric freight corridor from Melbourne (Victoria) to Newcastle (New South Wales), a distance of over 1000 km, and one of Australia’s busiest trucking routes. Janus plans to use the money to establish 10 battery swapping stations equipped with   ... [continued] The post ARENA Funds Janus’ Battery Swapping Freight Corridor appeared first on CleanTechnica .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "5948198ba64a",
+          "coverage": []
+        },
+        {
+          "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
+          "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T14:45:32+00:00",
+          "summary": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels already installed on Earth. Reuters reported the curtailment on December 17, just as stories about   ... [continued] The post Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth. appeared first on CleanTechnica .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "55f36e535699",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct renewable energy developments appeared in this time window. Highest-ranked topics: ARENA Funds Janus’ Battery Swapping Freight Corridor; Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -391,42 +266,6 @@
         }
       ],
       "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Electronics",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "ST InP lasers land second AWS deal after Almae agreement",
-          "url": "https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-19T11:28:45+00:00",
-          "summary": "STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity from Almae Technologies, a photonics company based in France. On the […] The post ST InP lasers land second AWS deal after Almae agreement appeared first on eeNews Europe .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "a5f5cfc43103",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "ST InP lasers land second AWS deal after Almae agreement",
-          "url": "https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-19T11:28:45+00:00",
-          "summary": "STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity from Almae Technologies, a photonics company based in France. On the […] The post ST InP lasers land second AWS deal after Almae agreement appeared first on eeNews Europe .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "a5f5cfc43103",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct electronics developments appeared in this time window. Highest-ranked topics: ST InP lasers land second AWS deal after Almae agreement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -436,7 +275,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:33.213301+00:00",
+      "last_success": "2026-12-20T11:35:38.149481+00:00",
       "error": ""
     },
     {
@@ -445,7 +284,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:44.518201+00:00",
+      "last_success": "2026-12-20T11:35:49.095771+00:00",
       "error": ""
     },
     {
@@ -454,7 +293,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:28.808099+00:00",
+      "last_success": "2026-12-20T11:35:34.822333+00:00",
       "error": ""
     },
     {
@@ -463,7 +302,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:29.352448+00:00",
+      "last_success": "2026-12-20T11:35:35.103269+00:00",
       "error": ""
     },
     {
@@ -472,7 +311,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:29.173418+00:00",
+      "last_success": "2026-12-20T11:35:35.020428+00:00",
       "error": ""
     },
     {
@@ -481,7 +320,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:28.561786+00:00",
+      "last_success": "2026-12-20T11:35:34.644043+00:00",
       "error": ""
     },
     {
@@ -490,7 +329,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:28.345315+00:00",
+      "last_success": "2026-12-20T11:35:34.519831+00:00",
       "error": ""
     },
     {
@@ -499,7 +338,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:32.526765+00:00",
+      "last_success": "2026-12-20T11:35:37.696022+00:00",
       "error": ""
     },
     {
@@ -508,7 +347,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:26.607327+00:00",
+      "last_success": "2026-12-20T11:35:33.752488+00:00",
       "error": ""
     },
     {
@@ -517,7 +356,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:32.213086+00:00",
+      "last_success": "2026-12-20T11:35:37.455947+00:00",
       "error": ""
     },
     {
@@ -526,7 +365,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:31.754528+00:00",
+      "last_success": "2026-12-20T11:35:37.076154+00:00",
       "error": ""
     },
     {
@@ -535,7 +374,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:33.979770+00:00",
+      "last_success": "2026-12-20T11:35:38.693679+00:00",
       "error": ""
     },
     {
@@ -544,7 +383,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:33.889215+00:00",
+      "last_success": "2026-12-20T11:35:38.650051+00:00",
       "error": ""
     },
     {
@@ -553,7 +392,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:29.031243+00:00",
+      "last_success": "2026-12-20T11:35:34.942947+00:00",
       "error": ""
     },
     {
@@ -562,7 +401,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:37.774996+00:00",
+      "last_success": "2026-12-20T11:35:42.304123+00:00",
       "error": ""
     },
     {
@@ -571,7 +410,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:26.886984+00:00",
+      "last_success": "2026-12-20T11:35:33.894647+00:00",
       "error": ""
     },
     {
@@ -580,7 +419,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:34.371510+00:00",
+      "last_success": "2026-12-20T11:35:39.052226+00:00",
       "error": ""
     },
     {
@@ -589,7 +428,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:32.526735+00:00",
+      "last_success": "2026-12-20T11:35:37.695896+00:00",
       "error": ""
     },
     {
@@ -598,7 +437,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:31.209817+00:00",
+      "last_success": "2026-12-20T11:35:36.622791+00:00",
       "error": ""
     },
     {
@@ -607,7 +446,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:27.325317+00:00",
+      "last_success": "2026-12-20T11:35:34.141226+00:00",
       "error": ""
     },
     {
@@ -616,7 +455,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:41.127640+00:00",
+      "last_success": "2026-12-20T11:35:45.700836+00:00",
       "error": ""
     },
     {
@@ -625,7 +464,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:30.554758+00:00",
+      "last_success": "2026-12-20T11:35:36.079776+00:00",
       "error": ""
     },
     {
@@ -634,7 +473,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:27.848460+00:00",
+      "last_success": "2026-12-20T11:35:34.315775+00:00",
       "error": ""
     },
     {
@@ -643,7 +482,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:33.623131+00:00",
+      "last_success": "2026-12-20T11:35:38.442010+00:00",
       "error": ""
     },
     {
@@ -652,7 +491,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:26.725482+00:00",
+      "last_success": "2026-12-20T11:35:33.792970+00:00",
       "error": ""
     },
     {
@@ -661,7 +500,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:27.586810+00:00",
+      "last_success": "2026-12-20T11:35:34.221418+00:00",
       "error": ""
     },
     {
@@ -670,7 +509,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:30.943784+00:00",
+      "last_success": "2026-12-20T11:35:36.375307+00:00",
       "error": ""
     },
     {
@@ -679,7 +518,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:33.505378+00:00",
+      "last_success": "2026-12-20T11:35:38.406564+00:00",
       "error": ""
     },
     {
@@ -688,7 +527,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:32.525765+00:00",
+      "last_success": "2026-12-20T11:35:37.694822+00:00",
       "error": ""
     },
     {
@@ -697,7 +536,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:27.191888+00:00",
+      "last_success": "2026-12-20T11:35:34.086130+00:00",
       "error": ""
     },
     {
@@ -706,7 +545,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T08:48:31.470409+00:00",
+      "last_success": "2026-12-20T11:35:36.829116+00:00",
       "error": ""
     },
     {
@@ -714,7 +553,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 50,
+      "failures": 51,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -723,7 +562,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 23,
+      "failures": 24,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -764,7 +603,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Systems (2), Renewable Energy (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-20",
     "stories": [
