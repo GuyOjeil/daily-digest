@@ -1,99 +1,202 @@
 {
-  "generated": "2026-12-20T11:35:33.535227+00:00",
-  "window_hours": 24,
-  "window_start": "2026-12-19T11:35:33.535227+00:00",
+  "generated": "2026-12-20T19:00:01.789428+00:00",
+  "window_hours": 48,
+  "window_start": "2026-12-18T19:00:01.789428+00:00",
   "stats": {
-    "events": 5,
+    "events": 26,
     "high": 0,
-    "sources_reporting": 3,
-    "categories": 3,
-    "records_inserted": 0,
+    "sources_reporting": 9,
+    "categories": 6,
+    "records_inserted": 5,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
     {
-      "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
-      "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-19T19:35:13+00:00",
-      "summary": "The federal research reactor, whose development has already yielded insights for other advanced nuclear projects, will provide a dedicated experimental platform for microreactor applications, from industrial process heat and data center integration to autonomous operations. The U.S. Department of Energy’s (DOE’s) long-anticipated Microreactor Applications Research Validation and Evaluation (MARVEL) microreactor achieved first criticality at Idaho […] The post DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development appeared first on POWER Magazine .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [],
-      "event_id": "164d2f03a4b8",
-      "coverage": []
-    },
-    {
-      "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
-      "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-19T17:43:55+00:00",
-      "summary": "Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy’s existing Beaver Valley plant in Pennsylvania. Documents filed with state regulators say the installation would feature X-Energy Xe-100 SMRs, which are high-temperature, helium-cooled gas reactors. The SMRs could […] The post X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania appeared first on POWER Magazine .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [],
-      "event_id": "8c889f2be3d4",
-      "coverage": []
-    },
-    {
-      "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
-      "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
-      "source": "CleanTechnica",
+      "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+      "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
+      "source": "pv magazine",
       "category": "Renewable Energy",
-      "published": "2026-12-19T17:02:36+00:00",
-      "summary": "The Australian Renewable Energy Agency has approved AU$26 million to establish an electric freight corridor from Melbourne (Victoria) to Newcastle (New South Wales), a distance of over 1000 km, and one of Australia’s busiest trucking routes. Janus plans to use the money to establish 10 battery swapping stations equipped with   ... [continued] The post ARENA Funds Janus’ Battery Swapping Freight Corridor appeared first on CleanTechnica .",
-      "score": 6,
-      "priority": "Other developments",
+      "published": "2026-12-19T09:30:00+00:00",
+      "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031 appeared first on pv magazine Global .",
+      "score": 11,
+      "priority": "Worth watching",
       "interests": [
+        "Power Systems",
         "Renewable Energy",
         "Energy Storage"
       ],
-      "event_id": "5948198ba64a",
+      "event_id": "eb70a2111084",
       "coverage": []
     },
     {
-      "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
-      "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
-      "source": "CleanTechnica",
+      "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+      "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
+      "source": "pv magazine",
       "category": "Renewable Energy",
-      "published": "2026-12-19T14:45:32+00:00",
-      "summary": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels already installed on Earth. Reuters reported the curtailment on December 17, just as stories about   ... [continued] The post Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth. appeared first on CleanTechnica .",
-      "score": 6,
+      "published": "2026-12-19T06:30:00+00:00",
+      "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appeared first on pv magazine Global .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Semiconductors"
+      ],
+      "event_id": "097c0aee3b00",
+      "coverage": []
+    },
+    {
+      "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+      "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T23:39:30+00:00",
+      "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more The post BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory) appeared first on Semiconductor Engineering .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "3c5e9f44f5ec",
+      "coverage": []
+    },
+    {
+      "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
+      "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+      "source": "Power Electronics News",
+      "category": "Power Electronics",
+      "published": "2026-12-19T03:06:58+00:00",
+      "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Energy Storage",
+        "Power Electronics",
+        "Electronics"
+      ],
+      "event_id": "41f81e07ece2",
+      "coverage": []
+    },
+    {
+      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+      "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T23:20:02+00:00",
+      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more The post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron) appeared first on Semiconductor Engineering .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Electronics",
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "b27d21294310",
+      "coverage": []
+    },
+    {
+      "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+      "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T22:04:56+00:00",
+      "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniques primarily target malicious logic introduced at the Register-Transfer Level (RTL) or gate-level netlist. Recently, a new threat... » read more The post Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF) appeared first on Semiconductor Engineering .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Electronics",
+        "Research"
+      ],
+      "event_id": "baa948650c5d",
+      "coverage": []
+    },
+    {
+      "title": "New metric assesses pole-mounted solar performance based on footprint",
+      "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-19T09:28:00+00:00",
+      "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt. The post New metric assesses pole-mounted solar performance based on footprint appeared first on pv magazine Global .",
+      "score": 9,
       "priority": "Other developments",
       "interests": [
         "Renewable Energy",
         "Research"
       ],
-      "event_id": "55f36e535699",
+      "event_id": "5f6089bdfd33",
       "coverage": []
     },
     {
-      "title": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
-      "url": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-12-19T14:40:00+00:00",
-      "summary": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative examples. But what if you want to run electricity to a shipping container in a remote location to power appliances or charge batteries? It’s a project I’ve done several times, and my latest effort was probably my simplest off-grid solar-powered container yet! more…",
-      "score": 6,
+      "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
+      "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-18T23:57:07+00:00",
+      "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also known as BAAJA or simply “the permitting bill,” addresses some of the biggest barriers to getting more […] The post Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment appeared first on POWER Magazine .",
+      "score": 9,
       "priority": "Other developments",
       "interests": [
-        "Power Systems",
-        "Renewable Energy"
+        "Power Systems"
       ],
-      "event_id": "b361d627fa94",
+      "event_id": "920367dc3ebb",
+      "coverage": []
+    },
+    {
+      "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
+      "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T22:37:50+00:00",
+      "summary": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and distributed Bragg gratings to achieve ultra-low crosstalk without compromising insertion loss.” Find the technical paper here. Mason, S., Ahn,... » read more The post Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "1ef6e52a75f3",
+      "coverage": []
+    },
+    {
+      "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+      "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-18T21:49:00+00:00",
+      "summary": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "a6fbd1582097",
       "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 2,
+      "count": 4,
       "high": 0,
       "top": [
+        {
+          "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
+          "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-18T23:57:07+00:00",
+          "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also known as BAAJA or simply “the permitting bill,” addresses some of the biggest barriers to getting more […] The post Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "920367dc3ebb",
+          "coverage": []
+        },
         {
           "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
           "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
@@ -123,6 +226,21 @@
       ],
       "items": [
         {
+          "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
+          "url": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-18T23:57:07+00:00",
+          "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also known as BAAJA or simply “the permitting bill,” addresses some of the biggest barriers to getting more […] The post Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "920367dc3ebb",
+          "coverage": []
+        },
+        {
           "title": "DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
           "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
           "source": "POWER Magazine",
@@ -147,50 +265,159 @@
           "interests": [],
           "event_id": "8c889f2be3d4",
           "coverage": []
+        },
+        {
+          "title": "Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore",
+          "url": "https://www.powermag.com/data-center-giant-equinix-exploring-ammonia-to-power-through-amogy-support-in-singapore/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-18T21:38:12+00:00",
+          "summary": "Digital compute mathematically is all about the ones and zeroes. Some data center power developers want to match that with NH3 . That’s the chemical symbol for ammonia, and ammonia-to-power technology firm Amogy is starting a pilot project to deploy its solution in Singapore. Digital infrastructure developer Equinix is supporting the work to learn how […] The post Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "c29e17b964b3",
+          "coverage": []
         }
       ],
-      "narrative": "2 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 2,
+      "count": 10,
       "high": 0,
       "top": [
         {
-          "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
-          "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
-          "source": "CleanTechnica",
+          "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+          "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-19T17:02:36+00:00",
-          "summary": "The Australian Renewable Energy Agency has approved AU$26 million to establish an electric freight corridor from Melbourne (Victoria) to Newcastle (New South Wales), a distance of over 1000 km, and one of Australia’s busiest trucking routes. Janus plans to use the money to establish 10 battery swapping stations equipped with   ... [continued] The post ARENA Funds Janus’ Battery Swapping Freight Corridor appeared first on CleanTechnica .",
-          "score": 6,
-          "priority": "Other developments",
+          "published": "2026-12-19T09:30:00+00:00",
+          "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031 appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
           "interests": [
+            "Power Systems",
             "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "5948198ba64a",
+          "event_id": "eb70a2111084",
           "coverage": []
         },
         {
-          "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
-          "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
-          "source": "CleanTechnica",
+          "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+          "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-19T14:45:32+00:00",
-          "summary": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels already installed on Earth. Reuters reported the curtailment on December 17, just as stories about   ... [continued] The post Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth. appeared first on CleanTechnica .",
-          "score": 6,
+          "published": "2026-12-19T06:30:00+00:00",
+          "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors"
+          ],
+          "event_id": "097c0aee3b00",
+          "coverage": []
+        },
+        {
+          "title": "New metric assesses pole-mounted solar performance based on footprint",
+          "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T09:28:00+00:00",
+          "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt. The post New metric assesses pole-mounted solar performance based on footprint appeared first on pv magazine Global .",
+          "score": 9,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
             "Research"
           ],
-          "event_id": "55f36e535699",
+          "event_id": "5f6089bdfd33",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+          "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T09:30:00+00:00",
+          "summary": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031 appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "eb70a2111084",
+          "coverage": []
+        },
+        {
+          "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+          "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T06:30:00+00:00",
+          "summary": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors"
+          ],
+          "event_id": "097c0aee3b00",
+          "coverage": []
+        },
+        {
+          "title": "New metric assesses pole-mounted solar performance based on footprint",
+          "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T09:28:00+00:00",
+          "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt. The post New metric assesses pole-mounted solar performance based on footprint appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "5f6089bdfd33",
+          "coverage": []
+        },
+        {
+          "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
+          "url": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T08:00:00+00:00",
+          "summary": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in Ireland thanks to funded PPA model appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "71f1201c52e4",
+          "coverage": []
+        },
+        {
+          "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
+          "url": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T09:10:00+00:00",
+          "summary": "This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork & Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of resilience, leadership and allyship. She advocates for greater gender diversity, equal opportunities and inclusive training to empower more women in technical and leadership roles across renewable energy. The post ‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’ appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "0d6b19d519c5",
+          "coverage": []
+        },
+        {
           "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
           "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/",
           "source": "CleanTechnica",
@@ -221,9 +448,52 @@
           ],
           "event_id": "55f36e535699",
           "coverage": []
+        },
+        {
+          "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
+          "url": "https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T07:00:00+00:00",
+          "summary": "MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels. The post Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "0738343ad8ad",
+          "coverage": []
+        },
+        {
+          "title": "Storage takes center stage in Italy",
+          "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-19T05:00:00+00:00",
+          "summary": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced negative prices at the national level, partly due to its slower pace of renewable energy deployment. The post Storage takes center stage in Italy appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "fd6e8f977319",
+          "coverage": []
+        },
+        {
+          "title": "Data centers, distributed energy, cyberattacks, and more: Here’s what the energy industry is expecting in 2027",
+          "url": "https://www.renewableenergyworld.com/power-grid/data-centers-distributed-energy-cyberattacks-and-more-heres-what-the-energy-industry-is-expecting-in-2027",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-18T21:06:46+00:00",
+          "summary": "Dozens of energy industry professionals share their expectations for 2027 and beyond.",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "aadd015ac5db",
+          "coverage": []
         }
       ],
-      "narrative": "2 distinct renewable energy developments appeared in this time window. Highest-ranked topics: ARENA Funds Janus’ Battery Swapping Freight Corridor; Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India; New metric assesses pole-mounted solar performance based on footprint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -266,6 +536,311 @@
         }
       ],
       "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Power Electronics",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
+          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-19T03:06:58+00:00",
+          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage",
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "41f81e07ece2",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights",
+          "url": "https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-19T03:06:58+00:00",
+          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Energy Storage",
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "41f81e07ece2",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Electronics",
+      "count": 4,
+      "high": 0,
+      "top": [
+        {
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-18T21:00:00+00:00",
+          "summary": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "27cda3883fb1",
+          "coverage": []
+        },
+        {
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-19T01:00:00+00:00",
+          "summary": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "dcbb5c4af5f2",
+          "coverage": []
+        },
+        {
+          "title": "Electronics thermal management with NVIDIA’s Ajay Sekar",
+          "url": "https://www.eenewseurope.com/en/elektor-thermal-management-webinar-nvidia/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-20T12:02:07+00:00",
+          "summary": "Elektor will examine the practical challenges of cooling electronic systems in its next live EEI on Wednesday, 23 December 2026, at 16:00 CET. The thermal management show will feature Ajay Sekar, a thermal engineer at NVIDIA and IEEE Senior Member, in conversation with Elektor’s Brian Tristam Williams. A €25 show, brought to you free by […] The post Electronics thermal management with NVIDIA’s Ajay Sekar appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "a4e53be64c08",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-18T21:00:00+00:00",
+          "summary": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "27cda3883fb1",
+          "coverage": []
+        },
+        {
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-19T01:00:00+00:00",
+          "summary": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "dcbb5c4af5f2",
+          "coverage": []
+        },
+        {
+          "title": "Electronics thermal management with NVIDIA’s Ajay Sekar",
+          "url": "https://www.eenewseurope.com/en/elektor-thermal-management-webinar-nvidia/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-20T12:02:07+00:00",
+          "summary": "Elektor will examine the practical challenges of cooling electronic systems in its next live EEI on Wednesday, 23 December 2026, at 16:00 CET. The thermal management show will feature Ajay Sekar, a thermal engineer at NVIDIA and IEEE Senior Member, in conversation with Elektor’s Brian Tristam Williams. A €25 show, brought to you free by […] The post Electronics thermal management with NVIDIA’s Ajay Sekar appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "a4e53be64c08",
+          "coverage": []
+        },
+        {
+          "title": "ST InP lasers land second AWS deal after Almae agreement",
+          "url": "https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-19T11:28:45+00:00",
+          "summary": "STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity from Almae Technologies, a photonics company based in France. On the […] The post ST InP lasers land second AWS deal after Almae agreement appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "a5f5cfc43103",
+          "coverage": []
+        }
+      ],
+      "narrative": "4 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain Creates One Semiconductor Company Every Month; The Post-Quantum Era Arrived Early. Is Your Silicon Ready?; Electronics thermal management with NVIDIA’s Ajay Sekar. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Semiconductors",
+      "count": 6,
+      "high": 0,
+      "top": [
+        {
+          "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+          "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T23:39:30+00:00",
+          "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more The post BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory) appeared first on Semiconductor Engineering .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "3c5e9f44f5ec",
+          "coverage": []
+        },
+        {
+          "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+          "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T23:20:02+00:00",
+          "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more The post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "b27d21294310",
+          "coverage": []
+        },
+        {
+          "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+          "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T22:04:56+00:00",
+          "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniques primarily target malicious logic introduced at the Register-Transfer Level (RTL) or gate-level netlist. Recently, a new threat... » read more The post Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Research"
+          ],
+          "event_id": "baa948650c5d",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+          "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T23:39:30+00:00",
+          "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more The post BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory) appeared first on Semiconductor Engineering .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "3c5e9f44f5ec",
+          "coverage": []
+        },
+        {
+          "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+          "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T23:20:02+00:00",
+          "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more The post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "b27d21294310",
+          "coverage": []
+        },
+        {
+          "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+          "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T22:04:56+00:00",
+          "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniques primarily target malicious logic introduced at the Register-Transfer Level (RTL) or gate-level netlist. Recently, a new threat... » read more The post Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Research"
+          ],
+          "event_id": "baa948650c5d",
+          "coverage": []
+        },
+        {
+          "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
+          "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T22:37:50+00:00",
+          "summary": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and distributed Bragg gratings to achieve ultra-low crosstalk without compromising insertion loss.” Find the technical paper here. Mason, S., Ahn,... » read more The post Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "1ef6e52a75f3",
+          "coverage": []
+        },
+        {
+          "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+          "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T21:49:00+00:00",
+          "summary": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "a6fbd1582097",
+          "coverage": []
+        },
+        {
+          "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
+          "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-18T22:53:25+00:00",
+          "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a... » read more The post Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT) appeared first on Semiconductor Engineering .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "5b20a087f713",
+          "coverage": []
+        }
+      ],
+      "narrative": "6 distinct semiconductors developments appeared in this time window. Highest-ranked topics: BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory); Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron); Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -275,7 +850,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:38.149481+00:00",
+      "last_success": "2026-12-20T19:00:08.664876+00:00",
       "error": ""
     },
     {
@@ -284,7 +859,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:49.095771+00:00",
+      "last_success": "2026-12-20T19:00:21.345234+00:00",
       "error": ""
     },
     {
@@ -293,7 +868,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:34.822333+00:00",
+      "last_success": "2026-12-20T19:00:04.161122+00:00",
       "error": ""
     },
     {
@@ -302,7 +877,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:35.103269+00:00",
+      "last_success": "2026-12-20T19:00:04.830847+00:00",
       "error": ""
     },
     {
@@ -311,7 +886,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:35.020428+00:00",
+      "last_success": "2026-12-20T19:00:04.658799+00:00",
       "error": ""
     },
     {
@@ -320,7 +895,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:34.644043+00:00",
+      "last_success": "2026-12-20T19:00:03.948022+00:00",
       "error": ""
     },
     {
@@ -329,7 +904,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:34.519831+00:00",
+      "last_success": "2026-12-20T19:00:03.723411+00:00",
       "error": ""
     },
     {
@@ -338,7 +913,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:37.696022+00:00",
+      "last_success": "2026-12-20T19:00:08.096810+00:00",
       "error": ""
     },
     {
@@ -347,7 +922,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:33.752488+00:00",
+      "last_success": "2026-12-20T19:00:02.174410+00:00",
       "error": ""
     },
     {
@@ -356,7 +931,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:37.455947+00:00",
+      "last_success": "2026-12-20T19:00:07.633509+00:00",
       "error": ""
     },
     {
@@ -365,7 +940,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:37.076154+00:00",
+      "last_success": "2026-12-20T19:00:07.206882+00:00",
       "error": ""
     },
     {
@@ -374,7 +949,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:38.693679+00:00",
+      "last_success": "2026-12-20T19:00:09.772927+00:00",
       "error": ""
     },
     {
@@ -383,7 +958,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:38.650051+00:00",
+      "last_success": "2026-12-20T19:00:09.686521+00:00",
       "error": ""
     },
     {
@@ -392,7 +967,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:34.942947+00:00",
+      "last_success": "2026-12-20T19:00:04.457675+00:00",
       "error": ""
     },
     {
@@ -401,7 +976,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:42.304123+00:00",
+      "last_success": "2026-12-20T19:00:14.088533+00:00",
       "error": ""
     },
     {
@@ -410,7 +985,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:33.894647+00:00",
+      "last_success": "2026-12-20T19:00:02.382283+00:00",
       "error": ""
     },
     {
@@ -419,7 +994,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:39.052226+00:00",
+      "last_success": "2026-12-20T19:00:10.648400+00:00",
       "error": ""
     },
     {
@@ -428,7 +1003,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:37.695896+00:00",
+      "last_success": "2026-12-20T19:00:08.096791+00:00",
       "error": ""
     },
     {
@@ -437,7 +1012,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:36.622791+00:00",
+      "last_success": "2026-12-20T19:00:06.621838+00:00",
       "error": ""
     },
     {
@@ -446,7 +1021,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:34.141226+00:00",
+      "last_success": "2026-12-20T19:00:02.760470+00:00",
       "error": ""
     },
     {
@@ -455,7 +1030,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:45.700836+00:00",
+      "last_success": "2026-12-20T19:00:17.570431+00:00",
       "error": ""
     },
     {
@@ -464,7 +1039,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:36.079776+00:00",
+      "last_success": "2026-12-20T19:00:05.964467+00:00",
       "error": ""
     },
     {
@@ -473,7 +1048,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:34.315775+00:00",
+      "last_success": "2026-12-20T19:00:03.077049+00:00",
       "error": ""
     },
     {
@@ -482,7 +1057,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:38.442010+00:00",
+      "last_success": "2026-12-20T19:00:09.352474+00:00",
       "error": ""
     },
     {
@@ -491,7 +1066,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:33.792970+00:00",
+      "last_success": "2026-12-20T19:00:02.248465+00:00",
       "error": ""
     },
     {
@@ -500,7 +1075,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:34.221418+00:00",
+      "last_success": "2026-12-20T19:00:02.936596+00:00",
       "error": ""
     },
     {
@@ -509,7 +1084,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:36.375307+00:00",
+      "last_success": "2026-12-20T19:00:06.360858+00:00",
       "error": ""
     },
     {
@@ -518,7 +1093,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:38.406564+00:00",
+      "last_success": "2026-12-20T19:00:09.251143+00:00",
       "error": ""
     },
     {
@@ -527,7 +1102,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:37.694822+00:00",
+      "last_success": "2026-12-20T19:00:08.095936+00:00",
       "error": ""
     },
     {
@@ -536,7 +1111,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:34.086130+00:00",
+      "last_success": "2026-12-20T19:00:02.677218+00:00",
       "error": ""
     },
     {
@@ -545,7 +1120,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-20T11:35:36.829116+00:00",
+      "last_success": "2026-12-20T19:00:06.919378+00:00",
       "error": ""
     },
     {
@@ -553,7 +1128,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 51,
+      "failures": 52,
       "last_success": "2026-12-08T03:57:57.067548+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
@@ -562,7 +1137,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 24,
+      "failures": 25,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -603,7 +1178,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Systems (2), Renewable Energy (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 48 hours concentrate on Semiconductors (5), Renewable Energy (3), Power Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-20",
     "stories": [
