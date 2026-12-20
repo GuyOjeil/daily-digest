@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-20T19:00:01.789428+00:00  
+**Generated:** 2026-12-20T23:00:14.987101+00:00  
 **Window: last 48 hours (UTC, rolling)**  
-**Distinct events:** 26 · **High-signal candidates:** 0 · **Sources reporting:** 9
+**Distinct events:** 21 · **High-signal candidates:** 0 · **Sources reporting:** 9
 
 ## Executive brief
 
-The highest-ranked developments in the last 48 hours concentrate on Semiconductors (5), Renewable Energy (3), Power Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (6), Semiconductors (2), Power Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [Printable solar film breakthrough could unlock new markets](https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets)
+
+**Renewable Energy · Worth watching · Score 11 · Solar Power World**
+
+The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on
 
 ### [U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031](https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031)
 
@@ -40,11 +46,11 @@ Here’s a RoundUp of this week’s must-read articles – we’ll delve into th
 
 Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace
 
-### [Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)](https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf)
+### [Sunlink launches online solar marketplace](https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace)
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+**Renewable Energy · Other developments · Score 9 · Solar Power World**
 
-Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniq
+Sunlink recently launched its online solar marketplace in California, providing homeowners with a one-stop-shop to receive custom system design, pricing, integrated financing, and online checkout. The marketplace benefits both homeowners and solar contractors with Sunlink serving as a transaction la
 
 ### [New metric assesses pole-mounted solar performance based on footprint](https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint)
 
@@ -58,21 +64,15 @@ Researchers have developed a performance metric that evaluates pole-mounted PV s
 
 The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also kno
 
-### [Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)](https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford)
+### [6 MW rooftop PV goes live in Ireland thanks to funded PPA model](https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model)
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+**Renewable Energy · Other developments · Score 8 · pv magazine**
 
-A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and di
+Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in Ireland thanks to funded PPA model appeared first on pv magazine Global .
 
-### [Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)](https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec)
+## Power Systems — 3 distinct findings, 0 high-signal
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bo
-
-## Power Systems — 4 distinct findings, 0 high-signal
-
-4 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment](https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/)
 
@@ -92,9 +92,15 @@ The federal research reactor, whose development has already yielded insights for
 
 Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy’s existing Beaver Valley plant in Pennsylvania. Documents filed with state regulators say the installation would feature X-Energy Xe-100 SMRs, which are 
 
-## Renewable Energy — 10 distinct findings, 0 high-signal
+## Renewable Energy — 11 distinct findings, 0 high-signal
 
-10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India; New metric assesses pole-mounted solar performance based on footprint. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Printable solar film breakthrough could unlock new markets; U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Printable solar film breakthrough could unlock new markets](https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets)
+
+**Renewable Energy · Worth watching · Score 11 · Solar Power World**
+
+The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on
 
 ### [U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031](https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031)
 
@@ -107,12 +113,6 @@ U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
 Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appear
-
-### [New metric assesses pole-mounted solar performance based on footprint](https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the 
 
 ## Energy Storage — 1 distinct findings, 0 high-signal
 
@@ -134,15 +134,9 @@ Shipping containers are one of the most useful pieces of international standardi
 
 Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railw
 
-## Electronics — 4 distinct findings, 0 high-signal
+## Electronics — 3 distinct findings, 0 high-signal
 
-4 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain Creates One Semiconductor Company Every Month; The Post-Quantum Era Arrived Early. Is Your Silicon Ready?; Electronics thermal management with NVIDIA’s Ajay Sekar. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Spain Creates One Semiconductor Company Every Month](https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month)
-
-**Electronics · Other developments · Score 6 · EE Times**
-
-More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .
+3 distinct electronics developments appeared in this time window. Highest-ranked topics: The Post-Quantum Era Arrived Early. Is Your Silicon Ready?; Electronics thermal management with NVIDIA’s Ajay Sekar; ST InP lasers land second AWS deal after Almae agreement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [The Post-Quantum Era Arrived Early. Is Your Silicon Ready?](https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready)
 
@@ -156,9 +150,15 @@ AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure
 
 Elektor will examine the practical challenges of cooling electronic systems in its next live EEI on Wednesday, 23 December 2026, at 16:00 CET. The thermal management show will feature Ajay Sekar, a thermal engineer at NVIDIA and IEEE Senior Member, in conversation with Elektor’s Brian Tristam Willia
 
-## Semiconductors — 6 distinct findings, 0 high-signal
+### [ST InP lasers land second AWS deal after Almae agreement](https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/)
 
-6 distinct semiconductors developments appeared in this time window. Highest-ranked topics: BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory); Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron); Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Electronics · Other developments · Score 4 · eeNews Europe**
+
+STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity f
+
+## Semiconductors — 2 distinct findings, 0 high-signal
+
+2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory); Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)](https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory)
 
@@ -171,12 +171,6 @@ Researchers at ETH Zurich, Empa, and Emory University published a technical pape
 **Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
 
 Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace
-
-### [Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)](https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf)
-
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
-
-Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniq
 
 ---
 
