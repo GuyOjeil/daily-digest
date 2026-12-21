@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-20T23:00:14.987101+00:00  
-**Window: last 48 hours (UTC, rolling)**  
-**Distinct events:** 21 · **High-signal candidates:** 0 · **Sources reporting:** 9
+**Generated:** 2026-12-21T09:49:46.252211+00:00  
+**Window: last 24 hours (UTC, rolling)**  
+**Distinct events:** 16 · **High-signal candidates:** 0 · **Sources reporting:** 6
 
 ## Executive brief
 
-The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (6), Semiconductors (2), Power Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (4), Semiconductors (3), Electronics (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -16,35 +16,17 @@ The highest-ranked developments in the last 48 hours concentrate on Renewable En
 
 The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on
 
-### [U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031](https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031)
+### [Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging](https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. ene
+How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .
 
-### [Celloraa Energy plans $325 million solar manufacturing investment in India](https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat)
+### [Foundry Technologies For AI-Driven Mobile Devices](https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appear
-
-### [BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)](https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory)
-
-**Semiconductors · Worth watching · Score 11 · Semiconductor Engineering**
-
-Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional 
-
-### [PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights](https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights)
-
-**Power Electronics · Worth watching · Score 10 · Power Electronics News**
-
-Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railw
-
-### [Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)](https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron)
-
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
-
-Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace
+Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .
 
 ### [Sunlink launches online solar marketplace](https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace)
 
@@ -52,49 +34,45 @@ Researchers at Google and Micron Technology published a technical paper titled �
 
 Sunlink recently launched its online solar marketplace in California, providing homeowners with a one-stop-shop to receive custom system design, pricing, integrated financing, and online checkout. The marketplace benefits both homeowners and solar contractors with Sunlink serving as a transaction la
 
-### [New metric assesses pole-mounted solar performance based on footprint](https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint)
+### [So Long And Thanks For All The MIPs](https://semiengineering.com/so-long-and-thanks-for-all-the-mips)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the 
+After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation. The post So Long And Thanks For All The MIPs appeared first on Semiconductor Engineering .
 
-### [Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment](https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/)
+### [Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm](https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm)
 
-**Power Systems · Other developments · Score 9 · POWER Magazine**
+**Electronics · Other developments · Score 8 · EE Times**
 
-The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also kno
+The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .
 
-### [6 MW rooftop PV goes live in Ireland thanks to funded PPA model](https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model)
+### [Türkiye made energy storage the price of grid access: here’s what four years of data since shows](https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows)
 
-**Renewable Energy · Other developments · Score 8 · pv magazine**
+**Energy Storage · Other developments · Score 7 · Energy Storage News**
 
-Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026. The post 6 MW rooftop PV goes live in Ireland thanks to funded PPA model appeared first on pv magazine Global .
+Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.
 
-## Power Systems — 3 distinct findings, 0 high-signal
+### [Spain loses 33% of available grid capacity for new demand](https://www.pv-magazine.com/2026/12/21/spain-loses-33-of-available-grid-capacity-for-new-demand)
 
-3 distinct power systems developments appeared in this time window. Highest-ranked topics: Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment; DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development; X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Other developments · Score 7 · pv magazine**
 
-### [Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment](https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/)
+Spain's distribution grid had 6,777.6 MW of capacity available for new demand as of Dec. 1, down 33.1% since October 2025. A new analysis found that 86.9% of 6,134 substations have no firm capacity available, while 95.1% have less than 5 MW for new connections. The post Spain loses 33% of available 
 
-**Power Systems · Other developments · Score 9 · POWER Magazine**
+### [Sonnedix to supply Bondalti from Iberian solar and storage portfolio](https://www.pv-magazine.com/2026/12/21/sonnedix-to-supply-bondalti-from-iberian-solar-and-storage-portfolio)
 
-The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also kno
+**Renewable Energy · Other developments · Score 6 · pv magazine**
 
-### [DOE’s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development](https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/)
+Sonnedix says it will supply 1.02 TWh of renewable electricity over 10 years to chemical group Bondalti's sites in Portugal and Spain, drawing on its Iberian solar and storage portfolio to match the company's consumption profile. The post Sonnedix to supply Bondalti from Iberian solar and storage po
 
-**Power Systems · Other developments · Score 6 · POWER Magazine**
+### [What 1.47 Trillion Dog Steps Reveal About Connected Wearables](https://www.eenewseurope.com/en/what-1-47-trillion-dog-steps-reveal-about-connected-wearables/)
 
-The federal research reactor, whose development has already yielded insights for other advanced nuclear projects, will provide a dedicated experimental platform for microreactor applications, from industrial process heat and data center integration to autonomous operations. The U.S. Department of En
+**Electronics · Other developments · Score 6 · eeNews Europe**
 
-### [X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania](https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/)
+How much can connected wearables tell us about the everyday lives of dogs? According to GPS tracking company Fi, dogs wearing its devices are projected to have taken 1.47 trillion steps in 2026. The company’s first Annual Trends Review draws on data from hundreds of thousands of dogs across the US. 
 
-**Power Systems · Other developments · Score 6 · POWER Magazine**
+## Renewable Energy — 5 distinct findings, 0 high-signal
 
-Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy’s existing Beaver Valley plant in Pennsylvania. Documents filed with state regulators say the installation would feature X-Energy Xe-100 SMRs, which are 
-
-## Renewable Energy — 11 distinct findings, 0 high-signal
-
-11 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Printable solar film breakthrough could unlock new markets; U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031; Celloraa Energy plans $325 million solar manufacturing investment in India. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+5 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Printable solar film breakthrough could unlock new markets; Sunlink launches online solar marketplace; Spain loses 33% of available grid capacity for new demand. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Printable solar film breakthrough could unlock new markets](https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets)
 
@@ -102,47 +80,43 @@ Tech giant Amazon has plans to invest in a nuclear power project that would site
 
 The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on
 
-### [U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031](https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031)
+### [Sunlink launches online solar marketplace](https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · Solar Power World**
 
-U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031. The post U.S. ene
+Sunlink recently launched its online solar marketplace in California, providing homeowners with a one-stop-shop to receive custom system design, pricing, integrated financing, and online checkout. The marketplace benefits both homeowners and solar contractors with Sunlink serving as a transaction la
 
-### [Celloraa Energy plans $325 million solar manufacturing investment in India](https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat)
+### [Spain loses 33% of available grid capacity for new demand](https://www.pv-magazine.com/2026/12/21/spain-loses-33-of-available-grid-capacity-for-new-demand)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Other developments · Score 7 · pv magazine**
 
-Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027. The post Celloraa Energy plans $325 million solar manufacturing investment in India appear
+Spain's distribution grid had 6,777.6 MW of capacity available for new demand as of Dec. 1, down 33.1% since October 2025. A new analysis found that 86.9% of 6,134 substations have no firm capacity available, while 95.1% have less than 5 MW for new connections. The post Spain loses 33% of available 
 
 ## Energy Storage — 1 distinct findings, 0 high-signal
 
-1 distinct energy storage developments appeared in this time window. Highest-ranked topics: I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Türkiye made energy storage the price of grid access: here’s what four years of data since shows. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was](https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was)
+### [Türkiye made energy storage the price of grid access: here’s what four years of data since shows](https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows)
 
-**Energy Storage · Other developments · Score 6 · Electrek**
+**Energy Storage · Other developments · Score 7 · Energy Storage News**
 
-Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative e
-
-## Power Electronics — 1 distinct findings, 0 high-signal
-
-1 distinct power electronics developments appeared in this time window. Highest-ranked topics: PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase’s IQ SST and GaN Supercluster Demos: Power Electronics Week Insights](https://www.powerelectronicsnews.com/pcim-india-2026-high-voltage-modules-for-indian-railways-energy-storage-for-ai-data-centers-enphases-iq-sst-and-gan-supercluster-demos-power-electronics-week-insights)
-
-**Power Electronics · Worth watching · Score 10 · Power Electronics News**
-
-Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on PCIM India 2026: High-Voltage Modules for Indian Railways, Energy Storage for AI Data Centers, Enphase's IQ SST and GaN Supercluster Demos! The post PCIM India 2026: High-Voltage Modules for Indian Railw
+Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.
 
 ## Electronics — 3 distinct findings, 0 high-signal
 
-3 distinct electronics developments appeared in this time window. Highest-ranked topics: The Post-Quantum Era Arrived Early. Is Your Silicon Ready?; Electronics thermal management with NVIDIA’s Ajay Sekar; ST InP lasers land second AWS deal after Almae agreement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct electronics developments appeared in this time window. Highest-ranked topics: Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; What 1.47 Trillion Dog Steps Reveal About Connected Wearables; Electronics thermal management with NVIDIA’s Ajay Sekar. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [The Post-Quantum Era Arrived Early. Is Your Silicon Ready?](https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready)
+### [Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm](https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm)
 
-**Electronics · Other developments · Score 5 · EE Times**
+**Electronics · Other developments · Score 8 · EE Times**
 
-AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times .
+The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .
+
+### [What 1.47 Trillion Dog Steps Reveal About Connected Wearables](https://www.eenewseurope.com/en/what-1-47-trillion-dog-steps-reveal-about-connected-wearables/)
+
+**Electronics · Other developments · Score 6 · eeNews Europe**
+
+How much can connected wearables tell us about the everyday lives of dogs? According to GPS tracking company Fi, dogs wearing its devices are projected to have taken 1.47 trillion steps in 2026. The company’s first Annual Trends Review draws on data from hundreds of thousands of dogs across the US. 
 
 ### [Electronics thermal management with NVIDIA’s Ajay Sekar](https://www.eenewseurope.com/en/elektor-thermal-management-webinar-nvidia/)
 
@@ -150,27 +124,27 @@ AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure
 
 Elektor will examine the practical challenges of cooling electronic systems in its next live EEI on Wednesday, 23 December 2026, at 16:00 CET. The thermal management show will feature Ajay Sekar, a thermal engineer at NVIDIA and IEEE Senior Member, in conversation with Elektor’s Brian Tristam Willia
 
-### [ST InP lasers land second AWS deal after Almae agreement](https://www.eenewseurope.com/en/st-inp-lasers-aws-almae/)
+## Semiconductors — 7 distinct findings, 0 high-signal
 
-**Electronics · Other developments · Score 4 · eeNews Europe**
+7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging; Foundry Technologies For AI-Driven Mobile Devices; So Long And Thanks For All The MIPs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-STMicroelectronics is adding indium phosphide (InP) laser production to its optical interconnect portfolio, and it already has a large customer lined up. On 16 December the company announced an agreement to take on specialist R&D staff, a sole technology licence and existing manufacturing capacity f
+### [Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging](https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging)
 
-## Semiconductors — 2 distinct findings, 0 high-signal
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-2 distinct semiconductors developments appeared in this time window. Highest-ranked topics: BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory); Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .
 
-### [BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)](https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory)
+### [Foundry Technologies For AI-Driven Mobile Devices](https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices)
 
-**Semiconductors · Worth watching · Score 11 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional 
+Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .
 
-### [Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)](https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron)
+### [So Long And Thanks For All The MIPs](https://semiengineering.com/so-long-and-thanks-for-all-the-mips)
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace
+After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation. The post So Long And Thanks For All The MIPs appeared first on Semiconductor Engineering .
 
 ---
 
