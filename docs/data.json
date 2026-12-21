@@ -1,32 +1,48 @@
 {
-  "generated": "2026-12-21T14:08:00.151276+00:00",
+  "generated": "2026-12-21T22:21:32.040280+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-20T14:08:00.151276+00:00",
+  "window_start": "2026-12-20T22:21:32.040280+00:00",
   "stats": {
-    "events": 48,
+    "events": 65,
     "high": 0,
-    "sources_reporting": 13,
-    "categories": 8,
-    "records_inserted": 58,
-    "fetched": 363,
-    "sources_failed": 9,
+    "sources_reporting": 15,
+    "categories": 9,
+    "records_inserted": 30,
+    "fetched": 395,
+    "sources_failed": 5,
     "source_checks": 37
   },
   "top": [
     {
-      "title": "Printable solar film breakthrough could unlock new markets",
-      "url": "https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets",
-      "source": "Solar Power World",
-      "category": "Renewable Energy",
-      "published": "2026-12-20T20:28:26+00:00",
-      "summary": "The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on building the next generation of solar PV modules, has demonstrated… The post Printable solar film breakthrough could unlock new markets appeared first on Solar Power World .",
+      "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
+      "url": "https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
+      "source": "Power Electronics News",
+      "category": "Power Electronics",
+      "published": "2026-12-21T15:17:44+00:00",
+      "summary": "Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations. The post High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency appeared first on Power Electronics News .",
       "score": 11,
       "priority": "Worth watching",
       "interests": [
-        "Renewable Energy",
+        "Power Electronics",
+        "Electronics"
+      ],
+      "event_id": "baa21608b93e",
+      "coverage": []
+    },
+    {
+      "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
+      "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-21T18:37:33+00:00",
+      "summary": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a complete physical theory of the energy-reliability tradeoffs inherent to this new type of hardware,... » read more The post Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT) appeared first on Semiconductor Engineering .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Electronics",
         "Research"
       ],
-      "event_id": "3a65bf494214",
+      "event_id": "c4946ae85f00",
       "coverage": []
     },
     {
@@ -75,6 +91,22 @@
         "Electronics"
       ],
       "event_id": "082323215b99",
+      "coverage": []
+    },
+    {
+      "title": "Bolivia establishes renewable energy and storage auctions",
+      "url": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-21T16:45:00+00:00",
+      "summary": "Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "73be1e23f2bc",
       "coverage": []
     },
     {
@@ -139,91 +171,70 @@
       ],
       "event_id": "28c62547a47c",
       "coverage": []
-    },
-    {
-      "title": "Sunlink launches online solar marketplace",
-      "url": "https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace",
-      "source": "Solar Power World",
-      "category": "Renewable Energy",
-      "published": "2026-12-20T19:29:07+00:00",
-      "summary": "Sunlink recently launched its online solar marketplace in California, providing homeowners with a one-stop-shop to receive custom system design, pricing, integrated financing, and online checkout. The marketplace benefits both homeowners and solar contractors with Sunlink serving as a transaction layer for residential solar, bringing together the systems traditionally used separately to acquire customers and manage… The post Sunlink launches online solar marketplace appeared first on Solar Power World .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "d987d68cea1e",
-      "coverage": []
-    },
-    {
-      "title": "Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS",
-      "url": "https://www.energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess",
-      "source": "Energy Storage News",
-      "category": "Energy Storage",
-      "published": "2026-12-21T14:04:11+00:00",
-      "summary": "The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Energy Storage"
-      ],
-      "event_id": "1c5b48224582",
-      "coverage": []
     }
   ],
   "categories": [
     {
-      "name": "Power Systems",
-      "count": 6,
+      "name": "Lebanon and Middle East",
+      "count": 1,
       "high": 0,
       "top": [
         {
-          "title": "Power Grid Representation for Large Language Models: A Case Study on Voltage Control",
-          "url": "https://arxiv.org/abs/2612.29486",
-          "source": "arXiv Systems and Control",
-          "category": "Power Systems",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.29486v1 Announce Type: new \nAbstract: Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance. Large language models (LLMs) offer a new way to reason about such situations using natural-language descriptions of system states. In this paper, we explore different ways to represent power grid data (measurements and topology) as a basis for solving an operational task, here voltage control, using LLMs. We compare the results with a baseline solution obtained with a conventional optimal power flow solver. In our study, we include two differently sized power grids, seven data representation choices, and two large language models. Our experiments indicate that both representation format and model selection significantly affect solution quality and runtime. In particular, using JSON as the grids' structural representation consistently outperforms plain text.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Electronics"
-          ],
-          "event_id": "08ba434dc1e4",
-          "coverage": []
-        },
-        {
-          "title": "KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling",
-          "url": "https://arxiv.org/abs/2612.31099",
-          "source": "arXiv Systems and Control",
-          "category": "Power Systems",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.31099v1 Announce Type: new \nAbstract: Accommodating the rising electricity demand requires an analytical framework for evaluating various grid enhancement options. This paper presents KPG193-cem, an open-source extension of the synthetic Korean transmission system KPG193. Integrating the 11th Basic Plan for Long-Term Electricity Supply and Demand with associated transmission plans, we construct a reference expansion pathway with 193 buses for 2024-2038, with hourly load and renewable profiles and unit commitment schedules. The annual reference grids are assessed using daily network-constrained unit commitment and hourly AC optimal power flow. We demonstrate this pathway by evaluating annual renewable curtailment and comparing operations with and without additional battery energy storage systems. Furthermore, the dataset provides bus-level candidate generation and energy storage parameters, investment costs, and build limits for exploring alternative expansion pathways, which",
+          "title": "United Solar claims fully traceable polysilicon supply after audit",
+          "url": "https://www.pv-tech.org/united-solar-claims-fully-traceable-polysilicon-supply-audit/",
+          "source": "PV Tech",
+          "category": "Lebanon and Middle East",
+          "published": "2026-12-21T16:09:41+00:00",
+          "summary": "Oman-based polysilicon producer United Solar has claimed it can demonstrate traceability across its full supply chain, following an independent audit process.",
           "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
+            "Renewable Energy"
           ],
-          "event_id": "238e2a9585da",
-          "coverage": []
-        },
-        {
-          "title": "Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project",
-          "url": "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-21T12:37:18+00:00",
-          "summary": "X-energy and competitive power producer Vistra have signed a joint development agreement (JDA) for a proposed 960-MW advanced nuclear facility at Vistra’s two-unit, 1,872-MW Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. The project is part of a broader commercial arrangement with Amazon that includes development funding for the new reactors and a separate, newly […] The post Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "c04c0c70ea60",
+          "event_id": "ba4f0e109d37",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "United Solar claims fully traceable polysilicon supply after audit",
+          "url": "https://www.pv-tech.org/united-solar-claims-fully-traceable-polysilicon-supply-audit/",
+          "source": "PV Tech",
+          "category": "Lebanon and Middle East",
+          "published": "2026-12-21T16:09:41+00:00",
+          "summary": "Oman-based polysilicon producer United Solar has claimed it can demonstrate traceability across its full supply chain, following an independent audit process.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "ba4f0e109d37",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: United Solar claims fully traceable polysilicon supply after audit. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Power Systems",
+      "count": 11,
+      "high": 0,
+      "top": [
+        {
+          "title": "Horses for Courses: Choosing the Right Grid-Enhancing Technology",
+          "url": "https://www.powermag.com/horses-for-courses-choosing-the-right-grid-enhancing-technology/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-21T18:04:21+00:00",
+          "summary": "Grid-enhancing technologies can unlock capacity faster, but they are not interchangeable and may be a bridge to new transmission rather than a replacement. Electricity demand is growing. Data centers, advanced manufacturing, electrification, and new generation are seeking connections to a grid not designed for the volume, location, or speed of that growth. New loads can […] The post Horses for Courses: Choosing the Right Grid-Enhancing Technology appeared first on POWER Magazine .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "1953e1fb1d67",
+          "coverage": []
+        },
+        {
           "title": "Power Grid Representation for Large Language Models: A Case Study on Voltage Control",
           "url": "https://arxiv.org/abs/2612.29486",
           "source": "arXiv Systems and Control",
@@ -240,6 +251,71 @@
           "coverage": []
         },
         {
+          "title": "States will decide if Americans benefit from BAAJA’s clean energy promise",
+          "url": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-21T15:05:16+00:00",
+          "summary": "The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "92c637d6989e",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Horses for Courses: Choosing the Right Grid-Enhancing Technology",
+          "url": "https://www.powermag.com/horses-for-courses-choosing-the-right-grid-enhancing-technology/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-21T18:04:21+00:00",
+          "summary": "Grid-enhancing technologies can unlock capacity faster, but they are not interchangeable and may be a bridge to new transmission rather than a replacement. Electricity demand is growing. Data centers, advanced manufacturing, electrification, and new generation are seeking connections to a grid not designed for the volume, location, or speed of that growth. New loads can […] The post Horses for Courses: Choosing the Right Grid-Enhancing Technology appeared first on POWER Magazine .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "1953e1fb1d67",
+          "coverage": []
+        },
+        {
+          "title": "Power Grid Representation for Large Language Models: A Case Study on Voltage Control",
+          "url": "https://arxiv.org/abs/2612.29486",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29486v1 Announce Type: new \nAbstract: Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance. Large language models (LLMs) offer a new way to reason about such situations using natural-language descriptions of system states. In this paper, we explore different ways to represent power grid data (measurements and topology) as a basis for solving an operational task, here voltage control, using LLMs. We compare the results with a baseline solution obtained with a conventional optimal power flow solver. In our study, we include two differently sized power grids, seven data representation choices, and two large language models. Our experiments indicate that both representation format and model selection significantly affect solution quality and runtime. In particular, using JSON as the grids' structural representation consistently outperforms plain text.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Electronics"
+          ],
+          "event_id": "08ba434dc1e4",
+          "coverage": []
+        },
+        {
+          "title": "States will decide if Americans benefit from BAAJA’s clean energy promise",
+          "url": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-21T15:05:16+00:00",
+          "summary": "The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "92c637d6989e",
+          "coverage": []
+        },
+        {
           "title": "KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling",
           "url": "https://arxiv.org/abs/2612.31099",
           "source": "arXiv Systems and Control",
@@ -252,6 +328,34 @@
             "Power Systems"
           ],
           "event_id": "238e2a9585da",
+          "coverage": []
+        },
+        {
+          "title": "The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs",
+          "url": "https://www.powermag.com/the-power-interview-newcleo-ceo-discusses-design-deployment-of-smrs/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-21T22:15:47+00:00",
+          "summary": "Recent innovations in the nuclear power sector have increasingly focused on small modular reactors (SMRs). Like conventional nuclear plants, SMRs generate heat from nuclear fission to produce electricity, industrial steam, or district heat. There are many types of SMRs, including light-water reactors, which are scaled-down versions of traditional pressurized or boiling water reactors. These units […] The post The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "e6a87ab2ac06",
+          "coverage": []
+        },
+        {
+          "title": "New Data Center Load Saving All Customers’ Rates? CenterPoint Energy Sees $5B Possible in South Texas",
+          "url": "https://www.powermag.com/new-data-center-load-saving-all-customers-rates-centerpoint-energy-sees-5b-possible-in-south-texas/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-21T17:53:07+00:00",
+          "summary": "Maybe the crisis of electricity affordability and grid resiliency sparked by fears of runaway artificial intelligence and data center load growth proves itself as a financial boon for all customers. This is the sunny forecast according to the electric transmission and distribution utility serving the biggest city in Texas. CenterPoint Energy reported Monday that this […] The post New Data Center Load Saving All Customers’ Rates? CenterPoint Energy Sees $5B Possible in South Texas appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "ef279ed819d6",
           "coverage": []
         },
         {
@@ -299,6 +403,19 @@
           "coverage": []
         },
         {
+          "title": "Washington State passes heat pump-forward commercial energy code",
+          "url": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-21T17:23:47+00:00",
+          "summary": "The new provisions go into effect in May and are the second set of state codes to create incentives for building owners to transition to heat pumps when they need to replace central air conditioning.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "a7198bb8c14f",
+          "coverage": []
+        },
+        {
           "title": "A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation and Dispatch for Wholesale Markets",
           "url": "https://arxiv.org/abs/2612.31039",
           "source": "arXiv Systems and Control",
@@ -315,27 +432,27 @@
           "coverage": []
         }
       ],
-      "narrative": "6 distinct power systems developments appeared in this time window. Highest-ranked topics: Power Grid Representation for Large Language Models: A Case Study on Voltage Control; KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling; Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: Horses for Courses: Choosing the Right Grid-Enhancing Technology; Power Grid Representation for Large Language Models: A Case Study on Voltage Control; States will decide if Americans benefit from BAAJA’s clean energy promise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 17,
+      "count": 21,
       "high": 0,
       "top": [
         {
-          "title": "Printable solar film breakthrough could unlock new markets",
-          "url": "https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets",
-          "source": "Solar Power World",
+          "title": "Bolivia establishes renewable energy and storage auctions",
+          "url": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-20T20:28:26+00:00",
-          "summary": "The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on building the next generation of solar PV modules, has demonstrated… The post Printable solar film breakthrough could unlock new markets appeared first on Solar Power World .",
-          "score": 11,
-          "priority": "Worth watching",
+          "published": "2026-12-21T16:45:00+00:00",
+          "summary": "Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
           "interests": [
             "Renewable Energy",
-            "Research"
+            "Energy Storage"
           ],
-          "event_id": "3a65bf494214",
+          "event_id": "73be1e23f2bc",
           "coverage": []
         },
         {
@@ -355,36 +472,37 @@
           "coverage": []
         },
         {
-          "title": "Sunlink launches online solar marketplace",
-          "url": "https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace",
-          "source": "Solar Power World",
+          "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
+          "url": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/",
+          "source": "CleanTechnica",
           "category": "Renewable Energy",
-          "published": "2026-12-20T19:29:07+00:00",
-          "summary": "Sunlink recently launched its online solar marketplace in California, providing homeowners with a one-stop-shop to receive custom system design, pricing, integrated financing, and online checkout. The marketplace benefits both homeowners and solar contractors with Sunlink serving as a transaction layer for residential solar, bringing together the systems traditionally used separately to acquire customers and manage… The post Sunlink launches online solar marketplace appeared first on Solar Power World .",
-          "score": 9,
+          "published": "2026-12-21T20:31:34+00:00",
+          "summary": "From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy prices, and strengthened grid resilience, all while setting new records along the way. As the calendar turns over to 2027,   ... [continued] The post 12 Stories That Defined America’s Solar & Storage Surge in 2026 appeared first on CleanTechnica .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
+            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "d987d68cea1e",
+          "event_id": "39a88d704aed",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Printable solar film breakthrough could unlock new markets",
-          "url": "https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets",
-          "source": "Solar Power World",
+          "title": "Bolivia establishes renewable energy and storage auctions",
+          "url": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-20T20:28:26+00:00",
-          "summary": "The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on building the next generation of solar PV modules, has demonstrated… The post Printable solar film breakthrough could unlock new markets appeared first on Solar Power World .",
-          "score": 11,
-          "priority": "Worth watching",
+          "published": "2026-12-21T16:45:00+00:00",
+          "summary": "Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
           "interests": [
             "Renewable Energy",
-            "Research"
+            "Energy Storage"
           ],
-          "event_id": "3a65bf494214",
+          "event_id": "73be1e23f2bc",
           "coverage": []
         },
         {
@@ -404,18 +522,52 @@
           "coverage": []
         },
         {
-          "title": "Sunlink launches online solar marketplace",
-          "url": "https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace",
-          "source": "Solar Power World",
+          "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
+          "url": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/",
+          "source": "CleanTechnica",
           "category": "Renewable Energy",
-          "published": "2026-12-20T19:29:07+00:00",
-          "summary": "Sunlink recently launched its online solar marketplace in California, providing homeowners with a one-stop-shop to receive custom system design, pricing, integrated financing, and online checkout. The marketplace benefits both homeowners and solar contractors with Sunlink serving as a transaction layer for residential solar, bringing together the systems traditionally used separately to acquire customers and manage… The post Sunlink launches online solar marketplace appeared first on Solar Power World .",
-          "score": 9,
+          "published": "2026-12-21T20:31:34+00:00",
+          "summary": "From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy prices, and strengthened grid resilience, all while setting new records along the way. As the calendar turns over to 2027,   ... [continued] The post 12 Stories That Defined America’s Solar & Storage Surge in 2026 appeared first on CleanTechnica .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
+            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "d987d68cea1e",
+          "event_id": "39a88d704aed",
+          "coverage": []
+        },
+        {
+          "title": "New York governor vetoes plug-in solar legislation",
+          "url": "https://www.pv-magazine.com/2026/12/21/new-york-governor-vetoes-plug-in-solar-legislation",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T16:22:02+00:00",
+          "summary": "New York Governor Kathy Hochul has vetoed legislation that would have exempted certified plug-in solar devices of up to 1,200 W from standard utility interconnection requirements in New York, citing fire and electrical safety concerns. The post New York governor vetoes plug-in solar legislation appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "af3d12350813",
+          "coverage": []
+        },
+        {
+          "title": "What Con Edison Actually Got for $162 Million in Grid Flexibility",
+          "url": "https://cleantechnica.com/2026/12/21/what-con-edison-actually-got-for-162-million-in-grid-flexibility/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T14:57:23+00:00",
+          "summary": "In Brooklyn and Queens, New York’s Con Edison faced the prospect of reinforcing a heavily used electricity network as local demand grew. The utility assembled a programme of efficiency improvements, voltage management, batteries and targeted construction to relieve the most demanding hours. Its third-quarter 2026 filing puts the result at   ... [continued] The post What Con Edison Actually Got for $162 Million in Grid Flexibility appeared first on CleanTechnica .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage",
+            "Electronics"
+          ],
+          "event_id": "f57643f2fd52",
           "coverage": []
         },
         {
@@ -484,6 +636,22 @@
           "coverage": []
         },
         {
+          "title": "South Wales solar farm bypasses wholesale electricity market to supply 150 customers",
+          "url": "https://www.pv-magazine.com/2026/12/21/south-wales-solar-farm-bypasses-wholesale-electricity-market-to-supply-150-customers",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T16:40:00+00:00",
+          "summary": "The 9.99 MW site on a former coalfield supplies electricity directly to businesses via Evolve Energy. Supply arrangement uses license exemption for smaller generators. The post South Wales solar farm bypasses wholesale electricity market to supply 150 customers appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "613a03a40d6a",
+          "coverage": []
+        },
+        {
           "title": "When one charging session costs $2,000: A field case study in EV charging demand charges",
           "url": "https://www.renewableenergyworld.com/electric-vehicle/ev-charging/when-one-charging-session-costs-2000-a-field-case-study-in-ev-charging-demand-charges",
           "source": "Renewable Energy World",
@@ -528,6 +696,21 @@
             "Renewable Energy"
           ],
           "event_id": "594d9e767390",
+          "coverage": []
+        },
+        {
+          "title": "India’s MNRE presses ahead with ALMM II start date, offers only limited exemptions",
+          "url": "https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T14:44:15+00:00",
+          "summary": "India’s Ministry of New and Renewable Energy has confirmed full implementation of its ALMM List-II rules for solar cells in 2027, with only limited exemptions.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "0541e6035c28",
           "coverage": []
         },
         {
@@ -636,11 +819,11 @@
           "coverage": []
         }
       ],
-      "narrative": "17 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Printable solar film breakthrough could unlock new markets; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project; Sunlink launches online solar marketplace. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Bolivia establishes renewable energy and storage auctions; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project; 12 Stories That Defined America’s Solar & Storage Surge in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 7,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -737,6 +920,21 @@
             "Energy Storage"
           ],
           "event_id": "1c5b48224582",
+          "coverage": []
+        },
+        {
+          "title": "LEAG and HyperStrong partner for second 1.6GWh BESS in Germany",
+          "url": "https://www.energy-storage.news/leag-and-hyperstrong-partner-for-second-1-6gwh-bess-in-germany",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-21T14:44:28+00:00",
+          "summary": "Power firm LEAG and system integrator HyperStrong have partnered for a 400MW/1.6GWh BESS in Germany, the Mehrum Power Plant, their second project of that size.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "cabc88b642f1",
           "coverage": []
         },
         {
@@ -804,9 +1002,24 @@
           ],
           "event_id": "93b33e8b4b27",
           "coverage": []
+        },
+        {
+          "title": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
+          "url": "https://electrek.co/2026/12/21/ecoflow-delta-3-max-power-station",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-21T19:00:00+00:00",
+          "summary": "EcoFlow is leading this week’s kickstart of Green Deals with a new 48-hour flash sale lineup that is seeing up to $1,834 savings on four units, including the 2,048Wh DELTA 3 Max Power Station with 2x 125W modular solar panels at $1,229 , and others from $209. We also collected a number of Greenworks 24V to 80V snow shovel and blower kits at 25% off , while GoTrax’s MK2 Retro Electric Motorcycle for kids hit a new $199 low , and the DEWALT 15A 8-1/4-inch Compact Portable Jobsite Table Saw saw a $100 price cut, with even more waiting down below. We’ve also got all of last week’s sales and deals rounded up together in our latest Electrified Weekly edition at the bottom of the page. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories . more…",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "a75bc0d96d61",
+          "coverage": []
         }
       ],
-      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid; New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid; New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Control and Automation",
@@ -850,9 +1063,25 @@
     },
     {
       "name": "Power Electronics",
-      "count": 2,
+      "count": 3,
       "high": 0,
       "top": [
+        {
+          "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
+          "url": "https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-21T15:17:44+00:00",
+          "summary": "Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations. The post High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency appeared first on Power Electronics News .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "baa21608b93e",
+          "coverage": []
+        },
         {
           "title": "Infineon Launches 100 V CoolGaN G5 Transistors",
           "url": "https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors",
@@ -888,6 +1117,22 @@
       ],
       "items": [
         {
+          "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
+          "url": "https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-21T15:17:44+00:00",
+          "summary": "Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations. The post High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency appeared first on Power Electronics News .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "baa21608b93e",
+          "coverage": []
+        },
+        {
           "title": "Infineon Launches 100 V CoolGaN G5 Transistors",
           "url": "https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors",
           "source": "Power Electronics News",
@@ -920,11 +1165,11 @@
           "coverage": []
         }
       ],
-      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Infineon Launches 100 V CoolGaN G5 Transistors; AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency; Infineon Launches 100 V CoolGaN G5 Transistors; AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 6,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -943,29 +1188,31 @@
           "coverage": []
         },
         {
-          "title": "What 1.47 Trillion Dog Steps Reveal About Connected Wearables",
-          "url": "https://www.eenewseurope.com/en/what-1-47-trillion-dog-steps-reveal-about-connected-wearables/",
-          "source": "eeNews Europe",
+          "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+          "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-21T09:00:14+00:00",
-          "summary": "How much can connected wearables tell us about the everyday lives of dogs? According to GPS tracking company Fi, dogs wearing its devices are projected to have taken 1.47 trillion steps in 2026. The company’s first Annual Trends Review draws on data from hundreds of thousands of dogs across the US. Unlike traditional surveys, the […] The post What 1.47 Trillion Dog Steps Reveal About Connected Wearables appeared first on eeNews Europe .",
-          "score": 6,
+          "published": "2026-12-21T16:19:49+00:00",
+          "summary": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half. The post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "f5a54f57fab6",
+          "event_id": "284f12b4a353",
           "coverage": []
         },
         {
-          "title": "Charging Infrastructure: The Key to the Next Phase of Industrial Electrification",
-          "url": "https://www.eetimes.com/charging-infrastructure-the-key-to-the-next-phase-of-industrial-electrification",
+          "title": "Smarter Chip for A Clearer View Ahead",
+          "url": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-21T14:00:00+00:00",
-          "summary": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments. The post Charging Infrastructure: The Key to the Next Phase of Industrial Electrification appeared first on EE Times .",
-          "score": 5,
+          "published": "2026-12-21T15:15:20+00:00",
+          "summary": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, technical exchanges, high-level industry summits, and specialist forums. It gathers global expertise to explore […] The post Smarter Chip for A Clearer View Ahead appeared first on EE Times .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "862e3d284d0d",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "d7735e955f76",
           "coverage": []
         }
       ],
@@ -986,6 +1233,34 @@
           "coverage": []
         },
         {
+          "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+          "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-21T16:19:49+00:00",
+          "summary": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half. The post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "284f12b4a353",
+          "coverage": []
+        },
+        {
+          "title": "Smarter Chip for A Clearer View Ahead",
+          "url": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-21T15:15:20+00:00",
+          "summary": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, technical exchanges, high-level industry summits, and specialist forums. It gathers global expertise to explore […] The post Smarter Chip for A Clearer View Ahead appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "d7735e955f76",
+          "coverage": []
+        },
+        {
           "title": "What 1.47 Trillion Dog Steps Reveal About Connected Wearables",
           "url": "https://www.eenewseurope.com/en/what-1-47-trillion-dog-steps-reveal-about-connected-wearables/",
           "source": "eeNews Europe",
@@ -996,6 +1271,19 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "f5a54f57fab6",
+          "coverage": []
+        },
+        {
+          "title": "Link the Supply Chain for Shared Resilience",
+          "url": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-21T15:30:45+00:00",
+          "summary": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhibitors from around the world took part in a packed program of high-quality events. Discussions spanned industry trends shaped by AI, efforts to rebuild supply chain resilience, and […] The post Link the Supply Chain for Shared Resilience appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "d14289e84c77",
           "coverage": []
         },
         {
@@ -1051,13 +1339,29 @@
           "coverage": []
         }
       ],
-      "narrative": "6 distinct electronics developments appeared in this time window. Highest-ranked topics: Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; What 1.47 Trillion Dog Steps Reveal About Connected Wearables; Charging Infrastructure: The Key to the Next Phase of Industrial Electrification. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures; Smarter Chip for A Clearer View Ahead. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
-      "count": 7,
+      "count": 8,
       "high": 0,
       "top": [
+        {
+          "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
+          "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-21T18:37:33+00:00",
+          "summary": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a complete physical theory of the energy-reliability tradeoffs inherent to this new type of hardware,... » read more The post Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Research"
+          ],
+          "event_id": "c4946ae85f00",
+          "coverage": []
+        },
         {
           "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
           "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging",
@@ -1088,24 +1392,25 @@
           ],
           "event_id": "28c62547a47c",
           "coverage": []
-        },
-        {
-          "title": "So Long And Thanks For All The MIPs",
-          "url": "https://semiengineering.com/so-long-and-thanks-for-all-the-mips",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-21T08:01:39+00:00",
-          "summary": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation. The post So Long And Thanks For All The MIPs appeared first on Semiconductor Engineering .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "90f75b6ce0fc",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
+          "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-21T18:37:33+00:00",
+          "summary": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a complete physical theory of the energy-reliability tradeoffs inherent to this new type of hardware,... » read more The post Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Electronics",
+            "Research"
+          ],
+          "event_id": "c4946ae85f00",
+          "coverage": []
+        },
         {
           "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
           "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging",
@@ -1213,7 +1518,7 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging; Foundry Technologies For AI-Driven Mobile Devices; So Long And Thanks For All The MIPs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT); Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging; Foundry Technologies For AI-Driven Mobile Devices. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Research",
@@ -1295,7 +1600,16 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:06.841255+00:00",
+      "last_success": "2026-12-21T22:21:38.016270+00:00",
+      "error": ""
+    },
+    {
+      "source": "Control",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-12-21T22:21:49.104938+00:00",
       "error": ""
     },
     {
@@ -1304,7 +1618,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:02.810407+00:00",
+      "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": ""
     },
     {
@@ -1313,7 +1627,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:03.675476+00:00",
+      "last_success": "2026-12-21T22:21:34.924439+00:00",
       "error": ""
     },
     {
@@ -1322,7 +1636,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:03.377587+00:00",
+      "last_success": "2026-12-21T22:21:34.743425+00:00",
       "error": ""
     },
     {
@@ -1331,7 +1645,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:02.570696+00:00",
+      "last_success": "2026-12-21T22:21:33.978930+00:00",
       "error": ""
     },
     {
@@ -1340,7 +1654,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:02.367437+00:00",
+      "last_success": "2026-12-21T22:21:33.786651+00:00",
       "error": ""
     },
     {
@@ -1349,7 +1663,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:06.462553+00:00",
+      "last_success": "2026-12-21T22:21:37.592284+00:00",
       "error": ""
     },
     {
@@ -1358,7 +1672,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:00.551805+00:00",
+      "last_success": "2026-12-21T22:21:32.498883+00:00",
       "error": ""
     },
     {
@@ -1367,7 +1681,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:06.171115+00:00",
+      "last_success": "2026-12-21T22:21:37.328233+00:00",
       "error": ""
     },
     {
@@ -1376,7 +1690,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:05.710615+00:00",
+      "last_success": "2026-12-21T22:21:36.926923+00:00",
       "error": ""
     },
     {
@@ -1385,7 +1699,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:07.788587+00:00",
+      "last_success": "2026-12-21T22:21:38.751700+00:00",
       "error": ""
     },
     {
@@ -1394,7 +1708,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:07.674092+00:00",
+      "last_success": "2026-12-21T22:21:38.663857+00:00",
       "error": ""
     },
     {
@@ -1403,7 +1717,16 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:03.237756+00:00",
+      "last_success": "2026-12-21T22:21:34.453726+00:00",
+      "error": ""
+    },
+    {
+      "source": "Power Electronics and Drives",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-12-21T22:21:42.419511+00:00",
       "error": ""
     },
     {
@@ -1412,7 +1735,16 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:00.776011+00:00",
+      "last_success": "2026-12-21T22:21:32.687438+00:00",
+      "error": ""
+    },
+    {
+      "source": "Power Systems",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-12-21T22:21:39.099346+00:00",
       "error": ""
     },
     {
@@ -1421,7 +1753,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:06.462532+00:00",
+      "last_success": "2026-12-21T22:21:37.592262+00:00",
       "error": ""
     },
     {
@@ -1430,7 +1762,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:05.190952+00:00",
+      "last_success": "2026-12-21T22:21:36.412225+00:00",
       "error": ""
     },
     {
@@ -1439,7 +1771,16 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:01.182760+00:00",
+      "last_success": "2026-12-21T22:21:33.077291+00:00",
+      "error": ""
+    },
+    {
+      "source": "Renewables and Storage",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-12-21T22:21:45.695088+00:00",
       "error": ""
     },
     {
@@ -1448,7 +1789,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:04.647574+00:00",
+      "last_success": "2026-12-21T22:21:35.937061+00:00",
       "error": ""
     },
     {
@@ -1457,7 +1798,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:02.017278+00:00",
+      "last_success": "2026-12-21T22:21:33.407388+00:00",
       "error": ""
     },
     {
@@ -1466,7 +1807,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:07.358823+00:00",
+      "last_success": "2026-12-21T22:21:38.387538+00:00",
       "error": ""
     },
     {
@@ -1475,7 +1816,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:00.628230+00:00",
+      "last_success": "2026-12-21T22:21:32.583969+00:00",
       "error": ""
     },
     {
@@ -1484,7 +1825,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:01.810614+00:00",
+      "last_success": "2026-12-21T22:21:33.250416+00:00",
       "error": ""
     },
     {
@@ -1493,7 +1834,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:06.531579+00:00",
+      "last_success": "2026-12-21T22:21:37.715282+00:00",
       "error": ""
     },
     {
@@ -1502,7 +1843,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:04.939165+00:00",
+      "last_success": "2026-12-21T22:21:36.185233+00:00",
       "error": ""
     },
     {
@@ -1511,7 +1852,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:07.291616+00:00",
+      "last_success": "2026-12-21T22:21:38.319181+00:00",
       "error": ""
     },
     {
@@ -1520,7 +1861,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:06.461636+00:00",
+      "last_success": "2026-12-21T22:21:37.591299+00:00",
       "error": ""
     },
     {
@@ -1529,7 +1870,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:01.087297+00:00",
+      "last_success": "2026-12-21T22:21:33.000076+00:00",
       "error": ""
     },
     {
@@ -1538,7 +1879,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T14:08:05.456193+00:00",
+      "last_success": "2026-12-21T22:21:36.695194+00:00",
       "error": ""
     },
     {
@@ -1546,7 +1887,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 28,
+      "failures": 29,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1558,15 +1899,6 @@
       "failures": 1,
       "last_success": null,
       "error": "405 Client Error: Not Allowed for url: https://agbi.com/feed/"
-    },
-    {
-      "source": "Control",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-21T09:50:06.049327+00:00",
-      "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22model+predictive+control%22+OR+all%3A%22power+system+stability%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
     },
     {
       "source": "L'Orient Today",
@@ -1587,33 +1919,6 @@
       "error": "404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed"
     },
     {
-      "source": "Power Electronics and Drives",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-21T09:49:59.121129+00:00",
-      "error": "429 Client Error: Too Many Requests for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+electronics%22+OR+all%3A%22motor+drive%22+OR+all%3A%22inverter+control%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
-    },
-    {
-      "source": "Power Systems",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-21T09:49:55.719812+00:00",
-      "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+system%22+OR+all%3A%22smart+grid%22+OR+all%3A%22microgrid%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
-    },
-    {
-      "source": "Renewables and Storage",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-21T09:50:02.666182+00:00",
-      "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=25)"
-    },
-    {
       "source": "T&D World",
       "kind": "feed",
       "status": "error",
@@ -1623,7 +1928,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (3), Energy Storage (3), Power Electronics (2), Semiconductors (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Electronics (3), Semiconductors (3), Energy Storage (2), Renewable Energy (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-21",
     "stories": [

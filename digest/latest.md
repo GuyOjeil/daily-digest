@@ -1,20 +1,26 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-21T14:08:00.151276+00:00  
+**Generated:** 2026-12-21T22:21:32.040280+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 48 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 65 · **High-signal candidates:** 0 · **Sources reporting:** 15
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (3), Energy Storage (3), Power Electronics (2), Semiconductors (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Power Electronics (3), Semiconductors (3), Energy Storage (2), Renewable Energy (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
-### [Printable solar film breakthrough could unlock new markets](https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets)
+### [High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency](https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency)
 
-**Renewable Energy · Worth watching · Score 11 · Solar Power World**
+**Power Electronics · Worth watching · Score 11 · Power Electronics News**
 
-The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on
+Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations. The post High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency appeared first on Power Electronics News .
+
+### [Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)](https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit)
+
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+
+Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a com
 
 ### [Infineon Launches 100 V CoolGaN G5 Transistors](https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors)
 
@@ -33,6 +39,12 @@ The first large-scale battery energy storage system (BESS) to connect to the Dom
 **Power Electronics · Worth watching · Score 10 · Power Electronics News**
 
 The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .
+
+### [Bolivia establishes renewable energy and storage auctions](https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions)
+
+**Renewable Energy · Other developments · Score 9 · pv magazine**
+
+Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on pv magazine Global .
 
 ### [New Jersey approves 810MW of BESS through state energy storage programme](https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme)
 
@@ -58,21 +70,25 @@ How co-simulation and co-optimization of ICs, interconnects, and antennas can im
 
 Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .
 
-### [Sunlink launches online solar marketplace](https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace)
+## Lebanon and Middle East — 1 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 9 · Solar Power World**
+1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: United Solar claims fully traceable polysilicon supply after audit. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Sunlink recently launched its online solar marketplace in California, providing homeowners with a one-stop-shop to receive custom system design, pricing, integrated financing, and online checkout. The marketplace benefits both homeowners and solar contractors with Sunlink serving as a transaction la
+### [United Solar claims fully traceable polysilicon supply after audit](https://www.pv-tech.org/united-solar-claims-fully-traceable-polysilicon-supply-audit/)
 
-### [Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS](https://www.energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess)
+**Lebanon and Middle East · Other developments · Score 7 · PV Tech**
 
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
+Oman-based polysilicon producer United Solar has claimed it can demonstrate traceability across its full supply chain, following an independent audit process.
 
-The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.
+## Power Systems — 11 distinct findings, 0 high-signal
 
-## Power Systems — 6 distinct findings, 0 high-signal
+11 distinct power systems developments appeared in this time window. Highest-ranked topics: Horses for Courses: Choosing the Right Grid-Enhancing Technology; Power Grid Representation for Large Language Models: A Case Study on Voltage Control; States will decide if Americans benefit from BAAJA’s clean energy promise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-6 distinct power systems developments appeared in this time window. Highest-ranked topics: Power Grid Representation for Large Language Models: A Case Study on Voltage Control; KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling; Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+### [Horses for Courses: Choosing the Right Grid-Enhancing Technology](https://www.powermag.com/horses-for-courses-choosing-the-right-grid-enhancing-technology/)
+
+**Power Systems · Other developments · Score 8 · POWER Magazine**
+
+Grid-enhancing technologies can unlock capacity faster, but they are not interchangeable and may be a bridge to new transmission rather than a replacement. Electricity demand is growing. Data centers, advanced manufacturing, electrification, and new generation are seeking connections to a grid not d
 
 ### [Power Grid Representation for Large Language Models: A Case Study on Voltage Control](https://arxiv.org/abs/2612.29486)
 
@@ -81,28 +97,21 @@ The Everett City Council of Massachusetts has approved an agreement with develop
 arXiv:2612.29486v1 Announce Type: new 
 Abstract: Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance. Large language models (LLMs) offer a new way to reason about such situ
 
-### [KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling](https://arxiv.org/abs/2612.31099)
+### [States will decide if Americans benefit from BAAJA’s clean energy promise](https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267)
 
-**Power Systems · Other developments · Score 7 · arXiv Systems and Control**
+**Power Systems · Other developments · Score 7 · Utility Dive**
 
-arXiv:2612.31099v1 Announce Type: new 
-Abstract: Accommodating the rising electricity demand requires an analytical framework for evaluating various grid enhancement options. This paper presents KPG193-cem, an open-source extension of the synthetic Korean transmission system KPG193. Integrating the 
+The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.
 
-### [Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project](https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/)
+## Renewable Energy — 21 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 6 · POWER Magazine**
+21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Bolivia establishes renewable energy and storage auctions; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project; 12 Stories That Defined America’s Solar & Storage Surge in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-X-energy and competitive power producer Vistra have signed a joint development agreement (JDA) for a proposed 960-MW advanced nuclear facility at Vistra’s two-unit, 1,872-MW Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. The project is part of a broader commercial arrangement with 
+### [Bolivia establishes renewable energy and storage auctions](https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions)
 
-## Renewable Energy — 17 distinct findings, 0 high-signal
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-17 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Printable solar film breakthrough could unlock new markets; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project; Sunlink launches online solar marketplace. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Printable solar film breakthrough could unlock new markets](https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets)
-
-**Renewable Energy · Worth watching · Score 11 · Solar Power World**
-
-The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on
+Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on pv magazine Global .
 
 ### [Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project](https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project)
 
@@ -110,15 +119,15 @@ The solar industry has been working to expand deployment beyond traditional roof
 
 German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its investor process in the first quarter of 2027. The post Ads-Tec Energy secures permit for 1 GW/4 GWh 
 
-### [Sunlink launches online solar marketplace](https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace)
+### [12 Stories That Defined America’s Solar & Storage Surge in 2026](https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/)
 
-**Renewable Energy · Other developments · Score 9 · Solar Power World**
+**Renewable Energy · Other developments · Score 8 · CleanTechnica**
 
-Sunlink recently launched its online solar marketplace in California, providing homeowners with a one-stop-shop to receive custom system design, pricing, integrated financing, and online checkout. The marketplace benefits both homeowners and solar contractors with Sunlink serving as a transaction la
+From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy prices, and strengthened grid resilience, all while setting new records along the w
 
-## Energy Storage — 7 distinct findings, 0 high-signal
+## Energy Storage — 9 distinct findings, 0 high-signal
 
-7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid; New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid; New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid](https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid)
 
@@ -149,9 +158,15 @@ The Everett City Council of Massachusetts has approved an agreement with develop
 arXiv:2612.30239v1 Announce Type: new 
 Abstract: Gaussian process (GP) regression has shown it effectiveness in learning uncertainties of the dynamical system. Its combination with Model Predictive Control (MPC) achieves constrained optimal control under model probabilistic uncertainty. This paper d
 
-## Power Electronics — 2 distinct findings, 0 high-signal
+## Power Electronics — 3 distinct findings, 0 high-signal
 
-2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Infineon Launches 100 V CoolGaN G5 Transistors; AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct power electronics developments appeared in this time window. Highest-ranked topics: High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency; Infineon Launches 100 V CoolGaN G5 Transistors; AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency](https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency)
+
+**Power Electronics · Worth watching · Score 11 · Power Electronics News**
+
+Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations. The post High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency appeared first on Power Electronics News .
 
 ### [Infineon Launches 100 V CoolGaN G5 Transistors](https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors)
 
@@ -165,9 +180,9 @@ The new 100 V CoolGaN G5 transistors deliver 40% lower specific on-resistance an
 
 The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .
 
-## Electronics — 6 distinct findings, 0 high-signal
+## Electronics — 9 distinct findings, 0 high-signal
 
-6 distinct electronics developments appeared in this time window. Highest-ranked topics: Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; What 1.47 Trillion Dog Steps Reveal About Connected Wearables; Charging Infrastructure: The Key to the Next Phase of Industrial Electrification. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct electronics developments appeared in this time window. Highest-ranked topics: Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures; Smarter Chip for A Clearer View Ahead. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm](https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm)
 
@@ -175,21 +190,27 @@ The AOZ73456QV multiplexes voltage and current telemetry from four power rails i
 
 The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .
 
-### [What 1.47 Trillion Dog Steps Reveal About Connected Wearables](https://www.eenewseurope.com/en/what-1-47-trillion-dog-steps-reveal-about-connected-wearables/)
+### [U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures](https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures)
 
-**Electronics · Other developments · Score 6 · eeNews Europe**
+**Electronics · Other developments · Score 7 · EE Times**
 
-How much can connected wearables tell us about the everyday lives of dogs? According to GPS tracking company Fi, dogs wearing its devices are projected to have taken 1.47 trillion steps in 2026. The company’s first Annual Trends Review draws on data from hundreds of thousands of dogs across the US. 
+ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half. The post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times .
 
-### [Charging Infrastructure: The Key to the Next Phase of Industrial Electrification](https://www.eetimes.com/charging-infrastructure-the-key-to-the-next-phase-of-industrial-electrification)
+### [Smarter Chip for A Clearer View Ahead](https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead)
 
-**Electronics · Other developments · Score 5 · EE Times**
+**Electronics · Other developments · Score 6 · EE Times**
 
-Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments. The post Charging Infrastructure: The Key to the Next Phase of Industrial Electrification appeared first on EE Times .
+SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, tech
 
-## Semiconductors — 7 distinct findings, 0 high-signal
+## Semiconductors — 8 distinct findings, 0 high-signal
 
-7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging; Foundry Technologies For AI-Driven Mobile Devices; So Long And Thanks For All The MIPs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT); Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging; Foundry Technologies For AI-Driven Mobile Devices. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)](https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit)
+
+**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+
+Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a com
 
 ### [Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging](https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging)
 
@@ -202,12 +223,6 @@ How co-simulation and co-optimization of ICs, interconnects, and antennas can im
 **Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
 Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .
-
-### [So Long And Thanks For All The MIPs](https://semiengineering.com/so-long-and-thanks-for-all-the-mips)
-
-**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
-
-After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation. The post So Long And Thanks For All The MIPs appeared first on Semiconductor Engineering .
 
 ## Research — 2 distinct findings, 0 high-signal
 
