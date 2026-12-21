@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-21T09:49:46.252211+00:00",
+  "generated": "2026-12-21T14:08:00.151276+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-20T09:49:46.252211+00:00",
+  "window_start": "2026-12-20T14:08:00.151276+00:00",
   "stats": {
-    "events": 16,
+    "events": 48,
     "high": 0,
-    "sources_reporting": 6,
-    "categories": 4,
-    "records_inserted": 27,
-    "fetched": 360,
-    "sources_failed": 6,
+    "sources_reporting": 13,
+    "categories": 8,
+    "records_inserted": 58,
+    "fetched": 363,
+    "sources_failed": 9,
     "source_checks": 37
   },
   "top": [
@@ -27,6 +27,86 @@
         "Research"
       ],
       "event_id": "3a65bf494214",
+      "coverage": []
+    },
+    {
+      "title": "Infineon Launches 100 V CoolGaN G5 Transistors",
+      "url": "https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors",
+      "source": "Power Electronics News",
+      "category": "Power Electronics",
+      "published": "2026-12-21T13:45:13+00:00",
+      "summary": "The new 100 V CoolGaN G5 transistors deliver 40% lower specific on-resistance and target high-efficiency power conversion. The post Infineon Launches 100 V CoolGaN G5 Transistors appeared first on Power Electronics News .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Electronics",
+        "Semiconductors"
+      ],
+      "event_id": "6329372b5450",
+      "coverage": []
+    },
+    {
+      "title": "Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid",
+      "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid",
+      "source": "Energy Storage News",
+      "category": "Energy Storage",
+      "published": "2026-12-21T13:05:55+00:00",
+      "summary": "The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Energy Storage"
+      ],
+      "event_id": "6a4b9ebfaa5c",
+      "coverage": []
+    },
+    {
+      "title": "AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs",
+      "url": "https://www.powerelectronicsnews.com/aos-launches-high-accuracy-bus-monitor-for-gpus-and-asics",
+      "source": "Power Electronics News",
+      "category": "Power Electronics",
+      "published": "2026-12-21T13:00:00+00:00",
+      "summary": "The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Electronics",
+        "Electronics"
+      ],
+      "event_id": "082323215b99",
+      "coverage": []
+    },
+    {
+      "title": "New Jersey approves 810MW of BESS through state energy storage programme",
+      "url": "https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme",
+      "source": "Energy Storage News",
+      "category": "Energy Storage",
+      "published": "2026-12-21T14:02:08+00:00",
+      "summary": "The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems",
+        "Energy Storage"
+      ],
+      "event_id": "fc8b51495f6f",
+      "coverage": []
+    },
+    {
+      "title": "Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project",
+      "url": "https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-21T13:45:00+00:00",
+      "summary": "German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its investor process in the first quarter of 2027. The post Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "f29e87d5df08",
       "coverage": []
     },
     {
@@ -76,101 +156,170 @@
       "coverage": []
     },
     {
-      "title": "So Long And Thanks For All The MIPs",
-      "url": "https://semiengineering.com/so-long-and-thanks-for-all-the-mips",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-21T08:01:39+00:00",
-      "summary": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation. The post So Long And Thanks For All The MIPs appeared first on Semiconductor Engineering .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Semiconductors"
-      ],
-      "event_id": "90f75b6ce0fc",
-      "coverage": []
-    },
-    {
-      "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
-      "url": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-21T07:01:06+00:00",
-      "summary": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Electronics"
-      ],
-      "event_id": "f1d381f9790c",
-      "coverage": []
-    },
-    {
-      "title": "Türkiye made energy storage the price of grid access: here’s what four years of data since shows",
-      "url": "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows",
+      "title": "Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS",
+      "url": "https://www.energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess",
       "source": "Energy Storage News",
       "category": "Energy Storage",
-      "published": "2026-12-21T09:00:46+00:00",
-      "summary": "Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.",
-      "score": 7,
+      "published": "2026-12-21T14:04:11+00:00",
+      "summary": "The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.",
+      "score": 8,
       "priority": "Other developments",
       "interests": [
-        "Power Systems",
-        "Renewable Energy",
         "Energy Storage"
       ],
-      "event_id": "f0dcba0fff6d",
-      "coverage": []
-    },
-    {
-      "title": "Spain loses 33% of available grid capacity for new demand",
-      "url": "https://www.pv-magazine.com/2026/12/21/spain-loses-33-of-available-grid-capacity-for-new-demand",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-21T07:30:00+00:00",
-      "summary": "Spain's distribution grid had 6,777.6 MW of capacity available for new demand as of Dec. 1, down 33.1% since October 2025. A new analysis found that 86.9% of 6,134 substations have no firm capacity available, while 95.1% have less than 5 MW for new connections. The post Spain loses 33% of available grid capacity for new demand appeared first on pv magazine Global .",
-      "score": 7,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "594d9e767390",
-      "coverage": []
-    },
-    {
-      "title": "Sonnedix to supply Bondalti from Iberian solar and storage portfolio",
-      "url": "https://www.pv-magazine.com/2026/12/21/sonnedix-to-supply-bondalti-from-iberian-solar-and-storage-portfolio",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-21T09:32:16+00:00",
-      "summary": "Sonnedix says it will supply 1.02 TWh of renewable electricity over 10 years to chemical group Bondalti's sites in Portugal and Spain, drawing on its Iberian solar and storage portfolio to match the company's consumption profile. The post Sonnedix to supply Bondalti from Iberian solar and storage portfolio appeared first on pv magazine Global .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "11fdf18fe0c5",
-      "coverage": []
-    },
-    {
-      "title": "What 1.47 Trillion Dog Steps Reveal About Connected Wearables",
-      "url": "https://www.eenewseurope.com/en/what-1-47-trillion-dog-steps-reveal-about-connected-wearables/",
-      "source": "eeNews Europe",
-      "category": "Electronics",
-      "published": "2026-12-21T09:00:14+00:00",
-      "summary": "How much can connected wearables tell us about the everyday lives of dogs? According to GPS tracking company Fi, dogs wearing its devices are projected to have taken 1.47 trillion steps in 2026. The company’s first Annual Trends Review draws on data from hundreds of thousands of dogs across the US. Unlike traditional surveys, the […] The post What 1.47 Trillion Dog Steps Reveal About Connected Wearables appeared first on eeNews Europe .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [],
-      "event_id": "f5a54f57fab6",
+      "event_id": "1c5b48224582",
       "coverage": []
     }
   ],
   "categories": [
     {
+      "name": "Power Systems",
+      "count": 6,
+      "high": 0,
+      "top": [
+        {
+          "title": "Power Grid Representation for Large Language Models: A Case Study on Voltage Control",
+          "url": "https://arxiv.org/abs/2612.29486",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29486v1 Announce Type: new \nAbstract: Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance. Large language models (LLMs) offer a new way to reason about such situations using natural-language descriptions of system states. In this paper, we explore different ways to represent power grid data (measurements and topology) as a basis for solving an operational task, here voltage control, using LLMs. We compare the results with a baseline solution obtained with a conventional optimal power flow solver. In our study, we include two differently sized power grids, seven data representation choices, and two large language models. Our experiments indicate that both representation format and model selection significantly affect solution quality and runtime. In particular, using JSON as the grids' structural representation consistently outperforms plain text.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Electronics"
+          ],
+          "event_id": "08ba434dc1e4",
+          "coverage": []
+        },
+        {
+          "title": "KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling",
+          "url": "https://arxiv.org/abs/2612.31099",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.31099v1 Announce Type: new \nAbstract: Accommodating the rising electricity demand requires an analytical framework for evaluating various grid enhancement options. This paper presents KPG193-cem, an open-source extension of the synthetic Korean transmission system KPG193. Integrating the 11th Basic Plan for Long-Term Electricity Supply and Demand with associated transmission plans, we construct a reference expansion pathway with 193 buses for 2024-2038, with hourly load and renewable profiles and unit commitment schedules. The annual reference grids are assessed using daily network-constrained unit commitment and hourly AC optimal power flow. We demonstrate this pathway by evaluating annual renewable curtailment and comparing operations with and without additional battery energy storage systems. Furthermore, the dataset provides bus-level candidate generation and energy storage parameters, investment costs, and build limits for exploring alternative expansion pathways, which",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "238e2a9585da",
+          "coverage": []
+        },
+        {
+          "title": "Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project",
+          "url": "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-21T12:37:18+00:00",
+          "summary": "X-energy and competitive power producer Vistra have signed a joint development agreement (JDA) for a proposed 960-MW advanced nuclear facility at Vistra’s two-unit, 1,872-MW Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. The project is part of a broader commercial arrangement with Amazon that includes development funding for the new reactors and a separate, newly […] The post Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "c04c0c70ea60",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Power Grid Representation for Large Language Models: A Case Study on Voltage Control",
+          "url": "https://arxiv.org/abs/2612.29486",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29486v1 Announce Type: new \nAbstract: Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance. Large language models (LLMs) offer a new way to reason about such situations using natural-language descriptions of system states. In this paper, we explore different ways to represent power grid data (measurements and topology) as a basis for solving an operational task, here voltage control, using LLMs. We compare the results with a baseline solution obtained with a conventional optimal power flow solver. In our study, we include two differently sized power grids, seven data representation choices, and two large language models. Our experiments indicate that both representation format and model selection significantly affect solution quality and runtime. In particular, using JSON as the grids' structural representation consistently outperforms plain text.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Electronics"
+          ],
+          "event_id": "08ba434dc1e4",
+          "coverage": []
+        },
+        {
+          "title": "KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling",
+          "url": "https://arxiv.org/abs/2612.31099",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.31099v1 Announce Type: new \nAbstract: Accommodating the rising electricity demand requires an analytical framework for evaluating various grid enhancement options. This paper presents KPG193-cem, an open-source extension of the synthetic Korean transmission system KPG193. Integrating the 11th Basic Plan for Long-Term Electricity Supply and Demand with associated transmission plans, we construct a reference expansion pathway with 193 buses for 2024-2038, with hourly load and renewable profiles and unit commitment schedules. The annual reference grids are assessed using daily network-constrained unit commitment and hourly AC optimal power flow. We demonstrate this pathway by evaluating annual renewable curtailment and comparing operations with and without additional battery energy storage systems. Furthermore, the dataset provides bus-level candidate generation and energy storage parameters, investment costs, and build limits for exploring alternative expansion pathways, which",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "238e2a9585da",
+          "coverage": []
+        },
+        {
+          "title": "Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project",
+          "url": "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-21T12:37:18+00:00",
+          "summary": "X-energy and competitive power producer Vistra have signed a joint development agreement (JDA) for a proposed 960-MW advanced nuclear facility at Vistra’s two-unit, 1,872-MW Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. The project is part of a broader commercial arrangement with Amazon that includes development funding for the new reactors and a separate, newly […] The post Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "c04c0c70ea60",
+          "coverage": []
+        },
+        {
+          "title": "At POWERGEN, HMS Networks puts mixed equipment fleets on one screen",
+          "url": "https://www.power-eng.com/events/at-powergen-hms-networks-puts-mixed-equipment-fleets-on-one-screen",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-21T11:00:00+00:00",
+          "summary": "Davor Toncic on how Netbiter Argos monitors chillers, generators and batteries, no coding needed. Visit the team at Booth #2515 in Salt Lake City.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "d8e4935ecbc8",
+          "coverage": []
+        },
+        {
+          "title": "Deep Splitting for the Filtering Equations of Regime-Switching Diffusions, with an Application to Power System State Estimation under Hidden Line Outages",
+          "url": "https://arxiv.org/abs/2612.29795",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29795v1 Announce Type: new \nAbstract: Filtering a diffusion that is modulated by a hidden finite-state Markov chain and observed discretely in noise requires, between observations, the solution of a system of coupled Fokker--Planck equations, one per regime. The system has no closed form once the drift is nonlinear or the switching intensities depend on the state. This paper extends the deep splitting method to that system. The system is rewritten as a single Feynman--Kac expectation over a dual hybrid process whose chain has the transposed intensities, and the expectation is learned one time step at a time by a network with one log-density head per regime. The observation update requires no training, and the regime probabilities are obtained by importance sampling. Both phases of the recursion are shown to be non-expansive in the relative error of the densities, and the conservation of mass yields an error indicator that requires no reference solution. The scheme is specifi",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Control and Automation"
+          ],
+          "event_id": "d52177d57d6f",
+          "coverage": []
+        },
+        {
+          "title": "A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation and Dispatch for Wholesale Markets",
+          "url": "https://arxiv.org/abs/2612.31039",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.31039v1 Announce Type: new \nAbstract: Power systems with a growing share of intermittent renewable generation need increasing amounts of flexibility. Heat pumps create such a resource: the thermal inertia of buildings allows the heat pump's consumption to be shifted in time without sacrificing comfort. This flexibility can be exploited on wholesale energy markets by actively managing a fleet's day-ahead and imbalance market positions. Doing so is challenging, however: the aggregate flexibility of a heat-pump fleet has no tractable exact description and coordinating many homes in real time scales poorly with fleet size. This paper presents an aggregation-and-dispatch method that addresses these challenges by pricing flexibility rather than modelling it. Day-ahead, a model of the fleet's aggregate flexibility is learned directly from operating data and used to commit a cost-optimal consumption plan. In real time, the plan is delivered by ranking homes on a learned activation p",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "bfcf565b0246",
+          "coverage": []
+        }
+      ],
+      "narrative": "6 distinct power systems developments appeared in this time window. Highest-ranked topics: Power Grid Representation for Large Language Models: A Case Study on Voltage Control; KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling; Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
       "name": "Renewable Energy",
-      "count": 5,
+      "count": 17,
       "high": 0,
       "top": [
         {
@@ -190,6 +339,22 @@
           "coverage": []
         },
         {
+          "title": "Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project",
+          "url": "https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T13:45:00+00:00",
+          "summary": "German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its investor process in the first quarter of 2027. The post Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "f29e87d5df08",
+          "coverage": []
+        },
+        {
           "title": "Sunlink launches online solar marketplace",
           "url": "https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace",
           "source": "Solar Power World",
@@ -202,22 +367,6 @@
             "Renewable Energy"
           ],
           "event_id": "d987d68cea1e",
-          "coverage": []
-        },
-        {
-          "title": "Spain loses 33% of available grid capacity for new demand",
-          "url": "https://www.pv-magazine.com/2026/12/21/spain-loses-33-of-available-grid-capacity-for-new-demand",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-21T07:30:00+00:00",
-          "summary": "Spain's distribution grid had 6,777.6 MW of capacity available for new demand as of Dec. 1, down 33.1% since October 2025. A new analysis found that 86.9% of 6,134 substations have no firm capacity available, while 95.1% have less than 5 MW for new connections. The post Spain loses 33% of available grid capacity for new demand appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "594d9e767390",
           "coverage": []
         }
       ],
@@ -239,6 +388,22 @@
           "coverage": []
         },
         {
+          "title": "Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project",
+          "url": "https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T13:45:00+00:00",
+          "summary": "German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its investor process in the first quarter of 2027. The post Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "f29e87d5df08",
+          "coverage": []
+        },
+        {
           "title": "Sunlink launches online solar marketplace",
           "url": "https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace",
           "source": "Solar Power World",
@@ -251,6 +416,102 @@
             "Renewable Energy"
           ],
           "event_id": "d987d68cea1e",
+          "coverage": []
+        },
+        {
+          "title": "How a 350 MW solar farm in China powered its own maintenance",
+          "url": "https://www.pv-magazine.com/2026/12/21/how-a-350-mw-solar-farm-in-china-powered-its-own-maintenance",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T13:00:00+00:00",
+          "summary": "Sungrow says a single 3.2 MW array and 20 MWh of batteries formed an islanded microgrid that powered crews at CHN Energy's Puxi plant for nearly a month. The post How a 350 MW solar farm in China powered its own maintenance appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "9d2ae7a065c9",
+          "coverage": []
+        },
+        {
+          "title": "Over 8GW of PV and wind projects to be scrapped in China’s Shanxi project",
+          "url": "https://www.pv-tech.org/china-shanxi-scrap-8gw-pv-wind-projects/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T11:40:42+00:00",
+          "summary": "Shanxi Provincial Energy Bureau is proposing to scrap over 8GW of solar and wind projects to weed out unbuilt projects in the Chinese province.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "322769b9bed9",
+          "coverage": []
+        },
+        {
+          "title": "AI data centers to drive new global storage demand in 2035",
+          "url": "https://www.pv-magazine.com/2026/12/21/ai-data-centers-to-drive-new-global-storage-demand-in-2035",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T11:15:00+00:00",
+          "summary": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization. As AI computing capacity expands rapidly, a new source of demand is emerging: AI data centers. The post AI data centers to drive new global storage demand in 2035 appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "a861b4fe2a07",
+          "coverage": []
+        },
+        {
+          "title": "Genex secures extra funding for 250 MW Australian pumped hydro project",
+          "url": "https://www.pv-magazine.com/2026/12/21/genex-secures-extra-funding-for-250-mw-australian-pumped-hydro-project",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T10:30:00+00:00",
+          "summary": "Genex Power has secured an additional AUD 100 million ($64.7 million) in financing for its 250 MW/2 GWh Kidston pumped hydro project in Australia, bringing total project funding from the federal government to AUD 710 million. Commercial operations are expected to begin in mid-2027. The post Genex secures extra funding for 250 MW Australian pumped hydro project appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "597f910e9d51",
+          "coverage": []
+        },
+        {
+          "title": "When one charging session costs $2,000: A field case study in EV charging demand charges",
+          "url": "https://www.renewableenergyworld.com/electric-vehicle/ev-charging/when-one-charging-session-costs-2000-a-field-case-study-in-ev-charging-demand-charges",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T11:00:00+00:00",
+          "summary": "Fast charging isn't a bad bet, writes Amperage Capital co-founder Shannon Johnson. But don't underestimate demand charges, which can quietly determine whether a project is profitable.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "1698e4c3957c",
+          "coverage": []
+        },
+        {
+          "title": "Pakistan’s solar capacity to nearly double by 2035",
+          "url": "https://www.pv-magazine.com/2026/12/21/pakistans-solar-capacity-to-nearly-double-by-2035",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T11:00:00+00:00",
+          "summary": "GlobalData finds that Pakistan’s rapid build out of distributed solar has pushed grid demand below 2021 levels, adding to financial challenges facing the power sector. The post Pakistan’s solar capacity to nearly double by 2035 appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "dfd162fc113a",
           "coverage": []
         },
         {
@@ -267,6 +528,36 @@
             "Renewable Energy"
           ],
           "event_id": "594d9e767390",
+          "coverage": []
+        },
+        {
+          "title": "AIKO seeks injunction against GCL over back contact solar patent",
+          "url": "https://www.pv-tech.org/aiko-seeks-injunction-against-gcl-over-back-contact-solar-patent/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T12:22:43+00:00",
+          "summary": "Chinese PV manufacturer AIKO has filed for a preliminary injunction against fellow manufacturer GCL over a back-contact solar patent.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "1306e3993fa8",
+          "coverage": []
+        },
+        {
+          "title": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms",
+          "url": "https://www.pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T12:15:00+00:00",
+          "summary": "The Polish government says a Russian intelligence unit carried out the December 2025 attacks on at least 30 wind and solar farms, as renewable operators work toward new cybersecurity obligations under the country's NIS2 law. The post Poland names Russian FSB unit behind attacks on 30 solar and wind farms appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "4bb7f030f46b",
           "coverage": []
         },
         {
@@ -285,6 +576,51 @@
           "coverage": []
         },
         {
+          "title": "Intertek CEA sees 64% chance of US Section 232 curbs on battery imports",
+          "url": "https://www.pv-magazine.com/2026/12/21/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T13:50:00+00:00",
+          "summary": "Intertek CEA says the US government's Section 232 national security investigation into battery imports will most likely end in a 25% tariff, or in minimum import prices of $95/kWh for cells and $180/kWh for containerized systems plus a 15% tariff, with Jan. 1, 2028, as its base case for when they would take effect. The post Intertek CEA sees 64% chance of US Section 232 curbs on battery imports appeared first on pv magazine Global .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "0809f190f6b9",
+          "coverage": []
+        },
+        {
+          "title": "SEG Solar continues expansion with 4GW US HJT solar module factory",
+          "url": "https://www.pv-tech.org/seg-solar-continues-expansion-4gw-us-hjt-solar-module-factory/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T11:48:57+00:00",
+          "summary": "US solar module manufacturer SEG Solar has announced plans for its fourth US module assembly plant, which it said will have 4GW of nameplate capacity for heterojunction technology (HJT) solar modules.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "6623732ebdd3",
+          "coverage": []
+        },
+        {
+          "title": "Backlash after New York governor kills plug-in solar bill",
+          "url": "https://www.pv-tech.org/backlash-new-york-governor-veto-balcony-solar-bill/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-21T10:53:09+00:00",
+          "summary": "New York governor Kathy Hochul has drawn criticism after blocking legislation to support plug-in, or “balcony”, solar in the state.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "23d23410b364",
+          "coverage": []
+        },
+        {
           "title": "Sungrow brings the world to China",
           "url": "https://www.pv-magazine.com/2026/12/21/sungrow-brings-the-world-to-china",
           "source": "pv magazine",
@@ -300,55 +636,295 @@
           "coverage": []
         }
       ],
-      "narrative": "5 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Printable solar film breakthrough could unlock new markets; Sunlink launches online solar marketplace; Spain loses 33% of available grid capacity for new demand. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "17 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Printable solar film breakthrough could unlock new markets; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project; Sunlink launches online solar marketplace. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
+      "count": 7,
+      "high": 0,
+      "top": [
+        {
+          "title": "Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid",
+          "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-21T13:05:55+00:00",
+          "summary": "The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "6a4b9ebfaa5c",
+          "coverage": []
+        },
+        {
+          "title": "New Jersey approves 810MW of BESS through state energy storage programme",
+          "url": "https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-21T14:02:08+00:00",
+          "summary": "The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "fc8b51495f6f",
+          "coverage": []
+        },
+        {
+          "title": "Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS",
+          "url": "https://www.energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-21T14:04:11+00:00",
+          "summary": "The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "1c5b48224582",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid",
+          "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-21T13:05:55+00:00",
+          "summary": "The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "6a4b9ebfaa5c",
+          "coverage": []
+        },
+        {
+          "title": "New Jersey approves 810MW of BESS through state energy storage programme",
+          "url": "https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-21T14:02:08+00:00",
+          "summary": "The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "fc8b51495f6f",
+          "coverage": []
+        },
+        {
+          "title": "Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS",
+          "url": "https://www.energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-21T14:04:11+00:00",
+          "summary": "The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "1c5b48224582",
+          "coverage": []
+        },
+        {
+          "title": "Türkiye made energy storage the price of grid access: here’s what four years of data since shows",
+          "url": "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-21T09:00:46+00:00",
+          "summary": "Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "f0dcba0fff6d",
+          "coverage": []
+        },
+        {
+          "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+          "url": "https://arxiv.org/abs/2612.29564",
+          "source": "arXiv Systems and Control",
+          "category": "Energy Storage",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29564v1 Announce Type: cross \nAbstract: Soft internal short circuits in lithium-ion cells drain charge slowly and produce little heat, and can stay undetected while the defect grows. In large packs of LiFePO4 4680 cells, a flat open-circuit voltage, nine cells in parallel and few temperature sensors make detection harder. This work uses only standard battery management signals: the 23 group voltages, the current and two temperature sensors of a 207-cell module. A three-dimensional multi-timescale thermal Doyle-Fuller-Newman model of the BYD FC4680 cell resolves the electrode sheet and its tabs and gives the voltage fingerprint and the hotspot of a short at any position; a module twin built on it generates training data for shorts of 0.3 Ohm to 3 kOhm. The detector combines a reference to the module median, a physics-based observer per group and a small two-rate gated recurrent unit. On 512 held-out two-hour scenarios it found all permanent shorts below 3 Ohm (median delay 1.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage",
+            "Electronics"
+          ],
+          "event_id": "d263432c3baf",
+          "coverage": []
+        },
+        {
+          "title": "Per-minute Model Predictive Control for Implicit Balancing with Battery Energy Storage Systems",
+          "url": "https://arxiv.org/abs/2612.30588",
+          "source": "arXiv Systems and Control",
+          "category": "Energy Storage",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.30588v1 Announce Type: new \nAbstract: In bidding zones with a single imbalance price system, balance responsible parties may deviate from their nominated volumes to obtain a profitable out-of-balance position, which is commonly referred to as implicit balancing. To support such decisions within a settlement period, transmission system operators may publish live system updates. Focusing on the integration of per-minute system information, we first develop a machine learning ensemble to forecast imbalance prices with a horizon of two hours. Real-time information improves the forecast mean absolute error by 40% on average in the first quarter hour of the horizon. Then, we use these predictions in a model predictive control strategy of a price-taking battery. Compared to quarter-hourly control, the per-minute approach improves the gross balancing profit with 8.6%, achieving 63.7% of the perfect foresight benchmark. The proposed control strategy mitigates the system imbalance wit",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage",
+            "Control and Automation"
+          ],
+          "event_id": "b9cea5fea3b3",
+          "coverage": []
+        },
+        {
+          "title": "Sparsity-Promoting Redistributive Battery Cell Balancing via Model Predictive Control",
+          "url": "https://arxiv.org/abs/2612.30072",
+          "source": "arXiv Systems and Control",
+          "category": "Energy Storage",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.30072v1 Announce Type: new \nAbstract: This paper develops sparsity-promoting model predictive control (MPC) for redistributive battery cell state-of-charge (SOC) balancing. Starting from a conventional minimum-time formulation, we introduce an $\\ell_1$-regularized objective to promote balancing commands with fewer active links. We show that the exact regularized MPC still achieves exact balancing in finite time. For the cell-to-stack topology considered here, the maximum number of simultaneously inactive links under exact balancing equals the largest number of cells sharing the same capacity-weighted SOC deviation from the balanced state. If these deviations are pairwise distinct, at most one link can be inactive. To overcome this restriction, we introduce a relaxed balancing constraint that enlarges the feasible set while maintaining a prescribed bound on the residual SOC imbalance. The relaxed formulation yields a strictly smaller optimal regularized objective at every non",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage",
+            "Control and Automation"
+          ],
+          "event_id": "93b33e8b4b27",
+          "coverage": []
+        }
+      ],
+      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid; New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Control and Automation",
       "count": 1,
       "high": 0,
       "top": [
         {
-          "title": "Türkiye made energy storage the price of grid access: here’s what four years of data since shows",
-          "url": "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-21T09:00:46+00:00",
-          "summary": "Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.",
-          "score": 7,
+          "title": "Gaussian Process-based Robust Model Predictive Control with Uncertainty-aware Safe Exploration",
+          "url": "https://arxiv.org/abs/2612.30239",
+          "source": "arXiv Systems and Control",
+          "category": "Control and Automation",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.30239v1 Announce Type: new \nAbstract: Gaussian process (GP) regression has shown it effectiveness in learning uncertainties of the dynamical system. Its combination with Model Predictive Control (MPC) achieves constrained optimal control under model probabilistic uncertainty. This paper develops epistemic uncertainty-aware safe exploration in GP-MPC framework to achieve constraint satisfactions. We use information-gain-ratio in the objective function design that balances between exploration and exploitation.",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
+            "Control and Automation"
           ],
-          "event_id": "f0dcba0fff6d",
+          "event_id": "5be0c826af57",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Türkiye made energy storage the price of grid access: here’s what four years of data since shows",
-          "url": "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-21T09:00:46+00:00",
-          "summary": "Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.",
-          "score": 7,
+          "title": "Gaussian Process-based Robust Model Predictive Control with Uncertainty-aware Safe Exploration",
+          "url": "https://arxiv.org/abs/2612.30239",
+          "source": "arXiv Systems and Control",
+          "category": "Control and Automation",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.30239v1 Announce Type: new \nAbstract: Gaussian process (GP) regression has shown it effectiveness in learning uncertainties of the dynamical system. Its combination with Model Predictive Control (MPC) achieves constrained optimal control under model probabilistic uncertainty. This paper develops epistemic uncertainty-aware safe exploration in GP-MPC framework to achieve constraint satisfactions. We use information-gain-ratio in the objective function design that balances between exploration and exploitation.",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
+            "Control and Automation"
           ],
-          "event_id": "f0dcba0fff6d",
+          "event_id": "5be0c826af57",
           "coverage": []
         }
       ],
-      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: Türkiye made energy storage the price of grid access: here’s what four years of data since shows. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Gaussian Process-based Robust Model Predictive Control with Uncertainty-aware Safe Exploration. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Power Electronics",
+      "count": 2,
+      "high": 0,
+      "top": [
+        {
+          "title": "Infineon Launches 100 V CoolGaN G5 Transistors",
+          "url": "https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-21T13:45:13+00:00",
+          "summary": "The new 100 V CoolGaN G5 transistors deliver 40% lower specific on-resistance and target high-efficiency power conversion. The post Infineon Launches 100 V CoolGaN G5 Transistors appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "6329372b5450",
+          "coverage": []
+        },
+        {
+          "title": "AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs",
+          "url": "https://www.powerelectronicsnews.com/aos-launches-high-accuracy-bus-monitor-for-gpus-and-asics",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-21T13:00:00+00:00",
+          "summary": "The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "082323215b99",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Infineon Launches 100 V CoolGaN G5 Transistors",
+          "url": "https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-21T13:45:13+00:00",
+          "summary": "The new 100 V CoolGaN G5 transistors deliver 40% lower specific on-resistance and target high-efficiency power conversion. The post Infineon Launches 100 V CoolGaN G5 Transistors appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "6329372b5450",
+          "coverage": []
+        },
+        {
+          "title": "AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs",
+          "url": "https://www.powerelectronicsnews.com/aos-launches-high-accuracy-bus-monitor-for-gpus-and-asics",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-21T13:00:00+00:00",
+          "summary": "The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "082323215b99",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Infineon Launches 100 V CoolGaN G5 Transistors; AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 3,
+      "count": 6,
       "high": 0,
       "top": [
         {
@@ -380,16 +956,16 @@
           "coverage": []
         },
         {
-          "title": "Electronics thermal management with NVIDIA’s Ajay Sekar",
-          "url": "https://www.eenewseurope.com/en/elektor-thermal-management-webinar-nvidia/",
-          "source": "eeNews Europe",
+          "title": "Charging Infrastructure: The Key to the Next Phase of Industrial Electrification",
+          "url": "https://www.eetimes.com/charging-infrastructure-the-key-to-the-next-phase-of-industrial-electrification",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-20T12:02:07+00:00",
-          "summary": "Elektor will examine the practical challenges of cooling electronic systems in its next live EEI on Wednesday, 23 December 2026, at 16:00 CET. The thermal management show will feature Ajay Sekar, a thermal engineer at NVIDIA and IEEE Senior Member, in conversation with Elektor’s Brian Tristam Williams. A €25 show, brought to you free by […] The post Electronics thermal management with NVIDIA’s Ajay Sekar appeared first on eeNews Europe .",
-          "score": 4,
+          "published": "2026-12-21T14:00:00+00:00",
+          "summary": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments. The post Charging Infrastructure: The Key to the Next Phase of Industrial Electrification appeared first on EE Times .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "a4e53be64c08",
+          "event_id": "862e3d284d0d",
           "coverage": []
         }
       ],
@@ -423,20 +999,59 @@
           "coverage": []
         },
         {
-          "title": "Electronics thermal management with NVIDIA’s Ajay Sekar",
-          "url": "https://www.eenewseurope.com/en/elektor-thermal-management-webinar-nvidia/",
-          "source": "eeNews Europe",
+          "title": "Charging Infrastructure: The Key to the Next Phase of Industrial Electrification",
+          "url": "https://www.eetimes.com/charging-infrastructure-the-key-to-the-next-phase-of-industrial-electrification",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-20T12:02:07+00:00",
-          "summary": "Elektor will examine the practical challenges of cooling electronic systems in its next live EEI on Wednesday, 23 December 2026, at 16:00 CET. The thermal management show will feature Ajay Sekar, a thermal engineer at NVIDIA and IEEE Senior Member, in conversation with Elektor’s Brian Tristam Williams. A €25 show, brought to you free by […] The post Electronics thermal management with NVIDIA’s Ajay Sekar appeared first on eeNews Europe .",
+          "published": "2026-12-21T14:00:00+00:00",
+          "summary": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments. The post Charging Infrastructure: The Key to the Next Phase of Industrial Electrification appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "862e3d284d0d",
+          "coverage": []
+        },
+        {
+          "title": "Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth",
+          "url": "https://www.eetimes.com/agentic-ai-in-silicon-and-systems-engineering-multiple-paths-one-ground-truth",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-21T13:05:07+00:00",
+          "summary": "Agentic AI can accelerate silicon and system engineering, but trusted EDA and physics solvers remain the ground truth. The post Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "57854345a1bf",
+          "coverage": []
+        },
+        {
+          "title": "Analyzing an auto adapter with an unsanctioned video factor",
+          "url": "https://www.edn.com/analyzing-an-auto-adapter-with-an-unsanctioned-video-factor",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-21T13:00:24+00:00",
+          "summary": "Android Auto and CarPlay adapters aren’t supposed to play video when the vehicle is in motion. But this device gets around the restriction. The post Analyzing an auto adapter with an unsanctioned video factor appeared first on EDN .",
           "score": 4,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "a4e53be64c08",
+          "event_id": "23219aba0f68",
+          "coverage": []
+        },
+        {
+          "title": "Fundamentals first: Time-domain reflectometry (TDR)",
+          "url": "https://www.edn.com/fundamentals-first-time-domain-reflectometry-tdr",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-21T10:21:00+00:00",
+          "summary": "TDR turns scope screen into a magic mirror, revealing hidden locations of every bad connector, kink, and impedance mismatch. The post Fundamentals first: Time-domain reflectometry (TDR) appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "d3c6e070f7f5",
           "coverage": []
         }
       ],
-      "narrative": "3 distinct electronics developments appeared in this time window. Highest-ranked topics: Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; What 1.47 Trillion Dog Steps Reveal About Connected Wearables; Electronics thermal management with NVIDIA’s Ajay Sekar. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct electronics developments appeared in this time window. Highest-ranked topics: Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; What 1.47 Trillion Dog Steps Reveal About Connected Wearables; Charging Infrastructure: The Key to the Next Phase of Industrial Electrification. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -599,6 +1214,78 @@
         }
       ],
       "narrative": "7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging; Foundry Technologies For AI-Driven Mobile Devices; So Long And Thanks For All The MIPs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Research",
+      "count": 2,
+      "high": 0,
+      "top": [
+        {
+          "title": "AgentiGrid: Agentic AI for Hardware in the Loop Simulations",
+          "url": "https://arxiv.org/abs/2612.29753",
+          "source": "arXiv Systems and Control",
+          "category": "Research",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29753v1 Announce Type: new \nAbstract: The U.S. energy system faces growing pressure on reliability and affordability, as the nation transitions to information economy. The evolution of artificial intelligence (AI) solutions comes timely to support and accelerate decision making and ensure that the power system is studied and tested to the necessary extent. Multiple agentic AI prototypes for power system analysis are emerging from public research and development and industry, and so far these prototypes exist purely in computational domain. This paper presents the first known proof of concept for the hardware-in-the-loop agentic AI. A language-model-based agent automates the simulation of IEEE 33-bus system in steady state, reproduces the case on a Typhoon HIL simulator, and compares the results. It further provides control in-the-loop by watching the system and applying corrective action when the voltage drops below a user specified threshold. The results are robust across 6",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Research"
+          ],
+          "event_id": "f288ae145cda",
+          "coverage": []
+        },
+        {
+          "title": "Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction",
+          "url": "https://arxiv.org/abs/2612.31137",
+          "source": "arXiv Systems and Control",
+          "category": "Research",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.31137v1 Announce Type: new \nAbstract: Line openings and bus splits are the cheapest remedy for N-1 overloads, but their combinations grow too fast for exact methods, and heuristics that scale give no guarantee on what they discard. We show that this combinatorics has an exploitable structure. Every opening, split or outage is a rank-one change of the network; partitioning the grid into \\emph{areas}, we prove that the effects of actions taken in different areas superpose, up to an interaction term with a computable certificate: whenever the spectral radius of a small cross-area coupling matrix is below one, a componentwise bound on the interaction follows. On IEEE~118 and PEGASE~1354 the certificate held in every random combination, up to 32 areas acting at once, and for all but three of 4\\,212 outages of three states returned by the search, the exceptions being near-islandings; the bound was never violated. The theorem then drives a decomposed search. Each area explores its ",
+          "score": 3,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "cd659be1c0b1",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "AgentiGrid: Agentic AI for Hardware in the Loop Simulations",
+          "url": "https://arxiv.org/abs/2612.29753",
+          "source": "arXiv Systems and Control",
+          "category": "Research",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.29753v1 Announce Type: new \nAbstract: The U.S. energy system faces growing pressure on reliability and affordability, as the nation transitions to information economy. The evolution of artificial intelligence (AI) solutions comes timely to support and accelerate decision making and ensure that the power system is studied and tested to the necessary extent. Multiple agentic AI prototypes for power system analysis are emerging from public research and development and industry, and so far these prototypes exist purely in computational domain. This paper presents the first known proof of concept for the hardware-in-the-loop agentic AI. A language-model-based agent automates the simulation of IEEE 33-bus system in steady state, reproduces the case on a Typhoon HIL simulator, and compares the results. It further provides control in-the-loop by watching the system and applying corrective action when the voltage drops below a user specified threshold. The results are robust across 6",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Research"
+          ],
+          "event_id": "f288ae145cda",
+          "coverage": []
+        },
+        {
+          "title": "Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction",
+          "url": "https://arxiv.org/abs/2612.31137",
+          "source": "arXiv Systems and Control",
+          "category": "Research",
+          "published": "2026-12-21T05:00:00+00:00",
+          "summary": "arXiv:2612.31137v1 Announce Type: new \nAbstract: Line openings and bus splits are the cheapest remedy for N-1 overloads, but their combinations grow too fast for exact methods, and heuristics that scale give no guarantee on what they discard. We show that this combinatorics has an exploitable structure. Every opening, split or outage is a rank-one change of the network; partitioning the grid into \\emph{areas}, we prove that the effects of actions taken in different areas superpose, up to an interaction term with a computable certificate: whenever the spectral radius of a small cross-area coupling matrix is below one, a componentwise bound on the interaction follows. On IEEE~118 and PEGASE~1354 the certificate held in every random combination, up to 32 areas acting at once, and for all but three of 4\\,212 outages of three states returned by the search, the exceptions being near-islandings; the bound was never violated. The theorem then drives a decomposed search. Each area explores its ",
+          "score": 3,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "cd659be1c0b1",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct research developments appeared in this time window. Highest-ranked topics: AgentiGrid: Agentic AI for Hardware in the Loop Simulations; Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -608,16 +1295,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:53.332153+00:00",
-      "error": ""
-    },
-    {
-      "source": "Control",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2026-12-21T09:50:06.049327+00:00",
+      "last_success": "2026-12-21T14:08:06.841255+00:00",
       "error": ""
     },
     {
@@ -626,7 +1304,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:48.918375+00:00",
+      "last_success": "2026-12-21T14:08:02.810407+00:00",
       "error": ""
     },
     {
@@ -635,7 +1313,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:49.445356+00:00",
+      "last_success": "2026-12-21T14:08:03.675476+00:00",
       "error": ""
     },
     {
@@ -644,7 +1322,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:49.255182+00:00",
+      "last_success": "2026-12-21T14:08:03.377587+00:00",
       "error": ""
     },
     {
@@ -653,7 +1331,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:48.603427+00:00",
+      "last_success": "2026-12-21T14:08:02.570696+00:00",
       "error": ""
     },
     {
@@ -662,7 +1340,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:48.336523+00:00",
+      "last_success": "2026-12-21T14:08:02.367437+00:00",
       "error": ""
     },
     {
@@ -671,7 +1349,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:52.667574+00:00",
+      "last_success": "2026-12-21T14:08:06.462553+00:00",
       "error": ""
     },
     {
@@ -680,7 +1358,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:46.654216+00:00",
+      "last_success": "2026-12-21T14:08:00.551805+00:00",
       "error": ""
     },
     {
@@ -689,7 +1367,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:52.317895+00:00",
+      "last_success": "2026-12-21T14:08:06.171115+00:00",
       "error": ""
     },
     {
@@ -698,7 +1376,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:51.825221+00:00",
+      "last_success": "2026-12-21T14:08:05.710615+00:00",
       "error": ""
     },
     {
@@ -707,7 +1385,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:54.780653+00:00",
+      "last_success": "2026-12-21T14:08:07.788587+00:00",
       "error": ""
     },
     {
@@ -716,7 +1394,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:54.636990+00:00",
+      "last_success": "2026-12-21T14:08:07.674092+00:00",
       "error": ""
     },
     {
@@ -725,16 +1403,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:49.106128+00:00",
-      "error": ""
-    },
-    {
-      "source": "Power Electronics and Drives",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2026-12-21T09:49:59.121129+00:00",
+      "last_success": "2026-12-21T14:08:03.237756+00:00",
       "error": ""
     },
     {
@@ -743,16 +1412,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:46.922230+00:00",
-      "error": ""
-    },
-    {
-      "source": "Power Systems",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2026-12-21T09:49:55.719812+00:00",
+      "last_success": "2026-12-21T14:08:00.776011+00:00",
       "error": ""
     },
     {
@@ -761,7 +1421,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:52.667551+00:00",
+      "last_success": "2026-12-21T14:08:06.462532+00:00",
       "error": ""
     },
     {
@@ -770,7 +1430,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:51.207405+00:00",
+      "last_success": "2026-12-21T14:08:05.190952+00:00",
       "error": ""
     },
     {
@@ -779,16 +1439,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:47.354267+00:00",
-      "error": ""
-    },
-    {
-      "source": "Renewables and Storage",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2026-12-21T09:50:02.666182+00:00",
+      "last_success": "2026-12-21T14:08:01.182760+00:00",
       "error": ""
     },
     {
@@ -797,7 +1448,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:50.554756+00:00",
+      "last_success": "2026-12-21T14:08:04.647574+00:00",
       "error": ""
     },
     {
@@ -806,7 +1457,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:47.796149+00:00",
+      "last_success": "2026-12-21T14:08:02.017278+00:00",
       "error": ""
     },
     {
@@ -815,7 +1466,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:54.057323+00:00",
+      "last_success": "2026-12-21T14:08:07.358823+00:00",
       "error": ""
     },
     {
@@ -824,7 +1475,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:46.791887+00:00",
+      "last_success": "2026-12-21T14:08:00.628230+00:00",
       "error": ""
     },
     {
@@ -833,7 +1484,16 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:47.593969+00:00",
+      "last_success": "2026-12-21T14:08:01.810614+00:00",
+      "error": ""
+    },
+    {
+      "source": "arXiv Systems and Control",
+      "kind": "feed",
+      "status": "ok",
+      "count": 35,
+      "failures": 0,
+      "last_success": "2026-12-21T14:08:06.531579+00:00",
       "error": ""
     },
     {
@@ -842,7 +1502,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:50.931482+00:00",
+      "last_success": "2026-12-21T14:08:04.939165+00:00",
       "error": ""
     },
     {
@@ -851,7 +1511,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:53.938304+00:00",
+      "last_success": "2026-12-21T14:08:07.291616+00:00",
       "error": ""
     },
     {
@@ -860,7 +1520,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:52.666535+00:00",
+      "last_success": "2026-12-21T14:08:06.461636+00:00",
       "error": ""
     },
     {
@@ -869,7 +1529,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:47.202264+00:00",
+      "last_success": "2026-12-21T14:08:01.087297+00:00",
       "error": ""
     },
     {
@@ -878,24 +1538,15 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T09:49:51.490020+00:00",
+      "last_success": "2026-12-21T14:08:05.456193+00:00",
       "error": ""
-    },
-    {
-      "source": "arXiv Systems and Control",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 54,
-      "last_success": "2026-12-08T03:57:57.067548+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
     {
       "source": "arXiv Signal Processing",
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 27,
+      "failures": 28,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -907,6 +1558,15 @@
       "failures": 1,
       "last_success": null,
       "error": "405 Client Error: Not Allowed for url: https://agbi.com/feed/"
+    },
+    {
+      "source": "Control",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-21T09:50:06.049327+00:00",
+      "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22model+predictive+control%22+OR+all%3A%22power+system+stability%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
     },
     {
       "source": "L'Orient Today",
@@ -927,6 +1587,33 @@
       "error": "404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed"
     },
     {
+      "source": "Power Electronics and Drives",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-21T09:49:59.121129+00:00",
+      "error": "429 Client Error: Too Many Requests for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+electronics%22+OR+all%3A%22motor+drive%22+OR+all%3A%22inverter+control%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
+    },
+    {
+      "source": "Power Systems",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-21T09:49:55.719812+00:00",
+      "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+system%22+OR+all%3A%22smart+grid%22+OR+all%3A%22microgrid%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
+    },
+    {
+      "source": "Renewables and Storage",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-21T09:50:02.666182+00:00",
+      "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=25)"
+    },
+    {
       "source": "T&D World",
       "kind": "feed",
       "status": "error",
@@ -936,7 +1623,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (4), Semiconductors (3), Electronics (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (3), Energy Storage (3), Power Electronics (2), Semiconductors (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-21",
     "stories": [
