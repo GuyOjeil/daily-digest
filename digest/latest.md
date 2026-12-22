@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-21T22:21:32.040280+00:00  
+**Generated:** 2026-12-22T01:56:46.907226+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 65 · **High-signal candidates:** 0 · **Sources reporting:** 15
+**Distinct events:** 67 · **High-signal candidates:** 0 · **Sources reporting:** 15
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Power Electronics (3), Semiconductors (3), Energy Storage (2), Renewable Energy (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Power Electronics (3), Semiconductors (2), Energy Storage (2), Renewable Energy (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -15,6 +15,12 @@ The highest-ranked developments in the last 24 hours concentrate on Power Electr
 **Power Electronics · Worth watching · Score 11 · Power Electronics News**
 
 Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations. The post High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency appeared first on Power Electronics News .
+
+### [U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds](https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds)
+
+**Electronics · Worth watching · Score 10 · EE Times**
+
+Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Pus
 
 ### [Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)](https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit)
 
@@ -64,12 +70,6 @@ German battery developer Ads-Tec Energy has secured construction and environment
 
 How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .
 
-### [Foundry Technologies For AI-Driven Mobile Devices](https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .
-
 ## Lebanon and Middle East — 1 distinct findings, 0 high-signal
 
 1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: United Solar claims fully traceable polysilicon supply after audit. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
@@ -103,9 +103,9 @@ Abstract: Power system operation requires handling complex physical constraints 
 
 The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.
 
-## Renewable Energy — 21 distinct findings, 0 high-signal
+## Renewable Energy — 22 distinct findings, 0 high-signal
 
-21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Bolivia establishes renewable energy and storage auctions; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project; 12 Stories That Defined America’s Solar & Storage Surge in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Bolivia establishes renewable energy and storage auctions; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project; Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Bolivia establishes renewable energy and storage auctions](https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions)
 
@@ -119,11 +119,11 @@ Bolivia will tender power purchase agreements (PPAs) of at least 15 years for ne
 
 German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its investor process in the first quarter of 2027. The post Ads-Tec Energy secures permit for 1 GW/4 GWh 
 
-### [12 Stories That Defined America’s Solar & Storage Surge in 2026](https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/)
+### [Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer](https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/)
 
 **Renewable Energy · Other developments · Score 8 · CleanTechnica**
 
-From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy prices, and strengthened grid resilience, all while setting new records along the w
+Solar panels equipped with new internal "brains" can optimize the output of solar arrays under weather, shade, and other adverse conditions. The post Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer appeared first on CleanTechnica .
 
 ## Energy Storage — 9 distinct findings, 0 high-signal
 
@@ -180,9 +180,15 @@ The new 100 V CoolGaN G5 transistors deliver 40% lower specific on-resistance an
 
 The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .
 
-## Electronics — 9 distinct findings, 0 high-signal
+## Electronics — 10 distinct findings, 0 high-signal
 
-9 distinct electronics developments appeared in this time window. Highest-ranked topics: Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures; Smarter Chip for A Clearer View Ahead. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds](https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds)
+
+**Electronics · Worth watching · Score 10 · EE Times**
+
+Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Pus
 
 ### [Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm](https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm)
 
@@ -195,12 +201,6 @@ The Japanese chipmaker is taking its software game to the next level after acqui
 **Electronics · Other developments · Score 7 · EE Times**
 
 ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half. The post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times .
-
-### [Smarter Chip for A Clearer View Ahead](https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead)
-
-**Electronics · Other developments · Score 6 · EE Times**
-
-SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, tech
 
 ## Semiconductors — 8 distinct findings, 0 high-signal
 

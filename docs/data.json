@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-21T22:21:32.040280+00:00",
+  "generated": "2026-12-22T01:56:46.907226+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-20T22:21:32.040280+00:00",
+  "window_start": "2026-12-21T01:56:46.907226+00:00",
   "stats": {
-    "events": 65,
+    "events": 67,
     "high": 0,
     "sources_reporting": 15,
     "categories": 9,
-    "records_inserted": 30,
+    "records_inserted": 5,
     "fetched": 395,
-    "sources_failed": 5,
+    "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
@@ -27,6 +27,21 @@
         "Electronics"
       ],
       "event_id": "baa21608b93e",
+      "coverage": []
+    },
+    {
+      "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+      "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds",
+      "source": "EE Times",
+      "category": "Electronics",
+      "published": "2026-12-21T23:00:00+00:00",
+      "summary": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds appeared first on EE Times .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Semiconductors"
+      ],
+      "event_id": "4dc8ce217337",
       "coverage": []
     },
     {
@@ -155,21 +170,6 @@
         "Semiconductors"
       ],
       "event_id": "d04b3ce61d4c",
-      "coverage": []
-    },
-    {
-      "title": "Foundry Technologies For AI-Driven Mobile Devices",
-      "url": "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-21T08:01:49+00:00",
-      "summary": "Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Semiconductors"
-      ],
-      "event_id": "28c62547a47c",
       "coverage": []
     }
   ],
@@ -436,7 +436,7 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 21,
+      "count": 22,
       "high": 0,
       "top": [
         {
@@ -472,19 +472,18 @@
           "coverage": []
         },
         {
-          "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
-          "url": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/",
+          "title": "Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer",
+          "url": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/",
           "source": "CleanTechnica",
           "category": "Renewable Energy",
-          "published": "2026-12-21T20:31:34+00:00",
-          "summary": "From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy prices, and strengthened grid resilience, all while setting new records along the way. As the calendar turns over to 2027,   ... [continued] The post 12 Stories That Defined America’s Solar & Storage Surge in 2026 appeared first on CleanTechnica .",
+          "published": "2026-12-22T01:33:20+00:00",
+          "summary": "Solar panels equipped with new internal \"brains\" can optimize the output of solar arrays under weather, shade, and other adverse conditions. The post Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer appeared first on CleanTechnica .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "39a88d704aed",
+          "event_id": "bdca7eae45a7",
           "coverage": []
         }
       ],
@@ -519,6 +518,21 @@
             "Energy Storage"
           ],
           "event_id": "f29e87d5df08",
+          "coverage": []
+        },
+        {
+          "title": "Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer",
+          "url": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T01:33:20+00:00",
+          "summary": "Solar panels equipped with new internal \"brains\" can optimize the output of solar arrays under weather, shade, and other adverse conditions. The post Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer appeared first on CleanTechnica .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "bdca7eae45a7",
           "coverage": []
         },
         {
@@ -819,7 +833,7 @@
           "coverage": []
         }
       ],
-      "narrative": "21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Bolivia establishes renewable energy and storage auctions; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project; 12 Stories That Defined America’s Solar & Storage Surge in 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Bolivia establishes renewable energy and storage auctions; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project; Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -1169,9 +1183,24 @@
     },
     {
       "name": "Electronics",
-      "count": 9,
+      "count": 10,
       "high": 0,
       "top": [
+        {
+          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-21T23:00:00+00:00",
+          "summary": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds appeared first on EE Times .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "4dc8ce217337",
+          "coverage": []
+        },
         {
           "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
           "url": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm",
@@ -1199,24 +1228,24 @@
           "interests": [],
           "event_id": "284f12b4a353",
           "coverage": []
-        },
-        {
-          "title": "Smarter Chip for A Clearer View Ahead",
-          "url": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-21T15:15:20+00:00",
-          "summary": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, technical exchanges, high-level industry summits, and specialist forums. It gathers global expertise to explore […] The post Smarter Chip for A Clearer View Ahead appeared first on EE Times .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "d7735e955f76",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-21T23:00:00+00:00",
+          "summary": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds appeared first on EE Times .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "4dc8ce217337",
+          "coverage": []
+        },
         {
           "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
           "url": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm",
@@ -1339,7 +1368,7 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures; Smarter Chip for A Clearer View Ahead. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1600,7 +1629,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:38.016270+00:00",
+      "last_success": "2026-12-22T01:56:53.925957+00:00",
       "error": ""
     },
     {
@@ -1609,16 +1638,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:49.104938+00:00",
-      "error": ""
-    },
-    {
-      "source": "Control Engineering",
-      "kind": "feed",
-      "status": "ok",
-      "count": 0,
-      "failures": 0,
-      "last_success": "2026-12-21T22:21:34.231382+00:00",
+      "last_success": "2026-12-22T01:57:05.882935+00:00",
       "error": ""
     },
     {
@@ -1627,7 +1647,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:34.924439+00:00",
+      "last_success": "2026-12-22T01:56:50.166240+00:00",
       "error": ""
     },
     {
@@ -1636,7 +1656,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:34.743425+00:00",
+      "last_success": "2026-12-22T01:56:49.895948+00:00",
       "error": ""
     },
     {
@@ -1645,7 +1665,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:33.978930+00:00",
+      "last_success": "2026-12-22T01:56:49.346547+00:00",
       "error": ""
     },
     {
@@ -1654,7 +1674,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:33.786651+00:00",
+      "last_success": "2026-12-22T01:56:48.996039+00:00",
       "error": ""
     },
     {
@@ -1663,7 +1683,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:37.592284+00:00",
+      "last_success": "2026-12-22T01:56:53.422538+00:00",
       "error": ""
     },
     {
@@ -1672,7 +1692,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:32.498883+00:00",
+      "last_success": "2026-12-22T01:56:47.439185+00:00",
       "error": ""
     },
     {
@@ -1681,7 +1701,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:37.328233+00:00",
+      "last_success": "2026-12-22T01:56:53.148871+00:00",
       "error": ""
     },
     {
@@ -1690,7 +1710,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:36.926923+00:00",
+      "last_success": "2026-12-22T01:56:52.690189+00:00",
       "error": ""
     },
     {
@@ -1699,7 +1719,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:38.751700+00:00",
+      "last_success": "2026-12-22T01:56:54.993180+00:00",
       "error": ""
     },
     {
@@ -1708,7 +1728,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:38.663857+00:00",
+      "last_success": "2026-12-22T01:56:54.882279+00:00",
       "error": ""
     },
     {
@@ -1717,7 +1737,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:34.453726+00:00",
+      "last_success": "2026-12-22T01:56:49.725405+00:00",
       "error": ""
     },
     {
@@ -1726,7 +1746,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:42.419511+00:00",
+      "last_success": "2026-12-22T01:56:58.860865+00:00",
       "error": ""
     },
     {
@@ -1735,7 +1755,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:32.687438+00:00",
+      "last_success": "2026-12-22T01:56:47.698237+00:00",
       "error": ""
     },
     {
@@ -1744,7 +1764,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:39.099346+00:00",
+      "last_success": "2026-12-22T01:56:55.394426+00:00",
       "error": ""
     },
     {
@@ -1753,7 +1773,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:37.592262+00:00",
+      "last_success": "2026-12-22T01:56:53.422516+00:00",
       "error": ""
     },
     {
@@ -1762,7 +1782,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:36.412225+00:00",
+      "last_success": "2026-12-22T01:56:52.067214+00:00",
       "error": ""
     },
     {
@@ -1771,7 +1791,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:33.077291+00:00",
+      "last_success": "2026-12-22T01:56:48.089649+00:00",
       "error": ""
     },
     {
@@ -1780,7 +1800,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:45.695088+00:00",
+      "last_success": "2026-12-22T01:57:02.501125+00:00",
       "error": ""
     },
     {
@@ -1789,7 +1809,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:35.937061+00:00",
+      "last_success": "2026-12-22T01:56:51.360809+00:00",
       "error": ""
     },
     {
@@ -1798,7 +1818,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:33.407388+00:00",
+      "last_success": "2026-12-22T01:56:48.524380+00:00",
       "error": ""
     },
     {
@@ -1807,7 +1827,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:38.387538+00:00",
+      "last_success": "2026-12-22T01:56:54.586347+00:00",
       "error": ""
     },
     {
@@ -1816,7 +1836,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:32.583969+00:00",
+      "last_success": "2026-12-22T01:56:47.539977+00:00",
       "error": ""
     },
     {
@@ -1825,7 +1845,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:33.250416+00:00",
+      "last_success": "2026-12-22T01:56:48.256824+00:00",
       "error": ""
     },
     {
@@ -1834,7 +1854,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:37.715282+00:00",
+      "last_success": "2026-12-22T01:56:53.538611+00:00",
       "error": ""
     },
     {
@@ -1843,7 +1863,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:36.185233+00:00",
+      "last_success": "2026-12-22T01:56:51.778249+00:00",
       "error": ""
     },
     {
@@ -1852,7 +1872,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:38.319181+00:00",
+      "last_success": "2026-12-22T01:56:54.404900+00:00",
       "error": ""
     },
     {
@@ -1861,7 +1881,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:37.591299+00:00",
+      "last_success": "2026-12-22T01:56:53.421670+00:00",
       "error": ""
     },
     {
@@ -1870,7 +1890,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:33.000076+00:00",
+      "last_success": "2026-12-22T01:56:47.992837+00:00",
       "error": ""
     },
     {
@@ -1879,7 +1899,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-21T22:21:36.695194+00:00",
+      "last_success": "2026-12-22T01:56:52.363185+00:00",
       "error": ""
     },
     {
@@ -1887,7 +1907,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 29,
+      "failures": 30,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1899,6 +1919,15 @@
       "failures": 1,
       "last_success": null,
       "error": "405 Client Error: Not Allowed for url: https://agbi.com/feed/"
+    },
+    {
+      "source": "Control Engineering",
+      "kind": "feed",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-21T22:21:34.231382+00:00",
+      "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
     {
       "source": "L'Orient Today",
@@ -1928,44 +1957,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Electronics (3), Semiconductors (3), Energy Storage (2), Renewable Energy (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Electronics (3), Semiconductors (2), Energy Storage (2), Renewable Energy (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "stories": [
       {
-        "title": "Printable solar film breakthrough could unlock new markets",
-        "url": "https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets",
-        "source": "Solar Power World",
-        "category": "Renewable Energy",
-        "published": "2026-12-20T20:28:26+00:00"
+        "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
+        "url": "https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
+        "source": "Power Electronics News",
+        "category": "Power Electronics",
+        "published": "2026-12-21T15:17:44+00:00"
       },
       {
-        "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
-        "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging",
+        "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+        "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds",
+        "source": "EE Times",
+        "category": "Electronics",
+        "published": "2026-12-21T23:00:00+00:00"
+      },
+      {
+        "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
+        "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit",
         "source": "Semiconductor Engineering",
         "category": "Semiconductors",
-        "published": "2026-12-21T08:03:22+00:00"
+        "published": "2026-12-21T18:37:33+00:00"
       },
       {
-        "title": "Foundry Technologies For AI-Driven Mobile Devices",
-        "url": "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices",
-        "source": "Semiconductor Engineering",
-        "category": "Semiconductors",
-        "published": "2026-12-21T08:01:49+00:00"
+        "title": "Infineon Launches 100 V CoolGaN G5 Transistors",
+        "url": "https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors",
+        "source": "Power Electronics News",
+        "category": "Power Electronics",
+        "published": "2026-12-21T13:45:13+00:00"
       },
       {
-        "title": "Sunlink launches online solar marketplace",
-        "url": "https://www.solarpowerworldonline.com/2026/12/sunlink-launches-online-solar-marketplace",
-        "source": "Solar Power World",
-        "category": "Renewable Energy",
-        "published": "2026-12-20T19:29:07+00:00"
-      },
-      {
-        "title": "So Long And Thanks For All The MIPs",
-        "url": "https://semiengineering.com/so-long-and-thanks-for-all-the-mips",
-        "source": "Semiconductor Engineering",
-        "category": "Semiconductors",
-        "published": "2026-12-21T08:01:39+00:00"
+        "title": "Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid",
+        "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid",
+        "source": "Energy Storage News",
+        "category": "Energy Storage",
+        "published": "2026-12-21T13:05:55+00:00"
       }
     ]
   }
