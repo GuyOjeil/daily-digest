@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-22T09:38:46.629012+00:00  
+**Generated:** 2026-12-22T13:26:04.723378+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 63 · **High-signal candidates:** 0 · **Sources reporting:** 15
+**Distinct events:** 62 · **High-signal candidates:** 0 · **Sources reporting:** 15
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Power Electronics (3), Semiconductors (3), Renewable Energy (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (4), Semiconductors (3), Power Electronics (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [Scottish government approves solar co-location in Fife, three standalone BESS](https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar 
 
 ### [High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency](https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency)
 
@@ -40,17 +46,17 @@ Researchers at MIT published a technical paper titled “Energy–reliability tr
 
 The new 100 V CoolGaN G5 transistors deliver 40% lower specific on-resistance and target high-efficiency power conversion. The post Infineon Launches 100 V CoolGaN G5 Transistors appeared first on Power Electronics News .
 
-### [Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid](https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid)
+### [The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026](https://www.pv-tech.org/india-2026-manufacturing-boom-grid-bottlenecks/)
 
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
+**Renewable Energy · Other developments · Score 9 · PV Tech**
 
-The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.
+The buildout and sustainability of India's rapidly growing PV manufacturing supply chain were a defining theme of India's 2026 solar story.
 
-### [AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs](https://www.powerelectronicsnews.com/aos-launches-high-accuracy-bus-monitor-for-gpus-and-asics)
+### [Who pays to protect a battery project’s revenue start date?](https://www.pv-magazine.com/2026/12/22/who-pays-to-protect-a-battery-projects-revenue-start-date)
 
-**Power Electronics · Worth watching · Score 10 · Power Electronics News**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .
+A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case. The post Who pays to protect a battery project’s revenue start date? appeared first on pv magazine Global .
 
 ### [2026 In Review: Faster Design, Harder To Trust](https://semiengineering.com/2026-in-review-faster-design-harder-to-trust)
 
@@ -64,12 +70,6 @@ Multiphysics and AI-powered tools made it easier to design and build chips, but 
 
 AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .
 
-### [Bolivia establishes renewable energy and storage auctions](https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on pv magazine Global .
-
 ## Lebanon and Middle East — 1 distinct findings, 0 high-signal
 
 1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: United Solar claims fully traceable polysilicon supply after audit. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
@@ -80,9 +80,9 @@ Bolivia will tender power purchase agreements (PPAs) of at least 15 years for ne
 
 Oman-based polysilicon producer United Solar has claimed it can demonstrate traceability across its full supply chain, following an independent audit process.
 
-## Power Systems — 8 distinct findings, 0 high-signal
+## Power Systems — 7 distinct findings, 0 high-signal
 
-8 distinct power systems developments appeared in this time window. Highest-ranked topics: Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer; Horses for Courses: Choosing the Right Grid-Enhancing Technology; States will decide if Americans benefit from BAAJA’s clean energy promise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct power systems developments appeared in this time window. Highest-ranked topics: Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer; Horses for Courses: Choosing the Right Grid-Enhancing Technology; States will decide if Americans benefit from BAAJA’s clean energy promise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer](https://arxiv.org/abs/2612.34764v1)
 
@@ -102,9 +102,15 @@ Grid-enhancing technologies can unlock capacity faster, but they are not interch
 
 The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.
 
-## Renewable Energy — 27 distinct findings, 0 high-signal
+## Renewable Energy — 28 distinct findings, 0 high-signal
 
-27 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Ecoer unveils R32 residential heat pumps with COP of up to 3.3; Bolivia establishes renewable energy and storage auctions; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+28 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Scottish government approves solar co-location in Fife, three standalone BESS; Ecoer unveils R32 residential heat pumps with COP of up to 3.3; The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Scottish government approves solar co-location in Fife, three standalone BESS](https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar 
 
 ### [Ecoer unveils R32 residential heat pumps with COP of up to 3.3](https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3)
 
@@ -112,27 +118,15 @@ The Bipartisan American Affordability and Jobs Act will make building energy inf
 
 The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can operate in heating mode at temperatures as low as −20 C. The post
 
-### [Bolivia establishes renewable energy and storage auctions](https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions)
+### [The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026](https://www.pv-tech.org/india-2026-manufacturing-boom-grid-bottlenecks/)
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · PV Tech**
 
-Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on pv magazine Global .
+The buildout and sustainability of India's rapidly growing PV manufacturing supply chain were a defining theme of India's 2026 solar story.
 
-### [Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project](https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project)
+## Energy Storage — 7 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its investor process in the first quarter of 2027. The post Ads-Tec Energy secures permit for 1 GW/4 GWh 
-
-## Energy Storage — 6 distinct findings, 0 high-signal
-
-6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid; New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid](https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid)
-
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
-
-The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS; BESS is ‘a success story being failed by GB market design’. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [New Jersey approves 810MW of BESS through state energy storage programme](https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme)
 
@@ -146,9 +140,15 @@ The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery e
 
 The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.
 
+### [BESS is ‘a success story being failed by GB market design’](https://www.energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design)
+
+**Energy Storage · Other developments · Score 7 · Energy Storage News**
+
+The UK government is not adequately modernising the energy system and thus risks failing the ‘success story’ that BESS has been to-date.
+
 ## Power Electronics — 3 distinct findings, 0 high-signal
 
-3 distinct power electronics developments appeared in this time window. Highest-ranked topics: High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency; Infineon Launches 100 V CoolGaN G5 Transistors; AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct power electronics developments appeared in this time window. Highest-ranked topics: High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency; Infineon Launches 100 V CoolGaN G5 Transistors; STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency](https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency)
 
@@ -162,15 +162,15 @@ Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs
 
 The new 100 V CoolGaN G5 transistors deliver 40% lower specific on-resistance and target high-efficiency power conversion. The post Infineon Launches 100 V CoolGaN G5 Transistors appeared first on Power Electronics News .
 
-### [AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs](https://www.powerelectronicsnews.com/aos-launches-high-accuracy-bus-monitor-for-gpus-and-asics)
+### [STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers](https://www.powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers)
 
-**Power Electronics · Worth watching · Score 10 · Power Electronics News**
+**Power Electronics · Other developments · Score 6 · Power Electronics News**
 
-The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .
+Increasing GPU power consumption is making traditional 48-V power distribution difficult to sustain in high-density AI data centers. At 600 kW, distributing power at a... The post STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers appeared first on Power Electronics News .
 
-## Electronics — 10 distinct findings, 0 high-signal
+## Electronics — 8 distinct findings, 0 high-signal
 
-10 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures; Smarter Chip for A Clearer View Ahead. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures; Smarter Chip for A Clearer View Ahead. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds](https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds)
 

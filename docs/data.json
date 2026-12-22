@@ -1,18 +1,35 @@
 {
-  "generated": "2026-12-22T09:38:46.629012+00:00",
+  "generated": "2026-12-22T13:26:04.723378+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-21T09:38:46.629012+00:00",
+  "window_start": "2026-12-21T13:26:04.723378+00:00",
   "stats": {
-    "events": 63,
+    "events": 62,
     "high": 0,
     "sources_reporting": 15,
     "categories": 7,
-    "records_inserted": 41,
+    "records_inserted": 16,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "Scottish government approves solar co-location in Fife, three standalone BESS",
+      "url": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-22T13:09:49+00:00",
+      "summary": "Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar co-location in Fife, three standalone BESS appeared first on pv magazine Global .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "9ad23db9ddd8",
+      "coverage": []
+    },
     {
       "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
       "url": "https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
@@ -93,35 +110,36 @@
       "coverage": []
     },
     {
-      "title": "Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid",
-      "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid",
-      "source": "Energy Storage News",
-      "category": "Energy Storage",
-      "published": "2026-12-21T13:05:55+00:00",
-      "summary": "The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.",
-      "score": 10,
-      "priority": "Worth watching",
+      "title": "The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026",
+      "url": "https://www.pv-tech.org/india-2026-manufacturing-boom-grid-bottlenecks/",
+      "source": "PV Tech",
+      "category": "Renewable Energy",
+      "published": "2026-12-22T13:00:00+00:00",
+      "summary": "The buildout and sustainability of India's rapidly growing PV manufacturing supply chain were a defining theme of India's 2026 solar story.",
+      "score": 9,
+      "priority": "Other developments",
       "interests": [
         "Power Systems",
-        "Energy Storage"
+        "Renewable Energy"
       ],
-      "event_id": "6a4b9ebfaa5c",
+      "event_id": "bcfb1b42fa4e",
       "coverage": []
     },
     {
-      "title": "AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs",
-      "url": "https://www.powerelectronicsnews.com/aos-launches-high-accuracy-bus-monitor-for-gpus-and-asics",
-      "source": "Power Electronics News",
-      "category": "Power Electronics",
-      "published": "2026-12-21T13:00:00+00:00",
-      "summary": "The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .",
-      "score": 10,
-      "priority": "Worth watching",
+      "title": "Who pays to protect a battery project’s revenue start date?",
+      "url": "https://www.pv-magazine.com/2026/12/22/who-pays-to-protect-a-battery-projects-revenue-start-date",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-22T12:16:00+00:00",
+      "summary": "A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case. The post Who pays to protect a battery project’s revenue start date? appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
       "interests": [
-        "Power Electronics",
-        "Electronics"
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
       ],
-      "event_id": "082323215b99",
+      "event_id": "28eb4757a9f8",
       "coverage": []
     },
     {
@@ -152,22 +170,6 @@
         "Semiconductors"
       ],
       "event_id": "1ac78a32d33e",
-      "coverage": []
-    },
-    {
-      "title": "Bolivia establishes renewable energy and storage auctions",
-      "url": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-21T16:45:00+00:00",
-      "summary": "Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "73be1e23f2bc",
       "coverage": []
     }
   ],
@@ -214,7 +216,7 @@
     },
     {
       "name": "Power Systems",
-      "count": 8,
+      "count": 7,
       "high": 0,
       "top": [
         {
@@ -342,31 +344,16 @@
           "coverage": []
         },
         {
-          "title": "Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project",
-          "url": "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-21T12:37:18+00:00",
-          "summary": "X-energy and competitive power producer Vistra have signed a joint development agreement (JDA) for a proposed 960-MW advanced nuclear facility at Vistra’s two-unit, 1,872-MW Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. The project is part of a broader commercial arrangement with Amazon that includes development funding for the new reactors and a separate, newly […] The post Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "c04c0c70ea60",
-          "coverage": []
-        },
-        {
-          "title": "At POWERGEN, HMS Networks puts mixed equipment fleets on one screen",
-          "url": "https://www.power-eng.com/events/at-powergen-hms-networks-puts-mixed-equipment-fleets-on-one-screen",
+          "title": "Buffalo Power Solutions on its new chapter, bridge power and life extension ahead of POWERGEN 2027",
+          "url": "https://www.power-eng.com/events/buffalo-power-solutions-on-its-new-chapter-bridge-power-and-life-extension-ahead-of-powergen-2027",
           "source": "Power Engineering",
           "category": "Power Systems",
-          "published": "2026-12-21T11:00:00+00:00",
-          "summary": "Davor Toncic on how Netbiter Argos monitors chillers, generators and batteries, no coding needed. Visit the team at Booth #2515 in Salt Lake City.",
-          "score": 6,
+          "published": "2026-12-22T11:00:00+00:00",
+          "summary": "Andrew McKain on beating long lead times with used equipment, bridge power and life extension. Visit the team at Booth #2500 in Salt Lake City.",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "d8e4935ecbc8",
+          "interests": [],
+          "event_id": "faf1e5e5a0ae",
           "coverage": []
         },
         {
@@ -383,13 +370,30 @@
           "coverage": []
         }
       ],
-      "narrative": "8 distinct power systems developments appeared in this time window. Highest-ranked topics: Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer; Horses for Courses: Choosing the Right Grid-Enhancing Technology; States will decide if Americans benefit from BAAJA’s clean energy promise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct power systems developments appeared in this time window. Highest-ranked topics: Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer; Horses for Courses: Choosing the Right Grid-Enhancing Technology; States will decide if Americans benefit from BAAJA’s clean energy promise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 27,
+      "count": 28,
       "high": 0,
       "top": [
+        {
+          "title": "Scottish government approves solar co-location in Fife, three standalone BESS",
+          "url": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T13:09:49+00:00",
+          "summary": "Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar co-location in Fife, three standalone BESS appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "9ad23db9ddd8",
+          "coverage": []
+        },
         {
           "title": "Ecoer unveils R32 residential heat pumps with COP of up to 3.3",
           "url": "https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3",
@@ -407,40 +411,41 @@
           "coverage": []
         },
         {
-          "title": "Bolivia establishes renewable energy and storage auctions",
-          "url": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions",
-          "source": "pv magazine",
+          "title": "The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026",
+          "url": "https://www.pv-tech.org/india-2026-manufacturing-boom-grid-bottlenecks/",
+          "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-21T16:45:00+00:00",
-          "summary": "Bolivia will tender power purchase agreements (PPAs) of at least 15 years for new renewable generation and battery storage projects. The post Bolivia establishes renewable energy and storage auctions appeared first on pv magazine Global .",
+          "published": "2026-12-22T13:00:00+00:00",
+          "summary": "The buildout and sustainability of India's rapidly growing PV manufacturing supply chain were a defining theme of India's 2026 solar story.",
           "score": 9,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Energy Storage"
+            "Power Systems",
+            "Renewable Energy"
           ],
-          "event_id": "73be1e23f2bc",
-          "coverage": []
-        },
-        {
-          "title": "Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project",
-          "url": "https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-21T13:45:00+00:00",
-          "summary": "German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its investor process in the first quarter of 2027. The post Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "f29e87d5df08",
+          "event_id": "bcfb1b42fa4e",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Scottish government approves solar co-location in Fife, three standalone BESS",
+          "url": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T13:09:49+00:00",
+          "summary": "Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar co-location in Fife, three standalone BESS appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "9ad23db9ddd8",
+          "coverage": []
+        },
+        {
           "title": "Ecoer unveils R32 residential heat pumps with COP of up to 3.3",
           "url": "https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3",
           "source": "pv magazine",
@@ -454,6 +459,39 @@
             "Power Electronics"
           ],
           "event_id": "c440c5830c2e",
+          "coverage": []
+        },
+        {
+          "title": "The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026",
+          "url": "https://www.pv-tech.org/india-2026-manufacturing-boom-grid-bottlenecks/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T13:00:00+00:00",
+          "summary": "The buildout and sustainability of India's rapidly growing PV manufacturing supply chain were a defining theme of India's 2026 solar story.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "bcfb1b42fa4e",
+          "coverage": []
+        },
+        {
+          "title": "Who pays to protect a battery project’s revenue start date?",
+          "url": "https://www.pv-magazine.com/2026/12/22/who-pays-to-protect-a-battery-projects-revenue-start-date",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T12:16:00+00:00",
+          "summary": "A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case. The post Who pays to protect a battery project’s revenue start date? appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "28eb4757a9f8",
           "coverage": []
         },
         {
@@ -486,6 +524,37 @@
             "Energy Storage"
           ],
           "event_id": "f29e87d5df08",
+          "coverage": []
+        },
+        {
+          "title": "Laos weighs 3.28 GW solar project with 6.56 GWh of storage",
+          "url": "https://www.pv-magazine.com/2026/12/22/laos-weighs-3-28-gw-solar-project-with-6-56-gwh-of-storage",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T11:30:00+00:00",
+          "summary": "A Vietnamese hydropower developer has signed a feasibility study agreement for a $3 billion project in southern Laos that could supply power to Vietnam. The post Laos weighs 3.28 GW solar project with 6.56 GWh of storage appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "30a1a9df9e11",
+          "coverage": []
+        },
+        {
+          "title": "Urea-based solvent strips EVA from end-of-life PV modules in 10 minutes",
+          "url": "https://www.pv-magazine.com/2026/12/22/urea-based-solvent-strips-eva-from-end-of-life-pv-modules-in-10-minutes",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T10:00:00+00:00",
+          "summary": "Researchers say a urea–lauric acid deep eutectic solvent can separate EVA encapsulant from crystalline silicon modules at 62.3 C in 10 minutes, though at more than four times the processing cost of a slower urea-based alternative. The post Urea-based solvent strips EVA from end-of-life PV modules in 10 minutes appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "66b177feee27",
           "coverage": []
         },
         {
@@ -615,71 +684,6 @@
           "coverage": []
         },
         {
-          "title": "How a 350 MW solar farm in China powered its own maintenance",
-          "url": "https://www.pv-magazine.com/2026/12/21/how-a-350-mw-solar-farm-in-china-powered-its-own-maintenance",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-21T13:00:00+00:00",
-          "summary": "Sungrow says a single 3.2 MW array and 20 MWh of batteries formed an islanded microgrid that powered crews at CHN Energy's Puxi plant for nearly a month. The post How a 350 MW solar farm in China powered its own maintenance appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "9d2ae7a065c9",
-          "coverage": []
-        },
-        {
-          "title": "Over 8GW of PV and wind projects to be scrapped in China’s Shanxi project",
-          "url": "https://www.pv-tech.org/china-shanxi-scrap-8gw-pv-wind-projects/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-21T11:40:42+00:00",
-          "summary": "Shanxi Provincial Energy Bureau is proposing to scrap over 8GW of solar and wind projects to weed out unbuilt projects in the Chinese province.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "322769b9bed9",
-          "coverage": []
-        },
-        {
-          "title": "AI data centers to drive new global storage demand in 2035",
-          "url": "https://www.pv-magazine.com/2026/12/21/ai-data-centers-to-drive-new-global-storage-demand-in-2035",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-21T11:15:00+00:00",
-          "summary": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization. As AI computing capacity expands rapidly, a new source of demand is emerging: AI data centers. The post AI data centers to drive new global storage demand in 2035 appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "a861b4fe2a07",
-          "coverage": []
-        },
-        {
-          "title": "Genex secures extra funding for 250 MW Australian pumped hydro project",
-          "url": "https://www.pv-magazine.com/2026/12/21/genex-secures-extra-funding-for-250-mw-australian-pumped-hydro-project",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-21T10:30:00+00:00",
-          "summary": "Genex Power has secured an additional AUD 100 million ($64.7 million) in financing for its 250 MW/2 GWh Kidston pumped hydro project in Australia, bringing total project funding from the federal government to AUD 710 million. Commercial operations are expected to begin in mid-2027. The post Genex secures extra funding for 250 MW Australian pumped hydro project appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "597f910e9d51",
-          "coverage": []
-        },
-        {
           "title": "Solar, storage could strengthen Western Balkans’ energy security amid supply pressures",
           "url": "https://www.pv-magazine.com/2026/12/22/solar-storage-could-strengthen-western-balkans-energy-security-amid-supply-pressures",
           "source": "pv magazine",
@@ -712,34 +716,49 @@
           "coverage": []
         },
         {
-          "title": "When one charging session costs $2,000: A field case study in EV charging demand charges",
-          "url": "https://www.renewableenergyworld.com/electric-vehicle/ev-charging/when-one-charging-session-costs-2000-a-field-case-study-in-ev-charging-demand-charges",
-          "source": "Renewable Energy World",
+          "title": "CubicPV appoints Bruce Sohn executive chairman, reinforcing perovskite ties with First Solar",
+          "url": "https://www.pv-tech.org/first-solar-president-bruce-sohn-executive-chairman-cubicpv/",
+          "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-21T11:00:00+00:00",
-          "summary": "Fast charging isn't a bad bet, writes Amperage Capital co-founder Shannon Johnson. But don't underestimate demand charges, which can quietly determine whether a project is profitable.",
-          "score": 7,
+          "published": "2026-12-22T11:57:27+00:00",
+          "summary": "CubicPV has appointed Bruce Sohn as executive chairman of its board, a move that adds further weight to the company’s commercial ambitions in perovskite solar and tightens its connection with US thin-film manufacturer First Solar.",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Energy Storage"
+            "Renewable Energy"
           ],
-          "event_id": "1698e4c3957c",
+          "event_id": "a22c84804df3",
           "coverage": []
         },
         {
-          "title": "Pakistan’s solar capacity to nearly double by 2035",
-          "url": "https://www.pv-magazine.com/2026/12/21/pakistans-solar-capacity-to-nearly-double-by-2035",
-          "source": "pv magazine",
+          "title": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?",
+          "url": "https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity",
+          "source": "Renewable Energy World",
           "category": "Renewable Energy",
-          "published": "2026-12-21T11:00:00+00:00",
-          "summary": "GlobalData finds that Pakistan’s rapid build out of distributed solar has pushed grid demand below 2021 levels, adding to financial challenges facing the power sector. The post Pakistan’s solar capacity to nearly double by 2035 appeared first on pv magazine Global .",
-          "score": 7,
+          "published": "2026-12-22T11:00:00+00:00",
+          "summary": "Renewable energy is cheaper to build than ever, yet household electricity bills keep rising. Grid costs, gas pricing, and demand growth explain the gap, writes contributor Derrick May.",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
             "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "dfd162fc113a",
+          "event_id": "f225ac7a35cd",
+          "coverage": []
+        },
+        {
+          "title": "Spanish solar capture price reaches €121.11/MWh in November",
+          "url": "https://www.pv-magazine.com/2026/12/22/spanish-solar-capture-price-reaches-e121-11-mwh-in-november",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T10:45:00+00:00",
+          "summary": "Spain's solar fleet captured an average price of €121.11 ($129.44)/MWh in November 2026, equivalent to 72% of the wholesale market average. Scheduled solar generation fell from 3.70 TWh to 3.15 TWh between the base and final operating programs, while non-integrable renewable energy reached 134.4 GWh. The post Spanish solar capture price reaches €121.11/MWh in November appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "45253cba4f52",
           "coverage": []
         },
         {
@@ -774,33 +793,33 @@
           "coverage": []
         },
         {
-          "title": "AIKO seeks injunction against GCL over back contact solar patent",
-          "url": "https://www.pv-tech.org/aiko-seeks-injunction-against-gcl-over-back-contact-solar-patent/",
+          "title": "PV manufacturing in a fragmenting world: the shifts shaping 2026 and the outlook for 2027",
+          "url": "https://www.pv-tech.org/pv-manufacturing-2026-fragmentation-usa-india-china/",
           "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-21T12:22:43+00:00",
-          "summary": "Chinese PV manufacturer AIKO has filed for a preliminary injunction against fellow manufacturer GCL over a back-contact solar patent.",
-          "score": 6,
+          "published": "2026-12-22T11:30:00+00:00",
+          "summary": "PV Tech analyst Joe Hennessy reflects on the production trends, policy shifts and regional realignments that defined the year — and what they could mean for 2027.",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "1306e3993fa8",
+          "event_id": "ff808c45149b",
           "coverage": []
         },
         {
-          "title": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms",
-          "url": "https://www.pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms",
-          "source": "pv magazine",
+          "title": "Silfab seeks buyer as it begins restructuring proceedings in US, Canada",
+          "url": "https://www.pv-tech.org/silfab-seeks-buyer-begins-restructuring-proceedings-us-canada/",
+          "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-21T12:15:00+00:00",
-          "summary": "The Polish government says a Russian intelligence unit carried out the December 2025 attacks on at least 30 wind and solar farms, as renewable operators work toward new cybersecurity obligations under the country's NIS2 law. The post Poland names Russian FSB unit behind attacks on 30 solar and wind farms appeared first on pv magazine Global .",
-          "score": 6,
+          "published": "2026-12-22T11:22:08+00:00",
+          "summary": "Canadian-headquartered solar manufacturer Silfab is seeking a buyer and initiating legal proceedings to secure its future.",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "4bb7f030f46b",
+          "event_id": "8313f9b81cf8",
           "coverage": []
         },
         {
@@ -834,59 +853,26 @@
           "coverage": []
         },
         {
-          "title": "SEG Solar continues expansion with 4GW US HJT solar module factory",
-          "url": "https://www.pv-tech.org/seg-solar-continues-expansion-4gw-us-hjt-solar-module-factory/",
+          "title": "Solargiga Energy places equipment order to upgrade Jinzhou n-type module line",
+          "url": "https://www.pv-tech.org/solargiga-energy-upgrade-ntype-production-bc-topcon/",
           "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-21T11:48:57+00:00",
-          "summary": "US solar module manufacturer SEG Solar has announced plans for its fourth US module assembly plant, which it said will have 4GW of nameplate capacity for heterojunction technology (HJT) solar modules.",
-          "score": 5,
+          "published": "2026-12-22T09:59:01+00:00",
+          "summary": "Solargiga’s subsidiary has bought new production equipment to upgrade its Jinzhou line and prepare for future TOPCon and BC module technologies.",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "6623732ebdd3",
-          "coverage": []
-        },
-        {
-          "title": "Backlash after New York governor kills plug-in solar bill",
-          "url": "https://www.pv-tech.org/backlash-new-york-governor-veto-balcony-solar-bill/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-21T10:53:09+00:00",
-          "summary": "New York governor Kathy Hochul has drawn criticism after blocking legislation to support plug-in, or “balcony”, solar in the state.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "23d23410b364",
+          "interests": [],
+          "event_id": "d5212a48ccab",
           "coverage": []
         }
       ],
-      "narrative": "27 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Ecoer unveils R32 residential heat pumps with COP of up to 3.3; Bolivia establishes renewable energy and storage auctions; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "28 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Scottish government approves solar co-location in Fife, three standalone BESS; Ecoer unveils R32 residential heat pumps with COP of up to 3.3; The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 6,
+      "count": 7,
       "high": 0,
       "top": [
-        {
-          "title": "Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid",
-          "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-21T13:05:55+00:00",
-          "summary": "The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "6a4b9ebfaa5c",
-          "coverage": []
-        },
         {
           "title": "New Jersey approves 810MW of BESS through state energy storage programme",
           "url": "https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme",
@@ -916,27 +902,26 @@
             "Energy Storage"
           ],
           "event_id": "1c5b48224582",
+          "coverage": []
+        },
+        {
+          "title": "BESS is ‘a success story being failed by GB market design’",
+          "url": "https://www.energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-22T10:48:45+00:00",
+          "summary": "The UK government is not adequately modernising the energy system and thus risks failing the ‘success story’ that BESS has been to-date.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "17d52b07fa99",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid",
-          "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-21T13:05:55+00:00",
-          "summary": "The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "6a4b9ebfaa5c",
-          "coverage": []
-        },
-        {
           "title": "New Jersey approves 810MW of BESS through state energy storage programme",
           "url": "https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme",
           "source": "Energy Storage News",
@@ -965,6 +950,21 @@
             "Energy Storage"
           ],
           "event_id": "1c5b48224582",
+          "coverage": []
+        },
+        {
+          "title": "BESS is ‘a success story being failed by GB market design’",
+          "url": "https://www.energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-22T10:48:45+00:00",
+          "summary": "The UK government is not adequately modernising the energy system and thus risks failing the ‘success story’ that BESS has been to-date.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "17d52b07fa99",
           "coverage": []
         },
         {
@@ -1011,9 +1011,22 @@
           ],
           "event_id": "a75bc0d96d61",
           "coverage": []
+        },
+        {
+          "title": "Energy-Storage.news most-read news stories of 2026",
+          "url": "https://www.energy-storage.news/energy-storage-news-most-read-news-stories-of-2026",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-22T11:57:28+00:00",
+          "summary": "Time for our yearly look back at the most-read news articles published here at Energy-Storage.news, with a mix of familiar names and some surprise inclusions.",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "24efe34029d1",
+          "coverage": []
         }
       ],
-      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid; New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS; BESS is ‘a success story being failed by GB market design’. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1053,19 +1066,18 @@
           "coverage": []
         },
         {
-          "title": "AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs",
-          "url": "https://www.powerelectronicsnews.com/aos-launches-high-accuracy-bus-monitor-for-gpus-and-asics",
+          "title": "STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers",
+          "url": "https://www.powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-21T13:00:00+00:00",
-          "summary": "The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .",
-          "score": 10,
-          "priority": "Worth watching",
+          "published": "2026-12-22T13:00:00+00:00",
+          "summary": "Increasing GPU power consumption is making traditional 48-V power distribution difficult to sustain in high-density AI data centers. At 600 kW, distributing power at a... The post STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers appeared first on Power Electronics News .",
+          "score": 6,
+          "priority": "Other developments",
           "interests": [
-            "Power Electronics",
-            "Electronics"
+            "Power Electronics"
           ],
-          "event_id": "082323215b99",
+          "event_id": "fe826ad87b8b",
           "coverage": []
         }
       ],
@@ -1103,27 +1115,26 @@
           "coverage": []
         },
         {
-          "title": "AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs",
-          "url": "https://www.powerelectronicsnews.com/aos-launches-high-accuracy-bus-monitor-for-gpus-and-asics",
+          "title": "STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers",
+          "url": "https://www.powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-21T13:00:00+00:00",
-          "summary": "The AOZ73456QV multiplexes voltage and current telemetry from four power rails into one differential output for AI and graphics systems. The post AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs appeared first on Power Electronics News .",
-          "score": 10,
-          "priority": "Worth watching",
+          "published": "2026-12-22T13:00:00+00:00",
+          "summary": "Increasing GPU power consumption is making traditional 48-V power distribution difficult to sustain in high-density AI data centers. At 600 kW, distributing power at a... The post STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers appeared first on Power Electronics News .",
+          "score": 6,
+          "priority": "Other developments",
           "interests": [
-            "Power Electronics",
-            "Electronics"
+            "Power Electronics"
           ],
-          "event_id": "082323215b99",
+          "event_id": "fe826ad87b8b",
           "coverage": []
         }
       ],
-      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency; Infineon Launches 100 V CoolGaN G5 Transistors; AOS Launches High-Accuracy Bus Monitor for GPUs and ASICs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency; Infineon Launches 100 V CoolGaN G5 Transistors; STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 10,
+      "count": 8,
       "high": 0,
       "top": [
         {
@@ -1254,16 +1265,16 @@
           "coverage": []
         },
         {
-          "title": "Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth",
-          "url": "https://www.eetimes.com/agentic-ai-in-silicon-and-systems-engineering-multiple-paths-one-ground-truth",
-          "source": "EE Times",
+          "title": "Maybe these walls can’t talk…but they can harvest energy",
+          "url": "https://www.edn.com/maybe-these-walls-cant-talkbut-they-can-harvest-energy",
+          "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-21T13:05:07+00:00",
-          "summary": "Agentic AI can accelerate silicon and system engineering, but trusted EDA and physics solvers remain the ground truth. The post Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth appeared first on EE Times .",
-          "score": 5,
+          "published": "2026-12-22T13:00:49+00:00",
+          "summary": "Energy harvesting takes on many interesting approaches, even if the actual yield is miniscule. Every little bit counts, right? The post Maybe these walls can’t talk…but they can harvest energy appeared first on EDN .",
+          "score": 4,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "57854345a1bf",
+          "event_id": "fc34adc504f9",
           "coverage": []
         },
         {
@@ -1278,35 +1289,9 @@
           "interests": [],
           "event_id": "3100d1062604",
           "coverage": []
-        },
-        {
-          "title": "Analyzing an auto adapter with an unsanctioned video factor",
-          "url": "https://www.edn.com/analyzing-an-auto-adapter-with-an-unsanctioned-video-factor",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-21T13:00:24+00:00",
-          "summary": "Android Auto and CarPlay adapters aren’t supposed to play video when the vehicle is in motion. But this device gets around the restriction. The post Analyzing an auto adapter with an unsanctioned video factor appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "23219aba0f68",
-          "coverage": []
-        },
-        {
-          "title": "Fundamentals first: Time-domain reflectometry (TDR)",
-          "url": "https://www.edn.com/fundamentals-first-time-domain-reflectometry-tdr",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-21T10:21:00+00:00",
-          "summary": "TDR turns scope screen into a magic mirror, revealing hidden locations of every bad connector, kink, and impedance mismatch. The post Fundamentals first: Time-domain reflectometry (TDR) appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "d3c6e070f7f5",
-          "coverage": []
         }
       ],
-      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures; Smarter Chip for A Clearer View Ahead. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures; Smarter Chip for A Clearer View Ahead. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1493,7 +1478,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:52.695124+00:00",
+      "last_success": "2026-12-22T13:26:10.781736+00:00",
       "error": ""
     },
     {
@@ -1502,7 +1487,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T09:39:04.108796+00:00",
+      "last_success": "2026-12-22T13:26:22.467461+00:00",
       "error": ""
     },
     {
@@ -1511,7 +1496,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:48.719214+00:00",
+      "last_success": "2026-12-22T13:26:07.074058+00:00",
       "error": ""
     },
     {
@@ -1520,7 +1505,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:48.513503+00:00",
+      "last_success": "2026-12-22T13:26:06.862662+00:00",
       "error": ""
     },
     {
@@ -1529,7 +1514,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:48.078762+00:00",
+      "last_success": "2026-12-22T13:26:06.436812+00:00",
       "error": ""
     },
     {
@@ -1538,7 +1523,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:47.902076+00:00",
+      "last_success": "2026-12-22T13:26:06.273009+00:00",
       "error": ""
     },
     {
@@ -1547,7 +1532,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:52.052530+00:00",
+      "last_success": "2026-12-22T13:26:10.188368+00:00",
       "error": ""
     },
     {
@@ -1556,7 +1541,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:46.913778+00:00",
+      "last_success": "2026-12-22T13:26:05.133903+00:00",
       "error": ""
     },
     {
@@ -1565,7 +1550,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:51.731476+00:00",
+      "last_success": "2026-12-22T13:26:09.882356+00:00",
       "error": ""
     },
     {
@@ -1574,7 +1559,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:51.283914+00:00",
+      "last_success": "2026-12-22T13:26:09.482980+00:00",
       "error": ""
     },
     {
@@ -1583,7 +1568,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:53.451821+00:00",
+      "last_success": "2026-12-22T13:26:11.536533+00:00",
       "error": ""
     },
     {
@@ -1592,7 +1577,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:53.388432+00:00",
+      "last_success": "2026-12-22T13:26:11.437351+00:00",
       "error": ""
     },
     {
@@ -1601,7 +1586,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:48.363029+00:00",
+      "last_success": "2026-12-22T13:26:06.717985+00:00",
       "error": ""
     },
     {
@@ -1610,7 +1595,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:57.315800+00:00",
+      "last_success": "2026-12-22T13:26:15.807211+00:00",
       "error": ""
     },
     {
@@ -1619,7 +1604,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:47.072575+00:00",
+      "last_success": "2026-12-22T13:26:05.327089+00:00",
       "error": ""
     },
     {
@@ -1628,7 +1613,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:53.844215+00:00",
+      "last_success": "2026-12-22T13:26:12.125890+00:00",
       "error": ""
     },
     {
@@ -1637,7 +1622,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:52.052515+00:00",
+      "last_success": "2026-12-22T13:26:10.188358+00:00",
       "error": ""
     },
     {
@@ -1646,7 +1631,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:50.636507+00:00",
+      "last_success": "2026-12-22T13:26:08.953745+00:00",
       "error": ""
     },
     {
@@ -1655,7 +1640,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:47.403182+00:00",
+      "last_success": "2026-12-22T13:26:05.698804+00:00",
       "error": ""
     },
     {
@@ -1664,7 +1649,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T09:39:00.661595+00:00",
+      "last_success": "2026-12-22T13:26:19.102514+00:00",
       "error": ""
     },
     {
@@ -1673,7 +1658,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:50.014490+00:00",
+      "last_success": "2026-12-22T13:26:08.343166+00:00",
       "error": ""
     },
     {
@@ -1682,7 +1667,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:47.678694+00:00",
+      "last_success": "2026-12-22T13:26:06.048778+00:00",
       "error": ""
     },
     {
@@ -1691,7 +1676,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:53.191875+00:00",
+      "last_success": "2026-12-22T13:26:11.189523+00:00",
       "error": ""
     },
     {
@@ -1700,7 +1685,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:46.984377+00:00",
+      "last_success": "2026-12-22T13:26:05.204915+00:00",
       "error": ""
     },
     {
@@ -1709,7 +1694,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:47.498126+00:00",
+      "last_success": "2026-12-22T13:26:05.882988+00:00",
       "error": ""
     },
     {
@@ -1718,7 +1703,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:50.345147+00:00",
+      "last_success": "2026-12-22T13:26:08.662153+00:00",
       "error": ""
     },
     {
@@ -1727,7 +1712,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:53.126756+00:00",
+      "last_success": "2026-12-22T13:26:11.106518+00:00",
       "error": ""
     },
     {
@@ -1736,7 +1721,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:52.051782+00:00",
+      "last_success": "2026-12-22T13:26:10.187527+00:00",
       "error": ""
     },
     {
@@ -1745,7 +1730,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:47.327363+00:00",
+      "last_success": "2026-12-22T13:26:05.584090+00:00",
       "error": ""
     },
     {
@@ -1754,7 +1739,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T09:38:50.990834+00:00",
+      "last_success": "2026-12-22T13:26:09.213241+00:00",
       "error": ""
     },
     {
@@ -1762,7 +1747,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 31,
+      "failures": 32,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
@@ -1771,9 +1756,18 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 2,
+      "failures": 3,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
+    },
+    {
+      "source": "arXiv Systems and Control",
+      "kind": "feed",
+      "status": "error",
+      "count": 0,
+      "failures": 2,
+      "last_success": "2026-12-22T01:56:53.538611+00:00",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
     {
       "source": "AGBI",
@@ -1810,18 +1804,9 @@
       "failures": 1,
       "last_success": null,
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
-    },
-    {
-      "source": "arXiv Systems and Control",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-22T01:56:53.538611+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Electronics (3), Semiconductors (3), Renewable Energy (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (4), Semiconductors (3), Power Electronics (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-22",
     "stories": [
