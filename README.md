@@ -1,14 +1,20 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-22T13:26:04.723378+00:00  
+**Generated:** 2026-12-22T20:39:35.983522+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 62 · **High-signal candidates:** 0 · **Sources reporting:** 15
+**Distinct events:** 57 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (4), Semiconductors (3), Power Electronics (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [Transmission spending to blame for 20% of retail electricity price rise: LBNL](https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599)
+
+**Power Systems · Worth watching · Score 11 · Utility Dive**
+
+Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, according to researchers at the Lawrence Berkeley National Laboratory.
 
 ### [Scottish government approves solar co-location in Fife, three standalone BESS](https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess)
 
@@ -16,11 +22,11 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar 
 
-### [High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency](https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency)
+### [70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid](https://www.powermag.com/70-mw-300-mwh-zeta-battery-storage-completed-for-peak-demand-service-to-california-grid/)
 
-**Power Electronics · Worth watching · Score 11 · Power Electronics News**
+**Power Systems · Worth watching · Score 10 · POWER Magazine**
 
-Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations. The post High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency appeared first on Power Electronics News .
+Construction is finished months ahead of schedule on a solar and battery storage project which could deliver up to 300 MWh of carbon-free electricity into the central California grid during times of peak demand. Developer Longroad Energy celebrated completion of the Zeta Solar and Battery Energy Sto
 
 ### [Ecoer unveils R32 residential heat pumps with COP of up to 3.3](https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3)
 
@@ -34,17 +40,17 @@ The US heating specialist has unveiled two series of inverter-driven air-source 
 
 Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Pus
 
-### [Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)](https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit)
+### [Global database tracks nearly 5,000 battery storage projects](https://www.pv-magazine.com/2026/12/22/global-database-tracks-nearly-5000-battery-storage-projects)
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a com
+Blackridge Research’s Battery Storage Projects platform tracks 4,927 grid-scale battery storage projects across 60 countries, covering technical specifications, investment, developers and project development status. The post Global database tracks nearly 5,000 battery storage projects appeared first
 
-### [Infineon Launches 100 V CoolGaN G5 Transistors](https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors)
+### [Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states](https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states)
 
-**Power Electronics · Worth watching · Score 10 · Power Electronics News**
+**Energy Storage · Other developments · Score 9 · Energy Storage News**
 
-The new 100 V CoolGaN G5 transistors deliver 40% lower specific on-resistance and target high-efficiency power conversion. The post Infineon Launches 100 V CoolGaN G5 Transistors appeared first on Power Electronics News .
+The Public Utility Commission of Texas (PUCT) has decided to allow utility Xcel Energy to recover costs associated with six battery energy storage systems (BESS) in Texas, Oklahoma, and New Mexico.
 
 ### [The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026](https://www.pv-tech.org/india-2026-manufacturing-boom-grid-bottlenecks/)
 
@@ -64,47 +70,31 @@ A battery project can have a transformer quote and still miss its delivery windo
 
 Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .
 
-### [Can AI Capture Chip Design Expertise?](https://semiengineering.com/can-ai-capture-chip-design-expertise)
+## Power Systems — 9 distinct findings, 0 high-signal
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+9 distinct power systems developments appeared in this time window. Highest-ranked topics: Transmission spending to blame for 20% of retail electricity price rise: LBNL; 70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid; Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .
+### [Transmission spending to blame for 20% of retail electricity price rise: LBNL](https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599)
 
-## Lebanon and Middle East — 1 distinct findings, 0 high-signal
+**Power Systems · Worth watching · Score 11 · Utility Dive**
 
-1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: United Solar claims fully traceable polysilicon supply after audit. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, according to researchers at the Lawrence Berkeley National Laboratory.
 
-### [United Solar claims fully traceable polysilicon supply after audit](https://www.pv-tech.org/united-solar-claims-fully-traceable-polysilicon-supply-audit/)
+### [70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid](https://www.powermag.com/70-mw-300-mwh-zeta-battery-storage-completed-for-peak-demand-service-to-california-grid/)
 
-**Lebanon and Middle East · Other developments · Score 7 · PV Tech**
+**Power Systems · Worth watching · Score 10 · POWER Magazine**
 
-Oman-based polysilicon producer United Solar has claimed it can demonstrate traceability across its full supply chain, following an independent audit process.
+Construction is finished months ahead of schedule on a solar and battery storage project which could deliver up to 300 MWh of carbon-free electricity into the central California grid during times of peak demand. Developer Longroad Energy celebrated completion of the Zeta Solar and Battery Energy Sto
 
-## Power Systems — 7 distinct findings, 0 high-signal
+### [Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system](https://www.utilitydive.com/news/lightshift-dominion-virginia-ink-15-year-contract-for-29-mw-battery-system/886588)
 
-7 distinct power systems developments appeared in this time window. Highest-ranked topics: Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer; Horses for Courses: Choosing the Right Grid-Enhancing Technology; States will decide if Americans benefit from BAAJA’s clean energy promise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Power Systems · Other developments · Score 8 · Utility Dive**
 
-### [Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer](https://arxiv.org/abs/2612.34764v1)
+The southeastern Virginia project will help Dominion meet its goal of procuring 4.5 GW of battery storage by 2039.
 
-**Power Systems · Other developments · Score 9 · arXiv Search: Renewables and Storage**
+## Renewable Energy — 25 distinct findings, 0 high-signal
 
-Wind and photovoltaic generation rest on measured wind speed and irradiance. In one German station network, 94 irradiance and 204 wind stations carry 3260 interior gaps over three years, and gaps beyond 48 hours hold 76 and 80 % of the missing time. Temporal interpolation, the state of practice, fai
-
-### [Horses for Courses: Choosing the Right Grid-Enhancing Technology](https://www.powermag.com/horses-for-courses-choosing-the-right-grid-enhancing-technology/)
-
-**Power Systems · Other developments · Score 8 · POWER Magazine**
-
-Grid-enhancing technologies can unlock capacity faster, but they are not interchangeable and may be a bridge to new transmission rather than a replacement. Electricity demand is growing. Data centers, advanced manufacturing, electrification, and new generation are seeking connections to a grid not d
-
-### [States will decide if Americans benefit from BAAJA’s clean energy promise](https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267)
-
-**Power Systems · Other developments · Score 7 · Utility Dive**
-
-The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.
-
-## Renewable Energy — 28 distinct findings, 0 high-signal
-
-28 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Scottish government approves solar co-location in Fife, three standalone BESS; Ecoer unveils R32 residential heat pumps with COP of up to 3.3; The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Scottish government approves solar co-location in Fife, three standalone BESS; Ecoer unveils R32 residential heat pumps with COP of up to 3.3; Global database tracks nearly 5,000 battery storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Scottish government approves solar co-location in Fife, three standalone BESS](https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess)
 
@@ -118,27 +108,21 @@ Energy Consents Unit grants planning approval to Octopus-backed West Springfield
 
 The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can operate in heating mode at temperatures as low as −20 C. The post
 
-### [The PV Review, 2026: Booming PV manufacturing and looming grid constraints define India’s 2026](https://www.pv-tech.org/india-2026-manufacturing-boom-grid-bottlenecks/)
+### [Global database tracks nearly 5,000 battery storage projects](https://www.pv-magazine.com/2026/12/22/global-database-tracks-nearly-5000-battery-storage-projects)
 
-**Renewable Energy · Other developments · Score 9 · PV Tech**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-The buildout and sustainability of India's rapidly growing PV manufacturing supply chain were a defining theme of India's 2026 solar story.
+Blackridge Research’s Battery Storage Projects platform tracks 4,927 grid-scale battery storage projects across 60 countries, covering technical specifications, investment, developers and project development status. The post Global database tracks nearly 5,000 battery storage projects appeared first
 
-## Energy Storage — 7 distinct findings, 0 high-signal
+## Energy Storage — 6 distinct findings, 0 high-signal
 
-7 distinct energy storage developments appeared in this time window. Highest-ranked topics: New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS; BESS is ‘a success story being failed by GB market design’. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states; BESS is ‘a success story being failed by GB market design’; CATL sues Pentagon over ‘Chinese military company’ designation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [New Jersey approves 810MW of BESS through state energy storage programme](https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme)
+### [Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states](https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states)
 
 **Energy Storage · Other developments · Score 9 · Energy Storage News**
 
-The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.
-
-### [Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS](https://www.energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess)
-
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
-
-The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.
+The Public Utility Commission of Texas (PUCT) has decided to allow utility Xcel Energy to recover costs associated with six battery energy storage systems (BESS) in Texas, Oklahoma, and New Mexico.
 
 ### [BESS is ‘a success story being failed by GB market design’](https://www.energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design)
 
@@ -146,21 +130,21 @@ The Everett City Council of Massachusetts has approved an agreement with develop
 
 The UK government is not adequately modernising the energy system and thus risks failing the ‘success story’ that BESS has been to-date.
 
-## Power Electronics — 3 distinct findings, 0 high-signal
+### [CATL sues Pentagon over ‘Chinese military company’ designation](https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation)
 
-3 distinct power electronics developments appeared in this time window. Highest-ranked topics: High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency; Infineon Launches 100 V CoolGaN G5 Transistors; STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Energy Storage · Other developments · Score 7 · Energy Storage News**
 
-### [High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency](https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency)
+Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD).
 
-**Power Electronics · Worth watching · Score 11 · Power Electronics News**
+## Power Electronics — 2 distinct findings, 0 high-signal
 
-Trench sidewall and channeling Al implants enable semi-superjunction SiC MOSFETs that lower 3.3-kV on-resistance in simulations. The post High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency appeared first on Power Electronics News .
+2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Micron and Wolfspeed Announce $600M Semiconductor Deal; STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Infineon Launches 100 V CoolGaN G5 Transistors](https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors)
+### [Micron and Wolfspeed Announce $600M Semiconductor Deal](https://www.powerelectronicsnews.com/micron-and-wolfspeed-announce-600m-semiconductor-deal)
 
-**Power Electronics · Worth watching · Score 10 · Power Electronics News**
+**Power Electronics · Other developments · Score 8 · Power Electronics News**
 
-The new 100 V CoolGaN G5 transistors deliver 40% lower specific on-resistance and target high-efficiency power conversion. The post Infineon Launches 100 V CoolGaN G5 Transistors appeared first on Power Electronics News .
+Micron and Wolfspeed plan 300 mm SiC development, GaN collaboration and advanced packaging expansion through a $600 million agreement. The post Micron and Wolfspeed Announce $600M Semiconductor Deal appeared first on Power Electronics News .
 
 ### [STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers](https://www.powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers)
 
@@ -170,7 +154,7 @@ Increasing GPU power consumption is making traditional 48-V power distribution d
 
 ## Electronics — 8 distinct findings, 0 high-signal
 
-8 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures; Smarter Chip for A Clearer View Ahead. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; Vicfuse at electronica 2026: Powering the Future of Circuit Protection; Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds](https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds)
 
@@ -178,27 +162,21 @@ Increasing GPU power consumption is making traditional 48-V power distribution d
 
 Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Pus
 
-### [U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures](https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures)
+### [Vicfuse at electronica 2026: Powering the Future of Circuit Protection](https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection)
 
 **Electronics · Other developments · Score 7 · EE Times**
 
-ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half. The post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times .
+Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today. The post Vicfuse at electronica 2026: Powering the Future of Circuit Protection appeared first on EE Times .
 
-### [Smarter Chip for A Clearer View Ahead](https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead)
+### [Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure](https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure)
 
-**Electronics · Other developments · Score 6 · EE Times**
+**Electronics · Other developments · Score 7 · EE Times**
 
-SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, tech
+Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times .
 
-## Semiconductors — 8 distinct findings, 0 high-signal
+## Semiconductors — 7 distinct findings, 0 high-signal
 
-8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT); 2026 In Review: Faster Design, Harder To Trust; Can AI Capture Chip Design Expertise?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)](https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit)
-
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
-
-Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a com
+7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: 2026 In Review: Faster Design, Harder To Trust; Can AI Capture Chip Design Expertise?; Designing Quieter Ships With Acoustic Simulation Software. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [2026 In Review: Faster Design, Harder To Trust](https://semiengineering.com/2026-in-review-faster-design-harder-to-trust)
 
@@ -211,6 +189,12 @@ Multiphysics and AI-powered tools made it easier to design and build chips, but 
 **Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
 AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .
+
+### [Designing Quieter Ships With Acoustic Simulation Software](https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software)
+
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
+
+No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Acoustic Simulation Software appeared first on Semiconductor Engineering .
 
 ---
 
