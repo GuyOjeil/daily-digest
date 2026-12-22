@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-22T01:56:46.907226+00:00",
+  "generated": "2026-12-22T09:38:46.629012+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-21T01:56:46.907226+00:00",
+  "window_start": "2026-12-21T09:38:46.629012+00:00",
   "stats": {
-    "events": 67,
+    "events": 63,
     "high": 0,
     "sources_reporting": 15,
-    "categories": 9,
-    "records_inserted": 5,
-    "fetched": 395,
-    "sources_failed": 6,
+    "categories": 7,
+    "records_inserted": 41,
+    "fetched": 360,
+    "sources_failed": 7,
     "source_checks": 37
   },
   "top": [
@@ -27,6 +27,22 @@
         "Electronics"
       ],
       "event_id": "baa21608b93e",
+      "coverage": []
+    },
+    {
+      "title": "Ecoer unveils R32 residential heat pumps with COP of up to 3.3",
+      "url": "https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-22T08:08:07+00:00",
+      "summary": "The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can operate in heating mode at temperatures as low as −20 C. The post Ecoer unveils R32 residential heat pumps with COP of up to 3.3 appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Power Electronics"
+      ],
+      "event_id": "c440c5830c2e",
       "coverage": []
     },
     {
@@ -109,6 +125,36 @@
       "coverage": []
     },
     {
+      "title": "2026 In Review: Faster Design, Harder To Trust",
+      "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-22T08:05:24+00:00",
+      "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Semiconductors"
+      ],
+      "event_id": "df8e0564c53a",
+      "coverage": []
+    },
+    {
+      "title": "Can AI Capture Chip Design Expertise?",
+      "url": "https://semiengineering.com/can-ai-capture-chip-design-expertise",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-22T08:03:10+00:00",
+      "summary": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Semiconductors"
+      ],
+      "event_id": "1ac78a32d33e",
+      "coverage": []
+    },
+    {
       "title": "Bolivia establishes renewable energy and storage auctions",
       "url": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions",
       "source": "pv magazine",
@@ -122,54 +168,6 @@
         "Energy Storage"
       ],
       "event_id": "73be1e23f2bc",
-      "coverage": []
-    },
-    {
-      "title": "New Jersey approves 810MW of BESS through state energy storage programme",
-      "url": "https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme",
-      "source": "Energy Storage News",
-      "category": "Energy Storage",
-      "published": "2026-12-21T14:02:08+00:00",
-      "summary": "The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Energy Storage"
-      ],
-      "event_id": "fc8b51495f6f",
-      "coverage": []
-    },
-    {
-      "title": "Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project",
-      "url": "https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-21T13:45:00+00:00",
-      "summary": "German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its investor process in the first quarter of 2027. The post Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "f29e87d5df08",
-      "coverage": []
-    },
-    {
-      "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
-      "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-21T08:03:22+00:00",
-      "summary": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Electronics",
-        "Semiconductors"
-      ],
-      "event_id": "d04b3ce61d4c",
       "coverage": []
     }
   ],
@@ -216,9 +214,25 @@
     },
     {
       "name": "Power Systems",
-      "count": 11,
+      "count": 8,
       "high": 0,
       "top": [
+        {
+          "title": "Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer",
+          "url": "https://arxiv.org/abs/2612.34764v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Power Systems",
+          "published": "2026-12-21T13:26:40+00:00",
+          "summary": "Wind and photovoltaic generation rest on measured wind speed and irradiance. In one German station network, 94 irradiance and 204 wind stations carry 3260 interior gaps over three years, and gaps beyond 48 hours hold 76 and 80 % of the missing time. Temporal interpolation, the state of practice, fails on long gaps, where it must give way to a meteorological source that covers the gap: the ERA5 reanalysis for wind speed, and for irradiance the CAMS satellite retrieval, closer to the measurement than ERA5. We formulate gap filling as masked imputation with that source as covariate and train one temporal fusion transformer per resource for a national network, with the station identity as a learned embedding, where earlier work fits one model per site. On held-out test data the wind model reaches a skill of 0.60 against the reanalysis in a one-hour gap and 0.46 with the window fully masked. Against the satellite the irradiance skill is 0.29 and 0.24 for the global and 0.45 and 0.36 for the",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "a0f5ce31b24c",
+          "coverage": []
+        },
         {
           "title": "Horses for Courses: Choosing the Right Grid-Enhancing Technology",
           "url": "https://www.powermag.com/horses-for-courses-choosing-the-right-grid-enhancing-technology/",
@@ -232,22 +246,6 @@
             "Power Systems"
           ],
           "event_id": "1953e1fb1d67",
-          "coverage": []
-        },
-        {
-          "title": "Power Grid Representation for Large Language Models: A Case Study on Voltage Control",
-          "url": "https://arxiv.org/abs/2612.29486",
-          "source": "arXiv Systems and Control",
-          "category": "Power Systems",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.29486v1 Announce Type: new \nAbstract: Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance. Large language models (LLMs) offer a new way to reason about such situations using natural-language descriptions of system states. In this paper, we explore different ways to represent power grid data (measurements and topology) as a basis for solving an operational task, here voltage control, using LLMs. We compare the results with a baseline solution obtained with a conventional optimal power flow solver. In our study, we include two differently sized power grids, seven data representation choices, and two large language models. Our experiments indicate that both representation format and model selection significantly affect solution quality and runtime. In particular, using JSON as the grids' structural representation consistently outperforms plain text.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Electronics"
-          ],
-          "event_id": "08ba434dc1e4",
           "coverage": []
         },
         {
@@ -269,6 +267,22 @@
       ],
       "items": [
         {
+          "title": "Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer",
+          "url": "https://arxiv.org/abs/2612.34764v1",
+          "source": "arXiv Search: Renewables and Storage",
+          "category": "Power Systems",
+          "published": "2026-12-21T13:26:40+00:00",
+          "summary": "Wind and photovoltaic generation rest on measured wind speed and irradiance. In one German station network, 94 irradiance and 204 wind stations carry 3260 interior gaps over three years, and gaps beyond 48 hours hold 76 and 80 % of the missing time. Temporal interpolation, the state of practice, fails on long gaps, where it must give way to a meteorological source that covers the gap: the ERA5 reanalysis for wind speed, and for irradiance the CAMS satellite retrieval, closer to the measurement than ERA5. We formulate gap filling as masked imputation with that source as covariate and train one temporal fusion transformer per resource for a national network, with the station identity as a learned embedding, where earlier work fits one model per site. On held-out test data the wind model reaches a skill of 0.60 against the reanalysis in a one-hour gap and 0.46 with the window fully masked. Against the satellite the irradiance skill is 0.29 and 0.24 for the global and 0.45 and 0.36 for the",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "a0f5ce31b24c",
+          "coverage": []
+        },
+        {
           "title": "Horses for Courses: Choosing the Right Grid-Enhancing Technology",
           "url": "https://www.powermag.com/horses-for-courses-choosing-the-right-grid-enhancing-technology/",
           "source": "POWER Magazine",
@@ -281,22 +295,6 @@
             "Power Systems"
           ],
           "event_id": "1953e1fb1d67",
-          "coverage": []
-        },
-        {
-          "title": "Power Grid Representation for Large Language Models: A Case Study on Voltage Control",
-          "url": "https://arxiv.org/abs/2612.29486",
-          "source": "arXiv Systems and Control",
-          "category": "Power Systems",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.29486v1 Announce Type: new \nAbstract: Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance. Large language models (LLMs) offer a new way to reason about such situations using natural-language descriptions of system states. In this paper, we explore different ways to represent power grid data (measurements and topology) as a basis for solving an operational task, here voltage control, using LLMs. We compare the results with a baseline solution obtained with a conventional optimal power flow solver. In our study, we include two differently sized power grids, seven data representation choices, and two large language models. Our experiments indicate that both representation format and model selection significantly affect solution quality and runtime. In particular, using JSON as the grids' structural representation consistently outperforms plain text.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Electronics"
-          ],
-          "event_id": "08ba434dc1e4",
           "coverage": []
         },
         {
@@ -313,21 +311,6 @@
             "Renewable Energy"
           ],
           "event_id": "92c637d6989e",
-          "coverage": []
-        },
-        {
-          "title": "KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling",
-          "url": "https://arxiv.org/abs/2612.31099",
-          "source": "arXiv Systems and Control",
-          "category": "Power Systems",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.31099v1 Announce Type: new \nAbstract: Accommodating the rising electricity demand requires an analytical framework for evaluating various grid enhancement options. This paper presents KPG193-cem, an open-source extension of the synthetic Korean transmission system KPG193. Integrating the 11th Basic Plan for Long-Term Electricity Supply and Demand with associated transmission plans, we construct a reference expansion pathway with 193 buses for 2024-2038, with hourly load and renewable profiles and unit commitment schedules. The annual reference grids are assessed using daily network-constrained unit commitment and hourly AC optimal power flow. We demonstrate this pathway by evaluating annual renewable curtailment and comparing operations with and without additional battery energy storage systems. Furthermore, the dataset provides bus-level candidate generation and energy storage parameters, investment costs, and build limits for exploring alternative expansion pathways, which",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "238e2a9585da",
           "coverage": []
         },
         {
@@ -387,22 +370,6 @@
           "coverage": []
         },
         {
-          "title": "Deep Splitting for the Filtering Equations of Regime-Switching Diffusions, with an Application to Power System State Estimation under Hidden Line Outages",
-          "url": "https://arxiv.org/abs/2612.29795",
-          "source": "arXiv Systems and Control",
-          "category": "Power Systems",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.29795v1 Announce Type: new \nAbstract: Filtering a diffusion that is modulated by a hidden finite-state Markov chain and observed discretely in noise requires, between observations, the solution of a system of coupled Fokker--Planck equations, one per regime. The system has no closed form once the drift is nonlinear or the switching intensities depend on the state. This paper extends the deep splitting method to that system. The system is rewritten as a single Feynman--Kac expectation over a dual hybrid process whose chain has the transposed intensities, and the expectation is learned one time step at a time by a network with one log-density head per regime. The observation update requires no training, and the regime probabilities are obtained by importance sampling. Both phases of the recursion are shown to be non-expansive in the relative error of the densities, and the conservation of mass yields an error indicator that requires no reference solution. The scheme is specifi",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Control and Automation"
-          ],
-          "event_id": "d52177d57d6f",
-          "coverage": []
-        },
-        {
           "title": "Washington State passes heat pump-forward commercial energy code",
           "url": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298",
           "source": "Utility Dive",
@@ -414,31 +381,31 @@
           "interests": [],
           "event_id": "a7198bb8c14f",
           "coverage": []
-        },
-        {
-          "title": "A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation and Dispatch for Wholesale Markets",
-          "url": "https://arxiv.org/abs/2612.31039",
-          "source": "arXiv Systems and Control",
-          "category": "Power Systems",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.31039v1 Announce Type: new \nAbstract: Power systems with a growing share of intermittent renewable generation need increasing amounts of flexibility. Heat pumps create such a resource: the thermal inertia of buildings allows the heat pump's consumption to be shifted in time without sacrificing comfort. This flexibility can be exploited on wholesale energy markets by actively managing a fleet's day-ahead and imbalance market positions. Doing so is challenging, however: the aggregate flexibility of a heat-pump fleet has no tractable exact description and coordinating many homes in real time scales poorly with fleet size. This paper presents an aggregation-and-dispatch method that addresses these challenges by pricing flexibility rather than modelling it. Day-ahead, a model of the fleet's aggregate flexibility is learned directly from operating data and used to commit a cost-optimal consumption plan. In real time, the plan is delivered by ranking homes on a learned activation p",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "bfcf565b0246",
-          "coverage": []
         }
       ],
-      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: Horses for Courses: Choosing the Right Grid-Enhancing Technology; Power Grid Representation for Large Language Models: A Case Study on Voltage Control; States will decide if Americans benefit from BAAJA’s clean energy promise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct power systems developments appeared in this time window. Highest-ranked topics: Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer; Horses for Courses: Choosing the Right Grid-Enhancing Technology; States will decide if Americans benefit from BAAJA’s clean energy promise. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 22,
+      "count": 27,
       "high": 0,
       "top": [
+        {
+          "title": "Ecoer unveils R32 residential heat pumps with COP of up to 3.3",
+          "url": "https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T08:08:07+00:00",
+          "summary": "The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can operate in heating mode at temperatures as low as −20 C. The post Ecoer unveils R32 residential heat pumps with COP of up to 3.3 appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Power Electronics"
+          ],
+          "event_id": "c440c5830c2e",
+          "coverage": []
+        },
         {
           "title": "Bolivia establishes renewable energy and storage auctions",
           "url": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions",
@@ -469,26 +436,27 @@
             "Energy Storage"
           ],
           "event_id": "f29e87d5df08",
-          "coverage": []
-        },
-        {
-          "title": "Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer",
-          "url": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-22T01:33:20+00:00",
-          "summary": "Solar panels equipped with new internal \"brains\" can optimize the output of solar arrays under weather, shade, and other adverse conditions. The post Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer appeared first on CleanTechnica .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bdca7eae45a7",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Ecoer unveils R32 residential heat pumps with COP of up to 3.3",
+          "url": "https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T08:08:07+00:00",
+          "summary": "The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can operate in heating mode at temperatures as low as −20 C. The post Ecoer unveils R32 residential heat pumps with COP of up to 3.3 appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Power Electronics"
+          ],
+          "event_id": "c440c5830c2e",
+          "coverage": []
+        },
+        {
           "title": "Bolivia establishes renewable energy and storage auctions",
           "url": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions",
           "source": "pv magazine",
@@ -518,6 +486,68 @@
             "Energy Storage"
           ],
           "event_id": "f29e87d5df08",
+          "coverage": []
+        },
+        {
+          "title": "Ofgem cyberattack creates solar payment uncertainty for UK households",
+          "url": "https://www.pv-magazine.com/2026/12/22/ofgem-cyberattack-creates-solar-payment-uncertainty-for-uk-households",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T09:22:38+00:00",
+          "summary": "Latest attack on UK energy sector sees Ofgem take feed-in tariff register offline. It follows Prime Minister Andy Burnham’s claim that Russia’s federal security services carried out a cyberattack on UK energy infrastructure in June 2026. The post Ofgem cyberattack creates solar payment uncertainty for UK households appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "6c6f25062fc0",
+          "coverage": []
+        },
+        {
+          "title": "Brazil solar curtailment forecast ranges from 14% to 29% in 2029",
+          "url": "https://www.pv-magazine.com/2026/12/22/brazil-solar-curtailment-forecast-ranges-from-14-to-29-in-2029",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T08:30:00+00:00",
+          "summary": "Aurora Energy Research forecasts solar curtailment of 14% to 29% and wind curtailment of 6% to 13% in northeastern Brazil in 2029, highlighting revenue uncertainty that could undermine renewable energy investment. The post Brazil solar curtailment forecast ranges from 14% to 29% in 2029 appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "5adb0c2c996d",
+          "coverage": []
+        },
+        {
+          "title": "More accurate AI models do not always deliver better heat pump control",
+          "url": "https://www.pv-magazine.com/2026/12/22/more-accurate-ai-models-do-not-always-deliver-better-heat-pump-control",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T07:45:00+00:00",
+          "summary": "Researchers have compared three predictive heat pump control approaches under varying weather conditions and electricity prices. They found that the most accurate predictive model did not consistently deliver the lowest operating costs. The post More accurate AI models do not always deliver better heat pump control appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "3c2c8c42dc4a",
+          "coverage": []
+        },
+        {
+          "title": "A smaller, stronger solar pipeline",
+          "url": "https://www.pv-magazine.com/2026/12/22/a-smaller-stronger-solar-pipeline",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "Great Britain has overhauled its grid connection process, replacing a congested first-come, first-served queue with one based on project readiness and system needs. For solar developers, investors and suppliers, the reforms provide greater certainty for projects that make the cut, creating a sharper divide between capacity in early development and capacity likely to commission. The post A smaller, stronger solar pipeline appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "4b1fa626987f",
           "coverage": []
         },
         {
@@ -650,6 +680,22 @@
           "coverage": []
         },
         {
+          "title": "Solar, storage could strengthen Western Balkans’ energy security amid supply pressures",
+          "url": "https://www.pv-magazine.com/2026/12/22/solar-storage-could-strengthen-western-balkans-energy-security-amid-supply-pressures",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T09:15:00+00:00",
+          "summary": "Solar and battery storage could offer a route to greater energy security as winter electricity supply pressures across the Western Balkans expose the region's reliance on ageing coal plants and weather-dependent hydropower. The post Solar, storage could strengthen Western Balkans’ energy security amid supply pressures appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "9f42eda887e6",
+          "coverage": []
+        },
+        {
           "title": "South Wales solar farm bypasses wholesale electricity market to supply 150 customers",
           "url": "https://www.pv-magazine.com/2026/12/21/south-wales-solar-farm-bypasses-wholesale-electricity-market-to-supply-150-customers",
           "source": "pv magazine",
@@ -697,19 +743,19 @@
           "coverage": []
         },
         {
-          "title": "Spain loses 33% of available grid capacity for new demand",
-          "url": "https://www.pv-magazine.com/2026/12/21/spain-loses-33-of-available-grid-capacity-for-new-demand",
+          "title": "Australian utilities take online portals offline amid cyber risks",
+          "url": "https://www.pv-magazine.com/2026/12/22/australian-utilities-take-online-portals-offline-amid-cyber-risks",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-21T07:30:00+00:00",
-          "summary": "Spain's distribution grid had 6,777.6 MW of capacity available for new demand as of Dec. 1, down 33.1% since October 2025. A new analysis found that 86.9% of 6,134 substations have no firm capacity available, while 95.1% have less than 5 MW for new connections. The post Spain loses 33% of available grid capacity for new demand appeared first on pv magazine Global .",
-          "score": 7,
+          "published": "2026-12-22T07:15:00+00:00",
+          "summary": "Australian electricity distributors Energex and Ergon Energy Network have temporarily shut down customer, retailer and contractor portals as a precaution amid heightened global cybersecurity risks. The companies say the electricity network has not been affected. The post Australian utilities take online portals offline amid cyber risks appeared first on pv magazine Global .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
             "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "594d9e767390",
+          "event_id": "3d8a424a101e",
           "coverage": []
         },
         {
@@ -758,18 +804,18 @@
           "coverage": []
         },
         {
-          "title": "Sonnedix to supply Bondalti from Iberian solar and storage portfolio",
-          "url": "https://www.pv-magazine.com/2026/12/21/sonnedix-to-supply-bondalti-from-iberian-solar-and-storage-portfolio",
-          "source": "pv magazine",
+          "title": "Module breakage and UVID: Kiwa PVEL and Kiwa PI Berlin on 2027’s top priorities",
+          "url": "https://www.pv-tech.org/kiwa-pvel-pi-berlin-module-quality-reliability-2026-review/",
+          "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-21T09:32:16+00:00",
-          "summary": "Sonnedix says it will supply 1.02 TWh of renewable electricity over 10 years to chemical group Bondalti's sites in Portugal and Spain, drawing on its Iberian solar and storage portfolio to match the company's consumption profile. The post Sonnedix to supply Bondalti from Iberian solar and storage portfolio appeared first on pv magazine Global .",
-          "score": 6,
+          "published": "2026-12-22T09:00:00+00:00",
+          "summary": "PV Tech spoke to Tristan Erion-Lorico and Don Cowan of Kiwa PVEL and Kiwa PI Berlin, about module quality and manufacturing concerns in 2026.",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "11fdf18fe0c5",
+          "event_id": "dfe144b14b30",
           "coverage": []
         },
         {
@@ -816,28 +862,13 @@
           ],
           "event_id": "23d23410b364",
           "coverage": []
-        },
-        {
-          "title": "Sungrow brings the world to China",
-          "url": "https://www.pv-magazine.com/2026/12/21/sungrow-brings-the-world-to-china",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "One of the first things Sungrow guests saw at the manufacturer’s November summit in Hefei, China, was a 400 kW diesel genset. This was not a mistake, but the big reveal would come later. More than 1,200 guests from 80 countries made the trip to... The post Sungrow brings the world to China appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "4d14486cdef2",
-          "coverage": []
         }
       ],
-      "narrative": "22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Bolivia establishes renewable energy and storage auctions; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project; Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "27 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Ecoer unveils R32 residential heat pumps with COP of up to 3.3; Bolivia establishes renewable energy and storage auctions; Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 9,
+      "count": 6,
       "high": 0,
       "top": [
         {
@@ -934,6 +965,21 @@
             "Energy Storage"
           ],
           "event_id": "1c5b48224582",
+          "coverage": []
+        },
+        {
+          "title": "CATL sues Pentagon over ‘Chinese military company’ designation",
+          "url": "https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-22T04:23:18+00:00",
+          "summary": "Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD).",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "21a2517d9f38",
           "coverage": []
         },
         {
@@ -952,72 +998,6 @@
           "coverage": []
         },
         {
-          "title": "Türkiye made energy storage the price of grid access: here’s what four years of data since shows",
-          "url": "https://www.energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-21T09:00:46+00:00",
-          "summary": "Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "f0dcba0fff6d",
-          "coverage": []
-        },
-        {
-          "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
-          "url": "https://arxiv.org/abs/2612.29564",
-          "source": "arXiv Systems and Control",
-          "category": "Energy Storage",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.29564v1 Announce Type: cross \nAbstract: Soft internal short circuits in lithium-ion cells drain charge slowly and produce little heat, and can stay undetected while the defect grows. In large packs of LiFePO4 4680 cells, a flat open-circuit voltage, nine cells in parallel and few temperature sensors make detection harder. This work uses only standard battery management signals: the 23 group voltages, the current and two temperature sensors of a 207-cell module. A three-dimensional multi-timescale thermal Doyle-Fuller-Newman model of the BYD FC4680 cell resolves the electrode sheet and its tabs and gives the voltage fingerprint and the hotspot of a short at any position; a module twin built on it generates training data for shorts of 0.3 Ohm to 3 kOhm. The detector combines a reference to the module median, a physics-based observer per group and a small two-rate gated recurrent unit. On 512 held-out two-hour scenarios it found all permanent shorts below 3 Ohm (median delay 1.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage",
-            "Electronics"
-          ],
-          "event_id": "d263432c3baf",
-          "coverage": []
-        },
-        {
-          "title": "Per-minute Model Predictive Control for Implicit Balancing with Battery Energy Storage Systems",
-          "url": "https://arxiv.org/abs/2612.30588",
-          "source": "arXiv Systems and Control",
-          "category": "Energy Storage",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.30588v1 Announce Type: new \nAbstract: In bidding zones with a single imbalance price system, balance responsible parties may deviate from their nominated volumes to obtain a profitable out-of-balance position, which is commonly referred to as implicit balancing. To support such decisions within a settlement period, transmission system operators may publish live system updates. Focusing on the integration of per-minute system information, we first develop a machine learning ensemble to forecast imbalance prices with a horizon of two hours. Real-time information improves the forecast mean absolute error by 40% on average in the first quarter hour of the horizon. Then, we use these predictions in a model predictive control strategy of a price-taking battery. Compared to quarter-hourly control, the per-minute approach improves the gross balancing profit with 8.6%, achieving 63.7% of the perfect foresight benchmark. The proposed control strategy mitigates the system imbalance wit",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage",
-            "Control and Automation"
-          ],
-          "event_id": "b9cea5fea3b3",
-          "coverage": []
-        },
-        {
-          "title": "Sparsity-Promoting Redistributive Battery Cell Balancing via Model Predictive Control",
-          "url": "https://arxiv.org/abs/2612.30072",
-          "source": "arXiv Systems and Control",
-          "category": "Energy Storage",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.30072v1 Announce Type: new \nAbstract: This paper develops sparsity-promoting model predictive control (MPC) for redistributive battery cell state-of-charge (SOC) balancing. Starting from a conventional minimum-time formulation, we introduce an $\\ell_1$-regularized objective to promote balancing commands with fewer active links. We show that the exact regularized MPC still achieves exact balancing in finite time. For the cell-to-stack topology considered here, the maximum number of simultaneously inactive links under exact balancing equals the largest number of cells sharing the same capacity-weighted SOC deviation from the balanced state. If these deviations are pairwise distinct, at most one link can be inactive. To overcome this restriction, we introduce a relaxed balancing constraint that enlarges the feasible set while maintaining a prescribed bound on the residual SOC imbalance. The relaxed formulation yields a strictly smaller optimal regularized objective at every non",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage",
-            "Control and Automation"
-          ],
-          "event_id": "93b33e8b4b27",
-          "coverage": []
-        },
-        {
           "title": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
           "url": "https://electrek.co/2026/12/21/ecoflow-delta-3-max-power-station",
           "source": "Electrek",
@@ -1033,47 +1013,7 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid; New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Control and Automation",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "Gaussian Process-based Robust Model Predictive Control with Uncertainty-aware Safe Exploration",
-          "url": "https://arxiv.org/abs/2612.30239",
-          "source": "arXiv Systems and Control",
-          "category": "Control and Automation",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.30239v1 Announce Type: new \nAbstract: Gaussian process (GP) regression has shown it effectiveness in learning uncertainties of the dynamical system. Its combination with Model Predictive Control (MPC) achieves constrained optimal control under model probabilistic uncertainty. This paper develops epistemic uncertainty-aware safe exploration in GP-MPC framework to achieve constraint satisfactions. We use information-gain-ratio in the objective function design that balances between exploration and exploitation.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "5be0c826af57",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Gaussian Process-based Robust Model Predictive Control with Uncertainty-aware Safe Exploration",
-          "url": "https://arxiv.org/abs/2612.30239",
-          "source": "arXiv Systems and Control",
-          "category": "Control and Automation",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.30239v1 Announce Type: new \nAbstract: Gaussian process (GP) regression has shown it effectiveness in learning uncertainties of the dynamical system. Its combination with Model Predictive Control (MPC) achieves constrained optimal control under model probabilistic uncertainty. This paper develops epistemic uncertainty-aware safe exploration in GP-MPC framework to achieve constraint satisfactions. We use information-gain-ratio in the objective function design that balances between exploration and exploitation.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "5be0c826af57",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Gaussian Process-based Robust Model Predictive Control with Uncertainty-aware Safe Exploration. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid; New Jersey approves 810MW of BESS through state energy storage programme; Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1202,21 +1142,6 @@
           "coverage": []
         },
         {
-          "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
-          "url": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-21T07:01:06+00:00",
-          "summary": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "f1d381f9790c",
-          "coverage": []
-        },
-        {
           "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
           "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures",
           "source": "EE Times",
@@ -1227,6 +1152,21 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "284f12b4a353",
+          "coverage": []
+        },
+        {
+          "title": "Smarter Chip for A Clearer View Ahead",
+          "url": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-21T15:15:20+00:00",
+          "summary": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, technical exchanges, high-level industry summits, and specialist forums. It gathers global expertise to explore […] The post Smarter Chip for A Clearer View Ahead appeared first on EE Times .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "d7735e955f76",
           "coverage": []
         }
       ],
@@ -1244,21 +1184,6 @@
             "Semiconductors"
           ],
           "event_id": "4dc8ce217337",
-          "coverage": []
-        },
-        {
-          "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
-          "url": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-21T07:01:06+00:00",
-          "summary": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "f1d381f9790c",
           "coverage": []
         },
         {
@@ -1290,16 +1215,16 @@
           "coverage": []
         },
         {
-          "title": "What 1.47 Trillion Dog Steps Reveal About Connected Wearables",
-          "url": "https://www.eenewseurope.com/en/what-1-47-trillion-dog-steps-reveal-about-connected-wearables/",
-          "source": "eeNews Europe",
+          "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
+          "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-21T09:00:14+00:00",
-          "summary": "How much can connected wearables tell us about the everyday lives of dogs? According to GPS tracking company Fi, dogs wearing its devices are projected to have taken 1.47 trillion steps in 2026. The company’s first Annual Trends Review draws on data from hundreds of thousands of dogs across the US. Unlike traditional surveys, the […] The post What 1.47 Trillion Dog Steps Reveal About Connected Wearables appeared first on eeNews Europe .",
-          "score": 6,
+          "published": "2026-12-22T08:55:46+00:00",
+          "summary": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW. The post PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery appeared first on EE Times .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "f5a54f57fab6",
+          "event_id": "b69626795729",
           "coverage": []
         },
         {
@@ -1342,6 +1267,19 @@
           "coverage": []
         },
         {
+          "title": "Espruino Creator Gordon Williams on JavaScript, Embedded Development and AI",
+          "url": "https://www.eenewseurope.com/en/espruino-creator-gordon-williams/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-22T09:00:32+00:00",
+          "summary": "What if programming a microcontroller could be as straightforward as writing a few lines of JavaScript? Gordon Williams, the creator of Espruino and the Bangle.js programmable smartwatch, has spent more than a decade exploring that possibility. His work has evolved into a commercial open-source platform that serves a growing community of developers and has found […] The post Espruino Creator Gordon Williams on JavaScript, Embedded Development and AI appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "3100d1062604",
+          "coverage": []
+        },
+        {
           "title": "Analyzing an auto adapter with an unsanctioned video factor",
           "url": "https://www.edn.com/analyzing-an-auto-adapter-with-an-unsanctioned-video-factor",
           "source": "EDN",
@@ -1368,7 +1306,7 @@
           "coverage": []
         }
       ],
-      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures; Smarter Chip for A Clearer View Ahead. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1392,34 +1330,33 @@
           "coverage": []
         },
         {
-          "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
-          "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging",
+          "title": "2026 In Review: Faster Design, Harder To Trust",
+          "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-21T08:03:22+00:00",
-          "summary": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .",
+          "published": "2026-12-22T08:05:24+00:00",
+          "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
-            "Electronics",
             "Semiconductors"
           ],
-          "event_id": "d04b3ce61d4c",
+          "event_id": "df8e0564c53a",
           "coverage": []
         },
         {
-          "title": "Foundry Technologies For AI-Driven Mobile Devices",
-          "url": "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices",
+          "title": "Can AI Capture Chip Design Expertise?",
+          "url": "https://semiengineering.com/can-ai-capture-chip-design-expertise",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-21T08:01:49+00:00",
-          "summary": "Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .",
+          "published": "2026-12-22T08:03:10+00:00",
+          "summary": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "28c62547a47c",
+          "event_id": "1ac78a32d33e",
           "coverage": []
         }
       ],
@@ -1441,185 +1378,112 @@
           "coverage": []
         },
         {
-          "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
-          "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging",
+          "title": "2026 In Review: Faster Design, Harder To Trust",
+          "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-21T08:03:22+00:00",
-          "summary": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "d04b3ce61d4c",
-          "coverage": []
-        },
-        {
-          "title": "Foundry Technologies For AI-Driven Mobile Devices",
-          "url": "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-21T08:01:49+00:00",
-          "summary": "Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices. The post Foundry Technologies For AI-Driven Mobile Devices appeared first on Semiconductor Engineering .",
+          "published": "2026-12-22T08:05:24+00:00",
+          "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "28c62547a47c",
+          "event_id": "df8e0564c53a",
           "coverage": []
         },
         {
-          "title": "So Long And Thanks For All The MIPs",
-          "url": "https://semiengineering.com/so-long-and-thanks-for-all-the-mips",
+          "title": "Can AI Capture Chip Design Expertise?",
+          "url": "https://semiengineering.com/can-ai-capture-chip-design-expertise",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-21T08:01:39+00:00",
-          "summary": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation. The post So Long And Thanks For All The MIPs appeared first on Semiconductor Engineering .",
+          "published": "2026-12-22T08:03:10+00:00",
+          "summary": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "1ac78a32d33e",
+          "coverage": []
+        },
+        {
+          "title": "Designing Quieter Ships With Acoustic Simulation Software",
+          "url": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-22T08:01:14+00:00",
+          "summary": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Acoustic Simulation Software appeared first on Semiconductor Engineering .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "90f75b6ce0fc",
+          "event_id": "842be7fcfdf7",
           "coverage": []
         },
         {
-          "title": "Five Levels of Agentic AI Autonomy (eBook)",
-          "url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy",
+          "title": "Physics Matters More In AI-Driven EDA",
+          "url": "https://semiengineering.com/physics-matters-more-in-ai-driven-eda",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-21T08:04:59+00:00",
-          "summary": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3. The post Five Levels of Agentic AI Autonomy (eBook) appeared first on Semiconductor Engineering .",
+          "published": "2026-12-22T08:01:08+00:00",
+          "summary": "As AI accelerates design generation, evaluating the physical viability of designs becomes increasingly critical. The post Physics Matters More In AI-Driven EDA appeared first on Semiconductor Engineering .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "42d095265740",
+          "coverage": []
+        },
+        {
+          "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+          "url": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-22T08:08:11+00:00",
+          "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engineering .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "75c45bf24ce2",
+          "coverage": []
+        },
+        {
+          "title": "A Link Is Not Architecture",
+          "url": "https://semiengineering.com/a-link-is-not-architecture",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-22T08:05:01+00:00",
+          "summary": "Why multi-die systems need more than die-to-die connectivity. The post A Link Is Not Architecture appeared first on Semiconductor Engineering .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "ff3caf296bdb",
+          "event_id": "1227a9c72402",
           "coverage": []
         },
         {
-          "title": "Agentic Coverage Closure",
-          "url": "https://semiengineering.com/agentic-coverage-closure",
+          "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
+          "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-21T08:02:39+00:00",
-          "summary": "Accelerating functional verification with multi-agent AI. The post Agentic Coverage Closure appeared first on Semiconductor Engineering .",
+          "published": "2026-12-22T08:02:23+00:00",
+          "summary": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconnect: Scale-Up Vs. Scale-Out Explained appeared first on Semiconductor Engineering .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "7081aa786529",
-          "coverage": []
-        },
-        {
-          "title": "Limiters To An AI Flow",
-          "url": "https://semiengineering.com/limiters-to-an-ai-flow",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-21T08:01:51+00:00",
-          "summary": "If you just use AI to automate existing tasks, the total gains will be limited. The tasks, and who performs them, need to change. The post Limiters To An AI Flow appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "51b5770ed743",
-          "coverage": []
-        },
-        {
-          "title": "Coherent vs. Non-Coherent Fabrics: Choosing The Right NoC For Your SoC",
-          "url": "https://semiengineering.com/coherent-vs-non-coherent-fabrics-choosing-the-right-noc-for-your-soc",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-21T08:01:12+00:00",
-          "summary": "Partitioning on-die transport for modern multi-core SoCs The post Coherent vs. Non-Coherent Fabrics: Choosing The Right NoC For Your SoC appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "886f469ace6e",
+          "event_id": "ce85c49c0ef2",
           "coverage": []
         }
       ],
-      "narrative": "8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT); Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging; Foundry Technologies For AI-Driven Mobile Devices. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Research",
-      "count": 2,
-      "high": 0,
-      "top": [
-        {
-          "title": "AgentiGrid: Agentic AI for Hardware in the Loop Simulations",
-          "url": "https://arxiv.org/abs/2612.29753",
-          "source": "arXiv Systems and Control",
-          "category": "Research",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.29753v1 Announce Type: new \nAbstract: The U.S. energy system faces growing pressure on reliability and affordability, as the nation transitions to information economy. The evolution of artificial intelligence (AI) solutions comes timely to support and accelerate decision making and ensure that the power system is studied and tested to the necessary extent. Multiple agentic AI prototypes for power system analysis are emerging from public research and development and industry, and so far these prototypes exist purely in computational domain. This paper presents the first known proof of concept for the hardware-in-the-loop agentic AI. A language-model-based agent automates the simulation of IEEE 33-bus system in steady state, reproduces the case on a Typhoon HIL simulator, and compares the results. It further provides control in-the-loop by watching the system and applying corrective action when the voltage drops below a user specified threshold. The results are robust across 6",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Research"
-          ],
-          "event_id": "f288ae145cda",
-          "coverage": []
-        },
-        {
-          "title": "Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction",
-          "url": "https://arxiv.org/abs/2612.31137",
-          "source": "arXiv Systems and Control",
-          "category": "Research",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.31137v1 Announce Type: new \nAbstract: Line openings and bus splits are the cheapest remedy for N-1 overloads, but their combinations grow too fast for exact methods, and heuristics that scale give no guarantee on what they discard. We show that this combinatorics has an exploitable structure. Every opening, split or outage is a rank-one change of the network; partitioning the grid into \\emph{areas}, we prove that the effects of actions taken in different areas superpose, up to an interaction term with a computable certificate: whenever the spectral radius of a small cross-area coupling matrix is below one, a componentwise bound on the interaction follows. On IEEE~118 and PEGASE~1354 the certificate held in every random combination, up to 32 areas acting at once, and for all but three of 4\\,212 outages of three states returned by the search, the exceptions being near-islandings; the bound was never violated. The theorem then drives a decomposed search. Each area explores its ",
-          "score": 3,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "cd659be1c0b1",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "AgentiGrid: Agentic AI for Hardware in the Loop Simulations",
-          "url": "https://arxiv.org/abs/2612.29753",
-          "source": "arXiv Systems and Control",
-          "category": "Research",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.29753v1 Announce Type: new \nAbstract: The U.S. energy system faces growing pressure on reliability and affordability, as the nation transitions to information economy. The evolution of artificial intelligence (AI) solutions comes timely to support and accelerate decision making and ensure that the power system is studied and tested to the necessary extent. Multiple agentic AI prototypes for power system analysis are emerging from public research and development and industry, and so far these prototypes exist purely in computational domain. This paper presents the first known proof of concept for the hardware-in-the-loop agentic AI. A language-model-based agent automates the simulation of IEEE 33-bus system in steady state, reproduces the case on a Typhoon HIL simulator, and compares the results. It further provides control in-the-loop by watching the system and applying corrective action when the voltage drops below a user specified threshold. The results are robust across 6",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Research"
-          ],
-          "event_id": "f288ae145cda",
-          "coverage": []
-        },
-        {
-          "title": "Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction",
-          "url": "https://arxiv.org/abs/2612.31137",
-          "source": "arXiv Systems and Control",
-          "category": "Research",
-          "published": "2026-12-21T05:00:00+00:00",
-          "summary": "arXiv:2612.31137v1 Announce Type: new \nAbstract: Line openings and bus splits are the cheapest remedy for N-1 overloads, but their combinations grow too fast for exact methods, and heuristics that scale give no guarantee on what they discard. We show that this combinatorics has an exploitable structure. Every opening, split or outage is a rank-one change of the network; partitioning the grid into \\emph{areas}, we prove that the effects of actions taken in different areas superpose, up to an interaction term with a computable certificate: whenever the spectral radius of a small cross-area coupling matrix is below one, a componentwise bound on the interaction follows. On IEEE~118 and PEGASE~1354 the certificate held in every random combination, up to 32 areas acting at once, and for all but three of 4\\,212 outages of three states returned by the search, the exceptions being near-islandings; the bound was never violated. The theorem then drives a decomposed search. Each area explores its ",
-          "score": 3,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "cd659be1c0b1",
-          "coverage": []
-        }
-      ],
-      "narrative": "2 distinct research developments appeared in this time window. Highest-ranked topics: AgentiGrid: Agentic AI for Hardware in the Loop Simulations; Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT); 2026 In Review: Faster Design, Harder To Trust; Can AI Capture Chip Design Expertise?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1629,7 +1493,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:53.925957+00:00",
+      "last_success": "2026-12-22T09:38:52.695124+00:00",
       "error": ""
     },
     {
@@ -1638,7 +1502,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T01:57:05.882935+00:00",
+      "last_success": "2026-12-22T09:39:04.108796+00:00",
       "error": ""
     },
     {
@@ -1647,7 +1511,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:50.166240+00:00",
+      "last_success": "2026-12-22T09:38:48.719214+00:00",
       "error": ""
     },
     {
@@ -1656,7 +1520,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:49.895948+00:00",
+      "last_success": "2026-12-22T09:38:48.513503+00:00",
       "error": ""
     },
     {
@@ -1665,7 +1529,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:49.346547+00:00",
+      "last_success": "2026-12-22T09:38:48.078762+00:00",
       "error": ""
     },
     {
@@ -1674,7 +1538,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:48.996039+00:00",
+      "last_success": "2026-12-22T09:38:47.902076+00:00",
       "error": ""
     },
     {
@@ -1683,7 +1547,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:53.422538+00:00",
+      "last_success": "2026-12-22T09:38:52.052530+00:00",
       "error": ""
     },
     {
@@ -1692,7 +1556,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:47.439185+00:00",
+      "last_success": "2026-12-22T09:38:46.913778+00:00",
       "error": ""
     },
     {
@@ -1701,7 +1565,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:53.148871+00:00",
+      "last_success": "2026-12-22T09:38:51.731476+00:00",
       "error": ""
     },
     {
@@ -1710,7 +1574,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:52.690189+00:00",
+      "last_success": "2026-12-22T09:38:51.283914+00:00",
       "error": ""
     },
     {
@@ -1719,7 +1583,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:54.993180+00:00",
+      "last_success": "2026-12-22T09:38:53.451821+00:00",
       "error": ""
     },
     {
@@ -1728,7 +1592,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:54.882279+00:00",
+      "last_success": "2026-12-22T09:38:53.388432+00:00",
       "error": ""
     },
     {
@@ -1737,7 +1601,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:49.725405+00:00",
+      "last_success": "2026-12-22T09:38:48.363029+00:00",
       "error": ""
     },
     {
@@ -1746,7 +1610,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:58.860865+00:00",
+      "last_success": "2026-12-22T09:38:57.315800+00:00",
       "error": ""
     },
     {
@@ -1755,7 +1619,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:47.698237+00:00",
+      "last_success": "2026-12-22T09:38:47.072575+00:00",
       "error": ""
     },
     {
@@ -1764,7 +1628,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:55.394426+00:00",
+      "last_success": "2026-12-22T09:38:53.844215+00:00",
       "error": ""
     },
     {
@@ -1773,7 +1637,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:53.422516+00:00",
+      "last_success": "2026-12-22T09:38:52.052515+00:00",
       "error": ""
     },
     {
@@ -1782,7 +1646,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:52.067214+00:00",
+      "last_success": "2026-12-22T09:38:50.636507+00:00",
       "error": ""
     },
     {
@@ -1791,7 +1655,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:48.089649+00:00",
+      "last_success": "2026-12-22T09:38:47.403182+00:00",
       "error": ""
     },
     {
@@ -1800,7 +1664,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T01:57:02.501125+00:00",
+      "last_success": "2026-12-22T09:39:00.661595+00:00",
       "error": ""
     },
     {
@@ -1809,7 +1673,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:51.360809+00:00",
+      "last_success": "2026-12-22T09:38:50.014490+00:00",
       "error": ""
     },
     {
@@ -1818,7 +1682,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:48.524380+00:00",
+      "last_success": "2026-12-22T09:38:47.678694+00:00",
       "error": ""
     },
     {
@@ -1827,7 +1691,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:54.586347+00:00",
+      "last_success": "2026-12-22T09:38:53.191875+00:00",
       "error": ""
     },
     {
@@ -1836,7 +1700,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:47.539977+00:00",
+      "last_success": "2026-12-22T09:38:46.984377+00:00",
       "error": ""
     },
     {
@@ -1845,16 +1709,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:48.256824+00:00",
-      "error": ""
-    },
-    {
-      "source": "arXiv Systems and Control",
-      "kind": "feed",
-      "status": "ok",
-      "count": 35,
-      "failures": 0,
-      "last_success": "2026-12-22T01:56:53.538611+00:00",
+      "last_success": "2026-12-22T09:38:47.498126+00:00",
       "error": ""
     },
     {
@@ -1863,7 +1718,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:51.778249+00:00",
+      "last_success": "2026-12-22T09:38:50.345147+00:00",
       "error": ""
     },
     {
@@ -1872,7 +1727,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:54.404900+00:00",
+      "last_success": "2026-12-22T09:38:53.126756+00:00",
       "error": ""
     },
     {
@@ -1881,7 +1736,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:53.421670+00:00",
+      "last_success": "2026-12-22T09:38:52.051782+00:00",
       "error": ""
     },
     {
@@ -1890,7 +1745,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:47.992837+00:00",
+      "last_success": "2026-12-22T09:38:47.327363+00:00",
       "error": ""
     },
     {
@@ -1899,7 +1754,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T01:56:52.363185+00:00",
+      "last_success": "2026-12-22T09:38:50.990834+00:00",
       "error": ""
     },
     {
@@ -1907,9 +1762,18 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 30,
+      "failures": 31,
       "last_success": "2026-12-15T00:23:42.744392+00:00",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
+    },
+    {
+      "source": "Control Engineering",
+      "kind": "feed",
+      "status": "error",
+      "count": 0,
+      "failures": 2,
+      "last_success": "2026-12-21T22:21:34.231382+00:00",
+      "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
     {
       "source": "AGBI",
@@ -1919,15 +1783,6 @@
       "failures": 1,
       "last_success": null,
       "error": "405 Client Error: Not Allowed for url: https://agbi.com/feed/"
-    },
-    {
-      "source": "Control Engineering",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-21T22:21:34.231382+00:00",
-      "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
     {
       "source": "L'Orient Today",
@@ -1955,9 +1810,18 @@
       "failures": 1,
       "last_success": null,
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
+    },
+    {
+      "source": "arXiv Systems and Control",
+      "kind": "feed",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-22T01:56:53.538611+00:00",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Electronics (3), Semiconductors (2), Energy Storage (2), Renewable Energy (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Electronics (3), Semiconductors (3), Renewable Energy (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-22",
     "stories": [
