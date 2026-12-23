@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-23T00:07:22.870134+00:00  
+**Generated:** 2026-12-23T09:16:11.589502+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 64 · **High-signal candidates:** 0 · **Sources reporting:** 16
+**Distinct events:** 49 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Energy Storage (2), Semiconductors (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Systems (2), Semiconductors (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -22,24 +22,29 @@ Equipment costs rising faster than inflation and a shift to utility-initiated pr
 
 Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar 
 
+### [Shell sells US solar developer stake to investment funds](https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+Shell has agreed to exit a US solar and storage developer it first backed in 2018, selling its stake to funds managed by US investment firm Apollo for $1.46 billion. The post Shell sells US solar developer stake to investment funds appeared first on pv magazine Global .
+
 ### [70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid](https://www.powermag.com/70-mw-300-mwh-zeta-battery-storage-completed-for-peak-demand-service-to-california-grid/)
 
 **Power Systems · Worth watching · Score 10 · POWER Magazine**
 
 Construction is finished months ahead of schedule on a solar and battery storage project which could deliver up to 300 MWh of carbon-free electricity into the central California grid during times of peak demand. Developer Longroad Energy celebrated completion of the Zeta Solar and Battery Energy Sto
 
-### [Ecoer unveils R32 residential heat pumps with COP of up to 3.3](https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3)
+### [Bosch launches developer portal for heat pump integration](https://www.pv-magazine.com/2026/12/23/bosch-launches-developer-portal-for-heat-pump-integration)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can operate in heating mode at temperatures as low as −20 C. The post
+Bosch Home Comfort Group has introduced a developer portal offering cloud-based and local interfaces for heating systems. The platform supports PV self-consumption optimization, home energy management and building automation. The post Bosch launches developer portal for heat pump integration appeare
 
-### [Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience](https://arxiv.org/abs/2612.34310)
+### [Chip Industry Technical Paper Roundup: Dec. 23](https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2)
 
-**Energy Storage · Worth watching · Score 10 · arXiv Systems and Control**
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-arXiv:2612.34310v1 Announce Type: new 
-Abstract: Residential buildings increasingly integrate photovoltaic generation, energy storage systems, battery electric vehicles, heat pumps, and flexible household appliances. Maximizing the utilization of variable and uncertain onsite photovoltaic generation
+Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup
 
 ### [Global database tracks nearly 5,000 battery storage projects](https://www.pv-magazine.com/2026/12/22/global-database-tracks-nearly-5000-battery-storage-projects)
 
@@ -65,15 +70,9 @@ The buildout and sustainability of India's rapidly growing PV manufacturing supp
 
 A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case. The post Who pays to protect a battery project’s revenue start date? appeared first on pv magazine Global .
 
-### [2026 In Review: Faster Design, Harder To Trust](https://semiengineering.com/2026-in-review-faster-design-harder-to-trust)
+## Power Systems — 8 distinct findings, 0 high-signal
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .
-
-## Power Systems — 11 distinct findings, 0 high-signal
-
-11 distinct power systems developments appeared in this time window. Highest-ranked topics: Transmission spending to blame for 20% of retail electricity price rise: LBNL; 70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid; Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct power systems developments appeared in this time window. Highest-ranked topics: Transmission spending to blame for 20% of retail electricity price rise: LBNL; 70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid; Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Transmission spending to blame for 20% of retail electricity price rise: LBNL](https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599)
 
@@ -93,9 +92,9 @@ Construction is finished months ahead of schedule on a solar and battery storage
 
 The southeastern Virginia project will help Dominion meet its goal of procuring 4.5 GW of battery storage by 2039.
 
-## Renewable Energy — 26 distinct findings, 0 high-signal
+## Renewable Energy — 24 distinct findings, 0 high-signal
 
-26 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Scottish government approves solar co-location in Fife, three standalone BESS; Ecoer unveils R32 residential heat pumps with COP of up to 3.3; Global database tracks nearly 5,000 battery storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+24 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Scottish government approves solar co-location in Fife, three standalone BESS; Shell sells US solar developer stake to investment funds; Bosch launches developer portal for heat pump integration. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Scottish government approves solar co-location in Fife, three standalone BESS](https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess)
 
@@ -103,28 +102,21 @@ The southeastern Virginia project will help Dominion meet its goal of procuring 
 
 Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar 
 
-### [Ecoer unveils R32 residential heat pumps with COP of up to 3.3](https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3)
+### [Shell sells US solar developer stake to investment funds](https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds)
 
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can operate in heating mode at temperatures as low as −20 C. The post
+Shell has agreed to exit a US solar and storage developer it first backed in 2018, selling its stake to funds managed by US investment firm Apollo for $1.46 billion. The post Shell sells US solar developer stake to investment funds appeared first on pv magazine Global .
 
-### [Global database tracks nearly 5,000 battery storage projects](https://www.pv-magazine.com/2026/12/22/global-database-tracks-nearly-5000-battery-storage-projects)
+### [Bosch launches developer portal for heat pump integration](https://www.pv-magazine.com/2026/12/23/bosch-launches-developer-portal-for-heat-pump-integration)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Blackridge Research’s Battery Storage Projects platform tracks 4,927 grid-scale battery storage projects across 60 countries, covering technical specifications, investment, developers and project development status. The post Global database tracks nearly 5,000 battery storage projects appeared first
+Bosch Home Comfort Group has introduced a developer portal offering cloud-based and local interfaces for heating systems. The platform supports PV self-consumption optimization, home energy management and building automation. The post Bosch launches developer portal for heat pump integration appeare
 
-## Energy Storage — 9 distinct findings, 0 high-signal
+## Energy Storage — 5 distinct findings, 0 high-signal
 
-9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience; Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states; BESS is ‘a success story being failed by GB market design’. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience](https://arxiv.org/abs/2612.34310)
-
-**Energy Storage · Worth watching · Score 10 · arXiv Systems and Control**
-
-arXiv:2612.34310v1 Announce Type: new 
-Abstract: Residential buildings increasingly integrate photovoltaic generation, energy storage systems, battery electric vehicles, heat pumps, and flexible household appliances. Maximizing the utilization of variable and uncertain onsite photovoltaic generation
+5 distinct energy storage developments appeared in this time window. Highest-ranked topics: Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states; BESS is ‘a success story being failed by GB market design’; Toyota says its all-solid-state EV batteries are coming in 2027 or 2028. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states](https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states)
 
@@ -138,23 +130,11 @@ The Public Utility Commission of Texas (PUCT) has decided to allow utility Xcel 
 
 The UK government is not adequately modernising the energy system and thus risks failing the ‘success story’ that BESS has been to-date.
 
-## Control and Automation — 2 distinct findings, 0 high-signal
+### [Toyota says its all-solid-state EV batteries are coming in 2027 or 2028](https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028)
 
-2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Nonlinear model predictive control of wave energy converters based on a novel inverted StableFormer network; Posterior-Rooted Scenario Generation for HMDP-MPC Decision-Making under Latent-Agent Uncertainty. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Energy Storage · Other developments · Score 6 · Electrek**
 
-### [Nonlinear model predictive control of wave energy converters based on a novel inverted StableFormer network](https://arxiv.org/abs/2612.31403)
-
-**Control and Automation · Other developments · Score 8 · arXiv Systems and Control**
-
-arXiv:2612.31403v1 Announce Type: new 
-Abstract: Accurate and reliable wave excitation moment predictions provide critical information essential for improving energy harvesting and efficiency in wave energy converters (WECs). This study presents a novel transformer-based architecture, StableFormer, 
-
-### [Posterior-Rooted Scenario Generation for HMDP-MPC Decision-Making under Latent-Agent Uncertainty](https://arxiv.org/abs/2612.31697)
-
-**Control and Automation · Other developments · Score 5 · arXiv Systems and Control**
-
-arXiv:2612.31697v1 Announce Type: new 
-Abstract: Safe decision-making under uncertain agent behaviour requires an ego agent to account for surrounding agents with latent behavioural modes and diverse future evolutions. This paper proposes a decision-making framework that integrates a hybrid Markov d
+Toyota has been talking about its game-changing solid-state batteries for years, but the company says development is now on track as it aims to bring the new battery tech to market as soon as next year, which could deliver up to 745 miles of range. more…
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
@@ -174,7 +154,7 @@ Increasing GPU power consumption is making traditional 48-V power distribution d
 
 ## Electronics — 7 distinct findings, 0 high-signal
 
-7 distinct electronics developments appeared in this time window. Highest-ranked topics: Vicfuse at electronica 2026: Powering the Future of Circuit Protection; Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure; Solving Supply Chain Challenges. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+7 distinct electronics developments appeared in this time window. Highest-ranked topics: Vicfuse at electronica 2026: Powering the Future of Circuit Protection; Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure; Kioxia Explores Self-Recovering SSD Technology for Space. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Vicfuse at electronica 2026: Powering the Future of Circuit Protection](https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection)
 
@@ -188,33 +168,33 @@ Explore Vicfuse’s certified circuit protection solutions for reliable, low-pow
 
 Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times .
 
-### [Solving Supply Chain Challenges](https://www.eetimes.com/solving-supply-chain-challenges)
+### [Kioxia Explores Self-Recovering SSD Technology for Space](https://www.eenewseurope.com/en/kioxia-self-recovering-ssd-space/)
 
-**Electronics · Other developments · Score 5 · EE Times**
+**Electronics · Other developments · Score 6 · eeNews Europe**
 
-Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times .
+Could the extreme temperatures of space help extend the useful life of flash memory? Japanese memory manufacturer Kioxia is exploring this possibility through a research project focused on self-recovering SSD technology for low-Earth orbit (LEO) applications. The company has secured funding under th
 
-## Semiconductors — 7 distinct findings, 0 high-signal
+## Semiconductors — 3 distinct findings, 0 high-signal
 
-7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: 2026 In Review: Faster Design, Harder To Trust; Can AI Capture Chip Design Expertise?; Designing Quieter Ships With Acoustic Simulation Software. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Technical Paper Roundup: Dec. 23; Blog Review: Dec. 23; Monotonic Machine Learning For Semiconductor Mask Synthesis. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [2026 In Review: Faster Design, Harder To Trust](https://semiengineering.com/2026-in-review-faster-design-harder-to-trust)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .
-
-### [Can AI Capture Chip Design Expertise?](https://semiengineering.com/can-ai-capture-chip-design-expertise)
+### [Chip Industry Technical Paper Roundup: Dec. 23](https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2)
 
 **Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can AI Capture Chip Design Expertise? appeared first on Semiconductor Engineering .
+Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup
 
-### [Designing Quieter Ships With Acoustic Simulation Software](https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software)
+### [Blog Review: Dec. 23](https://semiengineering.com/blog-review-dec-23-2)
 
 **Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Acoustic Simulation Software appeared first on Semiconductor Engineering .
+Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .
+
+### [Monotonic Machine Learning For Semiconductor Mask Synthesis](https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis)
+
+**Semiconductors · Other developments · Score 7 · Semiconductor Engineering**
+
+Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .
 
 ---
 
