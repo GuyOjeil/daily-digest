@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-23T20:25:09.834788+00:00",
+  "generated": "2026-12-23T23:55:57.266365+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-22T20:25:09.834788+00:00",
+  "window_start": "2026-12-22T23:55:57.266365+00:00",
   "stats": {
-    "events": 55,
+    "events": 56,
     "high": 0,
-    "sources_reporting": 14,
+    "sources_reporting": 15,
     "categories": 6,
-    "records_inserted": 36,
+    "records_inserted": 6,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -340,7 +340,7 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 22,
+      "count": 21,
       "high": 0,
       "top": [
         {
@@ -720,28 +720,13 @@
           ],
           "event_id": "25afcf0e84a3",
           "coverage": []
-        },
-        {
-          "title": "SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory",
-          "url": "https://www.solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory",
-          "source": "Solar Power World",
-          "category": "Renewable Energy",
-          "published": "2026-12-22T21:55:26+00:00",
-          "summary": "SEG Solar, a Houston-based vertically integrated solar manufacturer, this week announced its fourth U.S. module factory — Tomball #3 — which is its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) modules at SEG’s Tomball Industrial Campus in the Greater Houston area of Texas. The $350 million investment for… The post SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory appeared first on Solar Power World .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "d4119afd402a",
-          "coverage": []
         }
       ],
-      "narrative": "22 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Italy awards 12 GW of battery storage in record capacity auction; Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!; Germany finalizes grid tariff reform, keeps battery storage deadline. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Italy awards 12 GW of battery storage in record capacity auction; Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!; Germany finalizes grid tariff reform, keeps battery storage deadline. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 7,
+      "count": 8,
       "high": 0,
       "top": [
         {
@@ -854,6 +839,21 @@
           "coverage": []
         },
         {
+          "title": "The US Air Force is using solar panels that can outsmart shade",
+          "url": "https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-23T21:59:46+00:00",
+          "summary": "The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty. more…",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "21b23caf6c47",
+          "coverage": []
+        },
+        {
           "title": "NeoVolta signs 9GWh supply agreement with US SK On subsidiary",
           "url": "https://www.energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary",
           "source": "Energy Storage News",
@@ -895,7 +895,7 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Hithium announces new BESS for LDES era: an analysis and comparison; India’s standalone battery storage tenders risk a race to the bottom on tariffs, IEEFA says; Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Hithium announces new BESS for LDES era: an analysis and comparison; India’s standalone battery storage tenders risk a race to the bottom on tariffs, IEEFA says; Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1003,7 +1003,7 @@
     },
     {
       "name": "Electronics",
-      "count": 11,
+      "count": 12,
       "high": 0,
       "top": [
         {
@@ -1023,6 +1023,19 @@
           "coverage": []
         },
         {
+          "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+          "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-23T23:00:00+00:00",
+          "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "605df982a62e",
+          "coverage": []
+        },
+        {
           "title": "GNSS chip brings low-power positioning to wearables",
           "url": "https://www.edn.com/gnss-chip-brings-low-power-positioning-to-wearables",
           "source": "EDN",
@@ -1036,22 +1049,6 @@
             "Semiconductors"
           ],
           "event_id": "a85fecb3b334",
-          "coverage": []
-        },
-        {
-          "title": "Here’s another circuit that’s ESD diode conduction-reliant",
-          "url": "https://www.edn.com/heres-another-circuit-thats-esd-diode-conduction-reliant",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-23T13:00:42+00:00",
-          "summary": "An ON Semiconductor app note showcasing multi-mA input current also leverages the technique...big time, in fact. The post Here’s another circuit that’s ESD diode conduction-reliant appeared first on EDN .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "7bd1216904cc",
           "coverage": []
         }
       ],
@@ -1070,6 +1067,19 @@
             "Research"
           ],
           "event_id": "0eb6d4791462",
+          "coverage": []
+        },
+        {
+          "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+          "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-23T23:00:00+00:00",
+          "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "605df982a62e",
           "coverage": []
         },
         {
@@ -1211,7 +1221,7 @@
           "coverage": []
         }
       ],
-      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s FABrIC Funding Pushes Projects from Prototype to Production; GNSS chip brings low-power positioning to wearables; Here’s another circuit that’s ESD diode conduction-reliant. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "12 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s FABrIC Funding Pushes Projects from Prototype to Production; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal; GNSS chip brings low-power positioning to wearables. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1340,7 +1350,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:16.783521+00:00",
+      "last_success": "2026-12-23T23:56:04.045238+00:00",
       "error": ""
     },
     {
@@ -1349,7 +1359,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:29.764462+00:00",
+      "last_success": "2026-12-23T23:56:16.486744+00:00",
       "error": ""
     },
     {
@@ -1358,7 +1368,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:13.402523+00:00",
+      "last_success": "2026-12-23T23:56:00.201692+00:00",
       "error": ""
     },
     {
@@ -1367,7 +1377,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:13.116379+00:00",
+      "last_success": "2026-12-23T23:55:59.999347+00:00",
       "error": ""
     },
     {
@@ -1376,7 +1386,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:12.421456+00:00",
+      "last_success": "2026-12-23T23:55:59.508415+00:00",
       "error": ""
     },
     {
@@ -1385,7 +1395,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:12.151451+00:00",
+      "last_success": "2026-12-23T23:55:59.289857+00:00",
       "error": ""
     },
     {
@@ -1394,7 +1404,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:16.373729+00:00",
+      "last_success": "2026-12-23T23:56:03.867889+00:00",
       "error": ""
     },
     {
@@ -1403,7 +1413,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:10.355933+00:00",
+      "last_success": "2026-12-23T23:55:57.689653+00:00",
       "error": ""
     },
     {
@@ -1412,7 +1422,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:16.051125+00:00",
+      "last_success": "2026-12-23T23:56:03.546683+00:00",
       "error": ""
     },
     {
@@ -1421,7 +1431,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:15.587687+00:00",
+      "last_success": "2026-12-23T23:56:03.039519+00:00",
       "error": ""
     },
     {
@@ -1430,7 +1440,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:18.108301+00:00",
+      "last_success": "2026-12-23T23:56:04.965636+00:00",
       "error": ""
     },
     {
@@ -1439,7 +1449,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:17.952924+00:00",
+      "last_success": "2026-12-23T23:56:04.888084+00:00",
       "error": ""
     },
     {
@@ -1448,7 +1458,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:12.884226+00:00",
+      "last_success": "2026-12-23T23:55:59.786843+00:00",
       "error": ""
     },
     {
@@ -1457,7 +1467,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:22.428287+00:00",
+      "last_success": "2026-12-23T23:56:09.286574+00:00",
       "error": ""
     },
     {
@@ -1466,7 +1476,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:10.742288+00:00",
+      "last_success": "2026-12-23T23:55:57.884757+00:00",
       "error": ""
     },
     {
@@ -1475,7 +1485,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:18.575791+00:00",
+      "last_success": "2026-12-23T23:56:05.460817+00:00",
       "error": ""
     },
     {
@@ -1484,7 +1494,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:16.373707+00:00",
+      "last_success": "2026-12-23T23:56:03.867869+00:00",
       "error": ""
     },
     {
@@ -1493,7 +1503,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:15.064327+00:00",
+      "last_success": "2026-12-23T23:56:02.157525+00:00",
       "error": ""
     },
     {
@@ -1502,7 +1512,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:11.310000+00:00",
+      "last_success": "2026-12-23T23:55:58.304261+00:00",
       "error": ""
     },
     {
@@ -1511,7 +1521,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:25.807394+00:00",
+      "last_success": "2026-12-23T23:56:13.012626+00:00",
       "error": ""
     },
     {
@@ -1520,7 +1530,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:14.374361+00:00",
+      "last_success": "2026-12-23T23:56:01.502887+00:00",
       "error": ""
     },
     {
@@ -1529,7 +1539,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:11.752183+00:00",
+      "last_success": "2026-12-23T23:55:58.817837+00:00",
       "error": ""
     },
     {
@@ -1538,7 +1548,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:17.622633+00:00",
+      "last_success": "2026-12-23T23:56:04.628963+00:00",
       "error": ""
     },
     {
@@ -1547,7 +1557,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:10.542926+00:00",
+      "last_success": "2026-12-23T23:55:57.774545+00:00",
       "error": ""
     },
     {
@@ -1556,7 +1566,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:11.550670+00:00",
+      "last_success": "2026-12-23T23:55:58.664270+00:00",
       "error": ""
     },
     {
@@ -1565,7 +1575,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:14.654647+00:00",
+      "last_success": "2026-12-23T23:56:01.841020+00:00",
       "error": ""
     },
     {
@@ -1574,7 +1584,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:17.470880+00:00",
+      "last_success": "2026-12-23T23:56:04.508742+00:00",
       "error": ""
     },
     {
@@ -1583,7 +1593,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:16.372718+00:00",
+      "last_success": "2026-12-23T23:56:03.866983+00:00",
       "error": ""
     },
     {
@@ -1592,7 +1602,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:11.085306+00:00",
+      "last_success": "2026-12-23T23:55:58.181379+00:00",
       "error": ""
     },
     {
@@ -1601,7 +1611,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-23T20:25:15.315127+00:00",
+      "last_success": "2026-12-23T23:56:02.677046+00:00",
       "error": ""
     },
     {
@@ -1609,7 +1619,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 8,
+      "failures": 9,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -1618,7 +1628,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 3,
+      "failures": 4,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1627,7 +1637,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 3,
+      "failures": 4,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
