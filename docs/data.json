@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-22T20:39:35.983522+00:00",
+  "generated": "2026-12-23T00:07:22.870134+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-21T20:39:35.983522+00:00",
+  "window_start": "2026-12-22T00:07:22.870134+00:00",
   "stats": {
-    "events": 57,
+    "events": 64,
     "high": 0,
-    "sources_reporting": 14,
-    "categories": 6,
-    "records_inserted": 34,
-    "fetched": 360,
-    "sources_failed": 7,
+    "sources_reporting": 16,
+    "categories": 7,
+    "records_inserted": 75,
+    "fetched": 430,
+    "sources_failed": 5,
     "source_checks": 37
   },
   "top": [
@@ -80,18 +80,19 @@
       "coverage": []
     },
     {
-      "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
-      "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-21T23:00:00+00:00",
-      "summary": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds appeared first on EE Times .",
+      "title": "Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience",
+      "url": "https://arxiv.org/abs/2612.34310",
+      "source": "arXiv Systems and Control",
+      "category": "Energy Storage",
+      "published": "2026-12-22T05:00:00+00:00",
+      "summary": "arXiv:2612.34310v1 Announce Type: new \nAbstract: Residential buildings increasingly integrate photovoltaic generation, energy storage systems, battery electric vehicles, heat pumps, and flexible household appliances. Maximizing the utilization of variable and uncertain onsite photovoltaic generation while maintaining thermal comfort and minimizing operating costs becomes increasingly complex, given limited battery storage capacity and demand-side flexibility. The need to ensure vehicle mobility readiness and household energy resilience during extreme-weather-induced power outages makes this coordination even more challenging. To address these challenges, this study proposes an event-driven home energy management (HEM) strategy using multi-advisor learning-based control (MALC) to reduce operating costs and enhance energy resilience. Six operating events are defined to characterize major supply-side disturbances and demand-side service requirements, providing the basis for the HEM proble",
       "score": 10,
       "priority": "Worth watching",
       "interests": [
-        "Semiconductors"
+        "Renewable Energy",
+        "Energy Storage"
       ],
-      "event_id": "4dc8ce217337",
+      "event_id": "25b35ed289d7",
       "coverage": []
     },
     {
@@ -179,7 +180,7 @@
   "categories": [
     {
       "name": "Power Systems",
-      "count": 9,
+      "count": 11,
       "high": 0,
       "top": [
         {
@@ -311,16 +312,19 @@
           "coverage": []
         },
         {
-          "title": "The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs",
-          "url": "https://www.powermag.com/the-power-interview-newcleo-ceo-discusses-design-deployment-of-smrs/",
-          "source": "POWER Magazine",
+          "title": "Barrier Control for Current and Frequency Limitation of Grid-Following Inverters under Grid Disturbances",
+          "url": "https://arxiv.org/abs/2612.32932",
+          "source": "arXiv Systems and Control",
           "category": "Power Systems",
-          "published": "2026-12-21T22:15:47+00:00",
-          "summary": "Recent innovations in the nuclear power sector have increasingly focused on small modular reactors (SMRs). Like conventional nuclear plants, SMRs generate heat from nuclear fission to produce electricity, industrial steam, or district heat. There are many types of SMRs, including light-water reactors, which are scaled-down versions of traditional pressurized or boiling water reactors. These units […] The post The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs appeared first on POWER Magazine .",
-          "score": 6,
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.32932v1 Announce Type: new \nAbstract: This paper presents a barrier control design for grid-following inverters with unknown local bus dynamics. Specifically, the proposed control scheme utilizes reciprocal barrier functions to introduce frequency and current state constraints, thus providing safety against current surges and loss of synchronization during abnormal operating conditions. In order to broaden the range of applications, the proposed analysis utilizes Caratheodory-type arguments to allow for instances where the PCC voltage is not differentiable, e.g., during abrupt voltage sags or phase jumps. It is analytically proven that the proposed control scheme guarantees boundedness of the closed-loop frequency/current trajectories, and the respective dynamics are practically input-to-state stable, w.r.t. the exogenous signals. The established theoretical results are demonstrated in simulation scenarios involving grid faults, where the robustness of the proposed control s",
+          "score": 7,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "e6a87ab2ac06",
+          "interests": [
+            "Power Systems",
+            "Power Electronics"
+          ],
+          "event_id": "b81f83374c66",
           "coverage": []
         },
         {
@@ -363,13 +367,44 @@
           "interests": [],
           "event_id": "faf1e5e5a0ae",
           "coverage": []
+        },
+        {
+          "title": "ISL-OR-Agent: Autonomous Optimization Modeling for Traffic Engineering in LEO Satellite Networks",
+          "url": "https://arxiv.org/abs/2612.34426",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.34426v1 Announce Type: new \nAbstract: Low Earth orbit satellite networks such as Starlink can relay traffic across satellites to multiple ground gateways, helping sustain broadband service during congestion or outages. Meeting bandwidth and delay guarantees in these networks requires coordinating flow admission, gateway selection, and per-path rates. Most satellite traffic engineering methods assume a predefined formulation, leaving operators to translate new service rules into optimization constraints and solver code. We propose ISL-OR-Agent, a framework that automates mathematical modeling and solving for multi-gateway satellite traffic engineering. A large language model (LLM) agent maps service rules to constraints and uses executable rule checks to refine the model and solver code, yielding a reusable program that produces independently verifiable allocations. In simulations of 256- and 512-satellite networks based on Starlink orbital data, ISL-OR-Agent achieves the hig",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "f10beb757262",
+          "coverage": []
+        },
+        {
+          "title": "Closely Spaced Pole-Induced Oscillations in Renewable Energy-Integrated Power Systems",
+          "url": "https://arxiv.org/abs/2612.32952",
+          "source": "arXiv Systems and Control",
+          "category": "Power Systems",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.32952v1 Announce Type: new \nAbstract: Oscillations pose a persistent and critical challenge to power systems. Over the past three decades, the large-scale integration of renewables has given rise to sustained oscillations excited by small perturbations, posing a serious threat to power system security. Existing theories still lack a clear mechanistic account of this behavior. Here we show that, under persistent random disturbances, oscillation risk is dominated by the location of the pole associated with the oscillatory mode of interest relative to all other poles and zeros in the complex plane, rather than by its absolute location alone. We elucidate the underlying mechanism and characterize the key features of closely spaced pole-induced oscillations. Our findings overcome fundamental limitations of the stability-centered paradigm that has dominated the field for a century and provide a theoretical foundation for assessing oscillation risk in power systems amid the energy ",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "5a3b7a159bc9",
+          "coverage": []
         }
       ],
-      "narrative": "9 distinct power systems developments appeared in this time window. Highest-ranked topics: Transmission spending to blame for 20% of retail electricity price rise: LBNL; 70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid; Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: Transmission spending to blame for 20% of retail electricity price rise: LBNL; 70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid; Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 25,
+      "count": 26,
       "high": 0,
       "top": [
         {
@@ -724,6 +759,21 @@
           "coverage": []
         },
         {
+          "title": "SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory",
+          "url": "https://www.solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory",
+          "source": "Solar Power World",
+          "category": "Renewable Energy",
+          "published": "2026-12-22T21:55:26+00:00",
+          "summary": "SEG Solar, a Houston-based vertically integrated solar manufacturer, this week announced its fourth U.S. module factory — Tomball #3 — which is its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) modules at SEG’s Tomball Industrial Campus in the Greater Houston area of Texas. The $350 million investment for… The post SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory appeared first on Solar Power World .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "d4119afd402a",
+          "coverage": []
+        },
+        {
           "title": "A new day for the energy transition",
           "url": "https://www.pv-tech.org/a-new-day-for-the-energy-transition/",
           "source": "PV Tech",
@@ -817,13 +867,29 @@
           "coverage": []
         }
       ],
-      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Scottish government approves solar co-location in Fife, three standalone BESS; Ecoer unveils R32 residential heat pumps with COP of up to 3.3; Global database tracks nearly 5,000 battery storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "26 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Scottish government approves solar co-location in Fife, three standalone BESS; Ecoer unveils R32 residential heat pumps with COP of up to 3.3; Global database tracks nearly 5,000 battery storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 6,
+      "count": 9,
       "high": 0,
       "top": [
+        {
+          "title": "Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience",
+          "url": "https://arxiv.org/abs/2612.34310",
+          "source": "arXiv Systems and Control",
+          "category": "Energy Storage",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.34310v1 Announce Type: new \nAbstract: Residential buildings increasingly integrate photovoltaic generation, energy storage systems, battery electric vehicles, heat pumps, and flexible household appliances. Maximizing the utilization of variable and uncertain onsite photovoltaic generation while maintaining thermal comfort and minimizing operating costs becomes increasingly complex, given limited battery storage capacity and demand-side flexibility. The need to ensure vehicle mobility readiness and household energy resilience during extreme-weather-induced power outages makes this coordination even more challenging. To address these challenges, this study proposes an event-driven home energy management (HEM) strategy using multi-advisor learning-based control (MALC) to reduce operating costs and enhance energy resilience. Six operating events are defined to characterize major supply-side disturbances and demand-side service requirements, providing the basis for the HEM proble",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "25b35ed289d7",
+          "coverage": []
+        },
         {
           "title": "Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states",
           "url": "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states",
@@ -853,26 +919,27 @@
             "Energy Storage"
           ],
           "event_id": "17d52b07fa99",
-          "coverage": []
-        },
-        {
-          "title": "CATL sues Pentagon over ‘Chinese military company’ designation",
-          "url": "https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-22T04:23:18+00:00",
-          "summary": "Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD).",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "21a2517d9f38",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience",
+          "url": "https://arxiv.org/abs/2612.34310",
+          "source": "arXiv Systems and Control",
+          "category": "Energy Storage",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.34310v1 Announce Type: new \nAbstract: Residential buildings increasingly integrate photovoltaic generation, energy storage systems, battery electric vehicles, heat pumps, and flexible household appliances. Maximizing the utilization of variable and uncertain onsite photovoltaic generation while maintaining thermal comfort and minimizing operating costs becomes increasingly complex, given limited battery storage capacity and demand-side flexibility. The need to ensure vehicle mobility readiness and household energy resilience during extreme-weather-induced power outages makes this coordination even more challenging. To address these challenges, this study proposes an event-driven home energy management (HEM) strategy using multi-advisor learning-based control (MALC) to reduce operating costs and enhance energy resilience. Six operating events are defined to characterize major supply-side disturbances and demand-side service requirements, providing the basis for the HEM proble",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "25b35ed289d7",
+          "coverage": []
+        },
+        {
           "title": "Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states",
           "url": "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states",
           "source": "Energy Storage News",
@@ -901,6 +968,22 @@
             "Energy Storage"
           ],
           "event_id": "17d52b07fa99",
+          "coverage": []
+        },
+        {
+          "title": "Calibrating Market-Operator Look-Ahead Prices for Battery Scheduling",
+          "url": "https://arxiv.org/abs/2612.34466",
+          "source": "arXiv Systems and Control",
+          "category": "Energy Storage",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.34466v1 Announce Type: new \nAbstract: Market operators publish look-ahead price projections that battery operators can use at no cost, but the projections are point outputs of deterministic market-clearing runs, and in Australia's National Electricity Market (NEM) large positive projections overstate settled prices, increasingly with lead time. This paper calibrates the five-minute (P5MIN) and pre-dispatch (PD) projections with isotonic distributional regression (IDR), using only data published before each decision, and schedules a battery on the calibrated mean path or on calibrated scenarios with a common rolling controller. On 1004 held-out days in five NEM regions, IDR significantly lowered the continuous ranked probability score in all 13 contrasts with competing baselines, by 9.1% for P5MIN and 25.0% for PD against the strongest. For a two-hour battery, the IDR mean path came within 2.55 AUD/MW/day of a non-anticipative multistage benchmark, earned more than two-stage ",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "3ae51776dd6d",
           "coverage": []
         },
         {
@@ -950,6 +1033,21 @@
           "coverage": []
         },
         {
+          "title": "Joint CLR-ESR Dispatch of a Co-Located Data Center and Battery Storage System in Electric Reliability Council of Texas",
+          "url": "https://arxiv.org/abs/2612.32421",
+          "source": "arXiv Systems and Control",
+          "category": "Energy Storage",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.32421v1 Announce Type: new \nAbstract: We formulate a mixed-integer linear program (MILP) for joint day-ahead dispatch of a hyperscale data center (DC) co-located with a battery energy storage system (BESS) in the Electric Reliability Council of Texas (ERCOT) market, jointly registered as a Controllable Load Resource (CLR) and Energy Storage Resource (ESR). The formulation encodes the post-RTC+B (Real-Time Co-optimization plus Batteries) state-of-charge (SOC) duration stacking constraint, requiring the battery to hold enough energy in reserve to honor every committed ancillary service (AS) product under simultaneous worst-case deployment. We validate on real ERCOT day-ahead market (DAM) data spanning 364 pre-RTC+B and 226 post-RTC+B days. Two findings dominate. First, SOC duration stacking produces a spontaneous BESS-CLR product specialization: the battery concentrates on short-duration products while the data center carries Non-Spinning Reserve, which the battery can offer o",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "b42ccf953b1f",
+          "coverage": []
+        },
+        {
           "title": "Energy-Storage.news most-read news stories of 2026",
           "url": "https://www.energy-storage.news/energy-storage-news-most-read-news-stories-of-2026",
           "source": "Energy Storage News",
@@ -963,7 +1061,81 @@
           "coverage": []
         }
       ],
-      "narrative": "6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states; BESS is ‘a success story being failed by GB market design’; CATL sues Pentagon over ‘Chinese military company’ designation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience; Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states; BESS is ‘a success story being failed by GB market design’. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Control and Automation",
+      "count": 2,
+      "high": 0,
+      "top": [
+        {
+          "title": "Nonlinear model predictive control of wave energy converters based on a novel inverted StableFormer network",
+          "url": "https://arxiv.org/abs/2612.31403",
+          "source": "arXiv Systems and Control",
+          "category": "Control and Automation",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.31403v1 Announce Type: new \nAbstract: Accurate and reliable wave excitation moment predictions provide critical information essential for improving energy harvesting and efficiency in wave energy converters (WECs). This study presents a novel transformer-based architecture, StableFormer, designed to generate stable and accurate wave excitation moment predictions that provide reliable insights for nonlinear control operations of floating WECs. First, a novel ensemble transformer network approach is proposed to implement accurate and stable wave excitation moment prediction. Second, to serve for the nonlinear control in the base forecasts, a full-scale comprehensive framework is presented. Third, a practical short-term forecasting performance is thoroughly evaluated, along with its impact on the control system. In addition, the long-term forecasting performance, which explores the upper performance limits of nonlinear wave energy converters, is employed to highlight the advant",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Control and Automation",
+            "Power Electronics"
+          ],
+          "event_id": "12fe4f9f2d52",
+          "coverage": []
+        },
+        {
+          "title": "Posterior-Rooted Scenario Generation for HMDP-MPC Decision-Making under Latent-Agent Uncertainty",
+          "url": "https://arxiv.org/abs/2612.31697",
+          "source": "arXiv Systems and Control",
+          "category": "Control and Automation",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.31697v1 Announce Type: new \nAbstract: Safe decision-making under uncertain agent behaviour requires an ego agent to account for surrounding agents with latent behavioural modes and diverse future evolutions. This paper proposes a decision-making framework that integrates a hybrid Markov decision process with model predictive control, and preserves uncertainty over current surrounding agent modes by treating posterior-supported behavioural hypotheses as distinct roots for scenario generation. Recursive Bayesian inference maintains posterior mode probabilities and mode-conditioned Gaussian state estimates, which provide the initial conditions for scenario generation. Unlike approaches that commit to a single mode or collapse multiple hypotheses into a mixed prediction, the proposed framework propagates these roots into plausible future behavioural and motion evolutions and reduces them to a compact scenario set for chance-constrained ego agent decision-making. The framework is",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "6f1faaa4c043",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Nonlinear model predictive control of wave energy converters based on a novel inverted StableFormer network",
+          "url": "https://arxiv.org/abs/2612.31403",
+          "source": "arXiv Systems and Control",
+          "category": "Control and Automation",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.31403v1 Announce Type: new \nAbstract: Accurate and reliable wave excitation moment predictions provide critical information essential for improving energy harvesting and efficiency in wave energy converters (WECs). This study presents a novel transformer-based architecture, StableFormer, designed to generate stable and accurate wave excitation moment predictions that provide reliable insights for nonlinear control operations of floating WECs. First, a novel ensemble transformer network approach is proposed to implement accurate and stable wave excitation moment prediction. Second, to serve for the nonlinear control in the base forecasts, a full-scale comprehensive framework is presented. Third, a practical short-term forecasting performance is thoroughly evaluated, along with its impact on the control system. In addition, the long-term forecasting performance, which explores the upper performance limits of nonlinear wave energy converters, is employed to highlight the advant",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Control and Automation",
+            "Power Electronics"
+          ],
+          "event_id": "12fe4f9f2d52",
+          "coverage": []
+        },
+        {
+          "title": "Posterior-Rooted Scenario Generation for HMDP-MPC Decision-Making under Latent-Agent Uncertainty",
+          "url": "https://arxiv.org/abs/2612.31697",
+          "source": "arXiv Systems and Control",
+          "category": "Control and Automation",
+          "published": "2026-12-22T05:00:00+00:00",
+          "summary": "arXiv:2612.31697v1 Announce Type: new \nAbstract: Safe decision-making under uncertain agent behaviour requires an ego agent to account for surrounding agents with latent behavioural modes and diverse future evolutions. This paper proposes a decision-making framework that integrates a hybrid Markov decision process with model predictive control, and preserves uncertainty over current surrounding agent modes by treating posterior-supported behavioural hypotheses as distinct roots for scenario generation. Recursive Bayesian inference maintains posterior mode probabilities and mode-conditioned Gaussian state estimates, which provide the initial conditions for scenario generation. Unlike approaches that commit to a single mode or collapse multiple hypotheses into a mixed prediction, the proposed framework propagates these roots into plausible future behavioural and motion evolutions and reduces them to a compact scenario set for chance-constrained ego agent decision-making. The framework is",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "6f1faaa4c043",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Nonlinear model predictive control of wave energy converters based on a novel inverted StableFormer network; Posterior-Rooted Scenario Generation for HMDP-MPC Decision-Making under Latent-Agent Uncertainty. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1039,24 +1211,9 @@
     },
     {
       "name": "Electronics",
-      "count": 8,
+      "count": 7,
       "high": 0,
       "top": [
-        {
-          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
-          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-21T23:00:00+00:00",
-          "summary": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds appeared first on EE Times .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "4dc8ce217337",
-          "coverage": []
-        },
         {
           "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
           "url": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection",
@@ -1088,24 +1245,22 @@
           ],
           "event_id": "b68846594e50",
           "coverage": []
+        },
+        {
+          "title": "Solving Supply Chain Challenges",
+          "url": "https://www.eetimes.com/solving-supply-chain-challenges",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-22T19:52:24+00:00",
+          "summary": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "ed02aedf3e1e",
+          "coverage": []
         }
       ],
       "items": [
-        {
-          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
-          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-21T23:00:00+00:00",
-          "summary": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds appeared first on EE Times .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "4dc8ce217337",
-          "coverage": []
-        },
         {
           "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
           "url": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection",
@@ -1204,7 +1359,7 @@
           "coverage": []
         }
       ],
-      "narrative": "8 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; Vicfuse at electronica 2026: Powering the Future of Circuit Protection; Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct electronics developments appeared in this time window. Highest-ranked topics: Vicfuse at electronica 2026: Powering the Future of Circuit Protection; Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure; Solving Supply Chain Challenges. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1374,7 +1529,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:43.871193+00:00",
+      "last_success": "2026-12-23T00:07:28.528056+00:00",
       "error": ""
     },
     {
@@ -1383,7 +1538,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:56.782652+00:00",
+      "last_success": "2026-12-23T00:07:43.583620+00:00",
       "error": ""
     },
     {
@@ -1392,7 +1547,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:39.918680+00:00",
+      "last_success": "2026-12-23T00:07:25.347691+00:00",
       "error": ""
     },
     {
@@ -1401,7 +1556,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:39.650648+00:00",
+      "last_success": "2026-12-23T00:07:25.154407+00:00",
       "error": ""
     },
     {
@@ -1410,7 +1565,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:38.920447+00:00",
+      "last_success": "2026-12-23T00:07:24.725410+00:00",
       "error": ""
     },
     {
@@ -1419,7 +1574,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:38.619300+00:00",
+      "last_success": "2026-12-23T00:07:24.558283+00:00",
       "error": ""
     },
     {
@@ -1428,7 +1583,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:43.131472+00:00",
+      "last_success": "2026-12-23T00:07:28.290102+00:00",
       "error": ""
     },
     {
@@ -1437,7 +1592,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:36.540424+00:00",
+      "last_success": "2026-12-23T00:07:23.154774+00:00",
       "error": ""
     },
     {
@@ -1446,7 +1601,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:42.849058+00:00",
+      "last_success": "2026-12-23T00:07:28.012802+00:00",
       "error": ""
     },
     {
@@ -1455,7 +1610,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:42.350066+00:00",
+      "last_success": "2026-12-23T00:07:27.639759+00:00",
       "error": ""
     },
     {
@@ -1464,7 +1619,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:46.187628+00:00",
+      "last_success": "2026-12-23T00:07:29.395567+00:00",
       "error": ""
     },
     {
@@ -1473,7 +1628,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:46.021473+00:00",
+      "last_success": "2026-12-23T00:07:29.321276+00:00",
       "error": ""
     },
     {
@@ -1482,7 +1637,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:39.389667+00:00",
+      "last_success": "2026-12-23T00:07:24.988402+00:00",
       "error": ""
     },
     {
@@ -1491,7 +1646,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:50.002640+00:00",
+      "last_success": "2026-12-23T00:07:34.651604+00:00",
       "error": ""
     },
     {
@@ -1500,7 +1655,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:36.952727+00:00",
+      "last_success": "2026-12-23T00:07:23.318285+00:00",
       "error": ""
     },
     {
@@ -1509,7 +1664,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:46.622002+00:00",
+      "last_success": "2026-12-23T00:07:30.925144+00:00",
       "error": ""
     },
     {
@@ -1518,7 +1673,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:43.131439+00:00",
+      "last_success": "2026-12-23T00:07:28.290082+00:00",
       "error": ""
     },
     {
@@ -1527,7 +1682,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:41.681133+00:00",
+      "last_success": "2026-12-23T00:07:27.150409+00:00",
       "error": ""
     },
     {
@@ -1536,7 +1691,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:37.520093+00:00",
+      "last_success": "2026-12-23T00:07:23.789806+00:00",
       "error": ""
     },
     {
@@ -1545,7 +1700,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:53.395751+00:00",
+      "last_success": "2026-12-23T00:07:39.979260+00:00",
       "error": ""
     },
     {
@@ -1554,7 +1709,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:40.920281+00:00",
+      "last_success": "2026-12-23T00:07:26.602679+00:00",
       "error": ""
     },
     {
@@ -1563,7 +1718,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:38.040331+00:00",
+      "last_success": "2026-12-23T00:07:24.359521+00:00",
       "error": ""
     },
     {
@@ -1572,7 +1727,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:45.669168+00:00",
+      "last_success": "2026-12-23T00:07:29.051689+00:00",
       "error": ""
     },
     {
@@ -1581,7 +1736,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:36.694509+00:00",
+      "last_success": "2026-12-23T00:07:23.229059+00:00",
       "error": ""
     },
     {
@@ -1590,7 +1745,25 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:37.769657+00:00",
+      "last_success": "2026-12-23T00:07:24.260941+00:00",
+      "error": ""
+    },
+    {
+      "source": "arXiv Signal Processing",
+      "kind": "feed",
+      "status": "ok",
+      "count": 35,
+      "failures": 0,
+      "last_success": "2026-12-23T00:07:28.441435+00:00",
+      "error": ""
+    },
+    {
+      "source": "arXiv Systems and Control",
+      "kind": "feed",
+      "status": "ok",
+      "count": 35,
+      "failures": 0,
+      "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": ""
     },
     {
@@ -1599,7 +1772,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:41.336947+00:00",
+      "last_success": "2026-12-23T00:07:26.911826+00:00",
       "error": ""
     },
     {
@@ -1608,7 +1781,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:45.491651+00:00",
+      "last_success": "2026-12-23T00:07:28.965193+00:00",
       "error": ""
     },
     {
@@ -1617,7 +1790,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:43.130217+00:00",
+      "last_success": "2026-12-23T00:07:28.289315+00:00",
       "error": ""
     },
     {
@@ -1626,7 +1799,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:37.323742+00:00",
+      "last_success": "2026-12-23T00:07:23.740071+00:00",
       "error": ""
     },
     {
@@ -1635,35 +1808,17 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-22T20:39:41.976924+00:00",
+      "last_success": "2026-12-23T00:07:27.380071+00:00",
       "error": ""
-    },
-    {
-      "source": "arXiv Signal Processing",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 33,
-      "last_success": "2026-12-15T00:23:42.744392+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SP"
     },
     {
       "source": "Control Engineering",
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 4,
+      "failures": 5,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
-    },
-    {
-      "source": "arXiv Systems and Control",
-      "kind": "feed",
-      "status": "error",
-      "count": 0,
-      "failures": 3,
-      "last_success": "2026-12-22T01:56:53.538611+00:00",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/eess.SY"
     },
     {
       "source": "AGBI",
@@ -1702,44 +1857,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Energy Storage (2), Semiconductors (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "stories": [
       {
-        "title": "High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency",
-        "url": "https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency",
-        "source": "Power Electronics News",
-        "category": "Power Electronics",
-        "published": "2026-12-21T15:17:44+00:00"
+        "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
+        "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599",
+        "source": "Utility Dive",
+        "category": "Power Systems",
+        "published": "2026-12-22T17:51:27+00:00"
       },
       {
-        "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
-        "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds",
-        "source": "EE Times",
-        "category": "Electronics",
-        "published": "2026-12-21T23:00:00+00:00"
+        "title": "Scottish government approves solar co-location in Fife, three standalone BESS",
+        "url": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-22T13:09:49+00:00"
       },
       {
-        "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
-        "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit",
-        "source": "Semiconductor Engineering",
-        "category": "Semiconductors",
-        "published": "2026-12-21T18:37:33+00:00"
+        "title": "70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid",
+        "url": "https://www.powermag.com/70-mw-300-mwh-zeta-battery-storage-completed-for-peak-demand-service-to-california-grid/",
+        "source": "POWER Magazine",
+        "category": "Power Systems",
+        "published": "2026-12-22T17:06:01+00:00"
       },
       {
-        "title": "Infineon Launches 100 V CoolGaN G5 Transistors",
-        "url": "https://www.powerelectronicsnews.com/infineon-launches-100-v-coolgan-g5-transistors",
-        "source": "Power Electronics News",
-        "category": "Power Electronics",
-        "published": "2026-12-21T13:45:13+00:00"
+        "title": "Ecoer unveils R32 residential heat pumps with COP of up to 3.3",
+        "url": "https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-22T08:08:07+00:00"
       },
       {
-        "title": "Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid",
-        "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid",
-        "source": "Energy Storage News",
+        "title": "Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience",
+        "url": "https://arxiv.org/abs/2612.34310",
+        "source": "arXiv Systems and Control",
         "category": "Energy Storage",
-        "published": "2026-12-21T13:05:55+00:00"
+        "published": "2026-12-22T05:00:00+00:00"
       }
     ]
   }

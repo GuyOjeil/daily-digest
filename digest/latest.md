@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-22T20:39:35.983522+00:00  
+**Generated:** 2026-12-23T00:07:22.870134+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 57 · **High-signal candidates:** 0 · **Sources reporting:** 14
+**Distinct events:** 64 · **High-signal candidates:** 0 · **Sources reporting:** 16
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Power Systems (2), Energy Storage (2), Semiconductors (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -34,11 +34,12 @@ Construction is finished months ahead of schedule on a solar and battery storage
 
 The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can operate in heating mode at temperatures as low as −20 C. The post
 
-### [U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds](https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds)
+### [Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience](https://arxiv.org/abs/2612.34310)
 
-**Electronics · Worth watching · Score 10 · EE Times**
+**Energy Storage · Worth watching · Score 10 · arXiv Systems and Control**
 
-Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Pus
+arXiv:2612.34310v1 Announce Type: new 
+Abstract: Residential buildings increasingly integrate photovoltaic generation, energy storage systems, battery electric vehicles, heat pumps, and flexible household appliances. Maximizing the utilization of variable and uncertain onsite photovoltaic generation
 
 ### [Global database tracks nearly 5,000 battery storage projects](https://www.pv-magazine.com/2026/12/22/global-database-tracks-nearly-5000-battery-storage-projects)
 
@@ -70,9 +71,9 @@ A battery project can have a transformer quote and still miss its delivery windo
 
 Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. The post 2026 In Review: Faster Design, Harder To Trust appeared first on Semiconductor Engineering .
 
-## Power Systems — 9 distinct findings, 0 high-signal
+## Power Systems — 11 distinct findings, 0 high-signal
 
-9 distinct power systems developments appeared in this time window. Highest-ranked topics: Transmission spending to blame for 20% of retail electricity price rise: LBNL; 70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid; Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct power systems developments appeared in this time window. Highest-ranked topics: Transmission spending to blame for 20% of retail electricity price rise: LBNL; 70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid; Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Transmission spending to blame for 20% of retail electricity price rise: LBNL](https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599)
 
@@ -92,9 +93,9 @@ Construction is finished months ahead of schedule on a solar and battery storage
 
 The southeastern Virginia project will help Dominion meet its goal of procuring 4.5 GW of battery storage by 2039.
 
-## Renewable Energy — 25 distinct findings, 0 high-signal
+## Renewable Energy — 26 distinct findings, 0 high-signal
 
-25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Scottish government approves solar co-location in Fife, three standalone BESS; Ecoer unveils R32 residential heat pumps with COP of up to 3.3; Global database tracks nearly 5,000 battery storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+26 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Scottish government approves solar co-location in Fife, three standalone BESS; Ecoer unveils R32 residential heat pumps with COP of up to 3.3; Global database tracks nearly 5,000 battery storage projects. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Scottish government approves solar co-location in Fife, three standalone BESS](https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess)
 
@@ -114,9 +115,16 @@ The US heating specialist has unveiled two series of inverter-driven air-source 
 
 Blackridge Research’s Battery Storage Projects platform tracks 4,927 grid-scale battery storage projects across 60 countries, covering technical specifications, investment, developers and project development status. The post Global database tracks nearly 5,000 battery storage projects appeared first
 
-## Energy Storage — 6 distinct findings, 0 high-signal
+## Energy Storage — 9 distinct findings, 0 high-signal
 
-6 distinct energy storage developments appeared in this time window. Highest-ranked topics: Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states; BESS is ‘a success story being failed by GB market design’; CATL sues Pentagon over ‘Chinese military company’ designation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct energy storage developments appeared in this time window. Highest-ranked topics: Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience; Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states; BESS is ‘a success story being failed by GB market design’. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience](https://arxiv.org/abs/2612.34310)
+
+**Energy Storage · Worth watching · Score 10 · arXiv Systems and Control**
+
+arXiv:2612.34310v1 Announce Type: new 
+Abstract: Residential buildings increasingly integrate photovoltaic generation, energy storage systems, battery electric vehicles, heat pumps, and flexible household appliances. Maximizing the utilization of variable and uncertain onsite photovoltaic generation
 
 ### [Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states](https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states)
 
@@ -130,11 +138,23 @@ The Public Utility Commission of Texas (PUCT) has decided to allow utility Xcel 
 
 The UK government is not adequately modernising the energy system and thus risks failing the ‘success story’ that BESS has been to-date.
 
-### [CATL sues Pentagon over ‘Chinese military company’ designation](https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation)
+## Control and Automation — 2 distinct findings, 0 high-signal
 
-**Energy Storage · Other developments · Score 7 · Energy Storage News**
+2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Nonlinear model predictive control of wave energy converters based on a novel inverted StableFormer network; Posterior-Rooted Scenario Generation for HMDP-MPC Decision-Making under Latent-Agent Uncertainty. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD).
+### [Nonlinear model predictive control of wave energy converters based on a novel inverted StableFormer network](https://arxiv.org/abs/2612.31403)
+
+**Control and Automation · Other developments · Score 8 · arXiv Systems and Control**
+
+arXiv:2612.31403v1 Announce Type: new 
+Abstract: Accurate and reliable wave excitation moment predictions provide critical information essential for improving energy harvesting and efficiency in wave energy converters (WECs). This study presents a novel transformer-based architecture, StableFormer, 
+
+### [Posterior-Rooted Scenario Generation for HMDP-MPC Decision-Making under Latent-Agent Uncertainty](https://arxiv.org/abs/2612.31697)
+
+**Control and Automation · Other developments · Score 5 · arXiv Systems and Control**
+
+arXiv:2612.31697v1 Announce Type: new 
+Abstract: Safe decision-making under uncertain agent behaviour requires an ego agent to account for surrounding agents with latent behavioural modes and diverse future evolutions. This paper proposes a decision-making framework that integrates a hybrid Markov d
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
@@ -152,15 +172,9 @@ Micron and Wolfspeed plan 300 mm SiC development, GaN collaboration and advanced
 
 Increasing GPU power consumption is making traditional 48-V power distribution difficult to sustain in high-density AI data centers. At 600 kW, distributing power at a... The post STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers appeared first on Power Electronics News .
 
-## Electronics — 8 distinct findings, 0 high-signal
+## Electronics — 7 distinct findings, 0 high-signal
 
-8 distinct electronics developments appeared in this time window. Highest-ranked topics: U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds; Vicfuse at electronica 2026: Powering the Future of Circuit Protection; Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds](https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds)
-
-**Electronics · Worth watching · Score 10 · EE Times**
-
-Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Pus
+7 distinct electronics developments appeared in this time window. Highest-ranked topics: Vicfuse at electronica 2026: Powering the Future of Circuit Protection; Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure; Solving Supply Chain Challenges. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Vicfuse at electronica 2026: Powering the Future of Circuit Protection](https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection)
 
@@ -173,6 +187,12 @@ Explore Vicfuse’s certified circuit protection solutions for reliable, low-pow
 **Electronics · Other developments · Score 7 · EE Times**
 
 Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times .
+
+### [Solving Supply Chain Challenges](https://www.eetimes.com/solving-supply-chain-challenges)
+
+**Electronics · Other developments · Score 5 · EE Times**
+
+Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times .
 
 ## Semiconductors — 7 distinct findings, 0 high-signal
 
