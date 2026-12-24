@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-24T13:11:17.330535+00:00",
+  "generated": "2026-12-24T20:26:41.979165+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-23T13:11:17.330535+00:00",
+  "window_start": "2026-12-23T20:26:41.979165+00:00",
   "stats": {
-    "events": 50,
+    "events": 32,
     "high": 0,
-    "sources_reporting": 17,
-    "categories": 7,
-    "records_inserted": 6,
+    "sources_reporting": 12,
+    "categories": 5,
+    "records_inserted": 18,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -63,39 +63,6 @@
       "coverage": []
     },
     {
-      "title": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
-      "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
-      "source": "CleanTechnica",
-      "category": "Renewable Energy",
-      "published": "2026-12-23T18:46:58+00:00",
-      "summary": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials with the @National Physical Laboratory (NPL), @University of   ... [continued] The post Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record! appeared first on CleanTechnica .",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Research"
-      ],
-      "event_id": "308c59244187",
-      "coverage": []
-    },
-    {
-      "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
-      "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-23T15:05:00+00:00",
-      "summary": "Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision to qualify for transitional protection. The post Germany finalizes grid tariff reform, keeps battery storage deadline appeared first on pv magazine Global .",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "da881f109b43",
-      "coverage": []
-    },
-    {
       "title": "Avalon revives 130 MW green hydrogen project in Spain",
       "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain",
       "source": "pv magazine",
@@ -128,19 +95,64 @@
       "coverage": []
     },
     {
-      "title": "Solar Spotlight: ESS large-scale fire testing The PowerTitan 3.0 large-scale fire test, and what it means for risk and bankability",
-      "url": "https://www.solarpowerworldonline.com/2026/12/solar-spotlight-ess-large-scale-fire-testing",
-      "source": "Solar Power World",
-      "category": "Renewable Energy",
-      "published": "2026-12-23T20:16:13+00:00",
-      "summary": "What happens when a battery storage system is pushed to its absolute limit? Sungrow recently put its PowerTitan 3.0 system through a worst-case fire test, reaching temperatures of 2,300°F without spreading to neighboring units. In this episode of Solar Spotlight, Bryce Laber, manager of energy storage system (ESS) product engineering at Sungrow North America, joins… The post Solar Spotlight: ESS large-scale fire testing <br><span style='color:#404040;font-weight:600;font-size:15px;'>The PowerTitan 3.0 large-scale fire test, and what it means for risk and bankability<\/span> appeared first on Solar Power World .",
+      "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+      "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-24T16:02:09+00:00",
+      "summary": "The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power system. The proposal covers a broad range of equipment, from substation transformers, generation equipment, and protective relays to grid-connected inverters, battery energy storage systems, […] The post DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System appeared first on POWER Magazine .",
       "score": 9,
       "priority": "Other developments",
       "interests": [
-        "Renewable Energy",
-        "Energy Storage"
+        "Power Systems",
+        "Power Electronics"
       ],
-      "event_id": "72cc09f60011",
+      "event_id": "a2e4c7ec5f6e",
+      "coverage": []
+    },
+    {
+      "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+      "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777",
+      "source": "Utility Dive",
+      "category": "Power Systems",
+      "published": "2026-12-24T14:52:44+00:00",
+      "summary": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems"
+      ],
+      "event_id": "2d2a04603312",
+      "coverage": []
+    },
+    {
+      "title": "Why hail risk matters for solar projects worldwide",
+      "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-24T14:09:41+00:00",
+      "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "74ec4ea77910",
+      "coverage": []
+    },
+    {
+      "title": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics",
+      "url": "https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/",
+      "source": "PV Tech",
+      "category": "Renewable Energy",
+      "published": "2026-12-24T14:00:00+00:00",
+      "summary": "2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "64e9fb416cde",
       "coverage": []
     },
     {
@@ -157,184 +169,138 @@
       ],
       "event_id": "84448eb60ab0",
       "coverage": []
-    },
-    {
-      "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
-      "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics",
-      "source": "Energy Storage News",
-      "category": "Energy Storage",
-      "published": "2026-12-24T07:09:39+00:00",
-      "summary": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Energy Storage"
-      ],
-      "event_id": "dfe5ef8bdd85",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 7,
+      "count": 5,
       "high": 0,
       "top": [
         {
-          "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
-          "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730",
+          "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+          "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-24T16:02:09+00:00",
+          "summary": "The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power system. The proposal covers a broad range of equipment, from substation transformers, generation equipment, and protective relays to grid-connected inverters, battery energy storage systems, […] The post DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Power Electronics"
+          ],
+          "event_id": "a2e4c7ec5f6e",
+          "coverage": []
+        },
+        {
+          "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+          "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777",
           "source": "Utility Dive",
           "category": "Power Systems",
-          "published": "2026-12-23T16:01:45+00:00",
-          "summary": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
-          "score": 7,
+          "published": "2026-12-24T14:52:44+00:00",
+          "summary": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+          "score": 9,
           "priority": "Other developments",
           "interests": [
             "Power Systems"
           ],
-          "event_id": "246987e5fc42",
+          "event_id": "2d2a04603312",
           "coverage": []
         },
         {
-          "title": "Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages",
-          "url": "https://arxiv.org/abs/2612.39377v1",
-          "source": "arXiv Search: Renewables and Storage",
-          "category": "Power Systems",
-          "published": "2026-12-23T15:46:33+00:00",
-          "summary": "Prolonged outages in supervisory control and data acquisition (SCADA) streams remove the recent turbine-level observations required by data-driven wind power forecasters and limit the effectiveness of conventional imputation during extended data gaps. This paper proposes a physics-guided framework that exploits spatial information to compensate for missing temporal observations. Because inter-turbine wake interactions persist despite missing measurements, a differentiable Jensen-Park wake operator uses available observations to generate direction dependent, causal power estimates. Since these estimates are approximate, a physics-guided Kalman filter combines them with temporal predictions and available measurements through uncertainty-weighted updates to reconstruct missing power states and reduce measurement-noise effects. As reconstruction quality varies with gap duration and wake conditions, an adaptive reliability gate combines reconstructed and causally forward filled inputs to li",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Control and Automation"
-          ],
-          "event_id": "e032dd0c548c",
-          "coverage": []
-        },
-        {
-          "title": "Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders",
-          "url": "https://www.powermag.com/viva-litalia-ansaldo-energia-celebrating-global-rally-after-german-turbine-orders/",
+          "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+          "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-23T16:45:26+00:00",
-          "summary": "“Storia di ritorno” is Italian for “comeback story.” It’s a rallying narrative that Milan-based turbine manufacturer Ansaldo Energia can certainly celebrate in truest “evviva!” fashion. The company not only lives, but also is re-emerging from a lengthy challenge as it stacks up new orders for gas-fired turbines, electrolyzers and other generation equipment around the world. […] The post Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders appeared first on POWER Magazine .",
-          "score": 5,
+          "published": "2026-12-24T15:27:59+00:00",
+          "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state officials is part of its growth strategy as it moves its Halo micro-reactor system from reactor design toward an integrated, manufacturable, and commercially […] The post The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation appeared first on POWER Magazine .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "d5be588bf9a9",
+          "interests": [],
+          "event_id": "1caf53d974de",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
-          "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730",
+          "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+          "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-24T16:02:09+00:00",
+          "summary": "The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power system. The proposal covers a broad range of equipment, from substation transformers, generation equipment, and protective relays to grid-connected inverters, battery energy storage systems, […] The post DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Power Electronics"
+          ],
+          "event_id": "a2e4c7ec5f6e",
+          "coverage": []
+        },
+        {
+          "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+          "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777",
           "source": "Utility Dive",
           "category": "Power Systems",
-          "published": "2026-12-23T16:01:45+00:00",
-          "summary": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
-          "score": 7,
+          "published": "2026-12-24T14:52:44+00:00",
+          "summary": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+          "score": 9,
           "priority": "Other developments",
           "interests": [
             "Power Systems"
           ],
-          "event_id": "246987e5fc42",
+          "event_id": "2d2a04603312",
           "coverage": []
         },
         {
-          "title": "Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages",
-          "url": "https://arxiv.org/abs/2612.39377v1",
-          "source": "arXiv Search: Renewables and Storage",
-          "category": "Power Systems",
-          "published": "2026-12-23T15:46:33+00:00",
-          "summary": "Prolonged outages in supervisory control and data acquisition (SCADA) streams remove the recent turbine-level observations required by data-driven wind power forecasters and limit the effectiveness of conventional imputation during extended data gaps. This paper proposes a physics-guided framework that exploits spatial information to compensate for missing temporal observations. Because inter-turbine wake interactions persist despite missing measurements, a differentiable Jensen-Park wake operator uses available observations to generate direction dependent, causal power estimates. Since these estimates are approximate, a physics-guided Kalman filter combines them with temporal predictions and available measurements through uncertainty-weighted updates to reconstruct missing power states and reduce measurement-noise effects. As reconstruction quality varies with gap duration and wake conditions, an adaptive reliability gate combines reconstructed and causally forward filled inputs to li",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Control and Automation"
-          ],
-          "event_id": "e032dd0c548c",
-          "coverage": []
-        },
-        {
-          "title": "Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders",
-          "url": "https://www.powermag.com/viva-litalia-ansaldo-energia-celebrating-global-rally-after-german-turbine-orders/",
+          "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+          "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-23T16:45:26+00:00",
-          "summary": "“Storia di ritorno” is Italian for “comeback story.” It’s a rallying narrative that Milan-based turbine manufacturer Ansaldo Energia can certainly celebrate in truest “evviva!” fashion. The company not only lives, but also is re-emerging from a lengthy challenge as it stacks up new orders for gas-fired turbines, electrolyzers and other generation equipment around the world. […] The post Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders appeared first on POWER Magazine .",
-          "score": 5,
+          "published": "2026-12-24T15:27:59+00:00",
+          "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state officials is part of its growth strategy as it moves its Halo micro-reactor system from reactor design toward an integrated, manufacturable, and commercially […] The post The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation appeared first on POWER Magazine .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "d5be588bf9a9",
+          "interests": [],
+          "event_id": "1caf53d974de",
           "coverage": []
         },
         {
-          "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
-          "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568",
-          "source": "Utility Dive",
+          "title": "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
+          "url": "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-23T15:34:13+00:00",
-          "summary": "The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+          "published": "2026-12-23T23:49:11+00:00",
+          "summary": "PJM Interconnection secured 16.3 GW less capacity than it estimated would be necessary to reliably serve electricity demand in the 2029/2030 delivery year—more than doubling the shortfall the nation’s largest grid operator recorded in its previous capacity auction in July. The results, released on Dec. 22, reinforce the need to accelerate the addition of new […] The post PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "91a73482aa51",
+          "coverage": []
+        },
+        {
+          "title": "Catch up on Power Engineering’s top stories of 2026",
+          "url": "https://www.power-eng.com/business/catch-up-on-power-engineerings-top-stories-of-2026",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-24T17:18:53+00:00",
+          "summary": "The power generation industry never stopped spinning in 2026. Here's a look at some of Power Engineering's most-read stories from one of the industry's most exciting and demanding years in decades.",
           "score": 5,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "fede792be4be",
-          "coverage": []
-        },
-        {
-          "title": "Coordinated Cross-Condition Dynamic Modeling of Power Systems via Hierarchical Neural Structured Differential Equations",
-          "url": "https://arxiv.org/abs/2612.39238v1",
-          "source": "arXiv Search: Power Systems",
-          "category": "Power Systems",
-          "published": "2026-12-23T14:49:41+00:00",
-          "summary": "Large fluctuations in renewable generation broaden the operating range of power systems, making it difficult to model nonlinear device responses and their changing electrical interactions across operating conditions. This paper proposes a hierarchical neural structured differential equation (HNSDE) framework for coordinated dynamic modeling across operating conditions. Neural functions describe state evolution and port power along physical pathways within each device. Coupling these functions through differentiable network power balance recasts joint calibration of the device models as learning a neural differential equation for the closed-loop system. Multistage local-global learning uses implicit electrical sensitivities to jointly calibrate a common set of neural device models against local records and grid trajectories across operating conditions. On a nine-bus prototype and a Guangdong grid model, mean normalized root-mean-square errors for electromechanical states are 0.917% and ",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "d8db3585331a",
-          "coverage": []
-        },
-        {
-          "title": "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
-          "url": "https://www.powermag.com/kairos-power-secures-omterra-turbine-manufacturing-capacity-for-hermes-2-nuclear-plant/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-23T17:17:39+00:00",
-          "summary": "The advanced nuclear developer’s reservation of a steam turbine-generator manufacturing slot comes as its first power-producing reactor takes shape in Tennessee and is bolstered by a decade of hardware development and investments in specialized manufacturing. Kairos Power has secured engineering and manufacturing capacity from Omterra, formerly Siemens Energy, for the steam turbine-generator package that will […] The post Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "7e410b575a60",
-          "coverage": []
-        },
-        {
-          "title": "BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg",
-          "url": "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-23T16:52:05+00:00",
-          "summary": "BWX Technologies (BWXT) will nearly quadruple production capacity at its tri-structural isotopic (TRISO) nuclear fuel manufacturing facility in Lynchburg, Virginia, as the company prepares to meet growing demand from advanced reactor developers in North America and abroad. The expansion, announced on Dec. 22, will include new coating furnaces, supporting equipment, and facility improvements at the […] The post BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "38e60799af32",
+          "event_id": "1e8cbd01d0f1",
           "coverage": []
         }
       ],
-      "narrative": "7 distinct power systems developments appeared in this time window. Highest-ranked topics: PPL, Camus Energy partner on flexible interconnection for data centers; Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages; Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "5 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 18,
+      "count": 13,
       "high": 0,
       "top": [
         {
@@ -372,19 +338,19 @@
           "coverage": []
         },
         {
-          "title": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
-          "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
-          "source": "CleanTechnica",
+          "title": "Avalon revives 130 MW green hydrogen project in Spain",
+          "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-23T18:46:58+00:00",
-          "summary": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials with the @National Physical Laboratory (NPL), @University of   ... [continued] The post Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record! appeared first on CleanTechnica .",
-          "score": 11,
+          "published": "2026-12-24T10:30:00+00:00",
+          "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first on pv magazine Global .",
+          "score": 10,
           "priority": "Worth watching",
           "interests": [
             "Renewable Energy",
-            "Research"
+            "Energy Storage"
           ],
-          "event_id": "308c59244187",
+          "event_id": "5e84a3a5964b",
           "coverage": []
         }
       ],
@@ -421,39 +387,6 @@
             "Research"
           ],
           "event_id": "15c06058f956",
-          "coverage": []
-        },
-        {
-          "title": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
-          "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T18:46:58+00:00",
-          "summary": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials with the @National Physical Laboratory (NPL), @University of   ... [continued] The post Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record! appeared first on CleanTechnica .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "308c59244187",
-          "coverage": []
-        },
-        {
-          "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
-          "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T15:05:00+00:00",
-          "summary": "Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision to qualify for transitional protection. The post Germany finalizes grid tariff reform, keeps battery storage deadline appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "da881f109b43",
           "coverage": []
         },
         {
@@ -489,19 +422,33 @@
           "coverage": []
         },
         {
-          "title": "Solar Spotlight: ESS large-scale fire testing The PowerTitan 3.0 large-scale fire test, and what it means for risk and bankability",
-          "url": "https://www.solarpowerworldonline.com/2026/12/solar-spotlight-ess-large-scale-fire-testing",
-          "source": "Solar Power World",
+          "title": "Why hail risk matters for solar projects worldwide",
+          "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-23T20:16:13+00:00",
-          "summary": "What happens when a battery storage system is pushed to its absolute limit? Sungrow recently put its PowerTitan 3.0 system through a worst-case fire test, reaching temperatures of 2,300°F without spreading to neighboring units. In this episode of Solar Spotlight, Bryce Laber, manager of energy storage system (ESS) product engineering at Sungrow North America, joins… The post Solar Spotlight: ESS large-scale fire testing <br><span style='color:#404040;font-weight:600;font-size:15px;'>The PowerTitan 3.0 large-scale fire test, and what it means for risk and bankability<\/span> appeared first on Solar Power World .",
-          "score": 9,
+          "published": "2026-12-24T14:09:41+00:00",
+          "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Energy Storage"
+            "Renewable Energy"
           ],
-          "event_id": "72cc09f60011",
+          "event_id": "74ec4ea77910",
+          "coverage": []
+        },
+        {
+          "title": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics",
+          "url": "https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-24T14:00:00+00:00",
+          "summary": "2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "64e9fb416cde",
           "coverage": []
         },
         {
@@ -517,36 +464,6 @@
             "Renewable Energy"
           ],
           "event_id": "84448eb60ab0",
-          "coverage": []
-        },
-        {
-          "title": "RadianX’s New Lumacore Solar Panel Outperforms Leading Conventional Panel in All Kinds of Light",
-          "url": "https://cleantechnica.com/2026/12/23/radianxs-new-lumacore-solar-panel-outperforms-leading-conventional-panel-in-all-kinds-of-light/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T17:15:03+00:00",
-          "summary": "In field testing, RadianX’s AlphaGlass™ perovskite panel harvests 61% more energy from the same active area than a market-leading camera solar panel when facing away from the sun and 16% more in direct sun. REDWOOD CITY, California — RadianX yesterday announced the Lumacore™ Solar Panel for wire-free outdoor cameras, including   ... [continued] The post RadianX’s New Lumacore Solar Panel Outperforms Leading Conventional Panel in All Kinds of Light appeared first on CleanTechnica .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "f8c6b13d9b4a",
-          "coverage": []
-        },
-        {
-          "title": "The PV Review, 2026: US solar manufacturing moves upstream",
-          "url": "https://www.pv-tech.org/2026-review-us-pv-manufacturing-rapid-evolution/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T14:00:00+00:00",
-          "summary": "For US PV manufacturing, 2026 was a year characterised by rapid evolution as trade policies began to bite, driving upstream growth.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "8796dea4e7dd",
           "coverage": []
         },
         {
@@ -613,37 +530,6 @@
           "coverage": []
         },
         {
-          "title": "New Solar Panels Leave The Electrolyzer, Take The Green Hydrogen",
-          "url": "https://cleantechnica.com/2026/12/23/new-solar-panels-leave-the-electrolyzer-take-the-green-hydrogen/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T17:32:44+00:00",
-          "summary": "The green hydrogen movement hit a roadblock here in the US last year, but signs of recovery have already begun to emerge. Last week California got the green light to move forward with its ARCHES renewable hydrogen network, and now word has dropped that a new cost-cutting green hydrogen system   ... [continued] The post New Solar Panels Leave The Electrolyzer, Take The Green Hydrogen appeared first on CleanTechnica .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bc8cb003adba",
-          "coverage": []
-        },
-        {
-          "title": "California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up",
-          "url": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T15:39:46+00:00",
-          "summary": "California’s 745 MW battery dispatch and independent Massachusetts evidence show how virtual power plants become dependable grid services. The post California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up appeared first on CleanTechnica .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "e15a02ba04a4",
-          "coverage": []
-        },
-        {
           "title": "Upstream integration to take centre stage in India’s next solar manufacturing phase in 2027",
           "url": "https://www.pv-tech.org/upstream-integration-to-take-centre-stage-in-indias-next-solar-manufacturing-phase-in-2027/",
           "source": "PV Tech",
@@ -672,11 +558,11 @@
           "coverage": []
         }
       ],
-      "narrative": "18 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "13 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Avalon revives 130 MW green hydrogen project in Spain. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 7,
+      "count": 4,
       "high": 0,
       "top": [
         {
@@ -695,33 +581,33 @@
           "coverage": []
         },
         {
-          "title": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
-          "url": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion",
+          "title": "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
+          "url": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan",
           "source": "Energy Storage News",
           "category": "Energy Storage",
-          "published": "2026-12-23T13:38:05+00:00",
-          "summary": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
-          "score": 8,
+          "published": "2026-12-24T06:07:40+00:00",
+          "summary": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
             "Energy Storage"
           ],
-          "event_id": "870688a353f8",
+          "event_id": "6720ff13e509",
           "coverage": []
         },
         {
-          "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
-          "url": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture",
-          "source": "Energy Storage News",
+          "title": "The US Air Force is using solar panels that can outsmart shade",
+          "url": "https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade",
+          "source": "Electrek",
           "category": "Energy Storage",
-          "published": "2026-12-23T14:58:51+00:00",
-          "summary": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.",
-          "score": 7,
+          "published": "2026-12-23T21:59:46+00:00",
+          "summary": "The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty. more…",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "63c856c4abbb",
+          "event_id": "21b23caf6c47",
           "coverage": []
         }
       ],
@@ -739,36 +625,6 @@
             "Energy Storage"
           ],
           "event_id": "dfe5ef8bdd85",
-          "coverage": []
-        },
-        {
-          "title": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
-          "url": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-23T13:38:05+00:00",
-          "summary": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "870688a353f8",
-          "coverage": []
-        },
-        {
-          "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
-          "url": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-23T14:58:51+00:00",
-          "summary": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "63c856c4abbb",
           "coverage": []
         },
         {
@@ -802,21 +658,6 @@
           "coverage": []
         },
         {
-          "title": "NeoVolta signs 9GWh supply agreement with US SK On subsidiary",
-          "url": "https://www.energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-23T13:19:16+00:00",
-          "summary": "Battery energy storage system (BESS) manufacturer NeoVolta has signed a 9GWh supply agreement with a US subsidiary of South Korean company SK On.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "e61472f1fafa",
-          "coverage": []
-        },
-        {
           "title": "A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December",
           "url": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december",
           "source": "Energy Storage News",
@@ -830,77 +671,7 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion; Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Control and Automation",
-      "count": 2,
-      "high": 0,
-      "top": [
-        {
-          "title": "Rethinking Terminal Conditions in Model Predictive Control with Lean Verification",
-          "url": "https://arxiv.org/abs/2612.39465v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-23T16:32:38+00:00",
-          "summary": "Recursive feasibility and cost descent are basic guarantees of model predictive control (MPC). The classical terminal condition, which requires a terminal control law, is sufficient but not necessary for these guarantees. We define the feasible descent property as recursive feasibility and cost descent from every admissible input sequence, up to an arbitrarily small cost margin. We introduce a family of horizon conditions, each sufficient for the feasible descent property. Each horizon condition requires that extending a given horizon by one step does not increase the optimal value at states reachable in a given number of steps. The classical terminal condition implies all the horizon conditions. The family includes a weak terminal condition that does not require a terminal control law. For standard MPC, we show which horizon condition is necessary and sufficient. If MPC commits to inputs of the previous plan and re-optimizes the other inputs, a stronger horizon condition is necessary ",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "1e8172b911ff",
-          "coverage": []
-        },
-        {
-          "title": "Differentiable Predictive Control for Greenhouse Climate: A Comparison with Nonlinear MPC",
-          "url": "https://arxiv.org/abs/2612.39260v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-23T14:56:46+00:00",
-          "summary": "Greenhouse cultivation supports year-round food production but requires substantial energy and CO2 to regulate indoor climate. Nonlinear model predictive control (MPC) trades crop growth against these resources, but solves a nonlinear program online at every step. Differentiable predictive control (DPC) instead trains an explicit neural policy offline by backpropagating the economic closed-loop cost through a differentiable model, here a neural ODE identified from plant data, so online control reduces to one policy evaluation (0.35 ms against 0.4 s). How much performance is lost on the true plant when the model is learned, and how it can be recovered, are largely unexplored. To our knowledge, this is the first application of DPC to greenhouse climate control. In closed-loop simulations of lettuce cultivation, the policy came within 13-18 percent of the cost of an exact-model MPC on its learned model, but cost two to three times as much on the plant: optimizing against the learned model",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "45d100e08657",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Rethinking Terminal Conditions in Model Predictive Control with Lean Verification",
-          "url": "https://arxiv.org/abs/2612.39465v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-23T16:32:38+00:00",
-          "summary": "Recursive feasibility and cost descent are basic guarantees of model predictive control (MPC). The classical terminal condition, which requires a terminal control law, is sufficient but not necessary for these guarantees. We define the feasible descent property as recursive feasibility and cost descent from every admissible input sequence, up to an arbitrarily small cost margin. We introduce a family of horizon conditions, each sufficient for the feasible descent property. Each horizon condition requires that extending a given horizon by one step does not increase the optimal value at states reachable in a given number of steps. The classical terminal condition implies all the horizon conditions. The family includes a weak terminal condition that does not require a terminal control law. For standard MPC, we show which horizon condition is necessary and sufficient. If MPC commits to inputs of the previous plan and re-optimizes the other inputs, a stronger horizon condition is necessary ",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "1e8172b911ff",
-          "coverage": []
-        },
-        {
-          "title": "Differentiable Predictive Control for Greenhouse Climate: A Comparison with Nonlinear MPC",
-          "url": "https://arxiv.org/abs/2612.39260v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-23T14:56:46+00:00",
-          "summary": "Greenhouse cultivation supports year-round food production but requires substantial energy and CO2 to regulate indoor climate. Nonlinear model predictive control (MPC) trades crop growth against these resources, but solves a nonlinear program online at every step. Differentiable predictive control (DPC) instead trains an explicit neural policy offline by backpropagating the economic closed-loop cost through a differentiable model, here a neural ODE identified from plant data, so online control reduces to one policy evaluation (0.35 ms against 0.4 s). How much performance is lost on the true plant when the model is learned, and how it can be recovered, are largely unexplored. To our knowledge, this is the first application of DPC to greenhouse climate control. In closed-loop simulations of lettuce cultivation, the policy came within 13-18 percent of the cost of an exact-model MPC on its learned model, but cost two to three times as much on the plant: optimizing against the learned model",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "45d100e08657",
-          "coverage": []
-        }
-      ],
-      "narrative": "2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Rethinking Terminal Conditions in Model Predictive Control with Lean Verification; Differentiable Predictive Control for Greenhouse Climate: A Comparison with Nonlinear MPC. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Hithium and Rept Battero sign BESS deals in Thailand and Japan; The US Air Force is using solar panels that can outsmart shade. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -908,43 +679,43 @@
       "high": 0,
       "top": [
         {
-          "title": "Vishay Introduces High-Precision Thin-Film Resistor",
-          "url": "https://www.powerelectronicsnews.com/vishay-introduces-high-precision-thin-film-resistor",
+          "title": "NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification",
+          "url": "https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-23T15:00:00+00:00",
-          "summary": "The new thin film resistor delivers up to 2W in a 1206 package, with tight tolerances and long-term resistance stability. The post Vishay Introduces High-Precision Thin-Film Resistor appeared first on Power Electronics News .",
+          "published": "2026-12-24T15:00:00+00:00",
+          "summary": "NOVOSENSE’s ASIL B-certified LED drivers combine multi-channel control and fail-safe features for safety-critical automotive lighting. The post NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification appeared first on Power Electronics News .",
           "score": 5,
           "priority": "Other developments",
           "interests": [
             "Power Electronics"
           ],
-          "event_id": "160969765e17",
+          "event_id": "8bfaf9f4a44c",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Vishay Introduces High-Precision Thin-Film Resistor",
-          "url": "https://www.powerelectronicsnews.com/vishay-introduces-high-precision-thin-film-resistor",
+          "title": "NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification",
+          "url": "https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-23T15:00:00+00:00",
-          "summary": "The new thin film resistor delivers up to 2W in a 1206 package, with tight tolerances and long-term resistance stability. The post Vishay Introduces High-Precision Thin-Film Resistor appeared first on Power Electronics News .",
+          "published": "2026-12-24T15:00:00+00:00",
+          "summary": "NOVOSENSE’s ASIL B-certified LED drivers combine multi-channel control and fail-safe features for safety-critical automotive lighting. The post NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification appeared first on Power Electronics News .",
           "score": 5,
           "priority": "Other developments",
           "interests": [
             "Power Electronics"
           ],
-          "event_id": "160969765e17",
+          "event_id": "8bfaf9f4a44c",
           "coverage": []
         }
       ],
-      "narrative": "1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Vishay Introduces High-Precision Thin-Film Resistor. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct power electronics developments appeared in this time window. Highest-ranked topics: NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 14,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -1051,19 +822,16 @@
           "coverage": []
         },
         {
-          "title": "GNSS chip brings low-power positioning to wearables",
-          "url": "https://www.edn.com/gnss-chip-brings-low-power-positioning-to-wearables",
-          "source": "EDN",
+          "title": "What Do You Want to Build This Holiday?",
+          "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-23T19:54:17+00:00",
-          "summary": "Synaptics’ SYN4780 dual-frequency GNSS IC brings precise positioning to wearables and other battery-powered devices. The post GNSS chip brings low-power positioning to wearables appeared first on EDN .",
-          "score": 6,
+          "published": "2026-12-24T17:16:22+00:00",
+          "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [
-            "Energy Storage",
-            "Semiconductors"
-          ],
-          "event_id": "a85fecb3b334",
+          "interests": [],
+          "event_id": "b67b53937c70",
           "coverage": []
         },
         {
@@ -1095,31 +863,16 @@
           "coverage": []
         },
         {
-          "title": "Automotive detectors diagnose voltage faults",
-          "url": "https://www.edn.com/automotive-detectors-diagnose-voltage-faults",
+          "title": "Post-quantum cryptography (PQC): A 2026 progress report",
+          "url": "https://www.edn.com/post-quantum-cryptography-pqc-a-2026-progress-report",
           "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-23T19:57:06+00:00",
-          "summary": "S-191F automotive voltage detectors from ABLIC monitor power-rail undervoltage and overvoltage conditions within defined voltage thresholds. The post Automotive detectors diagnose voltage faults appeared first on EDN .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "2982f4b71b96",
-          "coverage": []
-        },
-        {
-          "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
-          "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-23T15:13:55+00:00",
-          "summary": "Ever since Bluetooth® 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth® LE) has remained capped at 2 Mbps. After accounting for fixed overhead such as inter-frame space, packet headers, and acknowledgments, actual application throughput has hovered around 1.4 Mbps. Facing demands for lossless spatial audio, color-screen wearables, edge […] The post Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios appeared first on EE Times .",
-          "score": 5,
+          "published": "2026-12-24T14:41:40+00:00",
+          "summary": "Hardware-based security chipmakers are accelerating the development of PQC-enabled silicon to counter AI-driven cybersecurity threats. The post Post-quantum cryptography (PQC): A 2026 progress report appeared first on EDN .",
+          "score": 4,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "178cc37c6a99",
+          "event_id": "c227a98f5bce",
           "coverage": []
         },
         {
@@ -1134,101 +887,9 @@
           "interests": [],
           "event_id": "2bcc4609bea2",
           "coverage": []
-        },
-        {
-          "title": "EVK explores programmable depth sensing in robots",
-          "url": "https://www.edn.com/evk-explores-programmable-depth-sensing-in-robots",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-23T19:57:44+00:00",
-          "summary": "A kit from Lumotive pairs optical beamforming with iToF depth sensing to evaluate programmable 3D sensing for autonomous robots. The post EVK explores programmable depth sensing in robots appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "862a8ed2bd02",
-          "coverage": []
-        },
-        {
-          "title": "Four-channel IC consolidates power rail data",
-          "url": "https://www.edn.com/four-channel-ic-consolidates-power-rail-data",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-23T19:54:58+00:00",
-          "summary": "The AOZ73456QV four-channel IC from AOS simplifies power rail monitoring for AI servers, graphics cards, and notebooks. The post Four-channel IC consolidates power rail data appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "8cf834e84fcc",
-          "coverage": []
-        },
-        {
-          "title": "SECO extends Linux support for industrial devices",
-          "url": "https://www.edn.com/seco-extends-linux-support-for-industrial-devices",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-23T19:52:55+00:00",
-          "summary": "SECO has announced Clea OS 3.0, describing it as a major release of its embedded Linux operating system for industrial connected devices. The post SECO extends Linux support for industrial devices appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "008cde1326fb",
-          "coverage": []
-        },
-        {
-          "title": "Marvell secures NIST certification for post-quantum cryptography",
-          "url": "https://www.eenewseurope.com/en/marvell-secures-nist-certification-for-post-quantum-cryptography/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-23T14:01:14+00:00",
-          "summary": "Marvell Technology has announced that its LiquidSecurity 2 (LS2) hardware security module (HSM) has received certification from the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms. The certification builds on the module’s existing FIPS 140-3 Level 3 certification. For cloud service providers, data center operators and security system developers, […] The post Marvell secures NIST certification for post-quantum cryptography appeared first on eeNews Europe .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "b91a6d2084ff",
-          "coverage": []
         }
       ],
-      "narrative": "14 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Semiconductors",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
-          "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-23T16:04:32+00:00",
-          "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "3a7bb7cd8878",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
-          "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement",
-          "source": "Semiconductor Engineering",
-          "category": "Semiconductors",
-          "published": "2026-12-23T16:04:32+00:00",
-          "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "3a7bb7cd8878",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: ADEPT FV in the AI Era: Who Checks the Proof Statement?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1238,7 +899,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:23.761811+00:00",
+      "last_success": "2026-12-24T20:26:47.948272+00:00",
       "error": ""
     },
     {
@@ -1247,7 +908,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:35.297392+00:00",
+      "last_success": "2026-12-24T20:26:59.693774+00:00",
       "error": ""
     },
     {
@@ -1256,7 +917,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:20.502636+00:00",
+      "last_success": "2026-12-24T20:26:44.711409+00:00",
       "error": ""
     },
     {
@@ -1265,7 +926,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:20.327401+00:00",
+      "last_success": "2026-12-24T20:26:44.445109+00:00",
       "error": ""
     },
     {
@@ -1274,7 +935,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:20.076912+00:00",
+      "last_success": "2026-12-24T20:26:43.953445+00:00",
       "error": ""
     },
     {
@@ -1283,7 +944,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:19.852378+00:00",
+      "last_success": "2026-12-24T20:26:43.732872+00:00",
       "error": ""
     },
     {
@@ -1292,7 +953,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:23.559682+00:00",
+      "last_success": "2026-12-24T20:26:47.701511+00:00",
       "error": ""
     },
     {
@@ -1301,7 +962,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:17.634347+00:00",
+      "last_success": "2026-12-24T20:26:42.385132+00:00",
       "error": ""
     },
     {
@@ -1310,7 +971,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:23.278657+00:00",
+      "last_success": "2026-12-24T20:26:47.433365+00:00",
       "error": ""
     },
     {
@@ -1319,7 +980,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:22.848589+00:00",
+      "last_success": "2026-12-24T20:26:47.012826+00:00",
       "error": ""
     },
     {
@@ -1328,7 +989,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:24.585820+00:00",
+      "last_success": "2026-12-24T20:26:49.166552+00:00",
       "error": ""
     },
     {
@@ -1337,7 +998,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:24.499812+00:00",
+      "last_success": "2026-12-24T20:26:49.028706+00:00",
       "error": ""
     },
     {
@@ -1346,7 +1007,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:20.235222+00:00",
+      "last_success": "2026-12-24T20:26:44.280345+00:00",
       "error": ""
     },
     {
@@ -1355,7 +1016,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:28.475296+00:00",
+      "last_success": "2026-12-24T20:26:53.041885+00:00",
       "error": ""
     },
     {
@@ -1364,7 +1025,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:17.916436+00:00",
+      "last_success": "2026-12-24T20:26:42.620834+00:00",
       "error": ""
     },
     {
@@ -1373,7 +1034,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:25.092675+00:00",
+      "last_success": "2026-12-24T20:26:49.608565+00:00",
       "error": ""
     },
     {
@@ -1382,7 +1043,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:23.559662+00:00",
+      "last_success": "2026-12-24T20:26:47.701494+00:00",
       "error": ""
     },
     {
@@ -1391,7 +1052,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:22.255607+00:00",
+      "last_success": "2026-12-24T20:26:46.432513+00:00",
       "error": ""
     },
     {
@@ -1400,7 +1061,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:18.709169+00:00",
+      "last_success": "2026-12-24T20:26:43.030820+00:00",
       "error": ""
     },
     {
@@ -1409,7 +1070,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:31.878076+00:00",
+      "last_success": "2026-12-24T20:26:56.349411+00:00",
       "error": ""
     },
     {
@@ -1418,7 +1079,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:21.596057+00:00",
+      "last_success": "2026-12-24T20:26:45.841358+00:00",
       "error": ""
     },
     {
@@ -1427,7 +1088,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:19.101187+00:00",
+      "last_success": "2026-12-24T20:26:43.466241+00:00",
       "error": ""
     },
     {
@@ -1436,7 +1097,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:24.141822+00:00",
+      "last_success": "2026-12-24T20:26:48.719525+00:00",
       "error": ""
     },
     {
@@ -1445,7 +1106,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:17.796570+00:00",
+      "last_success": "2026-12-24T20:26:42.504902+00:00",
       "error": ""
     },
     {
@@ -1454,7 +1115,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:18.900809+00:00",
+      "last_success": "2026-12-24T20:26:43.300288+00:00",
       "error": ""
     },
     {
@@ -1463,7 +1124,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:21.909271+00:00",
+      "last_success": "2026-12-24T20:26:46.153789+00:00",
       "error": ""
     },
     {
@@ -1472,7 +1133,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:24.040640+00:00",
+      "last_success": "2026-12-24T20:26:48.604817+00:00",
       "error": ""
     },
     {
@@ -1481,7 +1142,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:23.558789+00:00",
+      "last_success": "2026-12-24T20:26:47.700598+00:00",
       "error": ""
     },
     {
@@ -1490,7 +1151,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:18.599414+00:00",
+      "last_success": "2026-12-24T20:26:42.936545+00:00",
       "error": ""
     },
     {
@@ -1499,7 +1160,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T13:11:22.516398+00:00",
+      "last_success": "2026-12-24T20:26:46.725231+00:00",
       "error": ""
     },
     {
@@ -1507,7 +1168,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 11,
+      "failures": 12,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -1516,7 +1177,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 6,
+      "failures": 7,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1525,7 +1186,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 6,
+      "failures": 7,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1566,7 +1227,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-24",
     "stories": [

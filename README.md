@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-24T13:11:17.330535+00:00  
+**Generated:** 2026-12-24T20:26:41.979165+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 50 · **High-signal candidates:** 0 · **Sources reporting:** 17
+**Distinct events:** 32 · **High-signal candidates:** 0 · **Sources reporting:** 12
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -28,18 +28,6 @@ SETT general director Javier Ponce outlined Spain’s semiconductor strategy, em
 
 Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles. The post 3D-printed lithium-ion battery
 
-### [Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!](https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/)
-
-**Renewable Energy · Worth watching · Score 11 · CleanTechnica**
-
-Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials
-
-### [Germany finalizes grid tariff reform, keeps battery storage deadline](https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline)
-
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
-
-Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision to qualify for transitional protection. The post Germany finalizes grid tariff ref
-
 ### [Avalon revives 130 MW green hydrogen project in Spain](https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain)
 
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
@@ -52,11 +40,29 @@ Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130
 
 Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh. The post Swatten unveils 120 kWh C&I battery storage system appeared first on pv magazine Global .
 
-### [Solar Spotlight: ESS large-scale fire testing The PowerTitan 3.0 large-scale fire test, and what it means for risk and bankability](https://www.solarpowerworldonline.com/2026/12/solar-spotlight-ess-large-scale-fire-testing)
+### [DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System](https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/)
 
-**Renewable Energy · Other developments · Score 9 · Solar Power World**
+**Power Systems · Other developments · Score 9 · POWER Magazine**
 
-What happens when a battery storage system is pushed to its absolute limit? Sungrow recently put its PowerTitan 3.0 system through a worst-case fire test, reaching temperatures of 2,300°F without spreading to neighboring units. In this episode of Solar Spotlight, Bryce Laber, manager of energy stora
+The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power system. The proposal covers a broad range of equipment, from sub
+
+### [DOE foreign grid equipment draft rules avoid blanket bans but lack detail](https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777)
+
+**Power Systems · Other developments · Score 9 · Utility Dive**
+
+One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.
+
+### [Why hail risk matters for solar projects worldwide](https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide)
+
+**Renewable Energy · Other developments · Score 8 · pv magazine**
+
+As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global .
+
+### [The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics](https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/)
+
+**Renewable Energy · Other developments · Score 8 · PV Tech**
+
+2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.
 
 ### [UK government approves 381 MW solar plant with storage in Lincolnshire](https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire)
 
@@ -64,37 +70,31 @@ What happens when a battery storage system is pushed to its absolute limit? Sung
 
 Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lincolnshire to more than 3.6 GW. The post UK government approves 381 MW solar plant with storage in Linco
 
-### [Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics](https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics)
+## Power Systems — 5 distinct findings, 0 high-signal
 
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
+5 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.
+### [DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System](https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/)
 
-## Power Systems — 7 distinct findings, 0 high-signal
+**Power Systems · Other developments · Score 9 · POWER Magazine**
 
-7 distinct power systems developments appeared in this time window. Highest-ranked topics: PPL, Camus Energy partner on flexible interconnection for data centers; Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages; Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power system. The proposal covers a broad range of equipment, from sub
 
-### [PPL, Camus Energy partner on flexible interconnection for data centers](https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730)
+### [DOE foreign grid equipment draft rules avoid blanket bans but lack detail](https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777)
 
-**Power Systems · Other developments · Score 7 · Utility Dive**
+**Power Systems · Other developments · Score 9 · Utility Dive**
 
-It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.
+One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.
 
-### [Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages](https://arxiv.org/abs/2612.39377v1)
+### [The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation](https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/)
 
-**Power Systems · Other developments · Score 7 · arXiv Search: Renewables and Storage**
+**Power Systems · Other developments · Score 6 · POWER Magazine**
 
-Prolonged outages in supervisory control and data acquisition (SCADA) streams remove the recent turbine-level observations required by data-driven wind power forecasters and limit the effectiveness of conventional imputation during extended data gaps. This paper proposes a physics-guided framework t
+Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state officials is part of its growth strategy as it moves its Halo mi
 
-### [Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders](https://www.powermag.com/viva-litalia-ansaldo-energia-celebrating-global-rally-after-german-turbine-orders/)
+## Renewable Energy — 13 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 5 · POWER Magazine**
-
-“Storia di ritorno” is Italian for “comeback story.” It’s a rallying narrative that Milan-based turbine manufacturer Ansaldo Energia can certainly celebrate in truest “evviva!” fashion. The company not only lives, but also is re-emerging from a lengthy challenge as it stacks up new orders for gas-fi
-
-## Renewable Energy — 18 distinct findings, 0 high-signal
-
-18 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+13 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Avalon revives 130 MW green hydrogen project in Spain. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Livguard launches all-in-one wall-mounted energy storage system for homes](https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery)
 
@@ -108,15 +108,15 @@ Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine w
 
 Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles. The post 3D-printed lithium-ion battery
 
-### [Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!](https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/)
+### [Avalon revives 130 MW green hydrogen project in Spain](https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain)
 
-**Renewable Energy · Worth watching · Score 11 · CleanTechnica**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials
+Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first o
 
-## Energy Storage — 7 distinct findings, 0 high-signal
+## Energy Storage — 4 distinct findings, 0 high-signal
 
-7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion; Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Hithium and Rept Battero sign BESS deals in Thailand and Japan; The US Air Force is using solar panels that can outsmart shade. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics](https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics)
 
@@ -124,47 +124,31 @@ Breakthrough British printable solar film technology allows deployment on walls 
 
 Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.
 
-### [Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion](https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion)
+### [Hithium and Rept Battero sign BESS deals in Thailand and Japan](https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan)
 
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
+**Energy Storage · Other developments · Score 6 · Energy Storage News**
 
-Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy
+Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.
 
-### [Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture](https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture)
+### [The US Air Force is using solar panels that can outsmart shade](https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade)
 
-**Energy Storage · Other developments · Score 7 · Energy Storage News**
+**Energy Storage · Other developments · Score 6 · Electrek**
 
-Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.
-
-## Control and Automation — 2 distinct findings, 0 high-signal
-
-2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Rethinking Terminal Conditions in Model Predictive Control with Lean Verification; Differentiable Predictive Control for Greenhouse Climate: A Comparison with Nonlinear MPC. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Rethinking Terminal Conditions in Model Predictive Control with Lean Verification](https://arxiv.org/abs/2612.39465v1)
-
-**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
-
-Recursive feasibility and cost descent are basic guarantees of model predictive control (MPC). The classical terminal condition, which requires a terminal control law, is sufficient but not necessary for these guarantees. We define the feasible descent property as recursive feasibility and cost desc
-
-### [Differentiable Predictive Control for Greenhouse Climate: A Comparison with Nonlinear MPC](https://arxiv.org/abs/2612.39260v1)
-
-**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
-
-Greenhouse cultivation supports year-round food production but requires substantial energy and CO2 to regulate indoor climate. Nonlinear model predictive control (MPC) trades crop growth against these resources, but solves a nonlinear program online at every step. Differentiable predictive control (
+The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty. more…
 
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
-1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Vishay Introduces High-Precision Thin-Film Resistor. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct power electronics developments appeared in this time window. Highest-ranked topics: NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Vishay Introduces High-Precision Thin-Film Resistor](https://www.powerelectronicsnews.com/vishay-introduces-high-precision-thin-film-resistor)
+### [NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification](https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification)
 
 **Power Electronics · Other developments · Score 5 · Power Electronics News**
 
-The new thin film resistor delivers up to 2W in a 1206 package, with tight tolerances and long-term resistance stability. The post Vishay Introduces High-Precision Thin-Film Resistor appeared first on Power Electronics News .
+NOVOSENSE’s ASIL B-certified LED drivers combine multi-channel control and fail-safe features for safety-critical automotive lighting. The post NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification appeared first on Power Electronics News .
 
-## Electronics — 14 distinct findings, 0 high-signal
+## Electronics — 9 distinct findings, 0 high-signal
 
-14 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Spain’s Tech Investment Chief Outlines a Photonics Strategy](https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy)
 
@@ -183,16 +167,6 @@ As wireless connectivity becomes part of more electronic products, engineers mus
 **Electronics · Other developments · Score 7 · EE Times**
 
 As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .
-
-## Semiconductors — 1 distinct findings, 0 high-signal
-
-1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: ADEPT FV in the AI Era: Who Checks the Proof Statement?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [ADEPT FV in the AI Era: Who Checks the Proof Statement?](https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement)
-
-**Semiconductors · Other developments · Score 6 · Semiconductor Engineering**
-
-AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .
 
 ---
 
