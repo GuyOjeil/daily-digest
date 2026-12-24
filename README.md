@@ -1,20 +1,32 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-23T23:55:57.266365+00:00  
+**Generated:** 2026-12-24T09:34:03.122341+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 56 · **High-signal candidates:** 0 · **Sources reporting:** 15
+**Distinct events:** 63 · **High-signal candidates:** 0 · **Sources reporting:** 19
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Energy Storage (2), Power Electronics (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
+
+### [Livguard launches all-in-one wall-mounted energy storage system for homes](https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery)
+
+**Renewable Energy · Worth watching · Score 12 · pv magazine**
+
+Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance. The post Livguard launches all-in-one wall-mounted energy storage system for homes a
 
 ### [Italy awards 12 GW of battery storage in record capacity auction](https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries)
 
 **Renewable Energy · Worth watching · Score 12 · pv magazine**
 
 Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south. The post Italy 
+
+### [3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles. The post 3D-printed lithium-ion battery
 
 ### [Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!](https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/)
 
@@ -34,6 +46,12 @@ Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electrici
 
 The reference design combines a 700 V GaN switch and planar transformer for efficient LED power conversion. The post STMicroelectronics Unveils 50W Flyback Reference Design appeared first on Power Electronics News .
 
+### [Swatten unveils 120 kWh C&I battery storage system](https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh. The post Swatten unveils 120 kWh C&I battery storage system appeared first on pv magazine Global .
+
 ### [The opportunity in Spanish storage sits behind existing solar](https://www.pv-tech.org/solar-plus-battery-storage-spain-low-capture-price/)
 
 **Renewable Energy · Worth watching · Score 10 · PV Tech**
@@ -46,33 +64,15 @@ Spain's low solar capture prices are creating significant opportunities for addi
 
 Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?
 
-### [India’s standalone battery storage tenders risk a race to the bottom on tariffs, IEEFA says](https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says)
-
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
-
-Price competition across many gigawatts of tenders has put many projects in India’s required and rapid buildout of battery storage resources at risk of becoming unviable.
-
-### [Shell sells US solar developer stake to investment funds](https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds)
-
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Shell has agreed to exit a US solar and storage developer it first backed in 2018, selling its stake to funds managed by US investment firm Apollo for $1.46 billion. The post Shell sells US solar developer stake to investment funds appeared first on pv magazine Global .
-
 ### [Solar Spotlight: ESS large-scale fire testing The PowerTitan 3.0 large-scale fire test, and what it means for risk and bankability](https://www.solarpowerworldonline.com/2026/12/solar-spotlight-ess-large-scale-fire-testing)
 
 **Renewable Energy · Other developments · Score 9 · Solar Power World**
 
 What happens when a battery storage system is pushed to its absolute limit? Sungrow recently put its PowerTitan 3.0 system through a worst-case fire test, reaching temperatures of 2,300°F without spreading to neighboring units. In this episode of Solar Spotlight, Bryce Laber, manager of energy stora
 
-### [Canada’s FABrIC Funding Pushes Projects from Prototype to Production](https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production)
+## Power Systems — 10 distinct findings, 0 high-signal
 
-**Electronics · Other developments · Score 9 · EE Times**
-
-Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication. The post Canada’s FABrIC Funding Pushes Projects from Prototype to Production appeared first on EE Times .
-
-## Power Systems — 8 distinct findings, 0 high-signal
-
-8 distinct power systems developments appeared in this time window. Highest-ranked topics: PPL, Camus Energy partner on flexible interconnection for data centers; Design changes in days, not months: Mistos talks AI-assisted engineering ahead of POWERGEN; PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct power systems developments appeared in this time window. Highest-ranked topics: PPL, Camus Energy partner on flexible interconnection for data centers; Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages; Design changes in days, not months: Mistos talks AI-assisted engineering ahead of POWERGEN. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [PPL, Camus Energy partner on flexible interconnection for data centers](https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730)
 
@@ -80,21 +80,27 @@ Canadian semiconductor companies are leveraging federal funding to cut power at 
 
 It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.
 
+### [Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages](https://arxiv.org/abs/2612.39377v1)
+
+**Power Systems · Other developments · Score 7 · arXiv Search: Renewables and Storage**
+
+Prolonged outages in supervisory control and data acquisition (SCADA) streams remove the recent turbine-level observations required by data-driven wind power forecasters and limit the effectiveness of conventional imputation during extended data gaps. This paper proposes a physics-guided framework t
+
 ### [Design changes in days, not months: Mistos talks AI-assisted engineering ahead of POWERGEN](https://www.power-eng.com/events/design-changes-in-days-not-months-mistos-talks-ai-assisted-engineering-ahead-of-powergen)
 
 **Power Systems · Other developments · Score 7 · Power Engineering**
 
 Mistos uses AI to catch design errors before construction and keep power projects on schedule. Visit the team at Booth #2405 in Salt Lake City.
 
-### [PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again](https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687)
+## Renewable Energy — 25 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 6 · Utility Dive**
+25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; Italy awards 12 GW of battery storage in record capacity auction; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.
+### [Livguard launches all-in-one wall-mounted energy storage system for homes](https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery)
 
-## Renewable Energy — 21 distinct findings, 0 high-signal
+**Renewable Energy · Worth watching · Score 12 · pv magazine**
 
-21 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Italy awards 12 GW of battery storage in record capacity auction; Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!; Germany finalizes grid tariff reform, keeps battery storage deadline. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance. The post Livguard launches all-in-one wall-mounted energy storage system for homes a
 
 ### [Italy awards 12 GW of battery storage in record capacity auction](https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries)
 
@@ -102,21 +108,15 @@ The grid operator had signaled that it expected to miss its targets, but the siz
 
 Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south. The post Italy 
 
-### [Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!](https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/)
-
-**Renewable Energy · Worth watching · Score 11 · CleanTechnica**
-
-Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials
-
-### [Germany finalizes grid tariff reform, keeps battery storage deadline](https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline)
+### [3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
-Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision to qualify for transitional protection. The post Germany finalizes grid tariff ref
+Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles. The post 3D-printed lithium-ion battery
 
-## Energy Storage — 8 distinct findings, 0 high-signal
+## Energy Storage — 10 distinct findings, 0 high-signal
 
-8 distinct energy storage developments appeared in this time window. Highest-ranked topics: Hithium announces new BESS for LDES era: an analysis and comparison; India’s standalone battery storage tenders risk a race to the bottom on tariffs, IEEFA says; Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct energy storage developments appeared in this time window. Highest-ranked topics: Hithium announces new BESS for LDES era: an analysis and comparison; Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Hithium announces new BESS for LDES era: an analysis and comparison](https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison)
 
@@ -124,17 +124,33 @@ Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electrici
 
 Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?
 
-### [India’s standalone battery storage tenders risk a race to the bottom on tariffs, IEEFA says](https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says)
+### [Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics](https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics)
 
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
 
-Price competition across many gigawatts of tenders has put many projects in India’s required and rapid buildout of battery storage resources at risk of becoming unviable.
+Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.
 
 ### [Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion](https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion)
 
 **Energy Storage · Other developments · Score 8 · Energy Storage News**
 
 Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy
+
+## Control and Automation — 2 distinct findings, 0 high-signal
+
+2 distinct control and automation developments appeared in this time window. Highest-ranked topics: Rethinking Terminal Conditions in Model Predictive Control with Lean Verification; Differentiable Predictive Control for Greenhouse Climate: A Comparison with Nonlinear MPC. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Rethinking Terminal Conditions in Model Predictive Control with Lean Verification](https://arxiv.org/abs/2612.39465v1)
+
+**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+
+Recursive feasibility and cost descent are basic guarantees of model predictive control (MPC). The classical terminal condition, which requires a terminal control law, is sufficient but not necessary for these guarantees. We define the feasible descent property as recursive feasibility and cost desc
+
+### [Differentiable Predictive Control for Greenhouse Climate: A Comparison with Nonlinear MPC](https://arxiv.org/abs/2612.39260v1)
+
+**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+
+Greenhouse cultivation supports year-round food production but requires substantial energy and CO2 to regulate indoor climate. Nonlinear model predictive control (MPC) trades crop growth against these resources, but solves a nonlinear program online at every step. Differentiable predictive control (
 
 ## Power Electronics — 3 distinct findings, 0 high-signal
 
@@ -160,7 +176,7 @@ The new thin film resistor delivers up to 2W in a 1206 package, with tight toler
 
 ## Electronics — 12 distinct findings, 0 high-signal
 
-12 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s FABrIC Funding Pushes Projects from Prototype to Production; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal; GNSS chip brings low-power positioning to wearables. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+12 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s FABrIC Funding Pushes Projects from Prototype to Production; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Canada’s FABrIC Funding Pushes Projects from Prototype to Production](https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production)
 
@@ -168,39 +184,27 @@ The new thin film resistor delivers up to 2W in a 1206 package, with tight toler
 
 Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication. The post Canada’s FABrIC Funding Pushes Projects from Prototype to Production appeared first on EE Times .
 
+### [Mouser Highlights RF Design Resources for Next-Generation Connected Systems](https://www.eenewseurope.com/en/mouser-rf-design-resources/)
+
+**Electronics · Other developments · Score 7 · eeNews Europe**
+
+As wireless connectivity becomes part of more electronic products, engineers must consider the performance of the entire RF signal path. Mouser Electronics is highlighting its Communications Resource Center, which offers RF design resources alongside technical content on emerging wireless technologi
+
 ### [Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal](https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal)
 
 **Electronics · Other developments · Score 7 · EE Times**
 
 As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .
 
-### [GNSS chip brings low-power positioning to wearables](https://www.edn.com/gnss-chip-brings-low-power-positioning-to-wearables)
+## Semiconductors — 1 distinct findings, 0 high-signal
 
-**Electronics · Other developments · Score 6 · EDN**
+1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: ADEPT FV in the AI Era: Who Checks the Proof Statement?. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Synaptics’ SYN4780 dual-frequency GNSS IC brings precise positioning to wearables and other battery-powered devices. The post GNSS chip brings low-power positioning to wearables appeared first on EDN .
+### [ADEPT FV in the AI Era: Who Checks the Proof Statement?](https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement)
 
-## Semiconductors — 4 distinct findings, 0 high-signal
+**Semiconductors · Other developments · Score 6 · Semiconductor Engineering**
 
-4 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Technical Paper Roundup: Dec. 23; Blog Review: Dec. 23; Monotonic Machine Learning For Semiconductor Mask Synthesis. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Chip Industry Technical Paper Roundup: Dec. 23](https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup
-
-### [Blog Review: Dec. 23](https://semiengineering.com/blog-review-dec-23-2)
-
-**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
-
-Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering .
-
-### [Monotonic Machine Learning For Semiconductor Mask Synthesis](https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis)
-
-**Semiconductors · Other developments · Score 7 · Semiconductor Engineering**
-
-Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .
+AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The post ADEPT FV in the AI Era: Who Checks the Proof Statement? appeared first on Semiconductor Engineering .
 
 ---
 
