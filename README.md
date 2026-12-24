@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-24T20:26:41.979165+00:00  
+**Generated:** 2026-12-24T23:52:39.444369+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 32 · **High-signal candidates:** 0 · **Sources reporting:** 12
+**Distinct events:** 29 · **High-signal candidates:** 0 · **Sources reporting:** 11
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Systems (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -15,6 +15,12 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 **Renewable Energy · Worth watching · Score 12 · pv magazine**
 
 Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance. The post Livguard launches all-in-one wall-mounted energy storage system for homes a
+
+### [One of the US’s largest solar farms just added 2 million panels](https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth)
+
+**Energy Storage · Worth watching · Score 11 · Electrek**
+
+Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…
 
 ### [Spain’s Tech Investment Chief Outlines a Photonics Strategy](https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy)
 
@@ -64,15 +70,9 @@ As solar capacity continues to expand, understanding local hail exposure is incr
 
 2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.
 
-### [UK government approves 381 MW solar plant with storage in Lincolnshire](https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire)
+## Power Systems — 4 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 8 · pv magazine**
-
-Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lincolnshire to more than 3.6 GW. The post UK government approves 381 MW solar plant with storage in Linco
-
-## Power Systems — 5 distinct findings, 0 high-signal
-
-5 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+4 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System](https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/)
 
@@ -92,9 +92,9 @@ One attorney called the proposal “half-baked.” The National Electrical Manuf
 
 Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state officials is part of its growth strategy as it moves its Halo mi
 
-## Renewable Energy — 13 distinct findings, 0 high-signal
+## Renewable Energy — 12 distinct findings, 0 high-signal
 
-13 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Avalon revives 130 MW green hydrogen project in Spain. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+12 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Avalon revives 130 MW green hydrogen project in Spain. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Livguard launches all-in-one wall-mounted energy storage system for homes](https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery)
 
@@ -116,7 +116,13 @@ Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130
 
 ## Energy Storage — 4 distinct findings, 0 high-signal
 
-4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Hithium and Rept Battero sign BESS deals in Thailand and Japan; The US Air Force is using solar panels that can outsmart shade. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+4 distinct energy storage developments appeared in this time window. Highest-ranked topics: One of the US’s largest solar farms just added 2 million panels; Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Hithium and Rept Battero sign BESS deals in Thailand and Japan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [One of the US’s largest solar farms just added 2 million panels](https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth)
+
+**Energy Storage · Worth watching · Score 11 · Electrek**
+
+Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…
 
 ### [Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics](https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics)
 
@@ -130,12 +136,6 @@ Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approac
 
 Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.
 
-### [The US Air Force is using solar panels that can outsmart shade](https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade)
-
-**Energy Storage · Other developments · Score 6 · Electrek**
-
-The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty. more…
-
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
 1 distinct power electronics developments appeared in this time window. Highest-ranked topics: NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
@@ -146,9 +146,9 @@ The US Air Force is now generating electricity with solar panels that can draw m
 
 NOVOSENSE’s ASIL B-certified LED drivers combine multi-channel control and fail-safe features for safety-critical automotive lighting. The post NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification appeared first on Power Electronics News .
 
-## Electronics — 9 distinct findings, 0 high-signal
+## Electronics — 8 distinct findings, 0 high-signal
 
-9 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; SEMI backs Samsung and TSMC’s $119 billion US chip expansion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Spain’s Tech Investment Chief Outlines a Photonics Strategy](https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy)
 
@@ -162,11 +162,11 @@ SETT general director Javier Ponce outlined Spain’s semiconductor strategy, em
 
 As wireless connectivity becomes part of more electronic products, engineers must consider the performance of the entire RF signal path. Mouser Electronics is highlighting its Communications Resource Center, which offers RF design resources alongside technical content on emerging wireless technologi
 
-### [Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal](https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal)
+### [SEMI backs Samsung and TSMC’s $119 billion US chip expansion](https://www.eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion/)
 
-**Electronics · Other developments · Score 7 · EE Times**
+**Electronics · Other developments · Score 6 · eeNews Europe**
 
-As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .
+Samsung and TSMC have announced nearly $119 billion in combined new investments to expand advanced semiconductor manufacturing in the US. The investments, welcomed by semiconductor industry association SEMI, will support the construction of four additional leading-edge chip manufacturing facilities 
 
 ---
 

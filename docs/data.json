@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-24T20:26:41.979165+00:00",
+  "generated": "2026-12-24T23:52:39.444369+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-23T20:26:41.979165+00:00",
+  "window_start": "2026-12-23T23:52:39.444369+00:00",
   "stats": {
-    "events": 32,
+    "events": 29,
     "high": 0,
-    "sources_reporting": 12,
+    "sources_reporting": 11,
     "categories": 5,
-    "records_inserted": 18,
+    "records_inserted": 2,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -28,6 +28,22 @@
         "Power Electronics"
       ],
       "event_id": "55b398923349",
+      "coverage": []
+    },
+    {
+      "title": "One of the US’s largest solar farms just added 2 million panels",
+      "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
+      "source": "Electrek",
+      "category": "Energy Storage",
+      "published": "2026-12-24T22:31:06+00:00",
+      "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy"
+      ],
+      "event_id": "da7494d73959",
       "coverage": []
     },
     {
@@ -154,27 +170,12 @@
       ],
       "event_id": "64e9fb416cde",
       "coverage": []
-    },
-    {
-      "title": "UK government approves 381 MW solar plant with storage in Lincolnshire",
-      "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-24T08:30:00+00:00",
-      "summary": "Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lincolnshire to more than 3.6 GW. The post UK government approves 381 MW solar plant with storage in Lincolnshire appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "84448eb60ab0",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 5,
+      "count": 4,
       "high": 0,
       "top": [
         {
@@ -268,21 +269,6 @@
           "coverage": []
         },
         {
-          "title": "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
-          "url": "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-23T23:49:11+00:00",
-          "summary": "PJM Interconnection secured 16.3 GW less capacity than it estimated would be necessary to reliably serve electricity demand in the 2029/2030 delivery year—more than doubling the shortfall the nation’s largest grid operator recorded in its previous capacity auction in July. The results, released on Dec. 22, reinforce the need to accelerate the addition of new […] The post PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target appeared first on POWER Magazine .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "91a73482aa51",
-          "coverage": []
-        },
-        {
           "title": "Catch up on Power Engineering’s top stories of 2026",
           "url": "https://www.power-eng.com/business/catch-up-on-power-engineerings-top-stories-of-2026",
           "source": "Power Engineering",
@@ -296,11 +282,11 @@
           "coverage": []
         }
       ],
-      "narrative": "5 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 13,
+      "count": 12,
       "high": 0,
       "top": [
         {
@@ -543,22 +529,9 @@
           ],
           "event_id": "8655b41acdc8",
           "coverage": []
-        },
-        {
-          "title": "Could floating offshore data centers fix the siting problem? — This Week in Cleantech",
-          "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/could-floating-offshore-data-centers-fix-the-siting-problem-this-week-in-cleantech",
-          "source": "Renewable Energy World",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T23:42:46+00:00",
-          "summary": "On this episode of the This Week in Cleantech podcast, the Cleantecher of the Year committee discusses this year's winners.",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "38ea5f464d7f",
-          "coverage": []
         }
       ],
-      "narrative": "13 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Avalon revives 130 MW green hydrogen project in Spain. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "12 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Avalon revives 130 MW green hydrogen project in Spain. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -566,6 +539,22 @@
       "high": 0,
       "top": [
         {
+          "title": "One of the US’s largest solar farms just added 2 million panels",
+          "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-24T22:31:06+00:00",
+          "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "da7494d73959",
+          "coverage": []
+        },
+        {
           "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
           "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics",
           "source": "Energy Storage News",
@@ -593,26 +582,27 @@
             "Energy Storage"
           ],
           "event_id": "6720ff13e509",
-          "coverage": []
-        },
-        {
-          "title": "The US Air Force is using solar panels that can outsmart shade",
-          "url": "https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-23T21:59:46+00:00",
-          "summary": "The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "21b23caf6c47",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "One of the US’s largest solar farms just added 2 million panels",
+          "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-24T22:31:06+00:00",
+          "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "da7494d73959",
+          "coverage": []
+        },
+        {
           "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
           "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics",
           "source": "Energy Storage News",
@@ -640,21 +630,6 @@
             "Energy Storage"
           ],
           "event_id": "6720ff13e509",
-          "coverage": []
-        },
-        {
-          "title": "The US Air Force is using solar panels that can outsmart shade",
-          "url": "https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-23T21:59:46+00:00",
-          "summary": "The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "21b23caf6c47",
           "coverage": []
         },
         {
@@ -671,7 +646,7 @@
           "coverage": []
         }
       ],
-      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Hithium and Rept Battero sign BESS deals in Thailand and Japan; The US Air Force is using solar panels that can outsmart shade. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct energy storage developments appeared in this time window. Highest-ranked topics: One of the US’s largest solar farms just added 2 million panels; Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Hithium and Rept Battero sign BESS deals in Thailand and Japan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -715,7 +690,7 @@
     },
     {
       "name": "Electronics",
-      "count": 9,
+      "count": 8,
       "high": 0,
       "top": [
         {
@@ -749,16 +724,18 @@
           "coverage": []
         },
         {
-          "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
-          "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal",
-          "source": "EE Times",
+          "title": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion",
+          "url": "https://www.eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion/",
+          "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-23T23:00:00+00:00",
-          "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
-          "score": 7,
+          "published": "2026-12-24T12:30:51+00:00",
+          "summary": "Samsung and TSMC have announced nearly $119 billion in combined new investments to expand advanced semiconductor manufacturing in the US. The investments, welcomed by semiconductor industry association SEMI, will support the construction of four additional leading-edge chip manufacturing facilities in Texas. For the European semiconductor industry, the expansion presents new business opportunities for equipment manufacturers, […] The post SEMI backs Samsung and TSMC’s $119 billion US chip expansion appeared first on eeNews Europe .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "605df982a62e",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "47fc14362ca9",
           "coverage": []
         }
       ],
@@ -791,19 +768,6 @@
             "Electronics"
           ],
           "event_id": "8ececdf65f8c",
-          "coverage": []
-        },
-        {
-          "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
-          "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-23T23:00:00+00:00",
-          "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "605df982a62e",
           "coverage": []
         },
         {
@@ -889,7 +853,7 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; SEMI backs Samsung and TSMC’s $119 billion US chip expansion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -899,7 +863,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:47.948272+00:00",
+      "last_success": "2026-12-24T23:52:46.218673+00:00",
       "error": ""
     },
     {
@@ -908,7 +872,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:59.693774+00:00",
+      "last_success": "2026-12-24T23:52:58.685579+00:00",
       "error": ""
     },
     {
@@ -917,7 +881,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:44.711409+00:00",
+      "last_success": "2026-12-24T23:52:42.892248+00:00",
       "error": ""
     },
     {
@@ -926,7 +890,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:44.445109+00:00",
+      "last_success": "2026-12-24T23:52:42.647506+00:00",
       "error": ""
     },
     {
@@ -935,7 +899,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:43.953445+00:00",
+      "last_success": "2026-12-24T23:52:41.863382+00:00",
       "error": ""
     },
     {
@@ -944,7 +908,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:43.732872+00:00",
+      "last_success": "2026-12-24T23:52:41.574361+00:00",
       "error": ""
     },
     {
@@ -953,7 +917,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:47.701511+00:00",
+      "last_success": "2026-12-24T23:52:45.863346+00:00",
       "error": ""
     },
     {
@@ -962,7 +926,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:42.385132+00:00",
+      "last_success": "2026-12-24T23:52:39.894061+00:00",
       "error": ""
     },
     {
@@ -971,7 +935,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:47.433365+00:00",
+      "last_success": "2026-12-24T23:52:45.612796+00:00",
       "error": ""
     },
     {
@@ -980,7 +944,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:47.012826+00:00",
+      "last_success": "2026-12-24T23:52:45.212250+00:00",
       "error": ""
     },
     {
@@ -989,7 +953,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:49.166552+00:00",
+      "last_success": "2026-12-24T23:52:47.466670+00:00",
       "error": ""
     },
     {
@@ -998,7 +962,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:49.028706+00:00",
+      "last_success": "2026-12-24T23:52:47.305504+00:00",
       "error": ""
     },
     {
@@ -1007,7 +971,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:44.280345+00:00",
+      "last_success": "2026-12-24T23:52:42.460787+00:00",
       "error": ""
     },
     {
@@ -1016,7 +980,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:53.041885+00:00",
+      "last_success": "2026-12-24T23:52:51.780194+00:00",
       "error": ""
     },
     {
@@ -1025,7 +989,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:42.620834+00:00",
+      "last_success": "2026-12-24T23:52:40.229339+00:00",
       "error": ""
     },
     {
@@ -1034,7 +998,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:49.608565+00:00",
+      "last_success": "2026-12-24T23:52:48.323527+00:00",
       "error": ""
     },
     {
@@ -1043,7 +1007,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:47.701494+00:00",
+      "last_success": "2026-12-24T23:52:45.863330+00:00",
       "error": ""
     },
     {
@@ -1052,7 +1016,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:46.432513+00:00",
+      "last_success": "2026-12-24T23:52:44.777721+00:00",
       "error": ""
     },
     {
@@ -1061,7 +1025,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:43.030820+00:00",
+      "last_success": "2026-12-24T23:52:40.792865+00:00",
       "error": ""
     },
     {
@@ -1070,7 +1034,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:56.349411+00:00",
+      "last_success": "2026-12-24T23:52:55.193179+00:00",
       "error": ""
     },
     {
@@ -1079,7 +1043,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:45.841358+00:00",
+      "last_success": "2026-12-24T23:52:44.252507+00:00",
       "error": ""
     },
     {
@@ -1088,7 +1052,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:43.466241+00:00",
+      "last_success": "2026-12-24T23:52:41.257500+00:00",
       "error": ""
     },
     {
@@ -1097,7 +1061,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:48.719525+00:00",
+      "last_success": "2026-12-24T23:52:46.913947+00:00",
       "error": ""
     },
     {
@@ -1106,7 +1070,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:42.504902+00:00",
+      "last_success": "2026-12-24T23:52:40.058683+00:00",
       "error": ""
     },
     {
@@ -1115,7 +1079,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:43.300288+00:00",
+      "last_success": "2026-12-24T23:52:41.068543+00:00",
       "error": ""
     },
     {
@@ -1124,7 +1088,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:46.153789+00:00",
+      "last_success": "2026-12-24T23:52:44.522749+00:00",
       "error": ""
     },
     {
@@ -1133,7 +1097,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:48.604817+00:00",
+      "last_success": "2026-12-24T23:52:46.736053+00:00",
       "error": ""
     },
     {
@@ -1142,7 +1106,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:47.700598+00:00",
+      "last_success": "2026-12-24T23:52:45.862452+00:00",
       "error": ""
     },
     {
@@ -1151,7 +1115,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:42.936545+00:00",
+      "last_success": "2026-12-24T23:52:40.580306+00:00",
       "error": ""
     },
     {
@@ -1160,7 +1124,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T20:26:46.725231+00:00",
+      "last_success": "2026-12-24T23:52:44.962607+00:00",
       "error": ""
     },
     {
@@ -1168,7 +1132,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 12,
+      "failures": 13,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -1177,7 +1141,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 7,
+      "failures": 8,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1186,7 +1150,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 7,
+      "failures": 8,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1227,7 +1191,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Systems (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-24",
     "stories": [
