@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-24T09:34:03.122341+00:00  
+**Generated:** 2026-12-24T13:11:17.330535+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 63 · **High-signal candidates:** 0 · **Sources reporting:** 19
+**Distinct events:** 50 · **High-signal candidates:** 0 · **Sources reporting:** 17
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -16,11 +16,11 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance. The post Livguard launches all-in-one wall-mounted energy storage system for homes a
 
-### [Italy awards 12 GW of battery storage in record capacity auction](https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries)
+### [Spain’s Tech Investment Chief Outlines a Photonics Strategy](https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy)
 
-**Renewable Energy · Worth watching · Score 12 · pv magazine**
+**Electronics · Worth watching · Score 11 · EE Times**
 
-Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south. The post Italy 
+SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared
 
 ### [3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics)
 
@@ -40,11 +40,11 @@ Breakthrough British printable solar film technology allows deployment on walls 
 
 Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision to qualify for transitional protection. The post Germany finalizes grid tariff ref
 
-### [STMicroelectronics Unveils 50W Flyback Reference Design](https://www.powerelectronicsnews.com/stmicroelectronics-unveils-50w-flyback-reference-design)
+### [Avalon revives 130 MW green hydrogen project in Spain](https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain)
 
-**Power Electronics · Worth watching · Score 11 · Power Electronics News**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-The reference design combines a 700 V GaN switch and planar transformer for efficient LED power conversion. The post STMicroelectronics Unveils 50W Flyback Reference Design appeared first on Power Electronics News .
+Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first o
 
 ### [Swatten unveils 120 kWh C&I battery storage system](https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system)
 
@@ -52,27 +52,27 @@ The reference design combines a 700 V GaN switch and planar transformer for effi
 
 Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh. The post Swatten unveils 120 kWh C&I battery storage system appeared first on pv magazine Global .
 
-### [The opportunity in Spanish storage sits behind existing solar](https://www.pv-tech.org/solar-plus-battery-storage-spain-low-capture-price/)
-
-**Renewable Energy · Worth watching · Score 10 · PV Tech**
-
-Spain's low solar capture prices are creating significant opportunities for adding battery energy storage to existing PV projects.
-
-### [Hithium announces new BESS for LDES era: an analysis and comparison](https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison)
-
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
-
-Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?
-
 ### [Solar Spotlight: ESS large-scale fire testing The PowerTitan 3.0 large-scale fire test, and what it means for risk and bankability](https://www.solarpowerworldonline.com/2026/12/solar-spotlight-ess-large-scale-fire-testing)
 
 **Renewable Energy · Other developments · Score 9 · Solar Power World**
 
 What happens when a battery storage system is pushed to its absolute limit? Sungrow recently put its PowerTitan 3.0 system through a worst-case fire test, reaching temperatures of 2,300°F without spreading to neighboring units. In this episode of Solar Spotlight, Bryce Laber, manager of energy stora
 
-## Power Systems — 10 distinct findings, 0 high-signal
+### [UK government approves 381 MW solar plant with storage in Lincolnshire](https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire)
 
-10 distinct power systems developments appeared in this time window. Highest-ranked topics: PPL, Camus Energy partner on flexible interconnection for data centers; Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages; Design changes in days, not months: Mistos talks AI-assisted engineering ahead of POWERGEN. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Other developments · Score 8 · pv magazine**
+
+Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lincolnshire to more than 3.6 GW. The post UK government approves 381 MW solar plant with storage in Linco
+
+### [Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics](https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics)
+
+**Energy Storage · Other developments · Score 8 · Energy Storage News**
+
+Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.
+
+## Power Systems — 7 distinct findings, 0 high-signal
+
+7 distinct power systems developments appeared in this time window. Highest-ranked topics: PPL, Camus Energy partner on flexible interconnection for data centers; Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages; Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [PPL, Camus Energy partner on flexible interconnection for data centers](https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730)
 
@@ -86,15 +86,15 @@ It’s a key “speed to power” lever for data centers, Camus cofounder and CE
 
 Prolonged outages in supervisory control and data acquisition (SCADA) streams remove the recent turbine-level observations required by data-driven wind power forecasters and limit the effectiveness of conventional imputation during extended data gaps. This paper proposes a physics-guided framework t
 
-### [Design changes in days, not months: Mistos talks AI-assisted engineering ahead of POWERGEN](https://www.power-eng.com/events/design-changes-in-days-not-months-mistos-talks-ai-assisted-engineering-ahead-of-powergen)
+### [Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders](https://www.powermag.com/viva-litalia-ansaldo-energia-celebrating-global-rally-after-german-turbine-orders/)
 
-**Power Systems · Other developments · Score 7 · Power Engineering**
+**Power Systems · Other developments · Score 5 · POWER Magazine**
 
-Mistos uses AI to catch design errors before construction and keep power projects on schedule. Visit the team at Booth #2405 in Salt Lake City.
+“Storia di ritorno” is Italian for “comeback story.” It’s a rallying narrative that Milan-based turbine manufacturer Ansaldo Energia can certainly celebrate in truest “evviva!” fashion. The company not only lives, but also is re-emerging from a lengthy challenge as it stacks up new orders for gas-fi
 
-## Renewable Energy — 25 distinct findings, 0 high-signal
+## Renewable Energy — 18 distinct findings, 0 high-signal
 
-25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; Italy awards 12 GW of battery storage in record capacity auction; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+18 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Livguard launches all-in-one wall-mounted energy storage system for homes](https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery)
 
@@ -102,27 +102,21 @@ Mistos uses AI to catch design errors before construction and keep power project
 
 Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance. The post Livguard launches all-in-one wall-mounted energy storage system for homes a
 
-### [Italy awards 12 GW of battery storage in record capacity auction](https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries)
-
-**Renewable Energy · Worth watching · Score 12 · pv magazine**
-
-Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south. The post Italy 
-
 ### [3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
 Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles. The post 3D-printed lithium-ion battery
 
-## Energy Storage — 10 distinct findings, 0 high-signal
+### [Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!](https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/)
 
-10 distinct energy storage developments appeared in this time window. Highest-ranked topics: Hithium announces new BESS for LDES era: an analysis and comparison; Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Worth watching · Score 11 · CleanTechnica**
 
-### [Hithium announces new BESS for LDES era: an analysis and comparison](https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison)
+Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials
 
-**Energy Storage · Worth watching · Score 10 · Energy Storage News**
+## Energy Storage — 7 distinct findings, 0 high-signal
 
-Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?
+7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion; Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics](https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics)
 
@@ -135,6 +129,12 @@ Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approac
 **Energy Storage · Other developments · Score 8 · Energy Storage News**
 
 Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy
+
+### [Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture](https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture)
+
+**Energy Storage · Other developments · Score 7 · Energy Storage News**
+
+Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.
 
 ## Control and Automation — 2 distinct findings, 0 high-signal
 
@@ -152,21 +152,9 @@ Recursive feasibility and cost descent are basic guarantees of model predictive 
 
 Greenhouse cultivation supports year-round food production but requires substantial energy and CO2 to regulate indoor climate. Nonlinear model predictive control (MPC) trades crop growth against these resources, but solves a nonlinear program online at every step. Differentiable predictive control (
 
-## Power Electronics — 3 distinct findings, 0 high-signal
+## Power Electronics — 1 distinct findings, 0 high-signal
 
-3 distinct power electronics developments appeared in this time window. Highest-ranked topics: STMicroelectronics Unveils 50W Flyback Reference Design; Diodes’ Acquisition of ElevATE Expands Its Portfolio into Semiconductor Testing; Vishay Introduces High-Precision Thin-Film Resistor. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [STMicroelectronics Unveils 50W Flyback Reference Design](https://www.powerelectronicsnews.com/stmicroelectronics-unveils-50w-flyback-reference-design)
-
-**Power Electronics · Worth watching · Score 11 · Power Electronics News**
-
-The reference design combines a 700 V GaN switch and planar transformer for efficient LED power conversion. The post STMicroelectronics Unveils 50W Flyback Reference Design appeared first on Power Electronics News .
-
-### [Diodes’ Acquisition of ElevATE Expands Its Portfolio into Semiconductor Testing](https://www.powerelectronicsnews.com/diodes-acquisition-of-elevate-expands-its-portfolio-into-semiconductor-testing)
-
-**Power Electronics · Other developments · Score 8 · Power Electronics News**
-
-Diodes' ElevATE acquisition adds pin electronics, PMU, and DPS ICs used in automated semiconductor test equipment. The post Diodes’ Acquisition of ElevATE Expands Its Portfolio into Semiconductor Testing appeared first on Power Electronics News .
+1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Vishay Introduces High-Precision Thin-Film Resistor. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Vishay Introduces High-Precision Thin-Film Resistor](https://www.powerelectronicsnews.com/vishay-introduces-high-precision-thin-film-resistor)
 
@@ -174,15 +162,15 @@ Diodes' ElevATE acquisition adds pin electronics, PMU, and DPS ICs used in autom
 
 The new thin film resistor delivers up to 2W in a 1206 package, with tight tolerances and long-term resistance stability. The post Vishay Introduces High-Precision Thin-Film Resistor appeared first on Power Electronics News .
 
-## Electronics — 12 distinct findings, 0 high-signal
+## Electronics — 14 distinct findings, 0 high-signal
 
-12 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s FABrIC Funding Pushes Projects from Prototype to Production; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+14 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Canada’s FABrIC Funding Pushes Projects from Prototype to Production](https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production)
+### [Spain’s Tech Investment Chief Outlines a Photonics Strategy](https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy)
 
-**Electronics · Other developments · Score 9 · EE Times**
+**Electronics · Worth watching · Score 11 · EE Times**
 
-Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication. The post Canada’s FABrIC Funding Pushes Projects from Prototype to Production appeared first on EE Times .
+SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared
 
 ### [Mouser Highlights RF Design Resources for Next-Generation Connected Systems](https://www.eenewseurope.com/en/mouser-rf-design-resources/)
 

@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-24T09:34:03.122341+00:00",
+  "generated": "2026-12-24T13:11:17.330535+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-23T09:34:03.122341+00:00",
+  "window_start": "2026-12-23T13:11:17.330535+00:00",
   "stats": {
-    "events": 63,
+    "events": 50,
     "high": 0,
-    "sources_reporting": 19,
+    "sources_reporting": 17,
     "categories": 7,
-    "records_inserted": 33,
+    "records_inserted": 6,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -31,20 +31,18 @@
       "coverage": []
     },
     {
-      "title": "Italy awards 12 GW of battery storage in record capacity auction",
-      "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-23T13:00:00+00:00",
-      "summary": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south. The post Italy awards 12 GW of battery storage in record capacity auction appeared first on pv magazine Global .",
-      "score": 12,
+      "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+      "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy",
+      "source": "EE Times",
+      "category": "Electronics",
+      "published": "2026-12-24T12:05:53+00:00",
+      "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times .",
+      "score": 11,
       "priority": "Worth watching",
       "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
+        "Semiconductors"
       ],
-      "event_id": "e83c75970b3d",
+      "event_id": "aac72a9af82d",
       "coverage": []
     },
     {
@@ -98,19 +96,19 @@
       "coverage": []
     },
     {
-      "title": "STMicroelectronics Unveils 50W Flyback Reference Design",
-      "url": "https://www.powerelectronicsnews.com/stmicroelectronics-unveils-50w-flyback-reference-design",
-      "source": "Power Electronics News",
-      "category": "Power Electronics",
-      "published": "2026-12-23T13:00:00+00:00",
-      "summary": "The reference design combines a 700 V GaN switch and planar transformer for efficient LED power conversion. The post STMicroelectronics Unveils 50W Flyback Reference Design appeared first on Power Electronics News .",
-      "score": 11,
+      "title": "Avalon revives 130 MW green hydrogen project in Spain",
+      "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-24T10:30:00+00:00",
+      "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first on pv magazine Global .",
+      "score": 10,
       "priority": "Worth watching",
       "interests": [
-        "Power Systems",
-        "Power Electronics"
+        "Renewable Energy",
+        "Energy Storage"
       ],
-      "event_id": "e65061a81240",
+      "event_id": "5e84a3a5964b",
       "coverage": []
     },
     {
@@ -130,37 +128,6 @@
       "coverage": []
     },
     {
-      "title": "The opportunity in Spanish storage sits behind existing solar",
-      "url": "https://www.pv-tech.org/solar-plus-battery-storage-spain-low-capture-price/",
-      "source": "PV Tech",
-      "category": "Renewable Energy",
-      "published": "2026-12-23T10:58:56+00:00",
-      "summary": "Spain's low solar capture prices are creating significant opportunities for adding battery energy storage to existing PV projects.",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "bac1d1cb555d",
-      "coverage": []
-    },
-    {
-      "title": "Hithium announces new BESS for LDES era: an analysis and comparison",
-      "url": "https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison",
-      "source": "Energy Storage News",
-      "category": "Energy Storage",
-      "published": "2026-12-23T10:08:44+00:00",
-      "summary": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Energy Storage"
-      ],
-      "event_id": "244e5f94be25",
-      "coverage": []
-    },
-    {
       "title": "Solar Spotlight: ESS large-scale fire testing The PowerTitan 3.0 large-scale fire test, and what it means for risk and bankability",
       "url": "https://www.solarpowerworldonline.com/2026/12/solar-spotlight-ess-large-scale-fire-testing",
       "source": "Solar Power World",
@@ -175,12 +142,42 @@
       ],
       "event_id": "72cc09f60011",
       "coverage": []
+    },
+    {
+      "title": "UK government approves 381 MW solar plant with storage in Lincolnshire",
+      "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-24T08:30:00+00:00",
+      "summary": "Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lincolnshire to more than 3.6 GW. The post UK government approves 381 MW solar plant with storage in Lincolnshire appeared first on pv magazine Global .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "84448eb60ab0",
+      "coverage": []
+    },
+    {
+      "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
+      "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics",
+      "source": "Energy Storage News",
+      "category": "Energy Storage",
+      "published": "2026-12-24T07:09:39+00:00",
+      "summary": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Energy Storage"
+      ],
+      "event_id": "dfe5ef8bdd85",
+      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 10,
+      "count": 7,
       "high": 0,
       "top": [
         {
@@ -215,16 +212,18 @@
           "coverage": []
         },
         {
-          "title": "Design changes in days, not months: Mistos talks AI-assisted engineering ahead of POWERGEN",
-          "url": "https://www.power-eng.com/events/design-changes-in-days-not-months-mistos-talks-ai-assisted-engineering-ahead-of-powergen",
-          "source": "Power Engineering",
+          "title": "Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders",
+          "url": "https://www.powermag.com/viva-litalia-ansaldo-energia-celebrating-global-rally-after-german-turbine-orders/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-23T11:00:00+00:00",
-          "summary": "Mistos uses AI to catch design errors before construction and keep power projects on schedule. Visit the team at Booth #2405 in Salt Lake City.",
-          "score": 7,
+          "published": "2026-12-23T16:45:26+00:00",
+          "summary": "“Storia di ritorno” is Italian for “comeback story.” It’s a rallying narrative that Milan-based turbine manufacturer Ansaldo Energia can certainly celebrate in truest “evviva!” fashion. The company not only lives, but also is re-emerging from a lengthy challenge as it stacks up new orders for gas-fired turbines, electrolyzers and other generation equipment around the world. […] The post Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders appeared first on POWER Magazine .",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "93888fa622d5",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "d5be588bf9a9",
           "coverage": []
         }
       ],
@@ -258,34 +257,6 @@
             "Control and Automation"
           ],
           "event_id": "e032dd0c548c",
-          "coverage": []
-        },
-        {
-          "title": "Design changes in days, not months: Mistos talks AI-assisted engineering ahead of POWERGEN",
-          "url": "https://www.power-eng.com/events/design-changes-in-days-not-months-mistos-talks-ai-assisted-engineering-ahead-of-powergen",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-23T11:00:00+00:00",
-          "summary": "Mistos uses AI to catch design errors before construction and keep power projects on schedule. Visit the team at Booth #2405 in Salt Lake City.",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "93888fa622d5",
-          "coverage": []
-        },
-        {
-          "title": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
-          "url": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687",
-          "source": "Utility Dive",
-          "category": "Power Systems",
-          "published": "2026-12-23T12:50:43+00:00",
-          "summary": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "4a2d48399ec5",
           "coverage": []
         },
         {
@@ -333,19 +304,6 @@
           "coverage": []
         },
         {
-          "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-          "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-23T12:17:45+00:00",
-          "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequences can be costly: chips throttle, performance collapses, and systems shut down. Engineers are increasingly turning to direct-to-chip liquid cooling (D2C) — an approach that removes heat far more efficiently than traditional air systems. But simply bringing coolant to the processor isn’t enough. The real performance gains come from how precisely that fluid is controlled, metered, and distributed to the chip. This article explores how precision microfluidic components can help thermal design en",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "e1d252eadd3f",
-          "coverage": []
-        },
-        {
           "title": "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
           "url": "https://www.powermag.com/kairos-power-secures-omterra-turbine-manufacturing-capacity-for-hermes-2-nuclear-plant/",
           "source": "POWER Magazine",
@@ -372,11 +330,11 @@
           "coverage": []
         }
       ],
-      "narrative": "10 distinct power systems developments appeared in this time window. Highest-ranked topics: PPL, Camus Energy partner on flexible interconnection for data centers; Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages; Design changes in days, not months: Mistos talks AI-assisted engineering ahead of POWERGEN. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct power systems developments appeared in this time window. Highest-ranked topics: PPL, Camus Energy partner on flexible interconnection for data centers; Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages; Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 25,
+      "count": 18,
       "high": 0,
       "top": [
         {
@@ -397,23 +355,6 @@
           "coverage": []
         },
         {
-          "title": "Italy awards 12 GW of battery storage in record capacity auction",
-          "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T13:00:00+00:00",
-          "summary": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south. The post Italy awards 12 GW of battery storage in record capacity auction appeared first on pv magazine Global .",
-          "score": 12,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "e83c75970b3d",
-          "coverage": []
-        },
-        {
           "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
           "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics",
           "source": "pv magazine",
@@ -428,6 +369,22 @@
             "Research"
           ],
           "event_id": "15c06058f956",
+          "coverage": []
+        },
+        {
+          "title": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
+          "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-23T18:46:58+00:00",
+          "summary": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials with the @National Physical Laboratory (NPL), @University of   ... [continued] The post Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record! appeared first on CleanTechnica .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "308c59244187",
           "coverage": []
         }
       ],
@@ -447,23 +404,6 @@
             "Power Electronics"
           ],
           "event_id": "55b398923349",
-          "coverage": []
-        },
-        {
-          "title": "Italy awards 12 GW of battery storage in record capacity auction",
-          "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T13:00:00+00:00",
-          "summary": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south. The post Italy awards 12 GW of battery storage in record capacity auction appeared first on pv magazine Global .",
-          "score": 12,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "e83c75970b3d",
           "coverage": []
         },
         {
@@ -517,6 +457,22 @@
           "coverage": []
         },
         {
+          "title": "Avalon revives 130 MW green hydrogen project in Spain",
+          "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-24T10:30:00+00:00",
+          "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "5e84a3a5964b",
+          "coverage": []
+        },
+        {
           "title": "Swatten unveils 120 kWh C&I battery storage system",
           "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system",
           "source": "pv magazine",
@@ -533,22 +489,6 @@
           "coverage": []
         },
         {
-          "title": "The opportunity in Spanish storage sits behind existing solar",
-          "url": "https://www.pv-tech.org/solar-plus-battery-storage-spain-low-capture-price/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T10:58:56+00:00",
-          "summary": "Spain's low solar capture prices are creating significant opportunities for adding battery energy storage to existing PV projects.",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "bac1d1cb555d",
-          "coverage": []
-        },
-        {
           "title": "Solar Spotlight: ESS large-scale fire testing The PowerTitan 3.0 large-scale fire test, and what it means for risk and bankability",
           "url": "https://www.solarpowerworldonline.com/2026/12/solar-spotlight-ess-large-scale-fire-testing",
           "source": "Solar Power World",
@@ -562,38 +502,6 @@
             "Energy Storage"
           ],
           "event_id": "72cc09f60011",
-          "coverage": []
-        },
-        {
-          "title": "Germany awards 2.23GW in latest oversubscribed utility-scale PV tender as average prices fall",
-          "url": "https://www.pv-tech.org/germany-ground-mount-pv-tender-oversubscribed/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T12:05:56+00:00",
-          "summary": "Germany has awarded 2.231GW of utility-scale solar PV capacity in its latest oversubscribed ground-mounted tender.",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "a19c9a722345",
-          "coverage": []
-        },
-        {
-          "title": "Capturing silver from end-of-life solar cells with tin–bismuth alloys",
-          "url": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T09:45:00+00:00",
-          "summary": "Researchers developed an acid-leaching-free method to extract silver from discarded crystalline silicon solar cells using molten tin–bismuth alloys. Under optimized conditions, the process removed 95.49% of the silver from the solar cell powder. The post Capturing silver from end-of-life solar cells with tin–bismuth alloys appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "08f330b6ca05",
           "coverage": []
         },
         {
@@ -659,18 +567,18 @@
           "coverage": []
         },
         {
-          "title": "Shell sells Silicon Ranch stake as renewables retreat continues",
-          "url": "https://www.pv-tech.org/shell-sells-silicon-ranch-stake-renewables-retreat-continues/",
+          "title": "Cybersecurity and balcony solar lead PV Tech’s top ten stories of 2026",
+          "url": "https://www.pv-tech.org/top-ten-pv-tech-stories-2026/",
           "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-23T11:09:14+00:00",
-          "summary": "Oil and gas major Shell has announced the sale of its equity stake in the prominent US independent power producer, Silicon Ranch, in its latest renewables divestment.",
-          "score": 7,
+          "published": "2026-12-24T11:35:00+00:00",
+          "summary": "As the year comes to an end, we bring you a recap of the most-read stories in 2026 covering cybersecurity, balcony solar and data centres.",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "d7ef461c6f02",
+          "event_id": "a8a9cf1bc6cd",
           "coverage": []
         },
         {
@@ -736,51 +644,6 @@
           "coverage": []
         },
         {
-          "title": "SEG Solar plans automated HJT module factory in Texas",
-          "url": "https://www.pv-magazine.com/2026/12/23/seg-solar-plans-automated-hjt-module-factory-in-texas",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T12:00:00+00:00",
-          "summary": "SEG Solar plans to invest $350 million in a new 700,000-square-foot module factory in Greater Houston, Texas, as it expands its US manufacturing capacity to a planned 14.6 GW. The post SEG Solar plans automated HJT module factory in Texas appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "962f69b4d038",
-          "coverage": []
-        },
-        {
-          "title": "Hail damages up to 70% of panels at 305 MW Argentine solar park",
-          "url": "https://www.pv-magazine.com/2026/12/23/hail-damages-up-to-70-of-panels-at-305-mw-argentine-solar-park",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T10:30:00+00:00",
-          "summary": "YPF Luz says daily generation at its 305 MW El Quemado solar park in Mendoza, Argentina, fell 72% after a Dec. 7 hailstorm, with full operating capacity expected to be restored in the first quarter of 2027. The post Hail damages up to 70% of panels at 305 MW Argentine solar park appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "8a99c5c23def",
-          "coverage": []
-        },
-        {
-          "title": "Hybrid dealmaking and robust economics: LevelTen looks ahead to solar finance trends in 2027",
-          "url": "https://www.pv-tech.org/hybrid-dealmaking-robust-economics-levelten-solar-finance-trends-2027/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T10:00:00+00:00",
-          "summary": "PV Tech spoke to LevelTen's Plácido Ostos about the company's work in 2026 and financial trends to look out for in 2027.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "485166c3d9dd",
-          "coverage": []
-        },
-        {
           "title": "Upstream integration to take centre stage in India’s next solar manufacturing phase in 2027",
           "url": "https://www.pv-tech.org/upstream-integration-to-take-centre-stage-in-indias-next-solar-manufacturing-phase-in-2027/",
           "source": "PV Tech",
@@ -793,21 +656,6 @@
             "Renewable Energy"
           ],
           "event_id": "8655b41acdc8",
-          "coverage": []
-        },
-        {
-          "title": "Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure",
-          "url": "https://arxiv.org/abs/2612.38744v1",
-          "source": "arXiv Search: Renewables and Storage",
-          "category": "Renewable Energy",
-          "published": "2026-12-23T09:59:46+00:00",
-          "summary": "While Steam Methane Reforming (SMR) remains the dominant production technology in the refining sector, its high carbon intensity necessitates transitional pathways that integrate renewable hydrogen production without compromising supply reliability. However, the decarbonization of hydrogen supply is constrained by process requirements that rarely align with the intermittency of renewable energy. This work presents a techno-economic optimization framework for a hybrid hydrogen production system coupling an existing SMR unit with a grid-connected electrolyzer operating under a wind Power Purchase Agreement and spot market exposure. The model minimizes total operational hydrogen supply costs under strict demand constraints, allowing for a component-level electrolyzer representation, explicitly modeling multi-stack modularity, variable efficiency, degradation dynamics, and operational state transitions. This enables joint optimization of internal stack scheduling and system-level dispatch,",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "4309f6af39aa",
           "coverage": []
         },
         {
@@ -824,28 +672,13 @@
           "coverage": []
         }
       ],
-      "narrative": "25 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; Italy awards 12 GW of battery storage in record capacity auction; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "18 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 10,
+      "count": 7,
       "high": 0,
       "top": [
-        {
-          "title": "Hithium announces new BESS for LDES era: an analysis and comparison",
-          "url": "https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-23T10:08:44+00:00",
-          "summary": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "244e5f94be25",
-          "coverage": []
-        },
         {
           "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
           "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics",
@@ -875,24 +708,24 @@
           ],
           "event_id": "870688a353f8",
           "coverage": []
+        },
+        {
+          "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
+          "url": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture",
+          "source": "Energy Storage News",
+          "category": "Energy Storage",
+          "published": "2026-12-23T14:58:51+00:00",
+          "summary": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "63c856c4abbb",
+          "coverage": []
         }
       ],
       "items": [
-        {
-          "title": "Hithium announces new BESS for LDES era: an analysis and comparison",
-          "url": "https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-23T10:08:44+00:00",
-          "summary": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "244e5f94be25",
-          "coverage": []
-        },
         {
           "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
           "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics",
@@ -995,35 +828,9 @@
           "interests": [],
           "event_id": "d1b025f1616e",
           "coverage": []
-        },
-        {
-          "title": "Best of ESN Premium in 2026",
-          "url": "https://www.energy-storage.news/best-of-esn-premium-in-2026",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-23T13:06:17+00:00",
-          "summary": "2026 has seen huge policy upheaval, critical market development and potentially pivotal technology progress, and we’ve been there at every key juncture to bring you exclusive analysis and commentary as part of ESN Premium.",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "8445361da65a",
-          "coverage": []
-        },
-        {
-          "title": "A year in Energy-Storage.news exclusive Guest Blogs, Part One: January to June 2026",
-          "url": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-one-january-to-june-2026",
-          "source": "Energy Storage News",
-          "category": "Energy Storage",
-          "published": "2026-12-23T10:16:35+00:00",
-          "summary": "From ERCOT and CAISO optimisation analysis to contracting, procurement and much more, here are Energy-Storage.news' Guest Blogs of 2026, Part 1.",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "c9fd57ce9062",
-          "coverage": []
         }
       ],
-      "narrative": "10 distinct energy storage developments appeared in this time window. Highest-ranked topics: Hithium announces new BESS for LDES era: an analysis and comparison; Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct energy storage developments appeared in this time window. Highest-ranked topics: Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion; Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Control and Automation",
@@ -1097,41 +904,9 @@
     },
     {
       "name": "Power Electronics",
-      "count": 3,
+      "count": 1,
       "high": 0,
       "top": [
-        {
-          "title": "STMicroelectronics Unveils 50W Flyback Reference Design",
-          "url": "https://www.powerelectronicsnews.com/stmicroelectronics-unveils-50w-flyback-reference-design",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-23T13:00:00+00:00",
-          "summary": "The reference design combines a 700 V GaN switch and planar transformer for efficient LED power conversion. The post STMicroelectronics Unveils 50W Flyback Reference Design appeared first on Power Electronics News .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Power Electronics"
-          ],
-          "event_id": "e65061a81240",
-          "coverage": []
-        },
-        {
-          "title": "Diodes’ Acquisition of ElevATE Expands Its Portfolio into Semiconductor Testing",
-          "url": "https://www.powerelectronicsnews.com/diodes-acquisition-of-elevate-expands-its-portfolio-into-semiconductor-testing",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-23T13:00:00+00:00",
-          "summary": "Diodes' ElevATE acquisition adds pin electronics, PMU, and DPS ICs used in automated semiconductor test equipment. The post Diodes’ Acquisition of ElevATE Expands Its Portfolio into Semiconductor Testing appeared first on Power Electronics News .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "a8a7b866557f",
-          "coverage": []
-        },
         {
           "title": "Vishay Introduces High-Precision Thin-Film Resistor",
           "url": "https://www.powerelectronicsnews.com/vishay-introduces-high-precision-thin-film-resistor",
@@ -1150,38 +925,6 @@
       ],
       "items": [
         {
-          "title": "STMicroelectronics Unveils 50W Flyback Reference Design",
-          "url": "https://www.powerelectronicsnews.com/stmicroelectronics-unveils-50w-flyback-reference-design",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-23T13:00:00+00:00",
-          "summary": "The reference design combines a 700 V GaN switch and planar transformer for efficient LED power conversion. The post STMicroelectronics Unveils 50W Flyback Reference Design appeared first on Power Electronics News .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Power Electronics"
-          ],
-          "event_id": "e65061a81240",
-          "coverage": []
-        },
-        {
-          "title": "Diodes’ Acquisition of ElevATE Expands Its Portfolio into Semiconductor Testing",
-          "url": "https://www.powerelectronicsnews.com/diodes-acquisition-of-elevate-expands-its-portfolio-into-semiconductor-testing",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-23T13:00:00+00:00",
-          "summary": "Diodes' ElevATE acquisition adds pin electronics, PMU, and DPS ICs used in automated semiconductor test equipment. The post Diodes’ Acquisition of ElevATE Expands Its Portfolio into Semiconductor Testing appeared first on Power Electronics News .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors"
-          ],
-          "event_id": "a8a7b866557f",
-          "coverage": []
-        },
-        {
           "title": "Vishay Introduces High-Precision Thin-Film Resistor",
           "url": "https://www.powerelectronicsnews.com/vishay-introduces-high-precision-thin-film-resistor",
           "source": "Power Electronics News",
@@ -1197,27 +940,26 @@
           "coverage": []
         }
       ],
-      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: STMicroelectronics Unveils 50W Flyback Reference Design; Diodes’ Acquisition of ElevATE Expands Its Portfolio into Semiconductor Testing; Vishay Introduces High-Precision Thin-Film Resistor. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Vishay Introduces High-Precision Thin-Film Resistor. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 12,
+      "count": 14,
       "high": 0,
       "top": [
         {
-          "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
-          "url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production",
+          "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+          "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-23T13:00:00+00:00",
-          "summary": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication. The post Canada’s FABrIC Funding Pushes Projects from Prototype to Production appeared first on EE Times .",
-          "score": 9,
-          "priority": "Other developments",
+          "published": "2026-12-24T12:05:53+00:00",
+          "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times .",
+          "score": 11,
+          "priority": "Worth watching",
           "interests": [
-            "Semiconductors",
-            "Research"
+            "Semiconductors"
           ],
-          "event_id": "0eb6d4791462",
+          "event_id": "aac72a9af82d",
           "coverage": []
         },
         {
@@ -1251,19 +993,18 @@
       ],
       "items": [
         {
-          "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
-          "url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production",
+          "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+          "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-23T13:00:00+00:00",
-          "summary": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication. The post Canada’s FABrIC Funding Pushes Projects from Prototype to Production appeared first on EE Times .",
-          "score": 9,
-          "priority": "Other developments",
+          "published": "2026-12-24T12:05:53+00:00",
+          "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times .",
+          "score": 11,
+          "priority": "Worth watching",
           "interests": [
-            "Semiconductors",
-            "Research"
+            "Semiconductors"
           ],
-          "event_id": "0eb6d4791462",
+          "event_id": "aac72a9af82d",
           "coverage": []
         },
         {
@@ -1292,6 +1033,21 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "605df982a62e",
+          "coverage": []
+        },
+        {
+          "title": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion",
+          "url": "https://www.eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-24T12:30:51+00:00",
+          "summary": "Samsung and TSMC have announced nearly $119 billion in combined new investments to expand advanced semiconductor manufacturing in the US. The investments, welcomed by semiconductor industry association SEMI, will support the construction of four additional leading-edge chip manufacturing facilities in Texas. For the European semiconductor industry, the expansion presents new business opportunities for equipment manufacturers, […] The post SEMI backs Samsung and TSMC’s $119 billion US chip expansion appeared first on eeNews Europe .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "47fc14362ca9",
           "coverage": []
         },
         {
@@ -1311,19 +1067,18 @@
           "coverage": []
         },
         {
-          "title": "Here’s another circuit that’s ESD diode conduction-reliant",
-          "url": "https://www.edn.com/heres-another-circuit-thats-esd-diode-conduction-reliant",
-          "source": "EDN",
+          "title": "Sivers lands $5.8M InP laser order for AI data centers",
+          "url": "https://www.eenewseurope.com/en/sivers-lands-5-8m-inp-laser-order-for-ai-data-centers/",
+          "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-23T13:00:42+00:00",
-          "summary": "An ON Semiconductor app note showcasing multi-mA input current also leverages the technique...big time, in fact. The post Here’s another circuit that’s ESD diode conduction-reliant appeared first on EDN .",
-          "score": 6,
+          "published": "2026-12-24T12:49:47+00:00",
+          "summary": "Swedish photonics and semiconductor specialist Sivers Semiconductors has received an initial $5.8 million purchase order from global electronic components distributor WT Microelectronics for its indium phosphide (InP) lasers. The order follows a global distribution agreement between the two companies announced in November 2026. The development highlights growing opportunities for photonics suppliers as AI data centers […] The post Sivers lands $5.8M InP laser order for AI data centers appeared first on eeNews Europe .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
-            "Electronics",
             "Semiconductors"
           ],
-          "event_id": "7bd1216904cc",
+          "event_id": "06e3b8bedafd",
           "coverage": []
         },
         {
@@ -1365,6 +1120,19 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "178cc37c6a99",
+          "coverage": []
+        },
+        {
+          "title": "AI training data “scraping” and service casualties: RSS",
+          "url": "https://www.edn.com/ai-training-data-scraping-and-services-casualties-rss",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-24T13:00:29+00:00",
+          "summary": "The “tragedy of the commons” has come for Internet-published content, and the inevitable depletion outcome will be to our joint detriment. The post AI training data “scraping” and service casualties: RSS appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "2bcc4609bea2",
           "coverage": []
         },
         {
@@ -1420,7 +1188,7 @@
           "coverage": []
         }
       ],
-      "narrative": "12 distinct electronics developments appeared in this time window. Highest-ranked topics: Canada’s FABrIC Funding Pushes Projects from Prototype to Production; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "14 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1470,7 +1238,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:08.675194+00:00",
+      "last_success": "2026-12-24T13:11:23.761811+00:00",
       "error": ""
     },
     {
@@ -1479,7 +1247,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:20.277003+00:00",
+      "last_success": "2026-12-24T13:11:35.297392+00:00",
       "error": ""
     },
     {
@@ -1488,7 +1256,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:05.058799+00:00",
+      "last_success": "2026-12-24T13:11:20.502636+00:00",
       "error": ""
     },
     {
@@ -1497,7 +1265,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:04.887935+00:00",
+      "last_success": "2026-12-24T13:11:20.327401+00:00",
       "error": ""
     },
     {
@@ -1506,7 +1274,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:04.504005+00:00",
+      "last_success": "2026-12-24T13:11:20.076912+00:00",
       "error": ""
     },
     {
@@ -1515,7 +1283,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:04.359375+00:00",
+      "last_success": "2026-12-24T13:11:19.852378+00:00",
       "error": ""
     },
     {
@@ -1524,7 +1292,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:08.491526+00:00",
+      "last_success": "2026-12-24T13:11:23.559682+00:00",
       "error": ""
     },
     {
@@ -1533,7 +1301,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:03.410984+00:00",
+      "last_success": "2026-12-24T13:11:17.634347+00:00",
       "error": ""
     },
     {
@@ -1542,7 +1310,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:08.135161+00:00",
+      "last_success": "2026-12-24T13:11:23.278657+00:00",
       "error": ""
     },
     {
@@ -1551,7 +1319,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:07.736276+00:00",
+      "last_success": "2026-12-24T13:11:22.848589+00:00",
       "error": ""
     },
     {
@@ -1560,7 +1328,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:09.557653+00:00",
+      "last_success": "2026-12-24T13:11:24.585820+00:00",
       "error": ""
     },
     {
@@ -1569,7 +1337,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:09.470356+00:00",
+      "last_success": "2026-12-24T13:11:24.499812+00:00",
       "error": ""
     },
     {
@@ -1578,7 +1346,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:04.771440+00:00",
+      "last_success": "2026-12-24T13:11:20.235222+00:00",
       "error": ""
     },
     {
@@ -1587,7 +1355,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:13.406089+00:00",
+      "last_success": "2026-12-24T13:11:28.475296+00:00",
       "error": ""
     },
     {
@@ -1596,7 +1364,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:03.555644+00:00",
+      "last_success": "2026-12-24T13:11:17.916436+00:00",
       "error": ""
     },
     {
@@ -1605,7 +1373,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:10.053311+00:00",
+      "last_success": "2026-12-24T13:11:25.092675+00:00",
       "error": ""
     },
     {
@@ -1614,7 +1382,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:08.491502+00:00",
+      "last_success": "2026-12-24T13:11:23.559662+00:00",
       "error": ""
     },
     {
@@ -1623,7 +1391,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:07.162696+00:00",
+      "last_success": "2026-12-24T13:11:22.255607+00:00",
       "error": ""
     },
     {
@@ -1632,7 +1400,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:03.879852+00:00",
+      "last_success": "2026-12-24T13:11:18.709169+00:00",
       "error": ""
     },
     {
@@ -1641,7 +1409,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:16.777173+00:00",
+      "last_success": "2026-12-24T13:11:31.878076+00:00",
       "error": ""
     },
     {
@@ -1650,7 +1418,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:06.465872+00:00",
+      "last_success": "2026-12-24T13:11:21.596057+00:00",
       "error": ""
     },
     {
@@ -1659,7 +1427,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:04.167587+00:00",
+      "last_success": "2026-12-24T13:11:19.101187+00:00",
       "error": ""
     },
     {
@@ -1668,7 +1436,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:09.266322+00:00",
+      "last_success": "2026-12-24T13:11:24.141822+00:00",
       "error": ""
     },
     {
@@ -1677,7 +1445,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:03.459016+00:00",
+      "last_success": "2026-12-24T13:11:17.796570+00:00",
       "error": ""
     },
     {
@@ -1686,7 +1454,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:03.974599+00:00",
+      "last_success": "2026-12-24T13:11:18.900809+00:00",
       "error": ""
     },
     {
@@ -1695,7 +1463,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:06.861719+00:00",
+      "last_success": "2026-12-24T13:11:21.909271+00:00",
       "error": ""
     },
     {
@@ -1704,7 +1472,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:09.144349+00:00",
+      "last_success": "2026-12-24T13:11:24.040640+00:00",
       "error": ""
     },
     {
@@ -1713,7 +1481,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:08.490506+00:00",
+      "last_success": "2026-12-24T13:11:23.558789+00:00",
       "error": ""
     },
     {
@@ -1722,7 +1490,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:03.821678+00:00",
+      "last_success": "2026-12-24T13:11:18.599414+00:00",
       "error": ""
     },
     {
@@ -1731,7 +1499,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-24T09:34:07.442571+00:00",
+      "last_success": "2026-12-24T13:11:22.516398+00:00",
       "error": ""
     },
     {
@@ -1739,7 +1507,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 10,
+      "failures": 11,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -1748,7 +1516,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 5,
+      "failures": 6,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1757,7 +1525,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 5,
+      "failures": 6,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1798,7 +1566,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-24",
     "stories": [
