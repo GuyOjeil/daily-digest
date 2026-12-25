@@ -1,20 +1,14 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-24T23:52:39.444369+00:00  
+**Generated:** 2026-12-25T09:36:59.003369+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 29 · **High-signal candidates:** 0 · **Sources reporting:** 11
+**Distinct events:** 21 · **High-signal candidates:** 0 · **Sources reporting:** 11
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Systems (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Electronics (3), Renewable Energy (3), Power Systems (3), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
-
-### [Livguard launches all-in-one wall-mounted energy storage system for homes](https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery)
-
-**Renewable Energy · Worth watching · Score 12 · pv magazine**
-
-Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance. The post Livguard launches all-in-one wall-mounted energy storage system for homes a
 
 ### [One of the US’s largest solar farms just added 2 million panels](https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth)
 
@@ -28,23 +22,17 @@ Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity
 
 SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared
 
-### [3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics)
+### [MIT Lincoln Laboratory scales up GaN and 2D materials research](https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Electronics · Worth watching · Score 10 · eeNews Europe**
 
-Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles. The post 3D-printed lithium-ion battery
+MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON. The investment aims to accelerate the transition of gallium nitride (GaN) and two-dimensional (2D) mater
 
 ### [Avalon revives 130 MW green hydrogen project in Spain](https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain)
 
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
 
 Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first o
-
-### [Swatten unveils 120 kWh C&I battery storage system](https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system)
-
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh. The post Swatten unveils 120 kWh C&I battery storage system appeared first on pv magazine Global .
 
 ### [DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System](https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/)
 
@@ -57,6 +45,12 @@ The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework t
 **Power Systems · Other developments · Score 9 · Utility Dive**
 
 One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.
+
+### [Qnity expands Taiwan footprint to meet AI chip demand](https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/)
+
+**Electronics · Other developments · Score 8 · eeNews Europe**
+
+Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan. The company has entered into an agreement to acquire an existing campus in Hsinchu Science Park to support growing demand for advanced chip
 
 ### [Why hail risk matters for solar projects worldwide](https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide)
 
@@ -70,9 +64,15 @@ As solar capacity continues to expand, understanding local hail exposure is incr
 
 2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.
 
-## Power Systems — 4 distinct findings, 0 high-signal
+### [Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers](https://arxiv.org/abs/2612.40849v1)
 
-4 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Power Systems · Other developments · Score 7 · arXiv Search: Control**
+
+Artificial intelligence data centers are expanding rapidly, and their load fluctuations can stress grid infrastructure. A hybrid energy storage system (HESS) can help smooth grid import by using load predictions to schedule charging and discharging through model predictive control (MPC). However, lo
+
+## Power Systems — 5 distinct findings, 0 high-signal
+
+5 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System](https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/)
 
@@ -86,27 +86,15 @@ The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework t
 
 One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.
 
-### [The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation](https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/)
+### [Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers](https://arxiv.org/abs/2612.40849v1)
 
-**Power Systems · Other developments · Score 6 · POWER Magazine**
+**Power Systems · Other developments · Score 7 · arXiv Search: Control**
 
-Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state officials is part of its growth strategy as it moves its Halo mi
+Artificial intelligence data centers are expanding rapidly, and their load fluctuations can stress grid infrastructure. A hybrid energy storage system (HESS) can help smooth grid import by using load predictions to schedule charging and discharging through model predictive control (MPC). However, lo
 
-## Renewable Energy — 12 distinct findings, 0 high-signal
+## Renewable Energy — 5 distinct findings, 0 high-signal
 
-12 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Livguard launches all-in-one wall-mounted energy storage system for homes; 3D-printed lithium-ion battery anodes made from waste solar cells, household plastics; Avalon revives 130 MW green hydrogen project in Spain. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Livguard launches all-in-one wall-mounted energy storage system for homes](https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery)
-
-**Renewable Energy · Worth watching · Score 12 · pv magazine**
-
-Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance. The post Livguard launches all-in-one wall-mounted energy storage system for homes a
-
-### [3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics)
-
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
-
-Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles. The post 3D-printed lithium-ion battery
+5 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Avalon revives 130 MW green hydrogen project in Spain; Why hail risk matters for solar projects worldwide; The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Avalon revives 130 MW green hydrogen project in Spain](https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain)
 
@@ -114,27 +102,27 @@ Canadian researchers have developed a circular manufacturing process combining r
 
 Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first o
 
-## Energy Storage — 4 distinct findings, 0 high-signal
+### [Why hail risk matters for solar projects worldwide](https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide)
 
-4 distinct energy storage developments appeared in this time window. Highest-ranked topics: One of the US’s largest solar farms just added 2 million panels; Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics; Hithium and Rept Battero sign BESS deals in Thailand and Japan. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Other developments · Score 8 · pv magazine**
+
+As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global .
+
+### [The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics](https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/)
+
+**Renewable Energy · Other developments · Score 8 · PV Tech**
+
+2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.
+
+## Energy Storage — 1 distinct findings, 0 high-signal
+
+1 distinct energy storage developments appeared in this time window. Highest-ranked topics: One of the US’s largest solar farms just added 2 million panels. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [One of the US’s largest solar farms just added 2 million panels](https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth)
 
 **Energy Storage · Worth watching · Score 11 · Electrek**
 
 Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…
-
-### [Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics](https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics)
-
-**Energy Storage · Other developments · Score 8 · Energy Storage News**
-
-Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.
-
-### [Hithium and Rept Battero sign BESS deals in Thailand and Japan](https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan)
-
-**Energy Storage · Other developments · Score 6 · Energy Storage News**
-
-Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.
 
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
@@ -146,9 +134,9 @@ Major Chinese energy storage players Hithium and Rept Battero have announced dea
 
 NOVOSENSE’s ASIL B-certified LED drivers combine multi-channel control and fail-safe features for safety-critical automotive lighting. The post NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification appeared first on Power Electronics News .
 
-## Electronics — 8 distinct findings, 0 high-signal
+## Electronics — 9 distinct findings, 0 high-signal
 
-8 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; Mouser Highlights RF Design Resources for Next-Generation Connected Systems; SEMI backs Samsung and TSMC’s $119 billion US chip expansion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+9 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; MIT Lincoln Laboratory scales up GaN and 2D materials research; Qnity expands Taiwan footprint to meet AI chip demand. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Spain’s Tech Investment Chief Outlines a Photonics Strategy](https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy)
 
@@ -156,17 +144,17 @@ NOVOSENSE’s ASIL B-certified LED drivers combine multi-channel control and fai
 
 SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared
 
-### [Mouser Highlights RF Design Resources for Next-Generation Connected Systems](https://www.eenewseurope.com/en/mouser-rf-design-resources/)
+### [MIT Lincoln Laboratory scales up GaN and 2D materials research](https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/)
 
-**Electronics · Other developments · Score 7 · eeNews Europe**
+**Electronics · Worth watching · Score 10 · eeNews Europe**
 
-As wireless connectivity becomes part of more electronic products, engineers must consider the performance of the entire RF signal path. Mouser Electronics is highlighting its Communications Resource Center, which offers RF design resources alongside technical content on emerging wireless technologi
+MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON. The investment aims to accelerate the transition of gallium nitride (GaN) and two-dimensional (2D) mater
 
-### [SEMI backs Samsung and TSMC’s $119 billion US chip expansion](https://www.eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion/)
+### [Qnity expands Taiwan footprint to meet AI chip demand](https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/)
 
-**Electronics · Other developments · Score 6 · eeNews Europe**
+**Electronics · Other developments · Score 8 · eeNews Europe**
 
-Samsung and TSMC have announced nearly $119 billion in combined new investments to expand advanced semiconductor manufacturing in the US. The investments, welcomed by semiconductor industry association SEMI, will support the construction of four additional leading-edge chip manufacturing facilities 
+Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan. The company has entered into an agreement to acquire an existing campus in Hsinchu Science Park to support growing demand for advanced chip
 
 ---
 
