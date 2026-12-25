@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-25T20:22:58.008760+00:00",
+  "generated": "2026-12-25T23:39:29.913059+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-24T20:22:58.008760+00:00",
+  "window_start": "2026-12-24T23:39:29.913059+00:00",
   "stats": {
-    "events": 9,
+    "events": 8,
     "high": 0,
-    "sources_reporting": 5,
-    "categories": 4,
-    "records_inserted": 4,
+    "sources_reporting": 4,
+    "categories": 3,
+    "records_inserted": 0,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -27,22 +27,6 @@
         "Semiconductors"
       ],
       "event_id": "e8bd64df116c",
-      "coverage": []
-    },
-    {
-      "title": "One of the US’s largest solar farms just added 2 million panels",
-      "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-12-24T22:31:06+00:00",
-      "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "da7494d73959",
       "coverage": []
     },
     {
@@ -184,48 +168,6 @@
         }
       ],
       "narrative": "1 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Agrivoltaic system increases grape production at Spanish vineyard. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Energy Storage",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "One of the US’s largest solar farms just added 2 million panels",
-          "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-24T22:31:06+00:00",
-          "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "da7494d73959",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "One of the US’s largest solar farms just added 2 million panels",
-          "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-24T22:31:06+00:00",
-          "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "da7494d73959",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: One of the US’s largest solar farms just added 2 million panels. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -439,7 +381,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:04.076102+00:00",
+      "last_success": "2026-12-25T23:39:35.516769+00:00",
       "error": ""
     },
     {
@@ -448,7 +390,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:16.062341+00:00",
+      "last_success": "2026-12-25T23:39:46.736765+00:00",
       "error": ""
     },
     {
@@ -457,7 +399,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:00.950480+00:00",
+      "last_success": "2026-12-25T23:39:32.307596+00:00",
       "error": ""
     },
     {
@@ -466,7 +408,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:00.614558+00:00",
+      "last_success": "2026-12-25T23:39:32.117248+00:00",
       "error": ""
     },
     {
@@ -475,7 +417,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T20:22:59.992491+00:00",
+      "last_success": "2026-12-25T23:39:31.729767+00:00",
       "error": ""
     },
     {
@@ -484,7 +426,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T20:22:59.788294+00:00",
+      "last_success": "2026-12-25T23:39:31.556651+00:00",
       "error": ""
     },
     {
@@ -493,7 +435,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:03.804268+00:00",
+      "last_success": "2026-12-25T23:39:35.290231+00:00",
       "error": ""
     },
     {
@@ -502,7 +444,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-25T20:22:58.369039+00:00",
+      "last_success": "2026-12-25T23:39:30.359291+00:00",
       "error": ""
     },
     {
@@ -511,7 +453,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:03.539659+00:00",
+      "last_success": "2026-12-25T23:39:34.909282+00:00",
       "error": ""
     },
     {
@@ -520,7 +462,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:03.154313+00:00",
+      "last_success": "2026-12-25T23:39:34.546371+00:00",
       "error": ""
     },
     {
@@ -529,7 +471,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:05.389564+00:00",
+      "last_success": "2026-12-25T23:39:36.258257+00:00",
       "error": ""
     },
     {
@@ -538,7 +480,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:05.252983+00:00",
+      "last_success": "2026-12-25T23:39:36.161371+00:00",
       "error": ""
     },
     {
@@ -547,7 +489,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:00.321139+00:00",
+      "last_success": "2026-12-25T23:39:31.978124+00:00",
       "error": ""
     },
     {
@@ -556,7 +498,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:09.317070+00:00",
+      "last_success": "2026-12-25T23:39:40.039828+00:00",
       "error": ""
     },
     {
@@ -565,7 +507,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:22:58.635525+00:00",
+      "last_success": "2026-12-25T23:39:30.603243+00:00",
       "error": ""
     },
     {
@@ -574,7 +516,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:05.856662+00:00",
+      "last_success": "2026-12-25T23:39:36.725027+00:00",
       "error": ""
     },
     {
@@ -583,7 +525,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:03.804253+00:00",
+      "last_success": "2026-12-25T23:39:35.290207+00:00",
       "error": ""
     },
     {
@@ -592,7 +534,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:02.606395+00:00",
+      "last_success": "2026-12-25T23:39:34.117882+00:00",
       "error": ""
     },
     {
@@ -601,7 +543,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:22:59.072420+00:00",
+      "last_success": "2026-12-25T23:39:30.930499+00:00",
       "error": ""
     },
     {
@@ -610,7 +552,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:12.698343+00:00",
+      "last_success": "2026-12-25T23:39:43.355109+00:00",
       "error": ""
     },
     {
@@ -619,7 +561,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:01.986277+00:00",
+      "last_success": "2026-12-25T23:39:33.457967+00:00",
       "error": ""
     },
     {
@@ -628,7 +570,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-25T20:22:59.521181+00:00",
+      "last_success": "2026-12-25T23:39:31.243789+00:00",
       "error": ""
     },
     {
@@ -637,7 +579,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:04.861043+00:00",
+      "last_success": "2026-12-25T23:39:35.869667+00:00",
       "error": ""
     },
     {
@@ -646,7 +588,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:22:58.473366+00:00",
+      "last_success": "2026-12-25T23:39:30.460432+00:00",
       "error": ""
     },
     {
@@ -655,7 +597,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-25T20:22:59.285106+00:00",
+      "last_success": "2026-12-25T23:39:31.067897+00:00",
       "error": ""
     },
     {
@@ -664,7 +606,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:02.310006+00:00",
+      "last_success": "2026-12-25T23:39:33.858920+00:00",
       "error": ""
     },
     {
@@ -673,7 +615,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:04.700529+00:00",
+      "last_success": "2026-12-25T23:39:35.807060+00:00",
       "error": ""
     },
     {
@@ -682,7 +624,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:03.803401+00:00",
+      "last_success": "2026-12-25T23:39:35.289276+00:00",
       "error": ""
     },
     {
@@ -691,7 +633,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T20:22:58.914662+00:00",
+      "last_success": "2026-12-25T23:39:30.831863+00:00",
       "error": ""
     },
     {
@@ -700,7 +642,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T20:23:02.866275+00:00",
+      "last_success": "2026-12-25T23:39:34.319060+00:00",
       "error": ""
     },
     {
@@ -708,7 +650,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 16,
+      "failures": 17,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -717,7 +659,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 11,
+      "failures": 12,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -726,7 +668,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 11,
+      "failures": 12,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -767,7 +709,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Electronics (5), Power Electronics (2), Energy Storage (1), Renewable Energy (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Electronics (5), Power Electronics (2), Renewable Energy (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-25",
     "stories": [

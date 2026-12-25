@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-25T20:22:58.008760+00:00  
+**Generated:** 2026-12-25T23:39:29.913059+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 9 · **High-signal candidates:** 0 · **Sources reporting:** 5
+**Distinct events:** 8 · **High-signal candidates:** 0 · **Sources reporting:** 4
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Electronics (5), Power Electronics (2), Energy Storage (1), Renewable Energy (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Electronics (5), Power Electronics (2), Renewable Energy (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -15,12 +15,6 @@ The highest-ranked developments in the last 24 hours concentrate on Electronics 
 **Power Electronics · Worth watching · Score 11 · Power Electronics News**
 
 Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency! The post Diodes Expands into Semiconductor Testi
-
-### [One of the US’s largest solar farms just added 2 million panels](https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth)
-
-**Energy Storage · Worth watching · Score 11 · Electrek**
-
-Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…
 
 ### [MIT Lincoln Laboratory scales up GaN and 2D materials research](https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/)
 
@@ -73,16 +67,6 @@ Chinese automotive manufacturer VOYAH is expanding its presence in right-hand-dr
 **Renewable Energy · Other developments · Score 6 · pv magazine**
 
 A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape composition, including higher sugar content, lower aci
-
-## Energy Storage — 1 distinct findings, 0 high-signal
-
-1 distinct energy storage developments appeared in this time window. Highest-ranked topics: One of the US’s largest solar farms just added 2 million panels. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [One of the US’s largest solar farms just added 2 million panels](https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth)
-
-**Energy Storage · Worth watching · Score 11 · Electrek**
-
-Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
