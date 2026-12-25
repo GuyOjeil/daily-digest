@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-25T09:36:59.003369+00:00",
+  "generated": "2026-12-25T12:59:56.486214+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-24T09:36:59.003369+00:00",
+  "window_start": "2026-12-24T12:59:56.486214+00:00",
   "stats": {
-    "events": 21,
+    "events": 16,
     "high": 0,
-    "sources_reporting": 11,
+    "sources_reporting": 10,
     "categories": 5,
-    "records_inserted": 9,
-    "fetched": 344,
-    "sources_failed": 9,
+    "records_inserted": 1,
+    "fetched": 360,
+    "sources_failed": 7,
     "source_checks": 37
   },
   "top": [
@@ -30,21 +30,6 @@
       "coverage": []
     },
     {
-      "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-      "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-24T12:05:53+00:00",
-      "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times .",
-      "score": 11,
-      "priority": "Worth watching",
-      "interests": [
-        "Semiconductors"
-      ],
-      "event_id": "aac72a9af82d",
-      "coverage": []
-    },
-    {
       "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
       "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
       "source": "eeNews Europe",
@@ -59,22 +44,6 @@
         "Research"
       ],
       "event_id": "77807254bbe5",
-      "coverage": []
-    },
-    {
-      "title": "Avalon revives 130 MW green hydrogen project in Spain",
-      "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-24T10:30:00+00:00",
-      "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "5e84a3a5964b",
       "coverage": []
     },
     {
@@ -154,27 +123,49 @@
       "coverage": []
     },
     {
-      "title": "Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers",
-      "url": "https://arxiv.org/abs/2612.40849v1",
-      "source": "arXiv Search: Control",
-      "category": "Power Systems",
-      "published": "2026-12-24T11:55:08+00:00",
-      "summary": "Artificial intelligence data centers are expanding rapidly, and their load fluctuations can stress grid infrastructure. A hybrid energy storage system (HESS) can help smooth grid import by using load predictions to schedule charging and discharging through model predictive control (MPC). However, load predictors are often trained independently of control, and lower prediction error does not necessarily reduce operating cost. To combine the two processes, we propose closed-loop decision-focused learning (DFL) for MPC of HESS. A predictor is trained to minimize realized operating costs, accounting for how predictions affect executed control actions and, through state evolution, subsequent dispatch decisions. We replace the mixed-integer dispatch problem with a convex quadratic program (CQP) obtained by relaxing charge--discharge constraints and adding an auxiliary energy upper bound. Under sufficient cost-weight conditions, the CQP has a unique optimal point which satisfies charge--disch",
-      "score": 7,
+      "title": "RISC-V Assembly Programming with the Raspberry Pi Pico 2",
+      "url": "https://www.eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2/",
+      "source": "eeNews Europe",
+      "category": "Electronics",
+      "published": "2026-12-25T11:00:51+00:00",
+      "summary": "​How much do you really know about what happens inside a microcontroller when your code runs? High-level programming languages and libraries make embedded development easier, but they also hide many of the details of how software interacts with hardware. In his book, The Practical Guide to RISC-V Assembly: Bare-Metal Programming with the Raspberry Pi Pico […] The post RISC-V Assembly Programming with the Raspberry Pi Pico 2 appeared first on eeNews Europe .",
+      "score": 6,
       "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Energy Storage",
-        "Control and Automation"
-      ],
-      "event_id": "ea84a8c5316d",
+      "interests": [],
+      "event_id": "24740942401a",
+      "coverage": []
+    },
+    {
+      "title": "Agrivoltaic system increases grape production at Spanish vineyard",
+      "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-25T08:30:00+00:00",
+      "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape composition, including higher sugar content, lower acidity and higher pH. The post Agrivoltaic system increases grape production at Spanish vineyard appeared first on pv magazine Global .",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [],
+      "event_id": "34d750a19879",
+      "coverage": []
+    },
+    {
+      "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+      "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-24T15:27:59+00:00",
+      "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state officials is part of its growth strategy as it moves its Halo micro-reactor system from reactor design toward an integrated, manufacturable, and commercially […] The post The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation appeared first on POWER Magazine .",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [],
+      "event_id": "1caf53d974de",
       "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 5,
+      "count": 4,
       "high": 0,
       "top": [
         {
@@ -209,20 +200,16 @@
           "coverage": []
         },
         {
-          "title": "Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers",
-          "url": "https://arxiv.org/abs/2612.40849v1",
-          "source": "arXiv Search: Control",
+          "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+          "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-24T11:55:08+00:00",
-          "summary": "Artificial intelligence data centers are expanding rapidly, and their load fluctuations can stress grid infrastructure. A hybrid energy storage system (HESS) can help smooth grid import by using load predictions to schedule charging and discharging through model predictive control (MPC). However, load predictors are often trained independently of control, and lower prediction error does not necessarily reduce operating cost. To combine the two processes, we propose closed-loop decision-focused learning (DFL) for MPC of HESS. A predictor is trained to minimize realized operating costs, accounting for how predictions affect executed control actions and, through state evolution, subsequent dispatch decisions. We replace the mixed-integer dispatch problem with a convex quadratic program (CQP) obtained by relaxing charge--discharge constraints and adding an auxiliary energy upper bound. Under sufficient cost-weight conditions, the CQP has a unique optimal point which satisfies charge--disch",
-          "score": 7,
+          "published": "2026-12-24T15:27:59+00:00",
+          "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state officials is part of its growth strategy as it moves its Halo micro-reactor system from reactor design toward an integrated, manufacturable, and commercially […] The post The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation appeared first on POWER Magazine .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage",
-            "Control and Automation"
-          ],
-          "event_id": "ea84a8c5316d",
+          "interests": [],
+          "event_id": "1caf53d974de",
           "coverage": []
         }
       ],
@@ -256,23 +243,6 @@
             "Power Systems"
           ],
           "event_id": "2d2a04603312",
-          "coverage": []
-        },
-        {
-          "title": "Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers",
-          "url": "https://arxiv.org/abs/2612.40849v1",
-          "source": "arXiv Search: Control",
-          "category": "Power Systems",
-          "published": "2026-12-24T11:55:08+00:00",
-          "summary": "Artificial intelligence data centers are expanding rapidly, and their load fluctuations can stress grid infrastructure. A hybrid energy storage system (HESS) can help smooth grid import by using load predictions to schedule charging and discharging through model predictive control (MPC). However, load predictors are often trained independently of control, and lower prediction error does not necessarily reduce operating cost. To combine the two processes, we propose closed-loop decision-focused learning (DFL) for MPC of HESS. A predictor is trained to minimize realized operating costs, accounting for how predictions affect executed control actions and, through state evolution, subsequent dispatch decisions. We replace the mixed-integer dispatch problem with a convex quadratic program (CQP) obtained by relaxing charge--discharge constraints and adding an auxiliary energy upper bound. Under sufficient cost-weight conditions, the CQP has a unique optimal point which satisfies charge--disch",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage",
-            "Control and Automation"
-          ],
-          "event_id": "ea84a8c5316d",
           "coverage": []
         },
         {
@@ -302,77 +272,13 @@
           "coverage": []
         }
       ],
-      "narrative": "5 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "4 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 5,
+      "count": 3,
       "high": 0,
       "top": [
-        {
-          "title": "Avalon revives 130 MW green hydrogen project in Spain",
-          "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-24T10:30:00+00:00",
-          "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "5e84a3a5964b",
-          "coverage": []
-        },
-        {
-          "title": "Why hail risk matters for solar projects worldwide",
-          "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-24T14:09:41+00:00",
-          "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "74ec4ea77910",
-          "coverage": []
-        },
-        {
-          "title": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics",
-          "url": "https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-24T14:00:00+00:00",
-          "summary": "2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "64e9fb416cde",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Avalon revives 130 MW green hydrogen project in Spain",
-          "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-24T10:30:00+00:00",
-          "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "5e84a3a5964b",
-          "coverage": []
-        },
         {
           "title": "Why hail risk matters for solar projects worldwide",
           "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide",
@@ -415,24 +321,54 @@
           "interests": [],
           "event_id": "34d750a19879",
           "coverage": []
-        },
+        }
+      ],
+      "items": [
         {
-          "title": "Cybersecurity and balcony solar lead PV Tech’s top ten stories of 2026",
-          "url": "https://www.pv-tech.org/top-ten-pv-tech-stories-2026/",
-          "source": "PV Tech",
+          "title": "Why hail risk matters for solar projects worldwide",
+          "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide",
+          "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-24T11:35:00+00:00",
-          "summary": "As the year comes to an end, we bring you a recap of the most-read stories in 2026 covering cybersecurity, balcony solar and data centres.",
-          "score": 6,
+          "published": "2026-12-24T14:09:41+00:00",
+          "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "a8a9cf1bc6cd",
+          "event_id": "74ec4ea77910",
+          "coverage": []
+        },
+        {
+          "title": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics",
+          "url": "https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-24T14:00:00+00:00",
+          "summary": "2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "64e9fb416cde",
+          "coverage": []
+        },
+        {
+          "title": "Agrivoltaic system increases grape production at Spanish vineyard",
+          "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-25T08:30:00+00:00",
+          "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape composition, including higher sugar content, lower acidity and higher pH. The post Agrivoltaic system increases grape production at Spanish vineyard appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "34d750a19879",
           "coverage": []
         }
       ],
-      "narrative": "5 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Avalon revives 130 MW green hydrogen project in Spain; Why hail risk matters for solar projects worldwide; The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "3 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Why hail risk matters for solar projects worldwide; The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics; Agrivoltaic system increases grape production at Spanish vineyard. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -518,24 +454,9 @@
     },
     {
       "name": "Electronics",
-      "count": 9,
+      "count": 7,
       "high": 0,
       "top": [
-        {
-          "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-          "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-24T12:05:53+00:00",
-          "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "aac72a9af82d",
-          "coverage": []
-        },
         {
           "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
           "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
@@ -566,26 +487,24 @@
             "Semiconductors"
           ],
           "event_id": "cbcdb847b0b5",
+          "coverage": []
+        },
+        {
+          "title": "RISC-V Assembly Programming with the Raspberry Pi Pico 2",
+          "url": "https://www.eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-25T11:00:51+00:00",
+          "summary": "​How much do you really know about what happens inside a microcontroller when your code runs? High-level programming languages and libraries make embedded development easier, but they also hide many of the details of how software interacts with hardware. In his book, The Practical Guide to RISC-V Assembly: Bare-Metal Programming with the Raspberry Pi Pico […] The post RISC-V Assembly Programming with the Raspberry Pi Pico 2 appeared first on eeNews Europe .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "24740942401a",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-          "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-24T12:05:53+00:00",
-          "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "aac72a9af82d",
-          "coverage": []
-        },
-        {
           "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
           "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
           "source": "eeNews Europe",
@@ -618,18 +537,16 @@
           "coverage": []
         },
         {
-          "title": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion",
-          "url": "https://www.eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion/",
+          "title": "RISC-V Assembly Programming with the Raspberry Pi Pico 2",
+          "url": "https://www.eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2/",
           "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-24T12:30:51+00:00",
-          "summary": "Samsung and TSMC have announced nearly $119 billion in combined new investments to expand advanced semiconductor manufacturing in the US. The investments, welcomed by semiconductor industry association SEMI, will support the construction of four additional leading-edge chip manufacturing facilities in Texas. For the European semiconductor industry, the expansion presents new business opportunities for equipment manufacturers, […] The post SEMI backs Samsung and TSMC’s $119 billion US chip expansion appeared first on eeNews Europe .",
+          "published": "2026-12-25T11:00:51+00:00",
+          "summary": "​How much do you really know about what happens inside a microcontroller when your code runs? High-level programming languages and libraries make embedded development easier, but they also hide many of the details of how software interacts with hardware. In his book, The Practical Guide to RISC-V Assembly: Bare-Metal Programming with the Raspberry Pi Pico […] The post RISC-V Assembly Programming with the Raspberry Pi Pico 2 appeared first on eeNews Europe .",
           "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "47fc14362ca9",
+          "interests": [],
+          "event_id": "24740942401a",
           "coverage": []
         },
         {
@@ -643,21 +560,6 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "b67b53937c70",
-          "coverage": []
-        },
-        {
-          "title": "Sivers lands $5.8M InP laser order for AI data centers",
-          "url": "https://www.eenewseurope.com/en/sivers-lands-5-8m-inp-laser-order-for-ai-data-centers/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-24T12:49:47+00:00",
-          "summary": "Swedish photonics and semiconductor specialist Sivers Semiconductors has received an initial $5.8 million purchase order from global electronic components distributor WT Microelectronics for its indium phosphide (InP) lasers. The order follows a global distribution agreement between the two companies announced in November 2026. The development highlights growing opportunities for photonics suppliers as AI data centers […] The post Sivers lands $5.8M InP laser order for AI data centers appeared first on eeNews Europe .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "06e3b8bedafd",
           "coverage": []
         },
         {
@@ -700,7 +602,7 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Spain’s Tech Investment Chief Outlines a Photonics Strategy; MIT Lincoln Laboratory scales up GaN and 2D materials research; Qnity expands Taiwan footprint to meet AI chip demand. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct electronics developments appeared in this time window. Highest-ranked topics: MIT Lincoln Laboratory scales up GaN and 2D materials research; Qnity expands Taiwan footprint to meet AI chip demand; RISC-V Assembly Programming with the Raspberry Pi Pico 2. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -710,7 +612,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:04.487099+00:00",
+      "last_success": "2026-12-25T13:00:02.160337+00:00",
       "error": ""
     },
     {
@@ -719,7 +621,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:34.556615+00:00",
+      "last_success": "2026-12-25T13:00:18.569907+00:00",
       "error": ""
     },
     {
@@ -728,7 +630,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:01.512574+00:00",
+      "last_success": "2026-12-25T12:59:59.055550+00:00",
       "error": ""
     },
     {
@@ -737,7 +639,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:01.336993+00:00",
+      "last_success": "2026-12-25T12:59:58.737226+00:00",
       "error": ""
     },
     {
@@ -746,7 +648,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:00.944406+00:00",
+      "last_success": "2026-12-25T12:59:58.314646+00:00",
       "error": ""
     },
     {
@@ -755,7 +657,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:00.769710+00:00",
+      "last_success": "2026-12-25T12:59:58.095949+00:00",
       "error": ""
     },
     {
@@ -764,7 +666,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:04.323534+00:00",
+      "last_success": "2026-12-25T13:00:01.944247+00:00",
       "error": ""
     },
     {
@@ -773,7 +675,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-25T09:36:59.314095+00:00",
+      "last_success": "2026-12-25T12:59:56.861511+00:00",
       "error": ""
     },
     {
@@ -782,7 +684,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:04.040147+00:00",
+      "last_success": "2026-12-25T13:00:01.641171+00:00",
       "error": ""
     },
     {
@@ -791,7 +693,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:03.651833+00:00",
+      "last_success": "2026-12-25T13:00:01.278145+00:00",
       "error": ""
     },
     {
@@ -800,7 +702,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:07.107016+00:00",
+      "last_success": "2026-12-25T13:00:02.995382+00:00",
       "error": ""
     },
     {
@@ -809,7 +711,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:07.049360+00:00",
+      "last_success": "2026-12-25T13:00:02.893076+00:00",
       "error": ""
     },
     {
@@ -818,7 +720,16 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:01.188900+00:00",
+      "last_success": "2026-12-25T12:59:58.590432+00:00",
+      "error": ""
+    },
+    {
+      "source": "Power Electronics and Drives",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-12-25T13:00:07.548269+00:00",
       "error": ""
     },
     {
@@ -827,7 +738,16 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:36:59.528610+00:00",
+      "last_success": "2026-12-25T12:59:57.084888+00:00",
+      "error": ""
+    },
+    {
+      "source": "Power Systems",
+      "kind": "arxiv",
+      "status": "ok",
+      "count": 8,
+      "failures": 0,
+      "last_success": "2026-12-25T13:00:03.869711+00:00",
       "error": ""
     },
     {
@@ -836,7 +756,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:04.323508+00:00",
+      "last_success": "2026-12-25T13:00:01.944226+00:00",
       "error": ""
     },
     {
@@ -845,7 +765,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:03.184689+00:00",
+      "last_success": "2026-12-25T13:00:00.689466+00:00",
       "error": ""
     },
     {
@@ -854,7 +774,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:36:59.856195+00:00",
+      "last_success": "2026-12-25T12:59:57.448719+00:00",
       "error": ""
     },
     {
@@ -863,7 +783,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:22.463810+00:00",
+      "last_success": "2026-12-25T13:00:11.089710+00:00",
       "error": ""
     },
     {
@@ -872,7 +792,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:02.593056+00:00",
+      "last_success": "2026-12-25T13:00:00.174768+00:00",
       "error": ""
     },
     {
@@ -881,7 +801,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:00.042627+00:00",
+      "last_success": "2026-12-25T12:59:57.796277+00:00",
       "error": ""
     },
     {
@@ -890,7 +810,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:06.781690+00:00",
+      "last_success": "2026-12-25T13:00:02.542127+00:00",
       "error": ""
     },
     {
@@ -899,7 +819,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:36:59.398307+00:00",
+      "last_success": "2026-12-25T12:59:56.948834+00:00",
       "error": ""
     },
     {
@@ -908,7 +828,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-25T09:36:59.945634+00:00",
+      "last_success": "2026-12-25T12:59:57.618030+00:00",
       "error": ""
     },
     {
@@ -917,7 +837,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:02.948162+00:00",
+      "last_success": "2026-12-25T13:00:00.473201+00:00",
       "error": ""
     },
     {
@@ -926,7 +846,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:05.038959+00:00",
+      "last_success": "2026-12-25T13:00:02.457725+00:00",
       "error": ""
     },
     {
@@ -935,7 +855,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:04.322568+00:00",
+      "last_success": "2026-12-25T13:00:01.943357+00:00",
       "error": ""
     },
     {
@@ -944,7 +864,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T09:36:59.757921+00:00",
+      "last_success": "2026-12-25T12:59:57.348458+00:00",
       "error": ""
     },
     {
@@ -953,7 +873,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T09:37:03.407200+00:00",
+      "last_success": "2026-12-25T13:00:00.965165+00:00",
       "error": ""
     },
     {
@@ -961,7 +881,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 14,
+      "failures": 15,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -970,7 +890,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 9,
+      "failures": 10,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -979,7 +899,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 9,
+      "failures": 10,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1011,24 +931,6 @@
       "error": "404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed"
     },
     {
-      "source": "Power Electronics and Drives",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-24T23:52:51.780194+00:00",
-      "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+electronics%22+OR+all%3A%22motor+drive%22+OR+all%3A%22inverter+control%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
-    },
-    {
-      "source": "Power Systems",
-      "kind": "arxiv",
-      "status": "error",
-      "count": 0,
-      "failures": 1,
-      "last_success": "2026-12-24T23:52:48.323527+00:00",
-      "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+system%22+OR+all%3A%22smart+grid%22+OR+all%3A%22microgrid%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
-    },
-    {
       "source": "T&D World",
       "kind": "feed",
       "status": "error",
@@ -1038,7 +940,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Electronics (3), Renewable Energy (3), Power Systems (3), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Electronics (3), Power Systems (3), Renewable Energy (3), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-25",
     "stories": [
