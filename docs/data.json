@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-26T09:10:28.620608+00:00",
-  "window_hours": 24,
-  "window_start": "2026-12-25T09:10:28.620608+00:00",
+  "generated": "2026-12-26T12:22:35.871555+00:00",
+  "window_hours": 48,
+  "window_start": "2026-12-24T12:22:35.871555+00:00",
   "stats": {
-    "events": 5,
+    "events": 22,
     "high": 0,
-    "sources_reporting": 4,
-    "categories": 3,
-    "records_inserted": 2,
+    "sources_reporting": 11,
+    "categories": 5,
+    "records_inserted": 0,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -30,6 +30,70 @@
       "coverage": []
     },
     {
+      "title": "One of the US’s largest solar farms just added 2 million panels",
+      "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
+      "source": "Electrek",
+      "category": "Energy Storage",
+      "published": "2026-12-24T22:31:06+00:00",
+      "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy"
+      ],
+      "event_id": "da7494d73959",
+      "coverage": []
+    },
+    {
+      "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
+      "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
+      "source": "eeNews Europe",
+      "category": "Electronics",
+      "published": "2026-12-25T08:30:46+00:00",
+      "summary": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON. The investment aims to accelerate the transition of gallium nitride (GaN) and two-dimensional (2D) materials from laboratory research to commercial manufacturing. For semiconductor manufacturers and equipment suppliers, the expansion offers opportunities to […] The post MIT Lincoln Laboratory scales up GaN and 2D materials research appeared first on eeNews Europe .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Electronics",
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "77807254bbe5",
+      "coverage": []
+    },
+    {
+      "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+      "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-24T16:02:09+00:00",
+      "summary": "The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power system. The proposal covers a broad range of equipment, from substation transformers, generation equipment, and protective relays to grid-connected inverters, battery energy storage systems, […] The post DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System appeared first on POWER Magazine .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems",
+        "Power Electronics"
+      ],
+      "event_id": "a2e4c7ec5f6e",
+      "coverage": []
+    },
+    {
+      "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+      "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777",
+      "source": "Utility Dive",
+      "category": "Power Systems",
+      "published": "2026-12-24T14:52:44+00:00",
+      "summary": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems"
+      ],
+      "event_id": "2d2a04603312",
+      "coverage": []
+    },
+    {
       "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
       "url": "https://www.powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters",
       "source": "Power Electronics News",
@@ -43,6 +107,51 @@
         "Electronics"
       ],
       "event_id": "e9dc9919dd83",
+      "coverage": []
+    },
+    {
+      "title": "Qnity expands Taiwan footprint to meet AI chip demand",
+      "url": "https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/",
+      "source": "eeNews Europe",
+      "category": "Electronics",
+      "published": "2026-12-25T09:00:29+00:00",
+      "summary": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan. The company has entered into an agreement to acquire an existing campus in Hsinchu Science Park to support growing demand for advanced chips and advanced packaging driven by AI. For eeNews Europe readers, the […] The post Qnity expands Taiwan footprint to meet AI chip demand appeared first on eeNews Europe .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Semiconductors"
+      ],
+      "event_id": "cbcdb847b0b5",
+      "coverage": []
+    },
+    {
+      "title": "Why hail risk matters for solar projects worldwide",
+      "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-24T14:09:41+00:00",
+      "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "74ec4ea77910",
+      "coverage": []
+    },
+    {
+      "title": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics",
+      "url": "https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/",
+      "source": "PV Tech",
+      "category": "Renewable Energy",
+      "published": "2026-12-24T14:00:00+00:00",
+      "summary": "2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "64e9fb416cde",
       "coverage": []
     },
     {
@@ -60,82 +169,280 @@
       ],
       "event_id": "2ea92ea6e05b",
       "coverage": []
-    },
-    {
-      "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
-      "url": "https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters",
-      "source": "EDN",
-      "category": "Electronics",
-      "published": "2026-12-25T13:00:10+00:00",
-      "summary": "LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Power Electronics"
-      ],
-      "event_id": "dd803fbf8c60",
-      "coverage": []
-    },
-    {
-      "title": "RISC-V Assembly Programming with the Raspberry Pi Pico 2",
-      "url": "https://www.eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2/",
-      "source": "eeNews Europe",
-      "category": "Electronics",
-      "published": "2026-12-25T11:00:51+00:00",
-      "summary": "​How much do you really know about what happens inside a microcontroller when your code runs? High-level programming languages and libraries make embedded development easier, but they also hide many of the details of how software interacts with hardware. In his book, The Practical Guide to RISC-V Assembly: Bare-Metal Programming with the Raspberry Pi Pico […] The post RISC-V Assembly Programming with the Raspberry Pi Pico 2 appeared first on eeNews Europe .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [],
-      "event_id": "24740942401a",
-      "coverage": []
     }
   ],
   "categories": [
     {
+      "name": "Power Systems",
+      "count": 4,
+      "high": 0,
+      "top": [
+        {
+          "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+          "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-24T16:02:09+00:00",
+          "summary": "The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power system. The proposal covers a broad range of equipment, from substation transformers, generation equipment, and protective relays to grid-connected inverters, battery energy storage systems, […] The post DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Power Electronics"
+          ],
+          "event_id": "a2e4c7ec5f6e",
+          "coverage": []
+        },
+        {
+          "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+          "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-24T14:52:44+00:00",
+          "summary": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "2d2a04603312",
+          "coverage": []
+        },
+        {
+          "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+          "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-24T15:27:59+00:00",
+          "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state officials is part of its growth strategy as it moves its Halo micro-reactor system from reactor design toward an integrated, manufacturable, and commercially […] The post The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "1caf53d974de",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+          "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-24T16:02:09+00:00",
+          "summary": "The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power system. The proposal covers a broad range of equipment, from substation transformers, generation equipment, and protective relays to grid-connected inverters, battery energy storage systems, […] The post DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System appeared first on POWER Magazine .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Power Electronics"
+          ],
+          "event_id": "a2e4c7ec5f6e",
+          "coverage": []
+        },
+        {
+          "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+          "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777",
+          "source": "Utility Dive",
+          "category": "Power Systems",
+          "published": "2026-12-24T14:52:44+00:00",
+          "summary": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "2d2a04603312",
+          "coverage": []
+        },
+        {
+          "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+          "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-24T15:27:59+00:00",
+          "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state officials is part of its growth strategy as it moves its Halo micro-reactor system from reactor design toward an integrated, manufacturable, and commercially […] The post The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "1caf53d974de",
+          "coverage": []
+        },
+        {
+          "title": "Catch up on Power Engineering’s top stories of 2026",
+          "url": "https://www.power-eng.com/business/catch-up-on-power-engineerings-top-stories-of-2026",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-24T17:18:53+00:00",
+          "summary": "The power generation industry never stopped spinning in 2026. Here's a look at some of Power Engineering's most-read stories from one of the industry's most exciting and demanding years in decades.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "1e8cbd01d0f1",
+          "coverage": []
+        }
+      ],
+      "narrative": "4 distinct power systems developments appeared in this time window. Highest-ranked topics: DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System; DOE foreign grid equipment draft rules avoid blanket bans but lack detail; The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
       "name": "Renewable Energy",
+      "count": 4,
+      "high": 0,
+      "top": [
+        {
+          "title": "Why hail risk matters for solar projects worldwide",
+          "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-24T14:09:41+00:00",
+          "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "74ec4ea77910",
+          "coverage": []
+        },
+        {
+          "title": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics",
+          "url": "https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-24T14:00:00+00:00",
+          "summary": "2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "64e9fb416cde",
+          "coverage": []
+        },
+        {
+          "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+          "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-26T02:13:17+00:00",
+          "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is   ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "2ea92ea6e05b",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Why hail risk matters for solar projects worldwide",
+          "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-24T14:09:41+00:00",
+          "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk matters for solar projects worldwide appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "74ec4ea77910",
+          "coverage": []
+        },
+        {
+          "title": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics",
+          "url": "https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-24T14:00:00+00:00",
+          "summary": "2026 saw marginal growth, or even a contraction, in capacity additions, as the business case for new solar deployments struggled.",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "64e9fb416cde",
+          "coverage": []
+        },
+        {
+          "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+          "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-26T02:13:17+00:00",
+          "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is   ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "2ea92ea6e05b",
+          "coverage": []
+        },
+        {
+          "title": "Agrivoltaic system increases grape production at Spanish vineyard",
+          "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-25T08:30:00+00:00",
+          "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape composition, including higher sugar content, lower acidity and higher pH. The post Agrivoltaic system increases grape production at Spanish vineyard appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "34d750a19879",
+          "coverage": []
+        }
+      ],
+      "narrative": "4 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Why hail risk matters for solar projects worldwide; The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics; Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Energy Storage",
       "count": 1,
       "high": 0,
       "top": [
         {
-          "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
-          "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-26T02:13:17+00:00",
-          "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is   ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
-          "score": 6,
-          "priority": "Other developments",
+          "title": "One of the US’s largest solar farms just added 2 million panels",
+          "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-24T22:31:06+00:00",
+          "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
+          "score": 11,
+          "priority": "Worth watching",
           "interests": [
             "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "2ea92ea6e05b",
+          "event_id": "da7494d73959",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
-          "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-26T02:13:17+00:00",
-          "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is   ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
-          "score": 6,
-          "priority": "Other developments",
+          "title": "One of the US’s largest solar farms just added 2 million panels",
+          "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-24T22:31:06+00:00",
+          "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
+          "score": 11,
+          "priority": "Worth watching",
           "interests": [
             "Power Systems",
             "Renewable Energy"
           ],
-          "event_id": "2ea92ea6e05b",
+          "event_id": "da7494d73959",
           "coverage": []
         }
       ],
-      "narrative": "1 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: One of the US’s largest solar farms just added 2 million panels. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
-      "count": 2,
+      "count": 3,
       "high": 0,
       "top": [
         {
@@ -168,6 +475,21 @@
             "Electronics"
           ],
           "event_id": "e9dc9919dd83",
+          "coverage": []
+        },
+        {
+          "title": "NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification",
+          "url": "https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-24T15:00:00+00:00",
+          "summary": "NOVOSENSE’s ASIL B-certified LED drivers combine multi-channel control and fail-safe features for safety-critical automotive lighting. The post NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification appeared first on Power Electronics News .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "8bfaf9f4a44c",
           "coverage": []
         }
       ],
@@ -203,15 +525,62 @@
           ],
           "event_id": "e9dc9919dd83",
           "coverage": []
+        },
+        {
+          "title": "NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification",
+          "url": "https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-24T15:00:00+00:00",
+          "summary": "NOVOSENSE’s ASIL B-certified LED drivers combine multi-channel control and fail-safe features for safety-critical automotive lighting. The post NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification appeared first on Power Electronics News .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "8bfaf9f4a44c",
+          "coverage": []
         }
       ],
-      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights; Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights; Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters; NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 2,
+      "count": 10,
       "high": 0,
       "top": [
+        {
+          "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
+          "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-25T08:30:46+00:00",
+          "summary": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON. The investment aims to accelerate the transition of gallium nitride (GaN) and two-dimensional (2D) materials from laboratory research to commercial manufacturing. For semiconductor manufacturers and equipment suppliers, the expansion offers opportunities to […] The post MIT Lincoln Laboratory scales up GaN and 2D materials research appeared first on eeNews Europe .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Electronics",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "77807254bbe5",
+          "coverage": []
+        },
+        {
+          "title": "Qnity expands Taiwan footprint to meet AI chip demand",
+          "url": "https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-25T09:00:29+00:00",
+          "summary": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan. The company has entered into an agreement to acquire an existing campus in Hsinchu Science Park to support growing demand for advanced chips and advanced packaging driven by AI. For eeNews Europe readers, the […] The post Qnity expands Taiwan footprint to meet AI chip demand appeared first on eeNews Europe .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "cbcdb847b0b5",
+          "coverage": []
+        },
         {
           "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
           "url": "https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters",
@@ -225,24 +594,43 @@
             "Power Electronics"
           ],
           "event_id": "dd803fbf8c60",
-          "coverage": []
-        },
-        {
-          "title": "RISC-V Assembly Programming with the Raspberry Pi Pico 2",
-          "url": "https://www.eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-25T11:00:51+00:00",
-          "summary": "​How much do you really know about what happens inside a microcontroller when your code runs? High-level programming languages and libraries make embedded development easier, but they also hide many of the details of how software interacts with hardware. In his book, The Practical Guide to RISC-V Assembly: Bare-Metal Programming with the Raspberry Pi Pico […] The post RISC-V Assembly Programming with the Raspberry Pi Pico 2 appeared first on eeNews Europe .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "24740942401a",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
+          "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-25T08:30:46+00:00",
+          "summary": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON. The investment aims to accelerate the transition of gallium nitride (GaN) and two-dimensional (2D) materials from laboratory research to commercial manufacturing. For semiconductor manufacturers and equipment suppliers, the expansion offers opportunities to […] The post MIT Lincoln Laboratory scales up GaN and 2D materials research appeared first on eeNews Europe .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Electronics",
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "77807254bbe5",
+          "coverage": []
+        },
+        {
+          "title": "Qnity expands Taiwan footprint to meet AI chip demand",
+          "url": "https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-25T09:00:29+00:00",
+          "summary": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan. The company has entered into an agreement to acquire an existing campus in Hsinchu Science Park to support growing demand for advanced chips and advanced packaging driven by AI. For eeNews Europe readers, the […] The post Qnity expands Taiwan footprint to meet AI chip demand appeared first on eeNews Europe .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "cbcdb847b0b5",
+          "coverage": []
+        },
+        {
           "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
           "url": "https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters",
           "source": "EDN",
@@ -269,9 +657,91 @@
           "interests": [],
           "event_id": "24740942401a",
           "coverage": []
+        },
+        {
+          "title": "SEMI backs Samsung and TSMC’s $119 billion US chip expansion",
+          "url": "https://www.eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-24T12:30:51+00:00",
+          "summary": "Samsung and TSMC have announced nearly $119 billion in combined new investments to expand advanced semiconductor manufacturing in the US. The investments, welcomed by semiconductor industry association SEMI, will support the construction of four additional leading-edge chip manufacturing facilities in Texas. For the European semiconductor industry, the expansion presents new business opportunities for equipment manufacturers, […] The post SEMI backs Samsung and TSMC’s $119 billion US chip expansion appeared first on eeNews Europe .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "47fc14362ca9",
+          "coverage": []
+        },
+        {
+          "title": "What Do You Want to Build This Holiday?",
+          "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-24T17:16:22+00:00",
+          "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "b67b53937c70",
+          "coverage": []
+        },
+        {
+          "title": "Sivers lands $5.8M InP laser order for AI data centers",
+          "url": "https://www.eenewseurope.com/en/sivers-lands-5-8m-inp-laser-order-for-ai-data-centers/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-24T12:49:47+00:00",
+          "summary": "Swedish photonics and semiconductor specialist Sivers Semiconductors has received an initial $5.8 million purchase order from global electronic components distributor WT Microelectronics for its indium phosphide (InP) lasers. The order follows a global distribution agreement between the two companies announced in November 2026. The development highlights growing opportunities for photonics suppliers as AI data centers […] The post Sivers lands $5.8M InP laser order for AI data centers appeared first on eeNews Europe .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "06e3b8bedafd",
+          "coverage": []
+        },
+        {
+          "title": "VOYAH Targets Right-Hand-Drive Markets With Its New Electric MPV",
+          "url": "https://www.eenewseurope.com/en/voyah-electric-mpv-global-expansion/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-25T09:00:03+00:00",
+          "summary": "Chinese automotive manufacturer VOYAH is expanding its presence in right-hand-drive markets with the launch of its new-generation electric MPV, the VOYAH DREAM. The premium electric vehicle brand of Dongfeng Motor introduced the model in Hong Kong on December 15. The launch forms part of the company’s international expansion strategy, which combines in-house technology development with […] The post VOYAH Targets Right-Hand-Drive Markets With Its New Electric MPV appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "1e768e9a31b8",
+          "coverage": []
+        },
+        {
+          "title": "Post-quantum cryptography (PQC): A 2026 progress report",
+          "url": "https://www.edn.com/post-quantum-cryptography-pqc-a-2026-progress-report",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-24T14:41:40+00:00",
+          "summary": "Hardware-based security chipmakers are accelerating the development of PQC-enabled silicon to counter AI-driven cybersecurity threats. The post Post-quantum cryptography (PQC): A 2026 progress report appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "c227a98f5bce",
+          "coverage": []
+        },
+        {
+          "title": "AI training data “scraping” and service casualties: RSS",
+          "url": "https://www.edn.com/ai-training-data-scraping-and-services-casualties-rss",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-24T13:00:29+00:00",
+          "summary": "The “tragedy of the commons” has come for Internet-published content, and the inevitable depletion outcome will be to our joint detriment. The post AI training data “scraping” and service casualties: RSS appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "2bcc4609bea2",
+          "coverage": []
         }
       ],
-      "narrative": "2 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Tips #160: Considerations for adopting GaN in LLC converters; RISC-V Assembly Programming with the Raspberry Pi Pico 2. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct electronics developments appeared in this time window. Highest-ranked topics: MIT Lincoln Laboratory scales up GaN and 2D materials research; Qnity expands Taiwan footprint to meet AI chip demand; Power Tips #160: Considerations for adopting GaN in LLC converters. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -281,7 +751,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:33.826637+00:00",
+      "last_success": "2026-12-26T12:22:40.839019+00:00",
       "error": ""
     },
     {
@@ -290,7 +760,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:45.201738+00:00",
+      "last_success": "2026-12-26T12:22:51.844605+00:00",
       "error": ""
     },
     {
@@ -299,7 +769,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:30.971063+00:00",
+      "last_success": "2026-12-26T12:22:37.896808+00:00",
       "error": ""
     },
     {
@@ -308,7 +778,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:30.845343+00:00",
+      "last_success": "2026-12-26T12:22:37.725152+00:00",
       "error": ""
     },
     {
@@ -317,7 +787,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:30.271078+00:00",
+      "last_success": "2026-12-26T12:22:37.323585+00:00",
       "error": ""
     },
     {
@@ -326,7 +796,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:30.114116+00:00",
+      "last_success": "2026-12-26T12:22:37.211481+00:00",
       "error": ""
     },
     {
@@ -335,7 +805,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:33.586210+00:00",
+      "last_success": "2026-12-26T12:22:40.671404+00:00",
       "error": ""
     },
     {
@@ -344,7 +814,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:28.969868+00:00",
+      "last_success": "2026-12-26T12:22:36.092435+00:00",
       "error": ""
     },
     {
@@ -353,7 +823,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:33.302779+00:00",
+      "last_success": "2026-12-26T12:22:40.372186+00:00",
       "error": ""
     },
     {
@@ -362,7 +832,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:32.979116+00:00",
+      "last_success": "2026-12-26T12:22:40.002794+00:00",
       "error": ""
     },
     {
@@ -371,7 +841,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:34.729816+00:00",
+      "last_success": "2026-12-26T12:22:41.492420+00:00",
       "error": ""
     },
     {
@@ -380,7 +850,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:34.640982+00:00",
+      "last_success": "2026-12-26T12:22:41.447011+00:00",
       "error": ""
     },
     {
@@ -389,7 +859,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:30.651843+00:00",
+      "last_success": "2026-12-26T12:22:37.616224+00:00",
       "error": ""
     },
     {
@@ -398,7 +868,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:38.430408+00:00",
+      "last_success": "2026-12-26T12:22:45.227153+00:00",
       "error": ""
     },
     {
@@ -407,7 +877,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:29.189430+00:00",
+      "last_success": "2026-12-26T12:22:36.251410+00:00",
       "error": ""
     },
     {
@@ -416,7 +886,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:35.092291+00:00",
+      "last_success": "2026-12-26T12:22:41.862369+00:00",
       "error": ""
     },
     {
@@ -425,7 +895,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:33.586184+00:00",
+      "last_success": "2026-12-26T12:22:40.671377+00:00",
       "error": ""
     },
     {
@@ -434,7 +904,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:32.512195+00:00",
+      "last_success": "2026-12-26T12:22:39.492325+00:00",
       "error": ""
     },
     {
@@ -443,7 +913,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:29.545494+00:00",
+      "last_success": "2026-12-26T12:22:36.534690+00:00",
       "error": ""
     },
     {
@@ -452,7 +922,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:41.845130+00:00",
+      "last_success": "2026-12-26T12:22:48.488699+00:00",
       "error": ""
     },
     {
@@ -461,7 +931,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:32.035256+00:00",
+      "last_success": "2026-12-26T12:22:38.913682+00:00",
       "error": ""
     },
     {
@@ -470,7 +940,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:29.849756+00:00",
+      "last_success": "2026-12-26T12:22:36.733074+00:00",
       "error": ""
     },
     {
@@ -479,7 +949,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:34.396614+00:00",
+      "last_success": "2026-12-26T12:22:41.246190+00:00",
       "error": ""
     },
     {
@@ -488,7 +958,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:29.068850+00:00",
+      "last_success": "2026-12-26T12:22:36.155449+00:00",
       "error": ""
     },
     {
@@ -497,7 +967,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:29.728152+00:00",
+      "last_success": "2026-12-26T12:22:36.631267+00:00",
       "error": ""
     },
     {
@@ -506,7 +976,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:32.297604+00:00",
+      "last_success": "2026-12-26T12:22:39.233046+00:00",
       "error": ""
     },
     {
@@ -515,7 +985,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:34.315747+00:00",
+      "last_success": "2026-12-26T12:22:41.161668+00:00",
       "error": ""
     },
     {
@@ -524,7 +994,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:33.585318+00:00",
+      "last_success": "2026-12-26T12:22:40.671052+00:00",
       "error": ""
     },
     {
@@ -533,7 +1003,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:29.406427+00:00",
+      "last_success": "2026-12-26T12:22:36.461334+00:00",
       "error": ""
     },
     {
@@ -542,7 +1012,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-26T09:10:32.732482+00:00",
+      "last_success": "2026-12-26T12:22:39.743856+00:00",
       "error": ""
     },
     {
@@ -550,7 +1020,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 18,
+      "failures": 19,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -559,7 +1029,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 13,
+      "failures": 14,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -568,7 +1038,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 13,
+      "failures": 14,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -609,7 +1079,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Electronics (2), Electronics (2), Renewable Energy (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 48 hours concentrate on Renewable Energy (3), Power Electronics (2), Electronics (2), Power Systems (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-26",
     "stories": [
