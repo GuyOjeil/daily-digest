@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-25T23:39:29.913059+00:00",
+  "generated": "2026-12-26T09:10:28.620608+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-24T23:39:29.913059+00:00",
+  "window_start": "2026-12-25T09:10:28.620608+00:00",
   "stats": {
-    "events": 8,
+    "events": 5,
     "high": 0,
     "sources_reporting": 4,
     "categories": 3,
-    "records_inserted": 0,
+    "records_inserted": 2,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -30,23 +30,6 @@
       "coverage": []
     },
     {
-      "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
-      "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
-      "source": "eeNews Europe",
-      "category": "Electronics",
-      "published": "2026-12-25T08:30:46+00:00",
-      "summary": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON. The investment aims to accelerate the transition of gallium nitride (GaN) and two-dimensional (2D) materials from laboratory research to commercial manufacturing. For semiconductor manufacturers and equipment suppliers, the expansion offers opportunities to […] The post MIT Lincoln Laboratory scales up GaN and 2D materials research appeared first on eeNews Europe .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Power Electronics",
-        "Semiconductors",
-        "Research"
-      ],
-      "event_id": "77807254bbe5",
-      "coverage": []
-    },
-    {
       "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
       "url": "https://www.powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters",
       "source": "Power Electronics News",
@@ -63,18 +46,19 @@
       "coverage": []
     },
     {
-      "title": "Qnity expands Taiwan footprint to meet AI chip demand",
-      "url": "https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/",
-      "source": "eeNews Europe",
-      "category": "Electronics",
-      "published": "2026-12-25T09:00:29+00:00",
-      "summary": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan. The company has entered into an agreement to acquire an existing campus in Hsinchu Science Park to support growing demand for advanced chips and advanced packaging driven by AI. For eeNews Europe readers, the […] The post Qnity expands Taiwan footprint to meet AI chip demand appeared first on eeNews Europe .",
-      "score": 8,
+      "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+      "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
+      "source": "CleanTechnica",
+      "category": "Renewable Energy",
+      "published": "2026-12-26T02:13:17+00:00",
+      "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is   ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
+      "score": 6,
       "priority": "Other developments",
       "interests": [
-        "Semiconductors"
+        "Power Systems",
+        "Renewable Energy"
       ],
-      "event_id": "cbcdb847b0b5",
+      "event_id": "2ea92ea6e05b",
       "coverage": []
     },
     {
@@ -104,32 +88,6 @@
       "interests": [],
       "event_id": "24740942401a",
       "coverage": []
-    },
-    {
-      "title": "Agrivoltaic system increases grape production at Spanish vineyard",
-      "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-25T08:30:00+00:00",
-      "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape composition, including higher sugar content, lower acidity and higher pH. The post Agrivoltaic system increases grape production at Spanish vineyard appeared first on pv magazine Global .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [],
-      "event_id": "34d750a19879",
-      "coverage": []
-    },
-    {
-      "title": "VOYAH Targets Right-Hand-Drive Markets With Its New Electric MPV",
-      "url": "https://www.eenewseurope.com/en/voyah-electric-mpv-global-expansion/",
-      "source": "eeNews Europe",
-      "category": "Electronics",
-      "published": "2026-12-25T09:00:03+00:00",
-      "summary": "Chinese automotive manufacturer VOYAH is expanding its presence in right-hand-drive markets with the launch of its new-generation electric MPV, the VOYAH DREAM. The premium electric vehicle brand of Dongfeng Motor introduced the model in Hong Kong on December 15. The launch forms part of the company’s international expansion strategy, which combines in-house technology development with […] The post VOYAH Targets Right-Hand-Drive Markets With Its New Electric MPV appeared first on eeNews Europe .",
-      "score": 4,
-      "priority": "Other developments",
-      "interests": [],
-      "event_id": "1e768e9a31b8",
-      "coverage": []
     }
   ],
   "categories": [
@@ -139,35 +97,41 @@
       "high": 0,
       "top": [
         {
-          "title": "Agrivoltaic system increases grape production at Spanish vineyard",
-          "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard",
-          "source": "pv magazine",
+          "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+          "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
+          "source": "CleanTechnica",
           "category": "Renewable Energy",
-          "published": "2026-12-25T08:30:00+00:00",
-          "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape composition, including higher sugar content, lower acidity and higher pH. The post Agrivoltaic system increases grape production at Spanish vineyard appeared first on pv magazine Global .",
+          "published": "2026-12-26T02:13:17+00:00",
+          "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is   ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
           "score": 6,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "34d750a19879",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "2ea92ea6e05b",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Agrivoltaic system increases grape production at Spanish vineyard",
-          "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard",
-          "source": "pv magazine",
+          "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+          "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
+          "source": "CleanTechnica",
           "category": "Renewable Energy",
-          "published": "2026-12-25T08:30:00+00:00",
-          "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape composition, including higher sugar content, lower acidity and higher pH. The post Agrivoltaic system increases grape production at Spanish vineyard appeared first on pv magazine Global .",
+          "published": "2026-12-26T02:13:17+00:00",
+          "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is   ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
           "score": 6,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "34d750a19879",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "2ea92ea6e05b",
           "coverage": []
         }
       ],
-      "narrative": "1 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Agrivoltaic system increases grape production at Spanish vineyard. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -245,90 +209,9 @@
     },
     {
       "name": "Electronics",
-      "count": 5,
+      "count": 2,
       "high": 0,
       "top": [
-        {
-          "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
-          "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-25T08:30:46+00:00",
-          "summary": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON. The investment aims to accelerate the transition of gallium nitride (GaN) and two-dimensional (2D) materials from laboratory research to commercial manufacturing. For semiconductor manufacturers and equipment suppliers, the expansion offers opportunities to […] The post MIT Lincoln Laboratory scales up GaN and 2D materials research appeared first on eeNews Europe .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "77807254bbe5",
-          "coverage": []
-        },
-        {
-          "title": "Qnity expands Taiwan footprint to meet AI chip demand",
-          "url": "https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-25T09:00:29+00:00",
-          "summary": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan. The company has entered into an agreement to acquire an existing campus in Hsinchu Science Park to support growing demand for advanced chips and advanced packaging driven by AI. For eeNews Europe readers, the […] The post Qnity expands Taiwan footprint to meet AI chip demand appeared first on eeNews Europe .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "cbcdb847b0b5",
-          "coverage": []
-        },
-        {
-          "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
-          "url": "https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-25T13:00:10+00:00",
-          "summary": "LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "dd803fbf8c60",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
-          "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-25T08:30:46+00:00",
-          "summary": "MIT Lincoln Laboratory is expanding its semiconductor pilot-line capabilities with two advanced metal-organic chemical vapor deposition (MOCVD) systems from German equipment manufacturer AIXTRON. The investment aims to accelerate the transition of gallium nitride (GaN) and two-dimensional (2D) materials from laboratory research to commercial manufacturing. For semiconductor manufacturers and equipment suppliers, the expansion offers opportunities to […] The post MIT Lincoln Laboratory scales up GaN and 2D materials research appeared first on eeNews Europe .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Electronics",
-            "Semiconductors",
-            "Research"
-          ],
-          "event_id": "77807254bbe5",
-          "coverage": []
-        },
-        {
-          "title": "Qnity expands Taiwan footprint to meet AI chip demand",
-          "url": "https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-25T09:00:29+00:00",
-          "summary": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan. The company has entered into an agreement to acquire an existing campus in Hsinchu Science Park to support growing demand for advanced chips and advanced packaging driven by AI. For eeNews Europe readers, the […] The post Qnity expands Taiwan footprint to meet AI chip demand appeared first on eeNews Europe .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "cbcdb847b0b5",
-          "coverage": []
-        },
         {
           "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
           "url": "https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters",
@@ -356,22 +239,39 @@
           "interests": [],
           "event_id": "24740942401a",
           "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
+          "url": "https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-25T13:00:10+00:00",
+          "summary": "LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "dd803fbf8c60",
+          "coverage": []
         },
         {
-          "title": "VOYAH Targets Right-Hand-Drive Markets With Its New Electric MPV",
-          "url": "https://www.eenewseurope.com/en/voyah-electric-mpv-global-expansion/",
+          "title": "RISC-V Assembly Programming with the Raspberry Pi Pico 2",
+          "url": "https://www.eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2/",
           "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-25T09:00:03+00:00",
-          "summary": "Chinese automotive manufacturer VOYAH is expanding its presence in right-hand-drive markets with the launch of its new-generation electric MPV, the VOYAH DREAM. The premium electric vehicle brand of Dongfeng Motor introduced the model in Hong Kong on December 15. The launch forms part of the company’s international expansion strategy, which combines in-house technology development with […] The post VOYAH Targets Right-Hand-Drive Markets With Its New Electric MPV appeared first on eeNews Europe .",
-          "score": 4,
+          "published": "2026-12-25T11:00:51+00:00",
+          "summary": "​How much do you really know about what happens inside a microcontroller when your code runs? High-level programming languages and libraries make embedded development easier, but they also hide many of the details of how software interacts with hardware. In his book, The Practical Guide to RISC-V Assembly: Bare-Metal Programming with the Raspberry Pi Pico […] The post RISC-V Assembly Programming with the Raspberry Pi Pico 2 appeared first on eeNews Europe .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "1e768e9a31b8",
+          "event_id": "24740942401a",
           "coverage": []
         }
       ],
-      "narrative": "5 distinct electronics developments appeared in this time window. Highest-ranked topics: MIT Lincoln Laboratory scales up GaN and 2D materials research; Qnity expands Taiwan footprint to meet AI chip demand; Power Tips #160: Considerations for adopting GaN in LLC converters. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Tips #160: Considerations for adopting GaN in LLC converters; RISC-V Assembly Programming with the Raspberry Pi Pico 2. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -381,7 +281,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:35.516769+00:00",
+      "last_success": "2026-12-26T09:10:33.826637+00:00",
       "error": ""
     },
     {
@@ -390,7 +290,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:46.736765+00:00",
+      "last_success": "2026-12-26T09:10:45.201738+00:00",
       "error": ""
     },
     {
@@ -399,7 +299,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:32.307596+00:00",
+      "last_success": "2026-12-26T09:10:30.971063+00:00",
       "error": ""
     },
     {
@@ -408,7 +308,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:32.117248+00:00",
+      "last_success": "2026-12-26T09:10:30.845343+00:00",
       "error": ""
     },
     {
@@ -417,7 +317,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:31.729767+00:00",
+      "last_success": "2026-12-26T09:10:30.271078+00:00",
       "error": ""
     },
     {
@@ -426,7 +326,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:31.556651+00:00",
+      "last_success": "2026-12-26T09:10:30.114116+00:00",
       "error": ""
     },
     {
@@ -435,7 +335,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:35.290231+00:00",
+      "last_success": "2026-12-26T09:10:33.586210+00:00",
       "error": ""
     },
     {
@@ -444,7 +344,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:30.359291+00:00",
+      "last_success": "2026-12-26T09:10:28.969868+00:00",
       "error": ""
     },
     {
@@ -453,7 +353,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:34.909282+00:00",
+      "last_success": "2026-12-26T09:10:33.302779+00:00",
       "error": ""
     },
     {
@@ -462,7 +362,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:34.546371+00:00",
+      "last_success": "2026-12-26T09:10:32.979116+00:00",
       "error": ""
     },
     {
@@ -471,7 +371,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:36.258257+00:00",
+      "last_success": "2026-12-26T09:10:34.729816+00:00",
       "error": ""
     },
     {
@@ -480,7 +380,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:36.161371+00:00",
+      "last_success": "2026-12-26T09:10:34.640982+00:00",
       "error": ""
     },
     {
@@ -489,7 +389,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:31.978124+00:00",
+      "last_success": "2026-12-26T09:10:30.651843+00:00",
       "error": ""
     },
     {
@@ -498,7 +398,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:40.039828+00:00",
+      "last_success": "2026-12-26T09:10:38.430408+00:00",
       "error": ""
     },
     {
@@ -507,7 +407,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:30.603243+00:00",
+      "last_success": "2026-12-26T09:10:29.189430+00:00",
       "error": ""
     },
     {
@@ -516,7 +416,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:36.725027+00:00",
+      "last_success": "2026-12-26T09:10:35.092291+00:00",
       "error": ""
     },
     {
@@ -525,7 +425,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:35.290207+00:00",
+      "last_success": "2026-12-26T09:10:33.586184+00:00",
       "error": ""
     },
     {
@@ -534,7 +434,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:34.117882+00:00",
+      "last_success": "2026-12-26T09:10:32.512195+00:00",
       "error": ""
     },
     {
@@ -543,7 +443,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:30.930499+00:00",
+      "last_success": "2026-12-26T09:10:29.545494+00:00",
       "error": ""
     },
     {
@@ -552,7 +452,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:43.355109+00:00",
+      "last_success": "2026-12-26T09:10:41.845130+00:00",
       "error": ""
     },
     {
@@ -561,7 +461,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:33.457967+00:00",
+      "last_success": "2026-12-26T09:10:32.035256+00:00",
       "error": ""
     },
     {
@@ -570,7 +470,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:31.243789+00:00",
+      "last_success": "2026-12-26T09:10:29.849756+00:00",
       "error": ""
     },
     {
@@ -579,7 +479,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:35.869667+00:00",
+      "last_success": "2026-12-26T09:10:34.396614+00:00",
       "error": ""
     },
     {
@@ -588,7 +488,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:30.460432+00:00",
+      "last_success": "2026-12-26T09:10:29.068850+00:00",
       "error": ""
     },
     {
@@ -597,7 +497,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:31.067897+00:00",
+      "last_success": "2026-12-26T09:10:29.728152+00:00",
       "error": ""
     },
     {
@@ -606,7 +506,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:33.858920+00:00",
+      "last_success": "2026-12-26T09:10:32.297604+00:00",
       "error": ""
     },
     {
@@ -615,7 +515,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:35.807060+00:00",
+      "last_success": "2026-12-26T09:10:34.315747+00:00",
       "error": ""
     },
     {
@@ -624,7 +524,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:35.289276+00:00",
+      "last_success": "2026-12-26T09:10:33.585318+00:00",
       "error": ""
     },
     {
@@ -633,7 +533,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:30.831863+00:00",
+      "last_success": "2026-12-26T09:10:29.406427+00:00",
       "error": ""
     },
     {
@@ -642,7 +542,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-25T23:39:34.319060+00:00",
+      "last_success": "2026-12-26T09:10:32.732482+00:00",
       "error": ""
     },
     {
@@ -650,7 +550,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 17,
+      "failures": 18,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -659,7 +559,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 12,
+      "failures": 13,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -668,7 +568,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 12,
+      "failures": 13,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -709,44 +609,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Electronics (5), Power Electronics (2), Renewable Energy (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Power Electronics (2), Electronics (2), Renewable Energy (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "stories": [
       {
-        "title": "One of the US’s largest solar farms just added 2 million panels",
-        "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
-        "source": "Electrek",
-        "category": "Energy Storage",
-        "published": "2026-12-24T22:31:06+00:00"
+        "title": "Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights",
+        "url": "https://www.powerelectronicsnews.com/diodes-expands-into-semiconductor-testing-with-elevate-st-on-gan-and-sic-for-800-v-ai-data-centers-semi-superjunction-sic-devices-for-higher-efficiency-power-electronics-week-insights",
+        "source": "Power Electronics News",
+        "category": "Power Electronics",
+        "published": "2026-12-25T15:00:00+00:00"
       },
       {
-        "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-        "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy",
-        "source": "EE Times",
+        "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
+        "url": "https://www.powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters",
+        "source": "Power Electronics News",
+        "category": "Power Electronics",
+        "published": "2026-12-25T13:00:00+00:00"
+      },
+      {
+        "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+        "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
+        "source": "CleanTechnica",
+        "category": "Renewable Energy",
+        "published": "2026-12-26T02:13:17+00:00"
+      },
+      {
+        "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
+        "url": "https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters",
+        "source": "EDN",
         "category": "Electronics",
-        "published": "2026-12-24T12:05:53+00:00"
+        "published": "2026-12-25T13:00:10+00:00"
       },
       {
-        "title": "MIT Lincoln Laboratory scales up GaN and 2D materials research",
-        "url": "https://www.eenewseurope.com/en/mit-lincoln-laboratory-scales-up-gan-and-2d-materials-research/",
+        "title": "RISC-V Assembly Programming with the Raspberry Pi Pico 2",
+        "url": "https://www.eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2/",
         "source": "eeNews Europe",
         "category": "Electronics",
-        "published": "2026-12-25T08:30:46+00:00"
-      },
-      {
-        "title": "Avalon revives 130 MW green hydrogen project in Spain",
-        "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-24T10:30:00+00:00"
-      },
-      {
-        "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
-        "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
-        "source": "POWER Magazine",
-        "category": "Power Systems",
-        "published": "2026-12-24T16:02:09+00:00"
+        "published": "2026-12-25T11:00:51+00:00"
       }
     ]
   }
