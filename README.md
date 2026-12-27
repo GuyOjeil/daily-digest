@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-27T09:33:23.183134+00:00  
+**Generated:** 2026-12-27T12:36:55.410895+00:00  
 **Window: last 48 hours (UTC, rolling)**  
-**Distinct events:** 7 · **High-signal candidates:** 0 · **Sources reporting:** 5
+**Distinct events:** 6 · **High-signal candidates:** 0 · **Sources reporting:** 4
 
 ## Executive brief
 
-The highest-ranked developments in the last 48 hours concentrate on Power Electronics (2), Renewable Energy (2), Electronics (2), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 48 hours concentrate on Power Electronics (2), Renewable Energy (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -45,12 +45,6 @@ The Philippine Department of Energy encourages rooftop solar by increasing insta
 **Electronics · Other developments · Score 6 · EDN**
 
 LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .
-
-### [RISC-V Assembly Programming with the Raspberry Pi Pico 2](https://www.eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2/)
-
-**Electronics · Other developments · Score 6 · eeNews Europe**
-
-​How much do you really know about what happens inside a microcontroller when your code runs? High-level programming languages and libraries make embedded development easier, but they also hide many of the details of how software interacts with hardware. In his book, The Practical Guide to RISC-V As
 
 ## Renewable Energy — 2 distinct findings, 0 high-signal
 
@@ -94,21 +88,15 @@ Here’s a RoundUp of this week’s must-read articles – we’ll delve into th
 
 Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives. The post Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters appeared first on Power Electronics News .
 
-## Electronics — 2 distinct findings, 0 high-signal
+## Electronics — 1 distinct findings, 0 high-signal
 
-2 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Tips #160: Considerations for adopting GaN in LLC converters; RISC-V Assembly Programming with the Raspberry Pi Pico 2. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Tips #160: Considerations for adopting GaN in LLC converters. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Power Tips #160: Considerations for adopting GaN in LLC converters](https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters)
 
 **Electronics · Other developments · Score 6 · EDN**
 
 LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .
-
-### [RISC-V Assembly Programming with the Raspberry Pi Pico 2](https://www.eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2/)
-
-**Electronics · Other developments · Score 6 · eeNews Europe**
-
-​How much do you really know about what happens inside a microcontroller when your code runs? High-level programming languages and libraries make embedded development easier, but they also hide many of the details of how software interacts with hardware. In his book, The Practical Guide to RISC-V As
 
 ---
 
