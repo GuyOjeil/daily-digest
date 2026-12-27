@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-27T19:23:41.040289+00:00  
+**Generated:** 2026-12-27T23:26:39.467645+00:00  
 **Window: last 48 hours (UTC, rolling)**  
-**Distinct events:** 6 · **High-signal candidates:** 0 · **Sources reporting:** 3
+**Distinct events:** 7 · **High-signal candidates:** 0 · **Sources reporting:** 4
 
 ## Executive brief
 
-The highest-ranked developments in the last 48 hours concentrate on Energy Storage (3), Renewable Energy (2), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 48 hours concentrate on Energy Storage (3), Power Systems (2), Renewable Energy (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -21,6 +21,12 @@ Hornsea 3, which will be the world’s largest single offshore wind farm, is now
 **Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
 
 This year it often felt as if solving the AI-energy conundrum was all anyone in the energy sector was talking about. Engineers have been figuring out ways to protect the grid from data centers’ wild power swings , make data centers energy-flexible so that they reduce power use when the grid is strai
+
+### [Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers](https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/)
+
+**Power Systems · Other developments · Score 6 · POWER Magazine**
+
+If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intellige
 
 ### [The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in](https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in)
 
@@ -46,15 +52,21 @@ Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in Califo
 
 The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to gen
 
-## Power Systems — 1 distinct findings, 0 high-signal
+## Power Systems — 2 distinct findings, 0 high-signal
 
-1 distinct power systems developments appeared in this time window. Highest-ranked topics: The Top 5 Energy Stories of 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct power systems developments appeared in this time window. Highest-ranked topics: The Top 5 Energy Stories of 2026; Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [The Top 5 Energy Stories of 2026](https://spectrum.ieee.org/top-power-energy-news-2026)
 
 **Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
 
 This year it often felt as if solving the AI-energy conundrum was all anyone in the energy sector was talking about. Engineers have been figuring out ways to protect the grid from data centers’ wild power swings , make data centers energy-flexible so that they reduce power use when the grid is strai
+
+### [Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers](https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/)
+
+**Power Systems · Other developments · Score 6 · POWER Magazine**
+
+If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intellige
 
 ## Renewable Energy — 2 distinct findings, 0 high-signal
 

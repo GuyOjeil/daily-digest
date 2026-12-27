@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-27T19:23:41.040289+00:00",
+  "generated": "2026-12-27T23:26:39.467645+00:00",
   "window_hours": 48,
-  "window_start": "2026-12-25T19:23:41.040289+00:00",
+  "window_start": "2026-12-25T23:26:39.467645+00:00",
   "stats": {
-    "events": 6,
+    "events": 7,
     "high": 0,
-    "sources_reporting": 3,
+    "sources_reporting": 4,
     "categories": 3,
-    "records_inserted": 5,
+    "records_inserted": 4,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -42,6 +42,21 @@
         "Power Systems"
       ],
       "event_id": "53c285e8b7e3",
+      "coverage": []
+    },
+    {
+      "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
+      "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-27T22:32:08+00:00",
+      "summary": "If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intelligence, cloud computing and industrial electrification are running smack […] The post Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers appeared first on POWER Magazine .",
+      "score": 6,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems"
+      ],
+      "event_id": "a02ff7c214a1",
       "coverage": []
     },
     {
@@ -109,7 +124,7 @@
   "categories": [
     {
       "name": "Power Systems",
-      "count": 1,
+      "count": 2,
       "high": 0,
       "top": [
         {
@@ -125,6 +140,21 @@
             "Power Systems"
           ],
           "event_id": "53c285e8b7e3",
+          "coverage": []
+        },
+        {
+          "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
+          "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-27T22:32:08+00:00",
+          "summary": "If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intelligence, cloud computing and industrial electrification are running smack […] The post Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "a02ff7c214a1",
           "coverage": []
         }
       ],
@@ -143,9 +173,24 @@
           ],
           "event_id": "53c285e8b7e3",
           "coverage": []
+        },
+        {
+          "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
+          "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-27T22:32:08+00:00",
+          "summary": "If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intelligence, cloud computing and industrial electrification are running smack […] The post Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers appeared first on POWER Magazine .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "a02ff7c214a1",
+          "coverage": []
         }
       ],
-      "narrative": "1 distinct power systems developments appeared in this time window. Highest-ranked topics: The Top 5 Energy Stories of 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct power systems developments appeared in this time window. Highest-ranked topics: The Top 5 Energy Stories of 2026; Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
@@ -329,7 +374,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:46.745980+00:00",
+      "last_success": "2026-12-27T23:26:44.623114+00:00",
       "error": ""
     },
     {
@@ -338,7 +383,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:59.998870+00:00",
+      "last_success": "2026-12-27T23:26:58.403339+00:00",
       "error": ""
     },
     {
@@ -347,7 +392,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:43.816825+00:00",
+      "last_success": "2026-12-27T23:26:41.601915+00:00",
       "error": ""
     },
     {
@@ -356,7 +401,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:43.530018+00:00",
+      "last_success": "2026-12-27T23:26:41.393283+00:00",
       "error": ""
     },
     {
@@ -365,7 +410,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:43.019986+00:00",
+      "last_success": "2026-12-27T23:26:40.999874+00:00",
       "error": ""
     },
     {
@@ -374,7 +419,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:42.887510+00:00",
+      "last_success": "2026-12-27T23:26:40.856225+00:00",
       "error": ""
     },
     {
@@ -383,7 +428,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:46.574710+00:00",
+      "last_success": "2026-12-27T23:26:44.457097+00:00",
       "error": ""
     },
     {
@@ -392,7 +437,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:41.487974+00:00",
+      "last_success": "2026-12-27T23:26:39.773231+00:00",
       "error": ""
     },
     {
@@ -401,7 +446,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:46.342483+00:00",
+      "last_success": "2026-12-27T23:26:44.209567+00:00",
       "error": ""
     },
     {
@@ -410,7 +455,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:45.985102+00:00",
+      "last_success": "2026-12-27T23:26:43.870903+00:00",
       "error": ""
     },
     {
@@ -419,7 +464,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:49.601231+00:00",
+      "last_success": "2026-12-27T23:26:45.474315+00:00",
       "error": ""
     },
     {
@@ -428,7 +473,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:49.517187+00:00",
+      "last_success": "2026-12-27T23:26:45.383764+00:00",
       "error": ""
     },
     {
@@ -437,7 +482,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:43.261815+00:00",
+      "last_success": "2026-12-27T23:26:41.231988+00:00",
       "error": ""
     },
     {
@@ -446,7 +491,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:53.271094+00:00",
+      "last_success": "2026-12-27T23:26:50.664779+00:00",
       "error": ""
     },
     {
@@ -455,7 +500,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:41.680266+00:00",
+      "last_success": "2026-12-27T23:26:39.915264+00:00",
       "error": ""
     },
     {
@@ -464,7 +509,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:49.950383+00:00",
+      "last_success": "2026-12-27T23:26:47.207778+00:00",
       "error": ""
     },
     {
@@ -473,7 +518,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:46.574694+00:00",
+      "last_success": "2026-12-27T23:26:44.457077+00:00",
       "error": ""
     },
     {
@@ -482,7 +527,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:45.514374+00:00",
+      "last_success": "2026-12-27T23:26:43.342510+00:00",
       "error": ""
     },
     {
@@ -491,7 +536,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:42.257935+00:00",
+      "last_success": "2026-12-27T23:26:40.225290+00:00",
       "error": ""
     },
     {
@@ -500,7 +545,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:56.635268+00:00",
+      "last_success": "2026-12-27T23:26:54.993744+00:00",
       "error": ""
     },
     {
@@ -509,7 +554,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:44.908223+00:00",
+      "last_success": "2026-12-27T23:26:42.833692+00:00",
       "error": ""
     },
     {
@@ -518,7 +563,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:42.570720+00:00",
+      "last_success": "2026-12-27T23:26:40.625008+00:00",
       "error": ""
     },
     {
@@ -527,7 +572,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:47.108157+00:00",
+      "last_success": "2026-12-27T23:26:45.162296+00:00",
       "error": ""
     },
     {
@@ -536,7 +581,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:41.569419+00:00",
+      "last_success": "2026-12-27T23:26:39.819484+00:00",
       "error": ""
     },
     {
@@ -545,7 +590,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:42.438491+00:00",
+      "last_success": "2026-12-27T23:26:40.430166+00:00",
       "error": ""
     },
     {
@@ -554,7 +599,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:45.223453+00:00",
+      "last_success": "2026-12-27T23:26:43.116540+00:00",
       "error": ""
     },
     {
@@ -563,7 +608,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:47.038333+00:00",
+      "last_success": "2026-12-27T23:26:45.078484+00:00",
       "error": ""
     },
     {
@@ -572,7 +617,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:46.573771+00:00",
+      "last_success": "2026-12-27T23:26:44.456131+00:00",
       "error": ""
     },
     {
@@ -581,7 +626,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:42.148195+00:00",
+      "last_success": "2026-12-27T23:26:40.160474+00:00",
       "error": ""
     },
     {
@@ -590,7 +635,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T19:23:45.752356+00:00",
+      "last_success": "2026-12-27T23:26:43.617220+00:00",
       "error": ""
     },
     {
@@ -598,7 +643,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 24,
+      "failures": 25,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -607,7 +652,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 19,
+      "failures": 20,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -616,7 +661,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 19,
+      "failures": 20,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -657,7 +702,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 48 hours concentrate on Energy Storage (3), Renewable Energy (2), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 48 hours concentrate on Energy Storage (3), Power Systems (2), Renewable Energy (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-27",
     "stories": [
