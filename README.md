@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-27T12:36:55.410895+00:00  
+**Generated:** 2026-12-27T19:23:41.040289+00:00  
 **Window: last 48 hours (UTC, rolling)**  
-**Distinct events:** 6 · **High-signal candidates:** 0 · **Sources reporting:** 4
+**Distinct events:** 6 · **High-signal candidates:** 0 · **Sources reporting:** 3
 
 ## Executive brief
 
-The highest-ranked developments in the last 48 hours concentrate on Power Electronics (2), Renewable Energy (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 48 hours concentrate on Energy Storage (3), Renewable Energy (2), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -16,17 +16,23 @@ The highest-ranked developments in the last 48 hours concentrate on Power Electr
 
 Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more…
 
-### [Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights](https://www.powerelectronicsnews.com/diodes-expands-into-semiconductor-testing-with-elevate-st-on-gan-and-sic-for-800-v-ai-data-centers-semi-superjunction-sic-devices-for-higher-efficiency-power-electronics-week-insights)
+### [The Top 5 Energy Stories of 2026](https://spectrum.ieee.org/top-power-energy-news-2026)
 
-**Power Electronics · Worth watching · Score 11 · Power Electronics News**
+**Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
 
-Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency! The post Diodes Expands into Semiconductor Testi
+This year it often felt as if solving the AI-energy conundrum was all anyone in the energy sector was talking about. Engineers have been figuring out ways to protect the grid from data centers’ wild power swings , make data centers energy-flexible so that they reduce power use when the grid is strai
 
-### [Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters](https://www.powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters)
+### [The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in](https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in)
 
-**Power Electronics · Other developments · Score 8 · Power Electronics News**
+**Energy Storage · Other developments · Score 6 · Electrek**
 
-Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives. The post Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters appeared first on Power Electronics News .
+A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…
+
+### [BYD is bringing 1,500 kW flash charging to China’s coldest highways](https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways)
+
+**Energy Storage · Other developments · Score 6 · Electrek**
+
+BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…
 
 ### [Don’t Count The US Wind Industry Out Yet](https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/)
 
@@ -40,11 +46,15 @@ Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in Califo
 
 The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to gen
 
-### [Power Tips #160: Considerations for adopting GaN in LLC converters](https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters)
+## Power Systems — 1 distinct findings, 0 high-signal
 
-**Electronics · Other developments · Score 6 · EDN**
+1 distinct power systems developments appeared in this time window. Highest-ranked topics: The Top 5 Energy Stories of 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .
+### [The Top 5 Energy Stories of 2026](https://spectrum.ieee.org/top-power-energy-news-2026)
+
+**Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
+
+This year it often felt as if solving the AI-energy conundrum was all anyone in the energy sector was talking about. Engineers have been figuring out ways to protect the grid from data centers’ wild power swings , make data centers energy-flexible so that they reduce power use when the grid is strai
 
 ## Renewable Energy — 2 distinct findings, 0 high-signal
 
@@ -62,9 +72,9 @@ Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in Califo
 
 The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to gen
 
-## Energy Storage — 1 distinct findings, 0 high-signal
+## Energy Storage — 3 distinct findings, 0 high-signal
 
-1 distinct energy storage developments appeared in this time window. Highest-ranked topics: The world’s largest offshore wind farm just generated its first power. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct energy storage developments appeared in this time window. Highest-ranked topics: The world’s largest offshore wind farm just generated its first power; The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in; BYD is bringing 1,500 kW flash charging to China’s coldest highways. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [The world’s largest offshore wind farm just generated its first power](https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power)
 
@@ -72,31 +82,17 @@ The Philippine Department of Energy encourages rooftop solar by increasing insta
 
 Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more…
 
-## Power Electronics — 2 distinct findings, 0 high-signal
+### [The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in](https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in)
 
-2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights; Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Energy Storage · Other developments · Score 6 · Electrek**
 
-### [Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights](https://www.powerelectronicsnews.com/diodes-expands-into-semiconductor-testing-with-elevate-st-on-gan-and-sic-for-800-v-ai-data-centers-semi-superjunction-sic-devices-for-higher-efficiency-power-electronics-week-insights)
+A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…
 
-**Power Electronics · Worth watching · Score 11 · Power Electronics News**
+### [BYD is bringing 1,500 kW flash charging to China’s coldest highways](https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways)
 
-Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency! The post Diodes Expands into Semiconductor Testi
+**Energy Storage · Other developments · Score 6 · Electrek**
 
-### [Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters](https://www.powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters)
-
-**Power Electronics · Other developments · Score 8 · Power Electronics News**
-
-Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives. The post Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters appeared first on Power Electronics News .
-
-## Electronics — 1 distinct findings, 0 high-signal
-
-1 distinct electronics developments appeared in this time window. Highest-ranked topics: Power Tips #160: Considerations for adopting GaN in LLC converters. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Power Tips #160: Considerations for adopting GaN in LLC converters](https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters)
-
-**Electronics · Other developments · Score 6 · EDN**
-
-LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .
+BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…
 
 ---
 
