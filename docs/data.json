@@ -1,32 +1,160 @@
 {
-  "generated": "2026-12-27T23:26:39.467645+00:00",
-  "window_hours": 48,
-  "window_start": "2026-12-25T23:26:39.467645+00:00",
+  "generated": "2026-12-28T10:29:38.352135+00:00",
+  "window_hours": 24,
+  "window_start": "2026-12-27T10:29:38.352135+00:00",
   "stats": {
-    "events": 7,
+    "events": 17,
     "high": 0,
-    "sources_reporting": 4,
-    "categories": 3,
-    "records_inserted": 4,
+    "sources_reporting": 7,
+    "categories": 4,
+    "records_inserted": 15,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
   },
   "top": [
     {
-      "title": "The world’s largest offshore wind farm just generated its first power",
-      "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-12-26T15:00:00+00:00",
-      "summary": "Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more…",
-      "score": 11,
+      "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
+      "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T09:00:00+00:00",
+      "summary": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a 94% annual energy-sharing rate. The post Italian researchers develop algorithm to identify optimal members for solar energy communities appeared first on pv magazine Global .",
+      "score": 10,
       "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Research"
+      ],
+      "event_id": "77c4a4234d76",
+      "coverage": []
+    },
+    {
+      "title": "South Korea deploys 11 MW of solar along highways",
+      "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T08:35:57+00:00",
+      "summary": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the projects through bond investments. The post South Korea deploys 11 MW of solar along highways appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Power Electronics"
+      ],
+      "event_id": "3e579e1b7326",
+      "coverage": []
+    },
+    {
+      "title": "Stacking incentives could cut industrial flywheel payback to three years",
+      "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T08:00:00+00:00",
+      "summary": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-site solar generation. The post Stacking incentives could cut industrial flywheel payback to three years appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage",
+        "Research"
+      ],
+      "event_id": "934ba3e15e9f",
+      "coverage": []
+    },
+    {
+      "title": "What happens when agrivoltaics doesn’t work as planned?",
+      "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T10:00:00+00:00",
+      "summary": "A 76 MW agrivoltaic plant in northeastern Germany is generating electricity as planned, but technical limitations affecting its solar trackers and delays in introducing poultry farming have complicated agricultural operations. The project highlights the challenges of combining utility-scale solar generation with commercial farming. The post What happens when agrivoltaics doesn’t work as planned? appeared first on pv magazine Global .",
+      "score": 8,
+      "priority": "Other developments",
       "interests": [
         "Power Systems",
         "Renewable Energy"
       ],
-      "event_id": "99b98d8059c8",
+      "event_id": "cb09005ef1d3",
+      "coverage": []
+    },
+    {
+      "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage",
+      "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T07:19:55+00:00",
+      "summary": "The project will supply renewable electricity directly to a chemical complex, covering more than one-third of its annual power demand. Construction is scheduled to begin in 2027, with annual electricity supply expected to reach nearly 1.2 TWh. The post Chinese city approves 720 MW offshore solar project with 800 MWh of storage appeared first on pv magazine Global .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy"
+      ],
+      "event_id": "4b369ad3d5b2",
+      "coverage": []
+    },
+    {
+      "title": "Inter-American Development Bank funds Honduras solar-storage program",
+      "url": "https://www.pv-magazine.com/2026/12/28/inter-american-development-bank-funds-honduras-solar-storage-program",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T07:15:00+00:00",
+      "summary": "A multilateral regional development bank has approved $81.8 million in financing for solar-powered microgrids, battery storage and electricity distribution infrastructure in northeastern Honduras, targeting improved access for about 8,700 households and 167 schools and health centers. The post Inter-American Development Bank funds Honduras solar-storage program appeared first on pv magazine Global .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "5d7d97872f9c",
+      "coverage": []
+    },
+    {
+      "title": "Seeing sound: Demystifying the design of acoustic cameras",
+      "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras",
+      "source": "EDN",
+      "category": "Electronics",
+      "published": "2026-12-28T07:39:25+00:00",
+      "summary": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
+      "score": 7,
+      "priority": "Other developments",
+      "interests": [
+        "Electronics"
+      ],
+      "event_id": "e51ffc0042b2",
+      "coverage": []
+    },
+    {
+      "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
+      "url": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T07:24:48+00:00",
+      "summary": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027. The post Sumitomo offers zero-upfront PV-storage PPA for Japanese homes appeared first on pv magazine Global .",
+      "score": 7,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "e9988f375e1c",
+      "coverage": []
+    },
+    {
+      "title": "India awards 1.2 GW of assured peak renewable power at $0.07/kWh",
+      "url": "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T07:09:25+00:00",
+      "summary": "The Solar Energy Corp. of India (SECI) has awarded 1.2 GW of assured peak renewable power backed by four hours of energy storage at tariffs starting from $0.07/kWh. Seven developers secured capacity under the tender, with tariffs slightly higher than those recorded in the previous procurement round. The post India awards 1.2 GW of assured peak renewable power at $0.07/kWh appeared first on pv magazine Global .",
+      "score": 7,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "eed23099a09c",
       "coverage": []
     },
     {
@@ -42,82 +170,6 @@
         "Power Systems"
       ],
       "event_id": "53c285e8b7e3",
-      "coverage": []
-    },
-    {
-      "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
-      "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-27T22:32:08+00:00",
-      "summary": "If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intelligence, cloud computing and industrial electrification are running smack […] The post Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers appeared first on POWER Magazine .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems"
-      ],
-      "event_id": "a02ff7c214a1",
-      "coverage": []
-    },
-    {
-      "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
-      "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-12-27T18:47:10+00:00",
-      "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "bb2b99bfc564",
-      "coverage": []
-    },
-    {
-      "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-      "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
-      "source": "Electrek",
-      "category": "Energy Storage",
-      "published": "2026-12-27T16:36:40+00:00",
-      "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Energy Storage"
-      ],
-      "event_id": "6aebd0b9d9a3",
-      "coverage": []
-    },
-    {
-      "title": "Don’t Count The US Wind Industry Out Yet",
-      "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
-      "source": "CleanTechnica",
-      "category": "Renewable Energy",
-      "published": "2026-12-26T19:20:01+00:00",
-      "summary": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don’t Count The US Wind Industry Out Yet appeared first on CleanTechnica .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "4c63f8f63cc8",
-      "coverage": []
-    },
-    {
-      "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
-      "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
-      "source": "CleanTechnica",
-      "category": "Renewable Energy",
-      "published": "2026-12-26T02:13:17+00:00",
-      "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is   ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
-      "score": 6,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "2ea92ea6e05b",
       "coverage": []
     }
   ],
@@ -194,177 +246,387 @@
     },
     {
       "name": "Renewable Energy",
+      "count": 10,
+      "high": 0,
+      "top": [
+        {
+          "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
+          "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T09:00:00+00:00",
+          "summary": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a 94% annual energy-sharing rate. The post Italian researchers develop algorithm to identify optimal members for solar energy communities appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "77c4a4234d76",
+          "coverage": []
+        },
+        {
+          "title": "South Korea deploys 11 MW of solar along highways",
+          "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T08:35:57+00:00",
+          "summary": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the projects through bond investments. The post South Korea deploys 11 MW of solar along highways appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Power Electronics"
+          ],
+          "event_id": "3e579e1b7326",
+          "coverage": []
+        },
+        {
+          "title": "Stacking incentives could cut industrial flywheel payback to three years",
+          "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T08:00:00+00:00",
+          "summary": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-site solar generation. The post Stacking incentives could cut industrial flywheel payback to three years appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage",
+            "Research"
+          ],
+          "event_id": "934ba3e15e9f",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
+          "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T09:00:00+00:00",
+          "summary": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a 94% annual energy-sharing rate. The post Italian researchers develop algorithm to identify optimal members for solar energy communities appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "77c4a4234d76",
+          "coverage": []
+        },
+        {
+          "title": "South Korea deploys 11 MW of solar along highways",
+          "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T08:35:57+00:00",
+          "summary": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the projects through bond investments. The post South Korea deploys 11 MW of solar along highways appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Power Electronics"
+          ],
+          "event_id": "3e579e1b7326",
+          "coverage": []
+        },
+        {
+          "title": "Stacking incentives could cut industrial flywheel payback to three years",
+          "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T08:00:00+00:00",
+          "summary": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-site solar generation. The post Stacking incentives could cut industrial flywheel payback to three years appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage",
+            "Research"
+          ],
+          "event_id": "934ba3e15e9f",
+          "coverage": []
+        },
+        {
+          "title": "What happens when agrivoltaics doesn’t work as planned?",
+          "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T10:00:00+00:00",
+          "summary": "A 76 MW agrivoltaic plant in northeastern Germany is generating electricity as planned, but technical limitations affecting its solar trackers and delays in introducing poultry farming have complicated agricultural operations. The project highlights the challenges of combining utility-scale solar generation with commercial farming. The post What happens when agrivoltaics doesn’t work as planned? appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "cb09005ef1d3",
+          "coverage": []
+        },
+        {
+          "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage",
+          "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T07:19:55+00:00",
+          "summary": "The project will supply renewable electricity directly to a chemical complex, covering more than one-third of its annual power demand. Construction is scheduled to begin in 2027, with annual electricity supply expected to reach nearly 1.2 TWh. The post Chinese city approves 720 MW offshore solar project with 800 MWh of storage appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "4b369ad3d5b2",
+          "coverage": []
+        },
+        {
+          "title": "Inter-American Development Bank funds Honduras solar-storage program",
+          "url": "https://www.pv-magazine.com/2026/12/28/inter-american-development-bank-funds-honduras-solar-storage-program",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T07:15:00+00:00",
+          "summary": "A multilateral regional development bank has approved $81.8 million in financing for solar-powered microgrids, battery storage and electricity distribution infrastructure in northeastern Honduras, targeting improved access for about 8,700 households and 167 schools and health centers. The post Inter-American Development Bank funds Honduras solar-storage program appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "5d7d97872f9c",
+          "coverage": []
+        },
+        {
+          "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
+          "url": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T07:24:48+00:00",
+          "summary": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027. The post Sumitomo offers zero-upfront PV-storage PPA for Japanese homes appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "e9988f375e1c",
+          "coverage": []
+        },
+        {
+          "title": "India awards 1.2 GW of assured peak renewable power at $0.07/kWh",
+          "url": "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T07:09:25+00:00",
+          "summary": "The Solar Energy Corp. of India (SECI) has awarded 1.2 GW of assured peak renewable power backed by four hours of energy storage at tariffs starting from $0.07/kWh. Seven developers secured capacity under the tender, with tariffs slightly higher than those recorded in the previous procurement round. The post India awards 1.2 GW of assured peak renewable power at $0.07/kWh appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "eed23099a09c",
+          "coverage": []
+        },
+        {
+          "title": "Why less Christmas snow doesn’t always mean morelight for solar panels",
+          "url": "https://www.pv-magazine.com/2026/12/28/why-less-christmas-snow-doesnt-always-mean-morelight-for-solar-panels",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T08:53:39+00:00",
+          "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that Christmas snow cover is declining unevenly across the Northern Hemisphere, with notable reductions in parts of the US, Europe and Asia. For solar operators, reduced snowfall does not necessarily improve PV generation, as persistent cloud cover, lower ground reflectivity and shifting weather patterns affect irradiance. The post Why less Christmas snow doesn’t always mean morelight for solar panels appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "dcbb87db756c",
+          "coverage": []
+        },
+        {
+          "title": "Australia needs annual inspections for commercial solar systems",
+          "url": "https://www.pv-magazine.com/2026/12/28/australia-mandates-and-subsidises-commercial-solar-it-should-mandate-maintenance-too",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T07:04:08+00:00",
+          "summary": "One in four solar systems that Industrias inspects has a fault affecting its safety or performance, and nothing in federal law requires a commercial system to be inspected again after the day it is commissioned. Now that Canberra subsidises commercial solar up to 1 MW, it should make regular inspection and maintenance of those systems mandatory. The post Australia needs annual inspections for commercial solar systems appeared first on pv magazine Global .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "f7b98e7fa21a",
+          "coverage": []
+        }
+      ],
+      "narrative": "10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Italian researchers develop algorithm to identify optimal members for solar energy communities; South Korea deploys 11 MW of solar along highways; Stacking incentives could cut industrial flywheel payback to three years. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Energy Storage",
       "count": 2,
       "high": 0,
       "top": [
         {
-          "title": "Don’t Count The US Wind Industry Out Yet",
-          "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-26T19:20:01+00:00",
-          "summary": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don’t Count The US Wind Industry Out Yet appeared first on CleanTechnica .",
+          "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+          "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-27T18:47:10+00:00",
+          "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "4c63f8f63cc8",
+          "event_id": "bb2b99bfc564",
           "coverage": []
         },
         {
-          "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
-          "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-26T02:13:17+00:00",
-          "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is   ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
+          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-27T16:36:40+00:00",
+          "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
           "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy"
+            "Energy Storage"
           ],
-          "event_id": "2ea92ea6e05b",
+          "event_id": "6aebd0b9d9a3",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Don’t Count The US Wind Industry Out Yet",
-          "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-26T19:20:01+00:00",
-          "summary": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don’t Count The US Wind Industry Out Yet appeared first on CleanTechnica .",
+          "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+          "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-27T18:47:10+00:00",
+          "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "4c63f8f63cc8",
+          "event_id": "bb2b99bfc564",
           "coverage": []
         },
         {
-          "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
-          "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-26T02:13:17+00:00",
-          "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is   ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
+          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-27T16:36:40+00:00",
+          "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
           "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy"
+            "Energy Storage"
           ],
-          "event_id": "2ea92ea6e05b",
+          "event_id": "6aebd0b9d9a3",
           "coverage": []
         }
       ],
-      "narrative": "2 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Don’t Count The US Wind Industry Out Yet; Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct energy storage developments appeared in this time window. Highest-ranked topics: The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in; BYD is bringing 1,500 kW flash charging to China’s coldest highways. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
-      "name": "Energy Storage",
+      "name": "Electronics",
       "count": 3,
       "high": 0,
       "top": [
         {
-          "title": "The world’s largest offshore wind farm just generated its first power",
-          "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-26T15:00:00+00:00",
-          "summary": "Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more…",
-          "score": 11,
-          "priority": "Worth watching",
+          "title": "Seeing sound: Demystifying the design of acoustic cameras",
+          "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-28T07:39:25+00:00",
+          "summary": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
+          "score": 7,
+          "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy"
+            "Electronics"
           ],
-          "event_id": "99b98d8059c8",
+          "event_id": "e51ffc0042b2",
           "coverage": []
         },
         {
-          "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
-          "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T18:47:10+00:00",
-          "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
+          "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+          "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-28T09:15:42+00:00",
+          "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement appeared first on EE Times .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy"
+            "Semiconductors"
           ],
-          "event_id": "bb2b99bfc564",
+          "event_id": "333415bfe8dc",
           "coverage": []
         },
         {
-          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T16:36:40+00:00",
-          "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
+          "title": "VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope",
+          "url": "https://www.eenewseurope.com/en/voyah-takes-electric-suv-technology-to-a-45-degree-snow-slope/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-28T09:00:53+00:00",
+          "summary": "A snow-covered slope with a 100% gradient is an unusual setting for an automotive technology demonstration. Yet Chinese automaker VOYAH reports that its Taishan X8 successfully completed such a climb in Jilin, China, putting its electric SUV technology to the test. The 45-degree ascent highlights an important area of automotive engineering: managing power delivery when […] The post VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope appeared first on eeNews Europe .",
           "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "6aebd0b9d9a3",
+          "interests": [],
+          "event_id": "d5d04b3270c1",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "The world’s largest offshore wind farm just generated its first power",
-          "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-26T15:00:00+00:00",
-          "summary": "Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more…",
-          "score": 11,
-          "priority": "Worth watching",
+          "title": "Seeing sound: Demystifying the design of acoustic cameras",
+          "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-28T07:39:25+00:00",
+          "summary": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
+          "score": 7,
+          "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy"
+            "Electronics"
           ],
-          "event_id": "99b98d8059c8",
+          "event_id": "e51ffc0042b2",
           "coverage": []
         },
         {
-          "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
-          "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T18:47:10+00:00",
-          "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
+          "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+          "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-28T09:15:42+00:00",
+          "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement appeared first on EE Times .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy"
+            "Semiconductors"
           ],
-          "event_id": "bb2b99bfc564",
+          "event_id": "333415bfe8dc",
           "coverage": []
         },
         {
-          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T16:36:40+00:00",
-          "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
+          "title": "VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope",
+          "url": "https://www.eenewseurope.com/en/voyah-takes-electric-suv-technology-to-a-45-degree-snow-slope/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-28T09:00:53+00:00",
+          "summary": "A snow-covered slope with a 100% gradient is an unusual setting for an automotive technology demonstration. Yet Chinese automaker VOYAH reports that its Taishan X8 successfully completed such a climb in Jilin, China, putting its electric SUV technology to the test. The 45-degree ascent highlights an important area of automotive engineering: managing power delivery when […] The post VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope appeared first on eeNews Europe .",
           "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "6aebd0b9d9a3",
+          "interests": [],
+          "event_id": "d5d04b3270c1",
           "coverage": []
         }
       ],
-      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: The world’s largest offshore wind farm just generated its first power; The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in; BYD is bringing 1,500 kW flash charging to China’s coldest highways. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "3 distinct electronics developments appeared in this time window. Highest-ranked topics: Seeing sound: Demystifying the design of acoustic cameras; From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement; VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -374,7 +636,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:44.623114+00:00",
+      "last_success": "2026-12-28T10:29:44.234174+00:00",
       "error": ""
     },
     {
@@ -383,7 +645,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:58.403339+00:00",
+      "last_success": "2026-12-28T10:29:55.733698+00:00",
       "error": ""
     },
     {
@@ -392,7 +654,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:41.601915+00:00",
+      "last_success": "2026-12-28T10:29:40.910114+00:00",
       "error": ""
     },
     {
@@ -401,7 +663,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:41.393283+00:00",
+      "last_success": "2026-12-28T10:29:40.694911+00:00",
       "error": ""
     },
     {
@@ -410,7 +672,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:40.999874+00:00",
+      "last_success": "2026-12-28T10:29:40.263845+00:00",
       "error": ""
     },
     {
@@ -419,7 +681,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:40.856225+00:00",
+      "last_success": "2026-12-28T10:29:40.004740+00:00",
       "error": ""
     },
     {
@@ -428,7 +690,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:44.457097+00:00",
+      "last_success": "2026-12-28T10:29:43.990894+00:00",
       "error": ""
     },
     {
@@ -437,7 +699,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:39.773231+00:00",
+      "last_success": "2026-12-28T10:29:38.751495+00:00",
       "error": ""
     },
     {
@@ -446,7 +708,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:44.209567+00:00",
+      "last_success": "2026-12-28T10:29:43.676390+00:00",
       "error": ""
     },
     {
@@ -455,7 +717,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:43.870903+00:00",
+      "last_success": "2026-12-28T10:29:43.277197+00:00",
       "error": ""
     },
     {
@@ -464,7 +726,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:45.474315+00:00",
+      "last_success": "2026-12-28T10:29:45.112048+00:00",
       "error": ""
     },
     {
@@ -473,7 +735,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:45.383764+00:00",
+      "last_success": "2026-12-28T10:29:45.005419+00:00",
       "error": ""
     },
     {
@@ -482,7 +744,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:41.231988+00:00",
+      "last_success": "2026-12-28T10:29:40.531054+00:00",
       "error": ""
     },
     {
@@ -491,7 +753,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:50.664779+00:00",
+      "last_success": "2026-12-28T10:29:48.945649+00:00",
       "error": ""
     },
     {
@@ -500,7 +762,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:39.915264+00:00",
+      "last_success": "2026-12-28T10:29:39.012435+00:00",
       "error": ""
     },
     {
@@ -509,7 +771,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:47.207778+00:00",
+      "last_success": "2026-12-28T10:29:45.536894+00:00",
       "error": ""
     },
     {
@@ -518,7 +780,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:44.457077+00:00",
+      "last_success": "2026-12-28T10:29:43.990875+00:00",
       "error": ""
     },
     {
@@ -527,7 +789,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:43.342510+00:00",
+      "last_success": "2026-12-28T10:29:42.711136+00:00",
       "error": ""
     },
     {
@@ -536,7 +798,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:40.225290+00:00",
+      "last_success": "2026-12-28T10:29:39.390613+00:00",
       "error": ""
     },
     {
@@ -545,7 +807,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:54.993744+00:00",
+      "last_success": "2026-12-28T10:29:52.366417+00:00",
       "error": ""
     },
     {
@@ -554,7 +816,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:42.833692+00:00",
+      "last_success": "2026-12-28T10:29:42.145208+00:00",
       "error": ""
     },
     {
@@ -563,7 +825,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:40.625008+00:00",
+      "last_success": "2026-12-28T10:29:39.756770+00:00",
       "error": ""
     },
     {
@@ -572,7 +834,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:45.162296+00:00",
+      "last_success": "2026-12-28T10:29:44.784960+00:00",
       "error": ""
     },
     {
@@ -581,7 +843,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:39.819484+00:00",
+      "last_success": "2026-12-28T10:29:38.850245+00:00",
       "error": ""
     },
     {
@@ -590,7 +852,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:40.430166+00:00",
+      "last_success": "2026-12-28T10:29:39.538705+00:00",
       "error": ""
     },
     {
@@ -599,7 +861,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:43.116540+00:00",
+      "last_success": "2026-12-28T10:29:42.427073+00:00",
       "error": ""
     },
     {
@@ -608,7 +870,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:45.078484+00:00",
+      "last_success": "2026-12-28T10:29:44.545215+00:00",
       "error": ""
     },
     {
@@ -617,7 +879,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:44.456131+00:00",
+      "last_success": "2026-12-28T10:29:43.989939+00:00",
       "error": ""
     },
     {
@@ -626,7 +888,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:40.160474+00:00",
+      "last_success": "2026-12-28T10:29:39.302805+00:00",
       "error": ""
     },
     {
@@ -635,7 +897,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-27T23:26:43.617220+00:00",
+      "last_success": "2026-12-28T10:29:42.974369+00:00",
       "error": ""
     },
     {
@@ -643,7 +905,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 25,
+      "failures": 26,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -652,7 +914,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 20,
+      "failures": 21,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -661,7 +923,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 20,
+      "failures": 21,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -702,23 +964,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 48 hours concentrate on Energy Storage (3), Power Systems (2), Renewable Energy (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "stories": [
       {
-        "title": "The world’s largest offshore wind farm just generated its first power",
-        "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power",
-        "source": "Electrek",
-        "category": "Energy Storage",
-        "published": "2026-12-26T15:00:00+00:00"
+        "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
+        "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-28T09:00:00+00:00"
       },
       {
-        "title": "Don’t Count The US Wind Industry Out Yet",
-        "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
-        "source": "CleanTechnica",
+        "title": "South Korea deploys 11 MW of solar along highways",
+        "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways",
+        "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-26T19:20:01+00:00"
+        "published": "2026-12-28T08:35:57+00:00"
+      },
+      {
+        "title": "Stacking incentives could cut industrial flywheel payback to three years",
+        "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-28T08:00:00+00:00"
+      },
+      {
+        "title": "What happens when agrivoltaics doesn’t work as planned?",
+        "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-28T10:00:00+00:00"
+      },
+      {
+        "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage",
+        "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-28T07:19:55+00:00"
       }
     ]
   }
