@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-28T10:29:38.352135+00:00  
+**Generated:** 2026-12-28T15:29:37.104098+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 17 · **High-signal candidates:** 0 · **Sources reporting:** 7
+**Distinct events:** 30 · **High-signal candidates:** 0 · **Sources reporting:** 9
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (1), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -15,6 +15,18 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
 
 Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a
+
+### [Solar-powered e-bikes could expand 15-minute city range by 157% to 242%](https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242)
+
+**Renewable Energy · Other developments · Score 9 · pv magazine**
+
+A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan. The post Solar-powered e-bikes could expand 15-minute city range by 157% to 242% appeared first on pv magazine Global .
+
+### [US developer completes 1.3 GW Mammoth Solar complex](https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex)
+
+**Renewable Energy · Other developments · Score 9 · pv magazine**
+
+Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University. The post US developer completes 1.3 GW Mammoth Solar complex appeared first on p
 
 ### [South Korea deploys 11 MW of solar along highways](https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways)
 
@@ -27,6 +39,24 @@ Korea Southern Power has commissioned 19 solar plants on unused land along highw
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
 US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-
+
+### [POWER Digest \[January 2027\]](https://www.powermag.com/power-digest-january-2027/)
+
+**Power Systems · Other developments · Score 8 · POWER Magazine**
+
+Econergy Acquires BESS Projects in UK; Subsidiary Bids for France Onshore Wind. Econergy Ltd., a leading European renewable energy independent power producer, in late October announced it has acquired a The post POWER Digest [January 2027] appeared first on POWER Magazine .
+
+### [Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter](https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter)
+
+**Power Electronics · Other developments · Score 8 · Power Electronics News**
+
+Flying capacitor multilevel converters gain power density through low-voltage GaN switches, active balancing, and sandwich layouts. The post Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter appeared first on Power Electronics News .
+
+### [Safety lapses cited in fatal collapse at 1.05 GW CAES project in China](https://www.pv-magazine.com/2026/12/28/safety-lapses-cited-in-fatal-collapse-at-1-05-gw-caes-project-in-china)
+
+**Renewable Energy · Other developments · Score 8 · pv magazine**
+
+Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China. The post Safety lapses cited in fatal collapse at 1.05 GW CAES project in China appeared first on pv magazine Global .
 
 ### [What happens when agrivoltaics doesn’t work as planned?](https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned)
 
@@ -40,45 +70,15 @@ A 76 MW agrivoltaic plant in northeastern Germany is generating electricity as p
 
 The project will supply renewable electricity directly to a chemical complex, covering more than one-third of its annual power demand. Construction is scheduled to begin in 2027, with annual electricity supply expected to reach nearly 1.2 TWh. The post Chinese city approves 720 MW offshore solar pro
 
-### [Inter-American Development Bank funds Honduras solar-storage program](https://www.pv-magazine.com/2026/12/28/inter-american-development-bank-funds-honduras-solar-storage-program)
+## Power Systems — 5 distinct findings, 0 high-signal
 
-**Renewable Energy · Other developments · Score 8 · pv magazine**
+5 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Digest [January 2027]; Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers; Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-A multilateral regional development bank has approved $81.8 million in financing for solar-powered microgrids, battery storage and electricity distribution infrastructure in northeastern Honduras, targeting improved access for about 8,700 households and 167 schools and health centers. The post Inter
+### [POWER Digest \[January 2027\]](https://www.powermag.com/power-digest-january-2027/)
 
-### [Seeing sound: Demystifying the design of acoustic cameras](https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras)
+**Power Systems · Other developments · Score 8 · POWER Magazine**
 
-**Electronics · Other developments · Score 7 · EDN**
-
-Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .
-
-### [Sumitomo offers zero-upfront PV-storage PPA for Japanese homes](https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2)
-
-**Renewable Energy · Other developments · Score 7 · pv magazine**
-
-Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027. The post Sumitomo offers zero-upfront PV-storage PPA for Japanese homes
-
-### [India awards 1.2 GW of assured peak renewable power at $0.07/kWh](https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh)
-
-**Renewable Energy · Other developments · Score 7 · pv magazine**
-
-The Solar Energy Corp. of India (SECI) has awarded 1.2 GW of assured peak renewable power backed by four hours of energy storage at tariffs starting from $0.07/kWh. Seven developers secured capacity under the tender, with tariffs slightly higher than those recorded in the previous procurement round.
-
-### [The Top 5 Energy Stories of 2026](https://spectrum.ieee.org/top-power-energy-news-2026)
-
-**Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
-
-This year it often felt as if solving the AI-energy conundrum was all anyone in the energy sector was talking about. Engineers have been figuring out ways to protect the grid from data centers’ wild power swings , make data centers energy-flexible so that they reduce power use when the grid is strai
-
-## Power Systems — 2 distinct findings, 0 high-signal
-
-2 distinct power systems developments appeared in this time window. Highest-ranked topics: The Top 5 Energy Stories of 2026; Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [The Top 5 Energy Stories of 2026](https://spectrum.ieee.org/top-power-energy-news-2026)
-
-**Power Systems · Other developments · Score 7 · IEEE Spectrum Energy**
-
-This year it often felt as if solving the AI-energy conundrum was all anyone in the energy sector was talking about. Engineers have been figuring out ways to protect the grid from data centers’ wild power swings , make data centers energy-flexible so that they reduce power use when the grid is strai
+Econergy Acquires BESS Projects in UK; Subsidiary Bids for France Onshore Wind. Econergy Ltd., a leading European renewable energy independent power producer, in late October announced it has acquired a The post POWER Digest [January 2027] appeared first on POWER Magazine .
 
 ### [Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers](https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/)
 
@@ -86,9 +86,15 @@ This year it often felt as if solving the AI-energy conundrum was all anyone in 
 
 If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intellige
 
-## Renewable Energy — 10 distinct findings, 0 high-signal
+### [Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how](https://www.power-eng.com/events/your-best-engineers-are-retiring-uptimeai-brings-ai-agents-to-powergen-to-keep-their-know-how)
 
-10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Italian researchers develop algorithm to identify optimal members for solar energy communities; South Korea deploys 11 MW of solar along highways; Stacking incentives could cut industrial flywheel payback to three years. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Power Systems · Other developments · Score 5 · Power Engineering**
+
+UptimeAI's AI agents diagnose plant problems early, so smaller teams can cover more assets. Visit the team at Booth #2512 in Salt Lake City.
+
+## Renewable Energy — 15 distinct findings, 0 high-signal
+
+15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Italian researchers develop algorithm to identify optimal members for solar energy communities; Solar-powered e-bikes could expand 15-minute city range by 157% to 242%; US developer completes 1.3 GW Mammoth Solar complex. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Italian researchers develop algorithm to identify optimal members for solar energy communities](https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities)
 
@@ -96,21 +102,27 @@ If keeping up with the speed-to-power dynamic left us all a little breathless he
 
 Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a
 
-### [South Korea deploys 11 MW of solar along highways](https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways)
+### [Solar-powered e-bikes could expand 15-minute city range by 157% to 242%](https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the projects through bond investments. The post South Korea depl
+A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan. The post Solar-powered e-bikes could expand 15-minute city range by 157% to 242% appeared first on pv magazine Global .
 
-### [Stacking incentives could cut industrial flywheel payback to three years](https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years)
+### [US developer completes 1.3 GW Mammoth Solar complex](https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
-US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-
+Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University. The post US developer completes 1.3 GW Mammoth Solar complex appeared first on p
 
-## Energy Storage — 2 distinct findings, 0 high-signal
+## Energy Storage — 3 distinct findings, 0 high-signal
 
-2 distinct energy storage developments appeared in this time window. Highest-ranked topics: The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in; BYD is bringing 1,500 kW flash charging to China’s coldest highways. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery; The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in; BYD is bringing 1,500 kW flash charging to China’s coldest highways. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery](https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery)
+
+**Energy Storage · Other developments · Score 6 · Electrek**
+
+Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams. Its 6 MWh battery pack would be impressive in just about any context – paired 7,100 hp, this wet harbor workhorse that makes even the heaviest heavy mining rigs look like children’s 
 
 ### [The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in](https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in)
 
@@ -124,9 +136,25 @@ A fourth-generation Utah rancher leased out 1,100 of his acres for solar power g
 
 BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…
 
-## Electronics — 3 distinct findings, 0 high-signal
+## Power Electronics — 2 distinct findings, 0 high-signal
 
-3 distinct electronics developments appeared in this time window. Highest-ranked topics: Seeing sound: Demystifying the design of acoustic cameras; From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement; VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter; Renesas Acquires Aras to Connect Design and Manufacturing Data. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter](https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter)
+
+**Power Electronics · Other developments · Score 8 · Power Electronics News**
+
+Flying capacitor multilevel converters gain power density through low-voltage GaN switches, active balancing, and sandwich layouts. The post Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter appeared first on Power Electronics News .
+
+### [Renesas Acquires Aras to Connect Design and Manufacturing Data](https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data)
+
+**Power Electronics · Other developments · Score 7 · Power Electronics News**
+
+Renesas plans to acquire Aras for $2.25 billion, expanding its PLM portfolio and connecting design, engineering and manufacturing data. The post Renesas Acquires Aras to Connect Design and Manufacturing Data appeared first on Power Electronics News .
+
+## Electronics — 5 distinct findings, 0 high-signal
+
+5 distinct electronics developments appeared in this time window. Highest-ranked topics: Seeing sound: Demystifying the design of acoustic cameras; From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement; VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Seeing sound: Demystifying the design of acoustic cameras](https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras)
 

@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-28T10:29:38.352135+00:00",
+  "generated": "2026-12-28T15:29:37.104098+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-27T10:29:38.352135+00:00",
+  "window_start": "2026-12-27T15:29:37.104098+00:00",
   "stats": {
-    "events": 17,
+    "events": 30,
     "high": 0,
-    "sources_reporting": 7,
-    "categories": 4,
-    "records_inserted": 15,
+    "sources_reporting": 9,
+    "categories": 5,
+    "records_inserted": 19,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -27,6 +27,38 @@
         "Research"
       ],
       "event_id": "77c4a4234d76",
+      "coverage": []
+    },
+    {
+      "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
+      "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T14:00:00+00:00",
+      "summary": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan. The post Solar-powered e-bikes could expand 15-minute city range by 157% to 242% appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Research"
+      ],
+      "event_id": "cd00b2330d3c",
+      "coverage": []
+    },
+    {
+      "title": "US developer completes 1.3 GW Mammoth Solar complex",
+      "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T12:00:00+00:00",
+      "summary": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University. The post US developer completes 1.3 GW Mammoth Solar complex appeared first on pv magazine Global .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Research"
+      ],
+      "event_id": "7893a9f17a6b",
       "coverage": []
     },
     {
@@ -63,6 +95,54 @@
       "coverage": []
     },
     {
+      "title": "POWER Digest [January 2027]",
+      "url": "https://www.powermag.com/power-digest-january-2027/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-28T14:09:38+00:00",
+      "summary": "Econergy Acquires BESS Projects in UK; Subsidiary Bids for France Onshore Wind. Econergy Ltd., a leading European renewable energy independent power producer, in late October announced it has acquired a The post POWER Digest [January 2027] appeared first on POWER Magazine .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "fbd35fbf0055",
+      "coverage": []
+    },
+    {
+      "title": "Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter",
+      "url": "https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter",
+      "source": "Power Electronics News",
+      "category": "Power Electronics",
+      "published": "2026-12-28T13:00:00+00:00",
+      "summary": "Flying capacitor multilevel converters gain power density through low-voltage GaN switches, active balancing, and sandwich layouts. The post Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter appeared first on Power Electronics News .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Power Electronics",
+        "Electronics"
+      ],
+      "event_id": "c8be8b07a967",
+      "coverage": []
+    },
+    {
+      "title": "Safety lapses cited in fatal collapse at 1.05 GW CAES project in China",
+      "url": "https://www.pv-magazine.com/2026/12/28/safety-lapses-cited-in-fatal-collapse-at-1-05-gw-caes-project-in-china",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-28T13:00:00+00:00",
+      "summary": "Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China. The post Safety lapses cited in fatal collapse at 1.05 GW CAES project in China appeared first on pv magazine Global .",
+      "score": 8,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "28f9b66851d7",
+      "coverage": []
+    },
+    {
       "title": "What happens when agrivoltaics doesn’t work as planned?",
       "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned",
       "source": "pv magazine",
@@ -92,106 +172,28 @@
       ],
       "event_id": "4b369ad3d5b2",
       "coverage": []
-    },
-    {
-      "title": "Inter-American Development Bank funds Honduras solar-storage program",
-      "url": "https://www.pv-magazine.com/2026/12/28/inter-american-development-bank-funds-honduras-solar-storage-program",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T07:15:00+00:00",
-      "summary": "A multilateral regional development bank has approved $81.8 million in financing for solar-powered microgrids, battery storage and electricity distribution infrastructure in northeastern Honduras, targeting improved access for about 8,700 households and 167 schools and health centers. The post Inter-American Development Bank funds Honduras solar-storage program appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "5d7d97872f9c",
-      "coverage": []
-    },
-    {
-      "title": "Seeing sound: Demystifying the design of acoustic cameras",
-      "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras",
-      "source": "EDN",
-      "category": "Electronics",
-      "published": "2026-12-28T07:39:25+00:00",
-      "summary": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
-      "score": 7,
-      "priority": "Other developments",
-      "interests": [
-        "Electronics"
-      ],
-      "event_id": "e51ffc0042b2",
-      "coverage": []
-    },
-    {
-      "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
-      "url": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T07:24:48+00:00",
-      "summary": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027. The post Sumitomo offers zero-upfront PV-storage PPA for Japanese homes appeared first on pv magazine Global .",
-      "score": 7,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "e9988f375e1c",
-      "coverage": []
-    },
-    {
-      "title": "India awards 1.2 GW of assured peak renewable power at $0.07/kWh",
-      "url": "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T07:09:25+00:00",
-      "summary": "The Solar Energy Corp. of India (SECI) has awarded 1.2 GW of assured peak renewable power backed by four hours of energy storage at tariffs starting from $0.07/kWh. Seven developers secured capacity under the tender, with tariffs slightly higher than those recorded in the previous procurement round. The post India awards 1.2 GW of assured peak renewable power at $0.07/kWh appeared first on pv magazine Global .",
-      "score": 7,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "eed23099a09c",
-      "coverage": []
-    },
-    {
-      "title": "The Top 5 Energy Stories of 2026",
-      "url": "https://spectrum.ieee.org/top-power-energy-news-2026",
-      "source": "IEEE Spectrum Energy",
-      "category": "Power Systems",
-      "published": "2026-12-27T14:00:01+00:00",
-      "summary": "This year it often felt as if solving the AI-energy conundrum was all anyone in the energy sector was talking about. Engineers have been figuring out ways to protect the grid from data centers’ wild power swings , make data centers energy-flexible so that they reduce power use when the grid is strained, and spread out power demand by building fleets of micro-data centers right next to substations. But engineers quietly advanced fascinating projects for other applications too, and communities far from data centers built energy solutions that suited their unique power needs. It turns out that these were the stories our readers were most keen to learn about, judging by the number of online visitors. So if you’re sick of hearing about AI’s power demand, here’s some good news: Below we give you Spectrum ’s top five energy stories of 2026, and not one of them is about data centers. 1. Delhi’s ",
-      "score": 7,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems"
-      ],
-      "event_id": "53c285e8b7e3",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 2,
+      "count": 5,
       "high": 0,
       "top": [
         {
-          "title": "The Top 5 Energy Stories of 2026",
-          "url": "https://spectrum.ieee.org/top-power-energy-news-2026",
-          "source": "IEEE Spectrum Energy",
+          "title": "POWER Digest [January 2027]",
+          "url": "https://www.powermag.com/power-digest-january-2027/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-27T14:00:01+00:00",
-          "summary": "This year it often felt as if solving the AI-energy conundrum was all anyone in the energy sector was talking about. Engineers have been figuring out ways to protect the grid from data centers’ wild power swings , make data centers energy-flexible so that they reduce power use when the grid is strained, and spread out power demand by building fleets of micro-data centers right next to substations. But engineers quietly advanced fascinating projects for other applications too, and communities far from data centers built energy solutions that suited their unique power needs. It turns out that these were the stories our readers were most keen to learn about, judging by the number of online visitors. So if you’re sick of hearing about AI’s power demand, here’s some good news: Below we give you Spectrum ’s top five energy stories of 2026, and not one of them is about data centers. 1. Delhi’s ",
-          "score": 7,
+          "published": "2026-12-28T14:09:38+00:00",
+          "summary": "Econergy Acquires BESS Projects in UK; Subsidiary Bids for France Onshore Wind. Econergy Ltd., a leading European renewable energy independent power producer, in late October announced it has acquired a The post POWER Digest [January 2027] appeared first on POWER Magazine .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
+            "Renewable Energy",
+            "Energy Storage"
           ],
-          "event_id": "53c285e8b7e3",
+          "event_id": "fbd35fbf0055",
           "coverage": []
         },
         {
@@ -207,23 +209,37 @@
             "Power Systems"
           ],
           "event_id": "a02ff7c214a1",
+          "coverage": []
+        },
+        {
+          "title": "Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how",
+          "url": "https://www.power-eng.com/events/your-best-engineers-are-retiring-uptimeai-brings-ai-agents-to-powergen-to-keep-their-know-how",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-28T11:00:00+00:00",
+          "summary": "UptimeAI's AI agents diagnose plant problems early, so smaller teams can cover more assets. Visit the team at Booth #2512 in Salt Lake City.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "ceb8a51a874c",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "The Top 5 Energy Stories of 2026",
-          "url": "https://spectrum.ieee.org/top-power-energy-news-2026",
-          "source": "IEEE Spectrum Energy",
+          "title": "POWER Digest [January 2027]",
+          "url": "https://www.powermag.com/power-digest-january-2027/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-27T14:00:01+00:00",
-          "summary": "This year it often felt as if solving the AI-energy conundrum was all anyone in the energy sector was talking about. Engineers have been figuring out ways to protect the grid from data centers’ wild power swings , make data centers energy-flexible so that they reduce power use when the grid is strained, and spread out power demand by building fleets of micro-data centers right next to substations. But engineers quietly advanced fascinating projects for other applications too, and communities far from data centers built energy solutions that suited their unique power needs. It turns out that these were the stories our readers were most keen to learn about, judging by the number of online visitors. So if you’re sick of hearing about AI’s power demand, here’s some good news: Below we give you Spectrum ’s top five energy stories of 2026, and not one of them is about data centers. 1. Delhi’s ",
-          "score": 7,
+          "published": "2026-12-28T14:09:38+00:00",
+          "summary": "Econergy Acquires BESS Projects in UK; Subsidiary Bids for France Onshore Wind. Econergy Ltd., a leading European renewable energy independent power producer, in late October announced it has acquired a The post POWER Digest [January 2027] appeared first on POWER Magazine .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Power Systems"
+            "Renewable Energy",
+            "Energy Storage"
           ],
-          "event_id": "53c285e8b7e3",
+          "event_id": "fbd35fbf0055",
           "coverage": []
         },
         {
@@ -240,13 +256,52 @@
           ],
           "event_id": "a02ff7c214a1",
           "coverage": []
+        },
+        {
+          "title": "Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how",
+          "url": "https://www.power-eng.com/events/your-best-engineers-are-retiring-uptimeai-brings-ai-agents-to-powergen-to-keep-their-know-how",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-28T11:00:00+00:00",
+          "summary": "UptimeAI's AI agents diagnose plant problems early, so smaller teams can cover more assets. Visit the team at Booth #2512 in Salt Lake City.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "ceb8a51a874c",
+          "coverage": []
+        },
+        {
+          "title": "AI Has an Electricity Problem and AI Can Help Solve It",
+          "url": "https://www.powermag.com/ai-has-an-electricity-problem-and-ai-can-help-solve-it/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-28T14:11:04+00:00",
+          "summary": "Artificial intelligence (AI) may be the defining technology of this decade, but its growth depends on something far more fundamental: electricity. As AI computing capacity expands, the question is whether our The post AI Has an Electricity Problem and AI Can Help Solve It appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "2f19c8441609",
+          "coverage": []
+        },
+        {
+          "title": "Why U.S. Power Forecasting Requires a New Approach to PPA Data",
+          "url": "https://www.powermag.com/why-u-s-power-forecasting-requires-a-new-approach-to-ppa-data/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-28T14:10:22+00:00",
+          "summary": "The U.S. power sector has a forecasting problem. Contracting that shows high prices for offtake is not evenly distributed or generally available, even as it supports some of the most robust buildout and The post Why U.S. Power Forecasting Requires a New Approach to PPA Data appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "98cff8b1f5c4",
+          "coverage": []
         }
       ],
-      "narrative": "2 distinct power systems developments appeared in this time window. Highest-ranked topics: The Top 5 Energy Stories of 2026; Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "5 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Digest [January 2027]; Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers; Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 10,
+      "count": 15,
       "high": 0,
       "top": [
         {
@@ -266,36 +321,35 @@
           "coverage": []
         },
         {
-          "title": "South Korea deploys 11 MW of solar along highways",
-          "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways",
+          "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
+          "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T08:35:57+00:00",
-          "summary": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the projects through bond investments. The post South Korea deploys 11 MW of solar along highways appeared first on pv magazine Global .",
+          "published": "2026-12-28T14:00:00+00:00",
+          "summary": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan. The post Solar-powered e-bikes could expand 15-minute city range by 157% to 242% appeared first on pv magazine Global .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
-            "Power Electronics"
+            "Research"
           ],
-          "event_id": "3e579e1b7326",
+          "event_id": "cd00b2330d3c",
           "coverage": []
         },
         {
-          "title": "Stacking incentives could cut industrial flywheel payback to three years",
-          "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years",
+          "title": "US developer completes 1.3 GW Mammoth Solar complex",
+          "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T08:00:00+00:00",
-          "summary": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-site solar generation. The post Stacking incentives could cut industrial flywheel payback to three years appeared first on pv magazine Global .",
+          "published": "2026-12-28T12:00:00+00:00",
+          "summary": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University. The post US developer completes 1.3 GW Mammoth Solar complex appeared first on pv magazine Global .",
           "score": 9,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
-            "Energy Storage",
             "Research"
           ],
-          "event_id": "934ba3e15e9f",
+          "event_id": "7893a9f17a6b",
           "coverage": []
         }
       ],
@@ -317,6 +371,38 @@
           "coverage": []
         },
         {
+          "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
+          "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T14:00:00+00:00",
+          "summary": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan. The post Solar-powered e-bikes could expand 15-minute city range by 157% to 242% appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "cd00b2330d3c",
+          "coverage": []
+        },
+        {
+          "title": "US developer completes 1.3 GW Mammoth Solar complex",
+          "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T12:00:00+00:00",
+          "summary": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University. The post US developer completes 1.3 GW Mammoth Solar complex appeared first on pv magazine Global .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "7893a9f17a6b",
+          "coverage": []
+        },
+        {
           "title": "South Korea deploys 11 MW of solar along highways",
           "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways",
           "source": "pv magazine",
@@ -347,6 +433,22 @@
             "Research"
           ],
           "event_id": "934ba3e15e9f",
+          "coverage": []
+        },
+        {
+          "title": "Safety lapses cited in fatal collapse at 1.05 GW CAES project in China",
+          "url": "https://www.pv-magazine.com/2026/12/28/safety-lapses-cited-in-fatal-collapse-at-1-05-gw-caes-project-in-china",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T13:00:00+00:00",
+          "summary": "Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China. The post Safety lapses cited in fatal collapse at 1.05 GW CAES project in China appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "28f9b66851d7",
           "coverage": []
         },
         {
@@ -398,6 +500,22 @@
           "coverage": []
         },
         {
+          "title": "Solar curtailment in Spain jumps 130% as grid congestion shifts south",
+          "url": "https://www.pv-magazine.com/2026/12/28/solar-curtailment-in-spain-jumps-130-as-grid-congestion-shifts-south",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T11:15:00+00:00",
+          "summary": "Solar curtailment due to technical grid constraints reached 3.47 TWh in Spain from January to August 2026, up 130% year over year, with Badajoz remaining the main constraint hotspot and Seville emerging as the second-largest. The post Solar curtailment in Spain jumps 130% as grid congestion shifts south appeared first on pv magazine Global .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "abb6a515dde8",
+          "coverage": []
+        },
+        {
           "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
           "url": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2",
           "source": "pv magazine",
@@ -445,6 +563,21 @@
           "coverage": []
         },
         {
+          "title": "How storm restoration could help close the lineworker shortage",
+          "url": "https://www.renewableenergyworld.com/power-grid/outage-management/how-storm-restoration-could-help-close-the-lineworker-shortage",
+          "source": "Renewable Energy World",
+          "category": "Renewable Energy",
+          "published": "2026-12-28T11:00:00+00:00",
+          "summary": "Major storms can put tens of thousands of lineworkers through weeks of varied, high-pressure field work. Utilities that document that experience could better assess readiness and make storm deployments a more deliberate part of workforce development.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "00e5ac483b0e",
+          "coverage": []
+        },
+        {
           "title": "Australia needs annual inspections for commercial solar systems",
           "url": "https://www.pv-magazine.com/2026/12/28/australia-mandates-and-subsidises-commercial-solar-it-should-mandate-maintenance-too",
           "source": "pv magazine",
@@ -460,84 +593,186 @@
           "coverage": []
         }
       ],
-      "narrative": "10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Italian researchers develop algorithm to identify optimal members for solar energy communities; South Korea deploys 11 MW of solar along highways; Stacking incentives could cut industrial flywheel payback to three years. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Italian researchers develop algorithm to identify optimal members for solar energy communities; Solar-powered e-bikes could expand 15-minute city range by 157% to 242%; US developer completes 1.3 GW Mammoth Solar complex. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 2,
-      "high": 0,
-      "top": [
-        {
-          "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
-          "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T18:47:10+00:00",
-          "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bb2b99bfc564",
-          "coverage": []
-        },
-        {
-          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T16:36:40+00:00",
-          "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "6aebd0b9d9a3",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
-          "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T18:47:10+00:00",
-          "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bb2b99bfc564",
-          "coverage": []
-        },
-        {
-          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T16:36:40+00:00",
-          "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "6aebd0b9d9a3",
-          "coverage": []
-        }
-      ],
-      "narrative": "2 distinct energy storage developments appeared in this time window. Highest-ranked topics: The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in; BYD is bringing 1,500 kW flash charging to China’s coldest highways. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Electronics",
       "count": 3,
       "high": 0,
       "top": [
         {
+          "title": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
+          "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-28T13:50:22+00:00",
+          "summary": "Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams. Its 6 MWh battery pack would be impressive in just about any context – paired 7,100 hp, this wet harbor workhorse that makes even the heaviest heavy mining rigs look like children’s bath toys! more…",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "5f7a73e462ad",
+          "coverage": []
+        },
+        {
+          "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+          "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-27T18:47:10+00:00",
+          "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "bb2b99bfc564",
+          "coverage": []
+        },
+        {
+          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-27T16:36:40+00:00",
+          "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "6aebd0b9d9a3",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
+          "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-28T13:50:22+00:00",
+          "summary": "Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams. Its 6 MWh battery pack would be impressive in just about any context – paired 7,100 hp, this wet harbor workhorse that makes even the heaviest heavy mining rigs look like children’s bath toys! more…",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "5f7a73e462ad",
+          "coverage": []
+        },
+        {
+          "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+          "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-27T18:47:10+00:00",
+          "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "bb2b99bfc564",
+          "coverage": []
+        },
+        {
+          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-27T16:36:40+00:00",
+          "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "6aebd0b9d9a3",
+          "coverage": []
+        }
+      ],
+      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery; The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in; BYD is bringing 1,500 kW flash charging to China’s coldest highways. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Power Electronics",
+      "count": 2,
+      "high": 0,
+      "top": [
+        {
+          "title": "Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter",
+          "url": "https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-28T13:00:00+00:00",
+          "summary": "Flying capacitor multilevel converters gain power density through low-voltage GaN switches, active balancing, and sandwich layouts. The post Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter appeared first on Power Electronics News .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "c8be8b07a967",
+          "coverage": []
+        },
+        {
+          "title": "Renesas Acquires Aras to Connect Design and Manufacturing Data",
+          "url": "https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-28T13:00:00+00:00",
+          "summary": "Renesas plans to acquire Aras for $2.25 billion, expanding its PLM portfolio and connecting design, engineering and manufacturing data. The post Renesas Acquires Aras to Connect Design and Manufacturing Data appeared first on Power Electronics News .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "f8a28051eca8",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter",
+          "url": "https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-28T13:00:00+00:00",
+          "summary": "Flying capacitor multilevel converters gain power density through low-voltage GaN switches, active balancing, and sandwich layouts. The post Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter appeared first on Power Electronics News .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics",
+            "Electronics"
+          ],
+          "event_id": "c8be8b07a967",
+          "coverage": []
+        },
+        {
+          "title": "Renesas Acquires Aras to Connect Design and Manufacturing Data",
+          "url": "https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-28T13:00:00+00:00",
+          "summary": "Renesas plans to acquire Aras for $2.25 billion, expanding its PLM portfolio and connecting design, engineering and manufacturing data. The post Renesas Acquires Aras to Connect Design and Manufacturing Data appeared first on Power Electronics News .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "f8a28051eca8",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter; Renesas Acquires Aras to Connect Design and Manufacturing Data. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Electronics",
+      "count": 5,
+      "high": 0,
+      "top": [
+        {
           "title": "Seeing sound: Demystifying the design of acoustic cameras",
           "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras",
           "source": "EDN",
@@ -624,9 +859,37 @@
           "interests": [],
           "event_id": "d5d04b3270c1",
           "coverage": []
+        },
+        {
+          "title": "Disassembling an SFP module tailored for long haul",
+          "url": "https://www.edn.com/disassembling-a-sfp-module-tailored-for-the-long-haul",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-28T13:00:28+00:00",
+          "summary": "Multi-Gbps data transmission as far as 120 km. “Boggles the mind,” so says this engineer. What say the readers? The post Disassembling an SFP module tailored for long haul appeared first on EDN .",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "99d03dec6345",
+          "coverage": []
+        },
+        {
+          "title": "SK hynix accelerates HBM4E mass production for AI",
+          "url": "https://www.eenewseurope.com/en/sk-hynix-accelerates-hbm4e-mass-production-for-ai/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-28T13:46:51+00:00",
+          "summary": "SK hynix has completed development and started mass production of HBM4E, its next-generation high-bandwidth memory for AI applications. The South Korean chipmaker has brought forward production of its 8-High HBM4E to address changing customer requirements for next-generation AI accelerators. For AI hardware developers and data center operators, the move highlights changing memory requirements and the […] The post SK hynix accelerates HBM4E mass production for AI appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "7530a1813dc6",
+          "coverage": []
         }
       ],
-      "narrative": "3 distinct electronics developments appeared in this time window. Highest-ranked topics: Seeing sound: Demystifying the design of acoustic cameras; From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement; VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "5 distinct electronics developments appeared in this time window. Highest-ranked topics: Seeing sound: Demystifying the design of acoustic cameras; From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement; VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -636,7 +899,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:44.234174+00:00",
+      "last_success": "2026-12-28T15:29:44.502462+00:00",
       "error": ""
     },
     {
@@ -645,7 +908,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:55.733698+00:00",
+      "last_success": "2026-12-28T15:29:57.273634+00:00",
       "error": ""
     },
     {
@@ -654,7 +917,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:40.910114+00:00",
+      "last_success": "2026-12-28T15:29:41.530370+00:00",
       "error": ""
     },
     {
@@ -663,7 +926,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:40.694911+00:00",
+      "last_success": "2026-12-28T15:29:41.062193+00:00",
       "error": ""
     },
     {
@@ -672,7 +935,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:40.263845+00:00",
+      "last_success": "2026-12-28T15:29:38.531760+00:00",
       "error": ""
     },
     {
@@ -681,7 +944,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:40.004740+00:00",
+      "last_success": "2026-12-28T15:29:38.403756+00:00",
       "error": ""
     },
     {
@@ -690,7 +953,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:43.990894+00:00",
+      "last_success": "2026-12-28T15:29:44.356070+00:00",
       "error": ""
     },
     {
@@ -699,7 +962,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:38.751495+00:00",
+      "last_success": "2026-12-28T15:29:37.379391+00:00",
       "error": ""
     },
     {
@@ -708,7 +971,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:43.676390+00:00",
+      "last_success": "2026-12-28T15:29:44.017315+00:00",
       "error": ""
     },
     {
@@ -717,7 +980,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:43.277197+00:00",
+      "last_success": "2026-12-28T15:29:43.657064+00:00",
       "error": ""
     },
     {
@@ -726,7 +989,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:45.112048+00:00",
+      "last_success": "2026-12-28T15:29:45.525858+00:00",
       "error": ""
     },
     {
@@ -735,7 +998,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:45.005419+00:00",
+      "last_success": "2026-12-28T15:29:45.435882+00:00",
       "error": ""
     },
     {
@@ -744,7 +1007,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:40.531054+00:00",
+      "last_success": "2026-12-28T15:29:38.867529+00:00",
       "error": ""
     },
     {
@@ -753,7 +1016,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:48.945649+00:00",
+      "last_success": "2026-12-28T15:29:50.569897+00:00",
       "error": ""
     },
     {
@@ -762,7 +1025,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:39.012435+00:00",
+      "last_success": "2026-12-28T15:29:37.583808+00:00",
       "error": ""
     },
     {
@@ -771,7 +1034,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:45.536894+00:00",
+      "last_success": "2026-12-28T15:29:47.205249+00:00",
       "error": ""
     },
     {
@@ -780,7 +1043,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:43.990875+00:00",
+      "last_success": "2026-12-28T15:29:44.356055+00:00",
       "error": ""
     },
     {
@@ -789,7 +1052,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:42.711136+00:00",
+      "last_success": "2026-12-28T15:29:43.099113+00:00",
       "error": ""
     },
     {
@@ -798,7 +1061,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:39.390613+00:00",
+      "last_success": "2026-12-28T15:29:37.894502+00:00",
       "error": ""
     },
     {
@@ -807,7 +1070,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:52.366417+00:00",
+      "last_success": "2026-12-28T15:29:53.888855+00:00",
       "error": ""
     },
     {
@@ -816,7 +1079,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:42.145208+00:00",
+      "last_success": "2026-12-28T15:29:42.545215+00:00",
       "error": ""
     },
     {
@@ -825,7 +1088,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:39.756770+00:00",
+      "last_success": "2026-12-28T15:29:38.178180+00:00",
       "error": ""
     },
     {
@@ -834,7 +1097,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:44.784960+00:00",
+      "last_success": "2026-12-28T15:29:45.185256+00:00",
       "error": ""
     },
     {
@@ -843,7 +1106,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:38.850245+00:00",
+      "last_success": "2026-12-28T15:29:37.470677+00:00",
       "error": ""
     },
     {
@@ -852,7 +1115,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:39.538705+00:00",
+      "last_success": "2026-12-28T15:29:38.024301+00:00",
       "error": ""
     },
     {
@@ -861,7 +1124,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:42.427073+00:00",
+      "last_success": "2026-12-28T15:29:42.813608+00:00",
       "error": ""
     },
     {
@@ -870,7 +1133,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:44.545215+00:00",
+      "last_success": "2026-12-28T15:29:45.116054+00:00",
       "error": ""
     },
     {
@@ -879,7 +1142,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:43.989939+00:00",
+      "last_success": "2026-12-28T15:29:44.355178+00:00",
       "error": ""
     },
     {
@@ -888,7 +1151,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:39.302805+00:00",
+      "last_success": "2026-12-28T15:29:37.808720+00:00",
       "error": ""
     },
     {
@@ -897,7 +1160,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T10:29:42.974369+00:00",
+      "last_success": "2026-12-28T15:29:43.359787+00:00",
       "error": ""
     },
     {
@@ -905,7 +1168,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 26,
+      "failures": 27,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -914,7 +1177,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 21,
+      "failures": 22,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -923,7 +1186,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 21,
+      "failures": 22,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -964,7 +1227,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (1), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-28",
     "stories": [
