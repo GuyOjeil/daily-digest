@@ -1,6 +1,6 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-29T00:02:21.935461+00:00  
+**Generated:** 2026-12-29T02:43:56.259968+00:00  
 **Window: last 24 hours (UTC, rolling)**  
 **Distinct events:** 38 · **High-signal candidates:** 0 · **Sources reporting:** 10
 
