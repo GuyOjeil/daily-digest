@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-29T14:29:27.449313+00:00  
+**Generated:** 2026-12-29T21:42:08.789728+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 37 · **High-signal candidates:** 0 · **Sources reporting:** 12
+**Distinct events:** 41 · **High-signal candidates:** 0 · **Sources reporting:** 12
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (4), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Semiconductors (5). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -22,11 +22,11 @@ UK solar broke new records in 2026 as government auctions secured 4.9 GW of capa
 
 The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027. The post Bangladesh launches EPC tender for 442 MW solar-plus-sto
 
-### [The UK’s largest offshore wind turbines just came online](https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online)
+### [1414 Degrees advances silicon anode material toward battery cell production](https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production)
 
-**Energy Storage · Worth watching · Score 11 · Electrek**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power around half of Scotland’s homes. more…
+Australian energy storage company 1414 Degrees is working with the Rochester Institute of Technology to produce prototype lithium-ion cells using its silicon nanoparticle anode material, with testing planned for space and drone applications. The post 1414 Degrees advances silicon anode material towa
 
 ### [Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile](https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile)
 
@@ -86,25 +86,31 @@ Chinese solar glass manufacturer Flat Glass has announced plans to build a solar
 
 As the renewable energy industry prepares to kick off 2027 at WFES in Abu Dhabi, Solarabic CEO Waleed AlHallaj examines the key issues for energy in a region hit by multiple conflicts in 2026. The post The Middle East’s energy sovereignty play appeared first on pv magazine Global .
 
-## Power Systems — 2 distinct findings, 0 high-signal
+## Power Systems — 3 distinct findings, 0 high-signal
 
-2 distinct power systems developments appeared in this time window. Highest-ranked topics: AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity; Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+3 distinct power systems developments appeared in this time window. Highest-ranked topics: Need a second transformer supplier? Rymel brings new capacity to POWERGEN; Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe; Power for Christmas: U.S. Electric Cooperatives Electrify a Guatemalan Mountain Village. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity](https://www.powermag.com/alphagen-executive-questions-return-to-regulated-generation-as-pjm-seeks-new-capacity/)
+### [Need a second transformer supplier? Rymel brings new capacity to POWERGEN](https://www.power-eng.com/events/need-a-second-transformer-supplier-rymel-brings-new-capacity-to-powergen)
+
+**Power Systems · Other developments · Score 8 · Power Engineering**
+
+Rymel designs transformers around the application, not the catalog, for faster energization. Visit the team at Booth #2413 in Salt Lake City.
+
+### [Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe](https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe/)
+
+**Power Systems · Other developments · Score 7 · POWER Magazine**
+
+Like most of the world, battery storage capacity in Europe is dominated by lithium-ion chemistries, which are energy dense but more vulnerable to thermal runaway fires and lack in cold-weather capabilities. The world’s biggest EV battery and utility-scale energy storage company is looking to break t
+
+### [Power for Christmas: U.S. Electric Cooperatives Electrify a Guatemalan Mountain Village](https://www.powermag.com/guatemala-rural-electrification-operation-razorback/)
 
 **Power Systems · Other developments · Score 5 · POWER Magazine**
 
-AlphaGen Executive Vice President Michael Bruneau discusses the company’s plans to expand generating capacity, the implications of a return to regulated generation ownership, and how competitive electricity markets could accommodate large-load growth. Alpha Generation (AlphaGen) is pursuing a substa
+In a heartwarming display of Christmas cheer, an international volunteer effort comprising Arkansas electric cooperative lineworkers, a distribution transformer manufacturer, and local residents has extended electricity service to a remote farming community in Guatemala’s mountainous highlands. At a
 
-### [Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online](https://www.powermag.com/russian-group-begins-bringing-turkiyes-first-nuclear-power-plant-online/)
+## Renewable Energy — 16 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 4 · POWER Magazine**
-
-The chief executive for Russia’s state-owned nuclear power company said the group has begun the physical startup of the first reactor of the Akkuyu power station in Türkiye. Alexei Likhachev, who leads Rosatom, at a Dec. 28 news conference said the Akkuyu plant is expected to supply its first power 
-
-## Renewable Energy — 15 distinct findings, 0 high-signal
-
-15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market; Bangladesh launches EPC tender for 442 MW solar-plus-storage project; Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+16 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market; Bangladesh launches EPC tender for 442 MW solar-plus-storage project; 1414 Degrees advances silicon anode material toward battery cell production. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market](https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market)
 
@@ -118,27 +124,21 @@ UK solar broke new records in 2026 as government auctions secured 4.9 GW of capa
 
 The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027. The post Bangladesh launches EPC tender for 442 MW solar-plus-sto
 
-### [Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile](https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile)
+### [1414 Degrees advances silicon anode material toward battery cell production](https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production)
 
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under construction and scheduled to start operating in 2027. The post Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile appeared fir
+Australian energy storage company 1414 Degrees is working with the Rochester Institute of Technology to produce prototype lithium-ion cells using its silicon nanoparticle anode material, with testing planned for space and drone applications. The post 1414 Degrees advances silicon anode material towa
 
-## Energy Storage — 2 distinct findings, 0 high-signal
+## Energy Storage — 1 distinct findings, 0 high-signal
 
-2 distinct energy storage developments appeared in this time window. Highest-ranked topics: The UK’s largest offshore wind turbines just came online; Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct energy storage developments appeared in this time window. Highest-ranked topics: EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [The UK’s largest offshore wind turbines just came online](https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online)
+### [EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more](https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower)
 
-**Energy Storage · Worth watching · Score 11 · Electrek**
+**Energy Storage · Other developments · Score 6 · Electrek**
 
-The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power around half of Scotland’s homes. more…
-
-### [Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation](https://arxiv.org/abs/2612.45163v1)
-
-**Energy Storage · Other developments · Score 7 · arXiv Search: Power Systems**
-
-Battery Energy Storage Systems (BESS) are crucial assets for mitigating uncertainty and enhancing reliability and efficiency in power systems. Microgrids, given their high share of distributed energy resources and tight capital and operational budgets, are among the most reliant systems on BESS. In 
+Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing solutions with up to $200 savings at lows, like the heavy-duty 24-inch Two-Stage Cordless Snow Blower with 2x 6.0Ah batteries at $1,499 , and others from $299. From that brand we al
 
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
@@ -150,27 +150,27 @@ Battery Energy Storage Systems (BESS) are crucial assets for mitigating uncertai
 
 Shrinking inverters doesn’t reduce phase current, so humanoid joint drives must manage concentrated losses and heat. The post High-Current Motor Drives in Compact Humanoid Joints appeared first on Power Electronics News .
 
-## Electronics — 7 distinct findings, 0 high-signal
+## Electronics — 10 distinct findings, 0 high-signal
 
-7 distinct electronics developments appeared in this time window. Highest-ranked topics: MacDermid Alpha Brings SiC, GaN Packaging Materials to India; Munters lands record SEK 4.7bn data center cooling orders; SEALSQ targets $150M in semiconductor and quantum expansion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct electronics developments appeared in this time window. Highest-ranked topics: Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee; Enabling Next-Generation Industrial Robotics; Munters lands record SEK 4.7bn data center cooling orders. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [MacDermid Alpha Brings SiC, GaN Packaging Materials to India](https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india)
+### [Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee](https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee)
 
-**Electronics · Other developments · Score 9 · EE Times**
+**Electronics · Other developments · Score 8 · EE Times**
 
-MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .
+Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions. Environmental factors, system layout, speed of switching, power levels, parasitics, and unpredicted surge sources all affect protection effectiveness
+
+### [Enabling Next-Generation Industrial Robotics](https://www.eetimes.com/enabling-next-generation-industrial-robotics)
+
+**Electronics · Other developments · Score 8 · EE Times**
+
+This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced
 
 ### [Munters lands record SEK 4.7bn data center cooling orders](https://www.eenewseurope.com/en/munters-lands-record-sek-4-7bn-data-center-cooling-orders/)
 
 **Electronics · Other developments · Score 8 · eeNews Europe**
 
 Swedish climate control technology company Munters has secured record orders worth approximately SEK 4.7 billion for data center cooling equipment. The orders come from a US colocation data center operator, with deliveries scheduled between the first quarter of 2028 and the second quarter of 2029. F
-
-### [SEALSQ targets $150M in semiconductor and quantum expansion](https://www.eenewseurope.com/en/sealsq-targets-150m-in-semiconductor-and-quantum-expansion/)
-
-**Electronics · Other developments · Score 8 · eeNews Europe**
-
-Swiss semiconductor and post-quantum technology specialist SEALSQ has announced a $150 million strategic investment plan for 2027. The company is earmarking $100 million for its US industrial expansion and $50 million for quantum-related investments and acquisitions. For eeNews Europe readers, the i
 
 ## Semiconductors — 8 distinct findings, 0 high-signal
 
