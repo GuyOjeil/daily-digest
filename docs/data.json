@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-29T10:08:37.898959+00:00",
+  "generated": "2026-12-29T14:29:27.449313+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-28T10:08:37.898959+00:00",
+  "window_start": "2026-12-28T14:29:27.449313+00:00",
   "stats": {
-    "events": 41,
+    "events": 37,
     "high": 0,
-    "sources_reporting": 13,
+    "sources_reporting": 12,
     "categories": 7,
-    "records_inserted": 36,
+    "records_inserted": 11,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
@@ -60,6 +60,22 @@
         "Renewable Energy"
       ],
       "event_id": "45005c124fda",
+      "coverage": []
+    },
+    {
+      "title": "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
+      "url": "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-29T12:00:00+00:00",
+      "summary": "Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under construction and scheduled to start operating in 2027. The post Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "9a8900e6b56f",
       "coverage": []
     },
     {
@@ -153,21 +169,6 @@
       ],
       "event_id": "cf5a334e04ac",
       "coverage": []
-    },
-    {
-      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
-      "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu",
-      "source": "Semiconductor Engineering",
-      "category": "Semiconductors",
-      "published": "2026-12-28T21:46:35+00:00",
-      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention mechanisms. This hybrid... » read more The post Variable-Granularity HBM For More Efficient LLM Decoding (SNU) appeared first on Semiconductor Engineering .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Research"
-      ],
-      "event_id": "10fdc59d416d",
-      "coverage": []
     }
   ],
   "categories": [
@@ -243,26 +244,10 @@
     },
     {
       "name": "Power Systems",
-      "count": 6,
+      "count": 2,
       "high": 0,
       "top": [
         {
-          "title": "POWER Digest [January 2027]",
-          "url": "https://www.powermag.com/power-digest-january-2027/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-28T14:09:38+00:00",
-          "summary": "Econergy Acquires BESS Projects in UK; Subsidiary Bids for France Onshore Wind. Econergy Ltd., a leading European renewable energy independent power producer, in late October announced it has acquired a The post POWER Digest [January 2027] appeared first on POWER Magazine .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "fbd35fbf0055",
-          "coverage": []
-        },
-        {
           "title": "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
           "url": "https://www.powermag.com/alphagen-executive-questions-return-to-regulated-generation-as-pjm-seeks-new-capacity/",
           "source": "POWER Magazine",
@@ -275,65 +260,6 @@
             "Power Systems"
           ],
           "event_id": "30368ee48394",
-          "coverage": []
-        },
-        {
-          "title": "Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how",
-          "url": "https://www.power-eng.com/events/your-best-engineers-are-retiring-uptimeai-brings-ai-agents-to-powergen-to-keep-their-know-how",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-28T11:00:00+00:00",
-          "summary": "UptimeAI's AI agents diagnose plant problems early, so smaller teams can cover more assets. Visit the team at Booth #2512 in Salt Lake City.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "ceb8a51a874c",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "POWER Digest [January 2027]",
-          "url": "https://www.powermag.com/power-digest-january-2027/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-28T14:09:38+00:00",
-          "summary": "Econergy Acquires BESS Projects in UK; Subsidiary Bids for France Onshore Wind. Econergy Ltd., a leading European renewable energy independent power producer, in late October announced it has acquired a The post POWER Digest [January 2027] appeared first on POWER Magazine .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "fbd35fbf0055",
-          "coverage": []
-        },
-        {
-          "title": "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
-          "url": "https://www.powermag.com/alphagen-executive-questions-return-to-regulated-generation-as-pjm-seeks-new-capacity/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-28T20:56:31+00:00",
-          "summary": "AlphaGen Executive Vice President Michael Bruneau discusses the company’s plans to expand generating capacity, the implications of a return to regulated generation ownership, and how competitive electricity markets could accommodate large-load growth. Alpha Generation (AlphaGen) is pursuing a substantial expansion of generating capacity at its existing power plant sites. The company, which infrastructure investment firm […] The post AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity appeared first on POWER Magazine .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "30368ee48394",
-          "coverage": []
-        },
-        {
-          "title": "Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how",
-          "url": "https://www.power-eng.com/events/your-best-engineers-are-retiring-uptimeai-brings-ai-agents-to-powergen-to-keep-their-know-how",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-28T11:00:00+00:00",
-          "summary": "UptimeAI's AI agents diagnose plant problems early, so smaller teams can cover more assets. Visit the team at Booth #2512 in Salt Lake City.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "ceb8a51a874c",
           "coverage": []
         },
         {
@@ -348,39 +274,43 @@
           "interests": [],
           "event_id": "92d1333528db",
           "coverage": []
-        },
+        }
+      ],
+      "items": [
         {
-          "title": "AI Has an Electricity Problem and AI Can Help Solve It",
-          "url": "https://www.powermag.com/ai-has-an-electricity-problem-and-ai-can-help-solve-it/",
+          "title": "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
+          "url": "https://www.powermag.com/alphagen-executive-questions-return-to-regulated-generation-as-pjm-seeks-new-capacity/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-28T14:11:04+00:00",
-          "summary": "Artificial intelligence (AI) may be the defining technology of this decade, but its growth depends on something far more fundamental: electricity. As AI computing capacity expands, the question is whether our The post AI Has an Electricity Problem and AI Can Help Solve It appeared first on POWER Magazine .",
-          "score": 4,
+          "published": "2026-12-28T20:56:31+00:00",
+          "summary": "AlphaGen Executive Vice President Michael Bruneau discusses the company’s plans to expand generating capacity, the implications of a return to regulated generation ownership, and how competitive electricity markets could accommodate large-load growth. Alpha Generation (AlphaGen) is pursuing a substantial expansion of generating capacity at its existing power plant sites. The company, which infrastructure investment firm […] The post AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity appeared first on POWER Magazine .",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "2f19c8441609",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "30368ee48394",
           "coverage": []
         },
         {
-          "title": "Why U.S. Power Forecasting Requires a New Approach to PPA Data",
-          "url": "https://www.powermag.com/why-u-s-power-forecasting-requires-a-new-approach-to-ppa-data/",
+          "title": "Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online",
+          "url": "https://www.powermag.com/russian-group-begins-bringing-turkiyes-first-nuclear-power-plant-online/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-28T14:10:22+00:00",
-          "summary": "The U.S. power sector has a forecasting problem. Contracting that shows high prices for offtake is not evenly distributed or generally available, even as it supports some of the most robust buildout and The post Why U.S. Power Forecasting Requires a New Approach to PPA Data appeared first on POWER Magazine .",
+          "published": "2026-12-28T17:17:57+00:00",
+          "summary": "The chief executive for Russia’s state-owned nuclear power company said the group has begun the physical startup of the first reactor of the Akkuyu power station in Türkiye. Alexei Likhachev, who leads Rosatom, at a Dec. 28 news conference said the Akkuyu plant is expected to supply its first power in late March or early […] The post Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online appeared first on POWER Magazine .",
           "score": 4,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "98cff8b1f5c4",
+          "event_id": "92d1333528db",
           "coverage": []
         }
       ],
-      "narrative": "6 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Digest [January 2027]; AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity; Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct power systems developments appeared in this time window. Highest-ranked topics: AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity; Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 14,
+      "count": 15,
       "high": 0,
       "top": [
         {
@@ -417,19 +347,19 @@
           "coverage": []
         },
         {
-          "title": "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
-          "url": "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings",
+          "title": "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
+          "url": "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-29T08:45:00+00:00",
-          "summary": "Researchers have compared renewable energy community models in Italy and Spain, finding that maximizing shared electricity does not necessarily deliver the highest savings for individual participants. Simulations involving residential consumers show that Italy's approach can achieve high energy-sharing rates without complex optimization, while direct electricity bill reductions can generate higher average savings. The distribution of financial benefits, however, remains a separate question. The post Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings appeared first on pv magazine Global .",
+          "published": "2026-12-29T12:00:00+00:00",
+          "summary": "Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under construction and scheduled to start operating in 2027. The post Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile appeared first on pv magazine Global .",
           "score": 10,
           "priority": "Worth watching",
           "interests": [
             "Renewable Energy",
-            "Research"
+            "Energy Storage"
           ],
-          "event_id": "d5b827d3adf8",
+          "event_id": "9a8900e6b56f",
           "coverage": []
         }
       ],
@@ -468,6 +398,22 @@
           "coverage": []
         },
         {
+          "title": "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
+          "url": "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-29T12:00:00+00:00",
+          "summary": "Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under construction and scheduled to start operating in 2027. The post Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "9a8900e6b56f",
+          "coverage": []
+        },
+        {
           "title": "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
           "url": "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings",
           "source": "pv magazine",
@@ -484,35 +430,35 @@
           "coverage": []
         },
         {
-          "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
-          "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242",
-          "source": "pv magazine",
+          "title": "The PV Review, 2026: Global inverter industry redrawn by policy upheaval and regional reshoring",
+          "url": "https://www.pv-tech.org/pv-review-2026-global-inverter-industry-policy-upheaval-regional-reshoring/",
+          "source": "PV Tech",
           "category": "Renewable Energy",
-          "published": "2026-12-28T14:00:00+00:00",
-          "summary": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan. The post Solar-powered e-bikes could expand 15-minute city range by 157% to 242% appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-29T14:00:00+00:00",
+          "summary": "This year inverters became an instrument of industrial policy and a matter of national security.",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
-            "Research"
+            "Power Electronics"
           ],
-          "event_id": "cd00b2330d3c",
+          "event_id": "19276b48efd4",
           "coverage": []
         },
         {
-          "title": "US developer completes 1.3 GW Mammoth Solar complex",
-          "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex",
+          "title": "German researchers propose new designs for more sustainable, repairable solar modules",
+          "url": "https://www.pv-magazine.com/2026/12/29/german-researchers-propose-new-designs-for-more-sustainable-repairable-solar-modules",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T12:00:00+00:00",
-          "summary": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University. The post US developer completes 1.3 GW Mammoth Solar complex appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-29T10:15:00+00:00",
+          "summary": "Researchers at TH Köln have identified ways to improve the sustainability and repairability of solar modules, including thinner glass, alternative encapsulation materials and junction boxes designed to allow component replacement. The findings also suggest that existing testing standards may need to be adapted for new module materials. The post German researchers propose new designs for more sustainable, repairable solar modules appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
             "Research"
           ],
-          "event_id": "7893a9f17a6b",
+          "event_id": "49c466511558",
           "coverage": []
         },
         {
@@ -548,35 +494,35 @@
           "coverage": []
         },
         {
-          "title": "Safety lapses cited in fatal collapse at 1.05 GW CAES project in China",
-          "url": "https://www.pv-magazine.com/2026/12/28/safety-lapses-cited-in-fatal-collapse-at-1-05-gw-caes-project-in-china",
+          "title": "US residential solar market faces another year of consolidation",
+          "url": "https://www.pv-magazine.com/2026/12/29/us-residential-solar-market-faces-another-year-of-consolidation",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T13:00:00+00:00",
-          "summary": "Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China. The post Safety lapses cited in fatal collapse at 1.05 GW CAES project in China appeared first on pv magazine Global .",
-          "score": 8,
+          "published": "2026-12-29T14:00:00+00:00",
+          "summary": "Industry experts expect battery-led sales, service revenue, virtual power plants and artificial intelligence to reshape the US residential solar market in 2027, while weak demand, installer failures and financing constraints continue to weigh on the sector. The post US residential solar market faces another year of consolidation appeared first on pv magazine Global .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "28f9b66851d7",
+          "event_id": "02873b3e626a",
           "coverage": []
         },
         {
-          "title": "Solar curtailment in Spain jumps 130% as grid congestion shifts south",
-          "url": "https://www.pv-magazine.com/2026/12/28/solar-curtailment-in-spain-jumps-130-as-grid-congestion-shifts-south",
+          "title": "Hitachi, Kyoto University build AI platform for lead-free perovskites",
+          "url": "https://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T11:15:00+00:00",
-          "summary": "Solar curtailment due to technical grid constraints reached 3.47 TWh in Spain from January to August 2026, up 130% year over year, with Badajoz remaining the main constraint hotspot and Seville emerging as the second-largest. The post Solar curtailment in Spain jumps 130% as grid congestion shifts south appeared first on pv magazine Global .",
+          "published": "2026-12-29T13:00:00+00:00",
+          "summary": "Hitachi and Kyoto University are developing an AI platform to bring lead-free perovskite solar cells and solar hydrogen photocatalysts from lab to factory more quickly. The post Hitachi, Kyoto University build AI platform for lead-free perovskites appeared first on pv magazine Global .",
           "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Power Systems",
-            "Renewable Energy"
+            "Renewable Energy",
+            "Research"
           ],
-          "event_id": "abb6a515dde8",
+          "event_id": "160f6a1aeb6e",
           "coverage": []
         },
         {
@@ -641,202 +587,138 @@
           "coverage": []
         },
         {
-          "title": "How storm restoration could help close the lineworker shortage",
-          "url": "https://www.renewableenergyworld.com/power-grid/outage-management/how-storm-restoration-could-help-close-the-lineworker-shortage",
+          "title": "The hidden supply chain challenges facing the energy sector",
+          "url": "https://www.renewableenergyworld.com/energy-business/the-hidden-supply-chain-challenges-facing-the-energy-sector",
           "source": "Renewable Energy World",
           "category": "Renewable Energy",
-          "published": "2026-12-28T11:00:00+00:00",
-          "summary": "Major storms can put tens of thousands of lineworkers through weeks of varied, high-pressure field work. Utilities that document that experience could better assess readiness and make storm deployments a more deliberate part of workforce development.",
-          "score": 5,
+          "published": "2026-12-29T11:00:00+00:00",
+          "summary": "Supply chain disruptions, equipment shortages and changing sustainability requirements are placing greater demands on procurement teams, writes contributor Oliver Norman of Nomia.",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "00e5ac483b0e",
+          "interests": [],
+          "event_id": "353ea945f2f8",
           "coverage": []
         }
       ],
-      "narrative": "14 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market; Bangladesh launches EPC tender for 442 MW solar-plus-storage project; Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market; Bangladesh launches EPC tender for 442 MW solar-plus-storage project; Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 3,
-      "high": 0,
-      "top": [
-        {
-          "title": "The UK’s largest offshore wind turbines just came online",
-          "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-28T19:33:41+00:00",
-          "summary": "The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power around half of Scotland’s homes. more…",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "45005c124fda",
-          "coverage": []
-        },
-        {
-          "title": "Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation",
-          "url": "https://arxiv.org/abs/2612.45163v1",
-          "source": "arXiv Search: Power Systems",
-          "category": "Energy Storage",
-          "published": "2026-12-28T17:11:28+00:00",
-          "summary": "Battery Energy Storage Systems (BESS) are crucial assets for mitigating uncertainty and enhancing reliability and efficiency in power systems. Microgrids, given their high share of distributed energy resources and tight capital and operational budgets, are among the most reliant systems on BESS. In this context, high-fidelity modeling of BESS degradation and its mutual impacts on microgrid operation is of critical importance. Thus, this paper benchmarks three linearization methods to model a high-fidelity non-linear BESS degradation function and integrate it into the microgrid operation optimization problem. Using data for a real-world campus microgrid, three methods are investigated: post-optimization updating method (POUM), piecewise linearization (PWL), and linearized neural network (LNN). These are integrated into a Mixed-Integer Linear Programming (MILP) operation optimization formulated in two different execution formats: daily and batch. Various operational optimization scenario",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "183b36cdfd8a",
-          "coverage": []
-        },
-        {
-          "title": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
-          "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-28T13:50:22+00:00",
-          "summary": "Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams. Its 6 MWh battery pack would be impressive in just about any context – paired 7,100 hp, this wet harbor workhorse that makes even the heaviest heavy mining rigs look like children’s bath toys! more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "5f7a73e462ad",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "The UK’s largest offshore wind turbines just came online",
-          "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-28T19:33:41+00:00",
-          "summary": "The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power around half of Scotland’s homes. more…",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "45005c124fda",
-          "coverage": []
-        },
-        {
-          "title": "Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation",
-          "url": "https://arxiv.org/abs/2612.45163v1",
-          "source": "arXiv Search: Power Systems",
-          "category": "Energy Storage",
-          "published": "2026-12-28T17:11:28+00:00",
-          "summary": "Battery Energy Storage Systems (BESS) are crucial assets for mitigating uncertainty and enhancing reliability and efficiency in power systems. Microgrids, given their high share of distributed energy resources and tight capital and operational budgets, are among the most reliant systems on BESS. In this context, high-fidelity modeling of BESS degradation and its mutual impacts on microgrid operation is of critical importance. Thus, this paper benchmarks three linearization methods to model a high-fidelity non-linear BESS degradation function and integrate it into the microgrid operation optimization problem. Using data for a real-world campus microgrid, three methods are investigated: post-optimization updating method (POUM), piecewise linearization (PWL), and linearized neural network (LNN). These are integrated into a Mixed-Integer Linear Programming (MILP) operation optimization formulated in two different execution formats: daily and batch. Various operational optimization scenario",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "183b36cdfd8a",
-          "coverage": []
-        },
-        {
-          "title": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
-          "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-28T13:50:22+00:00",
-          "summary": "Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams. Its 6 MWh battery pack would be impressive in just about any context – paired 7,100 hp, this wet harbor workhorse that makes even the heaviest heavy mining rigs look like children’s bath toys! more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "5f7a73e462ad",
-          "coverage": []
-        }
-      ],
-      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: The UK’s largest offshore wind turbines just came online; Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation; Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Power Electronics",
       "count": 2,
       "high": 0,
       "top": [
         {
-          "title": "Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter",
-          "url": "https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-28T13:00:00+00:00",
-          "summary": "Flying capacitor multilevel converters gain power density through low-voltage GaN switches, active balancing, and sandwich layouts. The post Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter appeared first on Power Electronics News .",
-          "score": 8,
-          "priority": "Other developments",
+          "title": "The UK’s largest offshore wind turbines just came online",
+          "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-28T19:33:41+00:00",
+          "summary": "The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power around half of Scotland’s homes. more…",
+          "score": 11,
+          "priority": "Worth watching",
           "interests": [
-            "Power Electronics",
-            "Electronics"
+            "Power Systems",
+            "Renewable Energy"
           ],
-          "event_id": "c8be8b07a967",
+          "event_id": "45005c124fda",
           "coverage": []
         },
         {
-          "title": "Renesas Acquires Aras to Connect Design and Manufacturing Data",
-          "url": "https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-28T13:00:00+00:00",
-          "summary": "Renesas plans to acquire Aras for $2.25 billion, expanding its PLM portfolio and connecting design, engineering and manufacturing data. The post Renesas Acquires Aras to Connect Design and Manufacturing Data appeared first on Power Electronics News .",
+          "title": "Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation",
+          "url": "https://arxiv.org/abs/2612.45163v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Energy Storage",
+          "published": "2026-12-28T17:11:28+00:00",
+          "summary": "Battery Energy Storage Systems (BESS) are crucial assets for mitigating uncertainty and enhancing reliability and efficiency in power systems. Microgrids, given their high share of distributed energy resources and tight capital and operational budgets, are among the most reliant systems on BESS. In this context, high-fidelity modeling of BESS degradation and its mutual impacts on microgrid operation is of critical importance. Thus, this paper benchmarks three linearization methods to model a high-fidelity non-linear BESS degradation function and integrate it into the microgrid operation optimization problem. Using data for a real-world campus microgrid, three methods are investigated: post-optimization updating method (POUM), piecewise linearization (PWL), and linearized neural network (LNN). These are integrated into a Mixed-Integer Linear Programming (MILP) operation optimization formulated in two different execution formats: daily and batch. Various operational optimization scenario",
           "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Power Electronics"
+            "Power Systems",
+            "Energy Storage"
           ],
-          "event_id": "f8a28051eca8",
+          "event_id": "183b36cdfd8a",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter",
-          "url": "https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter",
-          "source": "Power Electronics News",
-          "category": "Power Electronics",
-          "published": "2026-12-28T13:00:00+00:00",
-          "summary": "Flying capacitor multilevel converters gain power density through low-voltage GaN switches, active balancing, and sandwich layouts. The post Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter appeared first on Power Electronics News .",
-          "score": 8,
-          "priority": "Other developments",
+          "title": "The UK’s largest offshore wind turbines just came online",
+          "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-28T19:33:41+00:00",
+          "summary": "The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power around half of Scotland’s homes. more…",
+          "score": 11,
+          "priority": "Worth watching",
           "interests": [
-            "Power Electronics",
-            "Electronics"
+            "Power Systems",
+            "Renewable Energy"
           ],
-          "event_id": "c8be8b07a967",
+          "event_id": "45005c124fda",
           "coverage": []
         },
         {
-          "title": "Renesas Acquires Aras to Connect Design and Manufacturing Data",
-          "url": "https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data",
+          "title": "Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation",
+          "url": "https://arxiv.org/abs/2612.45163v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Energy Storage",
+          "published": "2026-12-28T17:11:28+00:00",
+          "summary": "Battery Energy Storage Systems (BESS) are crucial assets for mitigating uncertainty and enhancing reliability and efficiency in power systems. Microgrids, given their high share of distributed energy resources and tight capital and operational budgets, are among the most reliant systems on BESS. In this context, high-fidelity modeling of BESS degradation and its mutual impacts on microgrid operation is of critical importance. Thus, this paper benchmarks three linearization methods to model a high-fidelity non-linear BESS degradation function and integrate it into the microgrid operation optimization problem. Using data for a real-world campus microgrid, three methods are investigated: post-optimization updating method (POUM), piecewise linearization (PWL), and linearized neural network (LNN). These are integrated into a Mixed-Integer Linear Programming (MILP) operation optimization formulated in two different execution formats: daily and batch. Various operational optimization scenario",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "183b36cdfd8a",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct energy storage developments appeared in this time window. Highest-ranked topics: The UK’s largest offshore wind turbines just came online; Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Power Electronics",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "High-Current Motor Drives in Compact Humanoid Joints",
+          "url": "https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-28T13:00:00+00:00",
-          "summary": "Renesas plans to acquire Aras for $2.25 billion, expanding its PLM portfolio and connecting design, engineering and manufacturing data. The post Renesas Acquires Aras to Connect Design and Manufacturing Data appeared first on Power Electronics News .",
-          "score": 7,
+          "published": "2026-12-29T13:00:00+00:00",
+          "summary": "Shrinking inverters doesn’t reduce phase current, so humanoid joint drives must manage concentrated losses and heat. The post High-Current Motor Drives in Compact Humanoid Joints appeared first on Power Electronics News .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
             "Power Electronics"
           ],
-          "event_id": "f8a28051eca8",
+          "event_id": "b62e6f2b63ab",
           "coverage": []
         }
       ],
-      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter; Renesas Acquires Aras to Connect Design and Manufacturing Data. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "items": [
+        {
+          "title": "High-Current Motor Drives in Compact Humanoid Joints",
+          "url": "https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2026-12-29T13:00:00+00:00",
+          "summary": "Shrinking inverters doesn’t reduce phase current, so humanoid joint drives must manage concentrated losses and heat. The post High-Current Motor Drives in Compact Humanoid Joints appeared first on Power Electronics News .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Power Electronics"
+          ],
+          "event_id": "b62e6f2b63ab",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct power electronics developments appeared in this time window. Highest-ranked topics: High-Current Motor Drives in Compact Humanoid Joints. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 6,
+      "count": 7,
       "high": 0,
       "top": [
         {
@@ -857,31 +739,31 @@
           "coverage": []
         },
         {
-          "title": "Where waveguides and their designs stand in 2026",
-          "url": "https://www.edn.com/where-waveguides-and-their-designs-stand-in-2026",
-          "source": "EDN",
+          "title": "Munters lands record SEK 4.7bn data center cooling orders",
+          "url": "https://www.eenewseurope.com/en/munters-lands-record-sek-4-7bn-data-center-cooling-orders/",
+          "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-29T09:08:10+00:00",
-          "summary": "Although less well known than coaxial cables, waveguides are energy-transfer conduits with a long track record and very attractive attributes. The post Where waveguides and their designs stand in 2026 appeared first on EDN .",
-          "score": 6,
+          "published": "2026-12-29T13:51:59+00:00",
+          "summary": "Swedish climate control technology company Munters has secured record orders worth approximately SEK 4.7 billion for data center cooling equipment. The orders come from a US colocation data center operator, with deliveries scheduled between the first quarter of 2028 and the second quarter of 2029. For eeNews Europe readers, the deal highlights growing business opportunities […] The post Munters lands record SEK 4.7bn data center cooling orders appeared first on eeNews Europe .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "1031db3889a4",
+          "event_id": "4d9acd2290b6",
           "coverage": []
         },
         {
-          "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
-          "url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months",
-          "source": "EE Times",
+          "title": "SEALSQ targets $150M in semiconductor and quantum expansion",
+          "url": "https://www.eenewseurope.com/en/sealsq-targets-150m-in-semiconductor-and-quantum-expansion/",
+          "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-29T09:00:00+00:00",
-          "summary": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers. The post AI Demand Pushes Lead Times for Motion Control Components to 12 Months appeared first on EE Times .",
-          "score": 6,
+          "published": "2026-12-29T12:51:34+00:00",
+          "summary": "Swiss semiconductor and post-quantum technology specialist SEALSQ has announced a $150 million strategic investment plan for 2027. The company is earmarking $100 million for its US industrial expansion and $50 million for quantum-related investments and acquisitions. For eeNews Europe readers, the investment highlights growing opportunities in quantum-resistant semiconductors, secure chip design and cryptographic technologies, while […] The post SEALSQ targets $150M in semiconductor and quantum expansion appeared first on eeNews Europe .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "992686d8c5b2",
+          "event_id": "876f246d42cb",
           "coverage": []
         }
       ],
@@ -901,6 +783,34 @@
             "Semiconductors"
           ],
           "event_id": "4a47c30ed3e3",
+          "coverage": []
+        },
+        {
+          "title": "Munters lands record SEK 4.7bn data center cooling orders",
+          "url": "https://www.eenewseurope.com/en/munters-lands-record-sek-4-7bn-data-center-cooling-orders/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-29T13:51:59+00:00",
+          "summary": "Swedish climate control technology company Munters has secured record orders worth approximately SEK 4.7 billion for data center cooling equipment. The orders come from a US colocation data center operator, with deliveries scheduled between the first quarter of 2028 and the second quarter of 2029. For eeNews Europe readers, the deal highlights growing business opportunities […] The post Munters lands record SEK 4.7bn data center cooling orders appeared first on eeNews Europe .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "4d9acd2290b6",
+          "coverage": []
+        },
+        {
+          "title": "SEALSQ targets $150M in semiconductor and quantum expansion",
+          "url": "https://www.eenewseurope.com/en/sealsq-targets-150m-in-semiconductor-and-quantum-expansion/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-29T12:51:34+00:00",
+          "summary": "Swiss semiconductor and post-quantum technology specialist SEALSQ has announced a $150 million strategic investment plan for 2027. The company is earmarking $100 million for its US industrial expansion and $50 million for quantum-related investments and acquisitions. For eeNews Europe readers, the investment highlights growing opportunities in quantum-resistant semiconductors, secure chip design and cryptographic technologies, while […] The post SEALSQ targets $150M in semiconductor and quantum expansion appeared first on eeNews Europe .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "876f246d42cb",
           "coverage": []
         },
         {
@@ -947,35 +857,20 @@
           "coverage": []
         },
         {
-          "title": "Disassembling an SFP module tailored for long haul",
-          "url": "https://www.edn.com/disassembling-a-sfp-module-tailored-for-the-long-haul",
+          "title": "A Medieval Checksum",
+          "url": "https://www.edn.com/a-medieval-checksum",
           "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-28T13:00:28+00:00",
-          "summary": "Multi-Gbps data transmission as far as 120 km. “Boggles the mind,” so says this engineer. What say the readers? The post Disassembling an SFP module tailored for long haul appeared first on EDN .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "99d03dec6345",
-          "coverage": []
-        },
-        {
-          "title": "SK hynix accelerates HBM4E mass production for AI",
-          "url": "https://www.eenewseurope.com/en/sk-hynix-accelerates-hbm4e-mass-production-for-ai/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-28T13:46:51+00:00",
-          "summary": "SK hynix has completed development and started mass production of HBM4E, its next-generation high-bandwidth memory for AI applications. The South Korean chipmaker has brought forward production of its 8-High HBM4E to address changing customer requirements for next-generation AI accelerators. For AI hardware developers and data center operators, the move highlights changing memory requirements and the […] The post SK hynix accelerates HBM4E mass production for AI appeared first on eeNews Europe .",
+          "published": "2026-12-29T13:00:03+00:00",
+          "summary": "da Vinci's arithmetic checks out...like we had any doubt? This engineer did, or maybe his curiosity just got the better of him. The post A Medieval Checksum appeared first on EDN .",
           "score": 4,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "7530a1813dc6",
+          "event_id": "1183c39330f2",
           "coverage": []
         }
       ],
-      "narrative": "6 distinct electronics developments appeared in this time window. Highest-ranked topics: MacDermid Alpha Brings SiC, GaN Packaging Materials to India; Where waveguides and their designs stand in 2026; AI Demand Pushes Lead Times for Motion Control Components to 12 Months. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "7 distinct electronics developments appeared in this time window. Highest-ranked topics: MacDermid Alpha Brings SiC, GaN Packaging Materials to India; Munters lands record SEK 4.7bn data center cooling orders; SEALSQ targets $150M in semiconductor and quantum expansion. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1162,7 +1057,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:43.107470+00:00",
+      "last_success": "2026-12-29T14:29:33.361535+00:00",
       "error": ""
     },
     {
@@ -1171,7 +1066,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:54.321477+00:00",
+      "last_success": "2026-12-29T14:29:45.860441+00:00",
       "error": ""
     },
     {
@@ -1180,7 +1075,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:40.208553+00:00",
+      "last_success": "2026-12-29T14:29:30.040231+00:00",
       "error": ""
     },
     {
@@ -1189,7 +1084,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:40.046204+00:00",
+      "last_success": "2026-12-29T14:29:29.770628+00:00",
       "error": ""
     },
     {
@@ -1198,7 +1093,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:39.684310+00:00",
+      "last_success": "2026-12-29T14:29:29.234873+00:00",
       "error": ""
     },
     {
@@ -1207,7 +1102,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:39.476253+00:00",
+      "last_success": "2026-12-29T14:29:29.090232+00:00",
       "error": ""
     },
     {
@@ -1216,7 +1111,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:42.920264+00:00",
+      "last_success": "2026-12-29T14:29:33.196759+00:00",
       "error": ""
     },
     {
@@ -1225,7 +1120,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:38.432023+00:00",
+      "last_success": "2026-12-29T14:29:27.738832+00:00",
       "error": ""
     },
     {
@@ -1234,7 +1129,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:42.607198+00:00",
+      "last_success": "2026-12-29T14:29:32.870133+00:00",
       "error": ""
     },
     {
@@ -1243,7 +1138,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:42.244256+00:00",
+      "last_success": "2026-12-29T14:29:32.431783+00:00",
       "error": ""
     },
     {
@@ -1252,7 +1147,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:43.980193+00:00",
+      "last_success": "2026-12-29T14:29:34.562822+00:00",
       "error": ""
     },
     {
@@ -1261,7 +1156,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:43.894600+00:00",
+      "last_success": "2026-12-29T14:29:34.501334+00:00",
       "error": ""
     },
     {
@@ -1270,7 +1165,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:39.919361+00:00",
+      "last_success": "2026-12-29T14:29:29.524005+00:00",
       "error": ""
     },
     {
@@ -1279,7 +1174,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:47.704715+00:00",
+      "last_success": "2026-12-29T14:29:38.320589+00:00",
       "error": ""
     },
     {
@@ -1288,7 +1183,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:38.597216+00:00",
+      "last_success": "2026-12-29T14:29:27.930480+00:00",
       "error": ""
     },
     {
@@ -1297,7 +1192,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:44.293793+00:00",
+      "last_success": "2026-12-29T14:29:34.913520+00:00",
       "error": ""
     },
     {
@@ -1306,7 +1201,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:42.920245+00:00",
+      "last_success": "2026-12-29T14:29:33.196737+00:00",
       "error": ""
     },
     {
@@ -1315,7 +1210,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:41.740159+00:00",
+      "last_success": "2026-12-29T14:29:31.836085+00:00",
       "error": ""
     },
     {
@@ -1324,7 +1219,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:38.876727+00:00",
+      "last_success": "2026-12-29T14:29:28.485128+00:00",
       "error": ""
     },
     {
@@ -1333,7 +1228,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:50.992975+00:00",
+      "last_success": "2026-12-29T14:29:42.139470+00:00",
       "error": ""
     },
     {
@@ -1342,7 +1237,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:41.202558+00:00",
+      "last_success": "2026-12-29T14:29:31.249359+00:00",
       "error": ""
     },
     {
@@ -1351,7 +1246,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:39.113646+00:00",
+      "last_success": "2026-12-29T14:29:28.874925+00:00",
       "error": ""
     },
     {
@@ -1360,7 +1255,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:43.544125+00:00",
+      "last_success": "2026-12-29T14:29:34.293446+00:00",
       "error": ""
     },
     {
@@ -1369,7 +1264,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:38.479704+00:00",
+      "last_success": "2026-12-29T14:29:27.819011+00:00",
       "error": ""
     },
     {
@@ -1378,7 +1273,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:39.003184+00:00",
+      "last_success": "2026-12-29T14:29:28.616021+00:00",
       "error": ""
     },
     {
@@ -1387,7 +1282,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:41.487939+00:00",
+      "last_success": "2026-12-29T14:29:31.578315+00:00",
       "error": ""
     },
     {
@@ -1396,7 +1291,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:43.436457+00:00",
+      "last_success": "2026-12-29T14:29:34.162390+00:00",
       "error": ""
     },
     {
@@ -1405,7 +1300,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:42.919388+00:00",
+      "last_success": "2026-12-29T14:29:33.195752+00:00",
       "error": ""
     },
     {
@@ -1414,7 +1309,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:38.806534+00:00",
+      "last_success": "2026-12-29T14:29:28.374355+00:00",
       "error": ""
     },
     {
@@ -1423,7 +1318,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T10:08:41.964404+00:00",
+      "last_success": "2026-12-29T14:29:32.112683+00:00",
       "error": ""
     },
     {
@@ -1431,7 +1326,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 30,
+      "failures": 31,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -1440,7 +1335,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 25,
+      "failures": 26,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1449,7 +1344,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 25,
+      "failures": 26,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1490,7 +1385,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (6), Renewable Energy (3), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (5), Renewable Energy (4), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-29",
     "stories": [
