@@ -1,18 +1,51 @@
 {
-  "generated": "2026-12-29T02:43:56.259968+00:00",
+  "generated": "2026-12-29T10:08:37.898959+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-28T02:43:56.259968+00:00",
+  "window_start": "2026-12-28T10:08:37.898959+00:00",
   "stats": {
-    "events": 38,
+    "events": 41,
     "high": 0,
-    "sources_reporting": 10,
-    "categories": 6,
-    "records_inserted": 10,
+    "sources_reporting": 13,
+    "categories": 7,
+    "records_inserted": 36,
     "fetched": 360,
     "sources_failed": 7,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
+      "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-29T10:00:00+00:00",
+      "summary": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened new opportunities for households, while large solar-plus-storage projects and growing battery adoption strengthened the market despite grid connection challenges. The post Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market appeared first on pv magazine Global .",
+      "score": 12,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "66581538445d",
+      "coverage": []
+    },
+    {
+      "title": "Bangladesh launches EPC tender for 442 MW solar-plus-storage project",
+      "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-29T08:29:35+00:00",
+      "summary": "The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027. The post Bangladesh launches EPC tender for 442 MW solar-plus-storage project appeared first on pv magazine Global .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "d46940cd1449",
+      "coverage": []
+    },
     {
       "title": "The UK’s largest offshore wind turbines just came online",
       "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
@@ -30,6 +63,22 @@
       "coverage": []
     },
     {
+      "title": "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
+      "url": "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-29T08:45:00+00:00",
+      "summary": "Researchers have compared renewable energy community models in Italy and Spain, finding that maximizing shared electricity does not necessarily deliver the highest savings for individual participants. Simulations involving residential consumers show that Italy's approach can achieve high energy-sharing rates without complex optimization, while direct electricity bill reductions can generate higher average savings. The distribution of financial benefits, however, remains a separate question. The post Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Research"
+      ],
+      "event_id": "d5b827d3adf8",
+      "coverage": []
+    },
+    {
       "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
       "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al",
       "source": "Semiconductor Engineering",
@@ -43,22 +92,6 @@
         "Research"
       ],
       "event_id": "8a2d97ba82ca",
-      "coverage": []
-    },
-    {
-      "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
-      "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T09:00:00+00:00",
-      "summary": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a 94% annual energy-sharing rate. The post Italian researchers develop algorithm to identify optimal members for solar energy communities appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Research"
-      ],
-      "event_id": "77c4a4234d76",
       "coverage": []
     },
     {
@@ -135,42 +168,79 @@
       ],
       "event_id": "10fdc59d416d",
       "coverage": []
-    },
-    {
-      "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
-      "url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-28T16:00:00+00:00",
-      "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Power Electronics",
-        "Semiconductors"
-      ],
-      "event_id": "4a47c30ed3e3",
-      "coverage": []
-    },
-    {
-      "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
-      "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T14:00:00+00:00",
-      "summary": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan. The post Solar-powered e-bikes could expand 15-minute city range by 157% to 242% appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Research"
-      ],
-      "event_id": "cd00b2330d3c",
-      "coverage": []
     }
   ],
   "categories": [
+    {
+      "name": "Lebanon and Middle East",
+      "count": 2,
+      "high": 0,
+      "top": [
+        {
+          "title": "Flat Glass plans solar glass factory in Oman",
+          "url": "https://www.pv-magazine.com/2026/12/29/flat-glass-plans-solar-glass-factory-in-oman",
+          "source": "pv magazine",
+          "category": "Lebanon and Middle East",
+          "published": "2026-12-29T08:39:40+00:00",
+          "summary": "Chinese solar glass manufacturer Flat Glass has announced plans to build a solar glass manufacturing facility in Oman’s Duqm Special Economic Zone. The company expects construction to take approximately 24 months. The post Flat Glass plans solar glass factory in Oman appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "66e143e75a37",
+          "coverage": []
+        },
+        {
+          "title": "The Middle East’s energy sovereignty play",
+          "url": "https://www.pv-magazine.com/2026/12/29/the-middle-easts-energy-sovereignty-play",
+          "source": "pv magazine",
+          "category": "Lebanon and Middle East",
+          "published": "2026-12-29T05:00:00+00:00",
+          "summary": "As the renewable energy industry prepares to kick off 2027 at WFES in Abu Dhabi, Solarabic CEO Waleed AlHallaj examines the key issues for energy in a region hit by multiple conflicts in 2026. The post The Middle East’s energy sovereignty play appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "28472c7f5fee",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Flat Glass plans solar glass factory in Oman",
+          "url": "https://www.pv-magazine.com/2026/12/29/flat-glass-plans-solar-glass-factory-in-oman",
+          "source": "pv magazine",
+          "category": "Lebanon and Middle East",
+          "published": "2026-12-29T08:39:40+00:00",
+          "summary": "Chinese solar glass manufacturer Flat Glass has announced plans to build a solar glass manufacturing facility in Oman’s Duqm Special Economic Zone. The company expects construction to take approximately 24 months. The post Flat Glass plans solar glass factory in Oman appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "66e143e75a37",
+          "coverage": []
+        },
+        {
+          "title": "The Middle East’s energy sovereignty play",
+          "url": "https://www.pv-magazine.com/2026/12/29/the-middle-easts-energy-sovereignty-play",
+          "source": "pv magazine",
+          "category": "Lebanon and Middle East",
+          "published": "2026-12-29T05:00:00+00:00",
+          "summary": "As the renewable energy industry prepares to kick off 2027 at WFES in Abu Dhabi, Solarabic CEO Waleed AlHallaj examines the key issues for energy in a region hit by multiple conflicts in 2026. The post The Middle East’s energy sovereignty play appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "28472c7f5fee",
+          "coverage": []
+        }
+      ],
+      "narrative": "2 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Flat Glass plans solar glass factory in Oman; The Middle East’s energy sovereignty play. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
     {
       "name": "Power Systems",
       "count": 6,
@@ -310,73 +380,107 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 15,
+      "count": 14,
       "high": 0,
       "top": [
         {
-          "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
-          "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities",
+          "title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
+          "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T09:00:00+00:00",
-          "summary": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a 94% annual energy-sharing rate. The post Italian researchers develop algorithm to identify optimal members for solar energy communities appeared first on pv magazine Global .",
+          "published": "2026-12-29T10:00:00+00:00",
+          "summary": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened new opportunities for households, while large solar-plus-storage projects and growing battery adoption strengthened the market despite grid connection challenges. The post Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market appeared first on pv magazine Global .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "66581538445d",
+          "coverage": []
+        },
+        {
+          "title": "Bangladesh launches EPC tender for 442 MW solar-plus-storage project",
+          "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-29T08:29:35+00:00",
+          "summary": "The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027. The post Bangladesh launches EPC tender for 442 MW solar-plus-storage project appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "d46940cd1449",
+          "coverage": []
+        },
+        {
+          "title": "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
+          "url": "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-29T08:45:00+00:00",
+          "summary": "Researchers have compared renewable energy community models in Italy and Spain, finding that maximizing shared electricity does not necessarily deliver the highest savings for individual participants. Simulations involving residential consumers show that Italy's approach can achieve high energy-sharing rates without complex optimization, while direct electricity bill reductions can generate higher average savings. The distribution of financial benefits, however, remains a separate question. The post Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings appeared first on pv magazine Global .",
           "score": 10,
           "priority": "Worth watching",
           "interests": [
             "Renewable Energy",
             "Research"
           ],
-          "event_id": "77c4a4234d76",
-          "coverage": []
-        },
-        {
-          "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
-          "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-28T14:00:00+00:00",
-          "summary": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan. The post Solar-powered e-bikes could expand 15-minute city range by 157% to 242% appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "cd00b2330d3c",
-          "coverage": []
-        },
-        {
-          "title": "US developer completes 1.3 GW Mammoth Solar complex",
-          "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-28T12:00:00+00:00",
-          "summary": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University. The post US developer completes 1.3 GW Mammoth Solar complex appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "7893a9f17a6b",
+          "event_id": "d5b827d3adf8",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
-          "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities",
+          "title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
+          "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T09:00:00+00:00",
-          "summary": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a 94% annual energy-sharing rate. The post Italian researchers develop algorithm to identify optimal members for solar energy communities appeared first on pv magazine Global .",
+          "published": "2026-12-29T10:00:00+00:00",
+          "summary": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened new opportunities for households, while large solar-plus-storage projects and growing battery adoption strengthened the market despite grid connection challenges. The post Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market appeared first on pv magazine Global .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "66581538445d",
+          "coverage": []
+        },
+        {
+          "title": "Bangladesh launches EPC tender for 442 MW solar-plus-storage project",
+          "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-29T08:29:35+00:00",
+          "summary": "The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027. The post Bangladesh launches EPC tender for 442 MW solar-plus-storage project appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "d46940cd1449",
+          "coverage": []
+        },
+        {
+          "title": "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
+          "url": "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-29T08:45:00+00:00",
+          "summary": "Researchers have compared renewable energy community models in Italy and Spain, finding that maximizing shared electricity does not necessarily deliver the highest savings for individual participants. Simulations involving residential consumers show that Italy's approach can achieve high energy-sharing rates without complex optimization, while direct electricity bill reductions can generate higher average savings. The distribution of financial benefits, however, remains a separate question. The post Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings appeared first on pv magazine Global .",
           "score": 10,
           "priority": "Worth watching",
           "interests": [
             "Renewable Energy",
             "Research"
           ],
-          "event_id": "77c4a4234d76",
+          "event_id": "d5b827d3adf8",
           "coverage": []
         },
         {
@@ -412,36 +516,35 @@
           "coverage": []
         },
         {
-          "title": "South Korea deploys 11 MW of solar along highways",
-          "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways",
+          "title": "Power models may underestimate losses in bifacial solar modules",
+          "url": "https://www.pv-magazine.com/2026/12/29/conventional-power-prediction-models-may-underestimate-bifacial-solar-module-losses-study-finds",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T08:35:57+00:00",
-          "summary": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the projects through bond investments. The post South Korea deploys 11 MW of solar along highways appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-29T08:00:00+00:00",
+          "summary": "An international research team has found that accounting for module temperature, time of day and nonlinear irradiance response can reverse the apparent impact of uneven rear-side illumination. The findings are based on approximately 185,000 outdoor measurements from six bifacial solar modules in Denmark. The post Power models may underestimate losses in bifacial solar modules appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Power Electronics"
+            "Renewable Energy"
           ],
-          "event_id": "3e579e1b7326",
+          "event_id": "63aabf8fc0e9",
           "coverage": []
         },
         {
-          "title": "Stacking incentives could cut industrial flywheel payback to three years",
-          "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years",
+          "title": "US solar manufacturer reshores specialty modules for off-grid use",
+          "url": "https://www.pv-magazine.com/2026/12/29/us-solar-manufacturer-reshores-specialty-modules-for-off-grid-use",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T08:00:00+00:00",
-          "summary": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-site solar generation. The post Stacking incentives could cut industrial flywheel payback to three years appeared first on pv magazine Global .",
-          "score": 9,
+          "published": "2026-12-29T07:15:00+00:00",
+          "summary": "SunWize Power & Battery plans to restart domestic assembly of small-format and specialty solar modules in the United States, with an initial 2 MW to 4 MW production line and plans to reach 2 MW of output by the end of 2027. The post US solar manufacturer reshores specialty modules for off-grid use appeared first on pv magazine Global .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
+            "Power Systems",
             "Renewable Energy",
-            "Energy Storage",
-            "Research"
+            "Energy Storage"
           ],
-          "event_id": "934ba3e15e9f",
+          "event_id": "fe7948a0104d",
           "coverage": []
         },
         {
@@ -461,54 +564,6 @@
           "coverage": []
         },
         {
-          "title": "What happens when agrivoltaics doesn’t work as planned?",
-          "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-28T10:00:00+00:00",
-          "summary": "A 76 MW agrivoltaic plant in northeastern Germany is generating electricity as planned, but technical limitations affecting its solar trackers and delays in introducing poultry farming have complicated agricultural operations. The project highlights the challenges of combining utility-scale solar generation with commercial farming. The post What happens when agrivoltaics doesn’t work as planned? appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "cb09005ef1d3",
-          "coverage": []
-        },
-        {
-          "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage",
-          "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-28T07:19:55+00:00",
-          "summary": "The project will supply renewable electricity directly to a chemical complex, covering more than one-third of its annual power demand. Construction is scheduled to begin in 2027, with annual electricity supply expected to reach nearly 1.2 TWh. The post Chinese city approves 720 MW offshore solar project with 800 MWh of storage appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "4b369ad3d5b2",
-          "coverage": []
-        },
-        {
-          "title": "Inter-American Development Bank funds Honduras solar-storage program",
-          "url": "https://www.pv-magazine.com/2026/12/28/inter-american-development-bank-funds-honduras-solar-storage-program",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-28T07:15:00+00:00",
-          "summary": "A multilateral regional development bank has approved $81.8 million in financing for solar-powered microgrids, battery storage and electricity distribution infrastructure in northeastern Honduras, targeting improved access for about 8,700 households and 167 schools and health centers. The post Inter-American Development Bank funds Honduras solar-storage program appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "5d7d97872f9c",
-          "coverage": []
-        },
-        {
           "title": "Solar curtailment in Spain jumps 130% as grid congestion shifts south",
           "url": "https://www.pv-magazine.com/2026/12/28/solar-curtailment-in-spain-jumps-130-as-grid-congestion-shifts-south",
           "source": "pv magazine",
@@ -525,50 +580,64 @@
           "coverage": []
         },
         {
-          "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
-          "url": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2",
+          "title": "Irrigation pumps soak up surplus PV and cut curtailment by 90%",
+          "url": "https://www.pv-magazine.com/2026/12/29/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T07:24:48+00:00",
-          "summary": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027. The post Sumitomo offers zero-upfront PV-storage PPA for Japanese homes appeared first on pv magazine Global .",
-          "score": 7,
+          "published": "2026-12-29T09:30:00+00:00",
+          "summary": "Scientists developed a demand-side management strategy that redirects surplus PV electricity to irrigation pumps. Their simulations showed that a 100 kW agrivoltaic system could operate at full capacity during peak generation while maintaining grid exports at a safe limit of 55 kW. The post Irrigation pumps soak up surplus PV and cut curtailment by 90% appeared first on pv magazine Global .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
-            "Renewable Energy",
-            "Energy Storage"
+            "Power Systems",
+            "Renewable Energy"
           ],
-          "event_id": "e9988f375e1c",
+          "event_id": "88d1bd923839",
           "coverage": []
         },
         {
-          "title": "India awards 1.2 GW of assured peak renewable power at $0.07/kWh",
-          "url": "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh",
+          "title": "How plug-in solar captured the American imagination in 2026",
+          "url": "https://www.pv-magazine.com/2026/12/29/how-plug-in-solar-captured-the-american-imagination-in-2026",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-28T07:09:25+00:00",
-          "summary": "The Solar Energy Corp. of India (SECI) has awarded 1.2 GW of assured peak renewable power backed by four hours of energy storage at tariffs starting from $0.07/kWh. Seven developers secured capacity under the tender, with tariffs slightly higher than those recorded in the previous procurement round. The post India awards 1.2 GW of assured peak renewable power at $0.07/kWh appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "eed23099a09c",
-          "coverage": []
-        },
-        {
-          "title": "Why less Christmas snow doesn’t always mean morelight for solar panels",
-          "url": "https://www.pv-magazine.com/2026/12/28/why-less-christmas-snow-doesnt-always-mean-morelight-for-solar-panels",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-28T08:53:39+00:00",
-          "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that Christmas snow cover is declining unevenly across the Northern Hemisphere, with notable reductions in parts of the US, Europe and Asia. For solar operators, reduced snowfall does not necessarily improve PV generation, as persistent cloud cover, lower ground reflectivity and shifting weather patterns affect irradiance. The post Why less Christmas snow doesn’t always mean morelight for solar panels appeared first on pv magazine Global .",
+          "published": "2026-12-29T08:20:39+00:00",
+          "summary": "2026 was the year plug-in solar went mainstream in the U.S., with bills to enable the use of plug-in solar devices introduced by lawmakers in 36 states and the U.S. House of Representatives. Ten states have now enacted plug-in solar rules, with new additions all but certain in 2027. The post How plug-in solar captured the American imagination in 2026 appeared first on pv magazine Global .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Renewable Energy"
           ],
-          "event_id": "dcbb87db756c",
+          "event_id": "676bcd532a52",
+          "coverage": []
+        },
+        {
+          "title": "Tech Development at Toyota: Batteries & Powertrains",
+          "url": "https://cleantechnica.com/2026/12/28/tech-development-at-toyota-batteries-powertrains/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-29T04:53:58+00:00",
+          "summary": "At briefings held for European and U.S. investors from September to November, Toyota presented the development status of the core technologies bringing its multi-pathway approach to life—spanning battery electric vehicles (BEVs) and next-generation batteries, hybrid electric vehicles (HEVs), and fuel cell electric vehicles (FCEVs). Toyota’s new engines and next-generation hybrid   ... [continued] The post Tech Development at Toyota: Batteries & Powertrains appeared first on CleanTechnica .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Energy Storage"
+          ],
+          "event_id": "1603353ed2a0",
+          "coverage": []
+        },
+        {
+          "title": "‘This year was a small hiccup’ – ISC Konstanz head on optimism and technology shifts",
+          "url": "https://www.pv-tech.org/this-year-was-a-small-hiccup-isc-konstanz-head-on-optimism-and-technology-shifts/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-29T09:00:00+00:00",
+          "summary": "PV Tech spoke with Radovan Kopecek of ISC Konstanz about the challenges of 2026 nad his optimism for 2027.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "bb23cd72e4f2",
           "coverage": []
         },
         {
@@ -585,28 +654,13 @@
           ],
           "event_id": "00e5ac483b0e",
           "coverage": []
-        },
-        {
-          "title": "Australia needs annual inspections for commercial solar systems",
-          "url": "https://www.pv-magazine.com/2026/12/28/australia-mandates-and-subsidises-commercial-solar-it-should-mandate-maintenance-too",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-28T07:04:08+00:00",
-          "summary": "One in four solar systems that Industrias inspects has a fault affecting its safety or performance, and nothing in federal law requires a commercial system to be inspected again after the day it is commissioned. Now that Canberra subsidises commercial solar up to 1 MW, it should make regular inspection and maintenance of those systems mandatory. The post Australia needs annual inspections for commercial solar systems appeared first on pv magazine Global .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "f7b98e7fa21a",
-          "coverage": []
         }
       ],
-      "narrative": "15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Italian researchers develop algorithm to identify optimal members for solar energy communities; Solar-powered e-bikes could expand 15-minute city range by 157% to 242%; US developer completes 1.3 GW Mammoth Solar complex. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "14 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market; Bangladesh launches EPC tender for 442 MW solar-plus-storage project; Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 2,
+      "count": 3,
       "high": 0,
       "top": [
         {
@@ -623,6 +677,22 @@
             "Renewable Energy"
           ],
           "event_id": "45005c124fda",
+          "coverage": []
+        },
+        {
+          "title": "Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation",
+          "url": "https://arxiv.org/abs/2612.45163v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Energy Storage",
+          "published": "2026-12-28T17:11:28+00:00",
+          "summary": "Battery Energy Storage Systems (BESS) are crucial assets for mitigating uncertainty and enhancing reliability and efficiency in power systems. Microgrids, given their high share of distributed energy resources and tight capital and operational budgets, are among the most reliant systems on BESS. In this context, high-fidelity modeling of BESS degradation and its mutual impacts on microgrid operation is of critical importance. Thus, this paper benchmarks three linearization methods to model a high-fidelity non-linear BESS degradation function and integrate it into the microgrid operation optimization problem. Using data for a real-world campus microgrid, three methods are investigated: post-optimization updating method (POUM), piecewise linearization (PWL), and linearized neural network (LNN). These are integrated into a Mixed-Integer Linear Programming (MILP) operation optimization formulated in two different execution formats: daily and batch. Various operational optimization scenario",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "183b36cdfd8a",
           "coverage": []
         },
         {
@@ -659,6 +729,22 @@
           "coverage": []
         },
         {
+          "title": "Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation",
+          "url": "https://arxiv.org/abs/2612.45163v1",
+          "source": "arXiv Search: Power Systems",
+          "category": "Energy Storage",
+          "published": "2026-12-28T17:11:28+00:00",
+          "summary": "Battery Energy Storage Systems (BESS) are crucial assets for mitigating uncertainty and enhancing reliability and efficiency in power systems. Microgrids, given their high share of distributed energy resources and tight capital and operational budgets, are among the most reliant systems on BESS. In this context, high-fidelity modeling of BESS degradation and its mutual impacts on microgrid operation is of critical importance. Thus, this paper benchmarks three linearization methods to model a high-fidelity non-linear BESS degradation function and integrate it into the microgrid operation optimization problem. Using data for a real-world campus microgrid, three methods are investigated: post-optimization updating method (POUM), piecewise linearization (PWL), and linearized neural network (LNN). These are integrated into a Mixed-Integer Linear Programming (MILP) operation optimization formulated in two different execution formats: daily and batch. Various operational optimization scenario",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage"
+          ],
+          "event_id": "183b36cdfd8a",
+          "coverage": []
+        },
+        {
           "title": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
           "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery",
           "source": "Electrek",
@@ -674,7 +760,7 @@
           "coverage": []
         }
       ],
-      "narrative": "2 distinct energy storage developments appeared in this time window. Highest-ranked topics: The UK’s largest offshore wind turbines just came online; Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: The UK’s largest offshore wind turbines just came online; Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation; Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -771,33 +857,31 @@
           "coverage": []
         },
         {
-          "title": "Seeing sound: Demystifying the design of acoustic cameras",
-          "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras",
+          "title": "Where waveguides and their designs stand in 2026",
+          "url": "https://www.edn.com/where-waveguides-and-their-designs-stand-in-2026",
           "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-28T07:39:25+00:00",
-          "summary": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
-          "score": 7,
+          "published": "2026-12-29T09:08:10+00:00",
+          "summary": "Although less well known than coaxial cables, waveguides are energy-transfer conduits with a long track record and very attractive attributes. The post Where waveguides and their designs stand in 2026 appeared first on EDN .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "e51ffc0042b2",
+          "interests": [],
+          "event_id": "1031db3889a4",
           "coverage": []
         },
         {
-          "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
-          "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement",
+          "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
+          "url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-28T09:15:42+00:00",
-          "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement appeared first on EE Times .",
+          "published": "2026-12-29T09:00:00+00:00",
+          "summary": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers. The post AI Demand Pushes Lead Times for Motion Control Components to 12 Months appeared first on EE Times .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "333415bfe8dc",
+          "event_id": "992686d8c5b2",
           "coverage": []
         }
       ],
@@ -820,46 +904,46 @@
           "coverage": []
         },
         {
-          "title": "Seeing sound: Demystifying the design of acoustic cameras",
-          "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras",
+          "title": "Where waveguides and their designs stand in 2026",
+          "url": "https://www.edn.com/where-waveguides-and-their-designs-stand-in-2026",
           "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-28T07:39:25+00:00",
-          "summary": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
-          "score": 7,
+          "published": "2026-12-29T09:08:10+00:00",
+          "summary": "Although less well known than coaxial cables, waveguides are energy-transfer conduits with a long track record and very attractive attributes. The post Where waveguides and their designs stand in 2026 appeared first on EDN .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "e51ffc0042b2",
+          "interests": [],
+          "event_id": "1031db3889a4",
           "coverage": []
         },
         {
-          "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
-          "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement",
+          "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
+          "url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months",
           "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-28T09:15:42+00:00",
-          "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement appeared first on EE Times .",
+          "published": "2026-12-29T09:00:00+00:00",
+          "summary": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers. The post AI Demand Pushes Lead Times for Motion Control Components to 12 Months appeared first on EE Times .",
           "score": 6,
           "priority": "Other developments",
           "interests": [
             "Semiconductors"
           ],
-          "event_id": "333415bfe8dc",
+          "event_id": "992686d8c5b2",
           "coverage": []
         },
         {
-          "title": "VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope",
-          "url": "https://www.eenewseurope.com/en/voyah-takes-electric-suv-technology-to-a-45-degree-snow-slope/",
+          "title": "Autonomous Robotics: From Sensors to Embedded AI",
+          "url": "https://www.eenewseurope.com/en/autonomous-robotics-from-sensors-to-embedded-ai/",
           "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-28T09:00:53+00:00",
-          "summary": "A snow-covered slope with a 100% gradient is an unusual setting for an automotive technology demonstration. Yet Chinese automaker VOYAH reports that its Taishan X8 successfully completed such a climb in Jilin, China, putting its electric SUV technology to the test. The 45-degree ascent highlights an important area of automotive engineering: managing power delivery when […] The post VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope appeared first on eeNews Europe .",
-          "score": 6,
+          "published": "2026-12-29T09:00:43+00:00",
+          "summary": "​How does a robot know when to change direction, slow down, or avoid an obstacle? Detecting objects is only part of the challenge. The robot must also interpret sensor data, make decisions, and control its motors, all within a limited amount of processing time. In his book, Autonomous Robotics from the Ground Up: The Black […] The post Autonomous Robotics: From Sensors to Embedded AI appeared first on eeNews Europe .",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "d5d04b3270c1",
+          "interests": [
+            "Electronics"
+          ],
+          "event_id": "d585b526d0ce",
           "coverage": []
         },
         {
@@ -891,11 +975,11 @@
           "coverage": []
         }
       ],
-      "narrative": "6 distinct electronics developments appeared in this time window. Highest-ranked topics: MacDermid Alpha Brings SiC, GaN Packaging Materials to India; Seeing sound: Demystifying the design of acoustic cameras; From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct electronics developments appeared in this time window. Highest-ranked topics: MacDermid Alpha Brings SiC, GaN Packaging Materials to India; Where waveguides and their designs stand in 2026; AI Demand Pushes Lead Times for Motion Control Components to 12 Months. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
-      "count": 7,
+      "count": 8,
       "high": 0,
       "top": [
         {
@@ -1038,6 +1122,21 @@
           "coverage": []
         },
         {
+          "title": "Semiconductor Engineering’s Top Tech Videos",
+          "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-29T08:01:00+00:00",
+          "summary": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test. The post Semiconductor Engineering’s Top Tech Videos appeared first on Semiconductor Engineering .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "40f72af357f4",
+          "coverage": []
+        },
+        {
           "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
           "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research",
           "source": "Semiconductor Engineering",
@@ -1053,7 +1152,7 @@
           "coverage": []
         }
       ],
-      "narrative": "7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.); Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis); Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.); Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis); Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1063,7 +1162,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:01.983956+00:00",
+      "last_success": "2026-12-29T10:08:43.107470+00:00",
       "error": ""
     },
     {
@@ -1072,7 +1171,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:13.854502+00:00",
+      "last_success": "2026-12-29T10:08:54.321477+00:00",
       "error": ""
     },
     {
@@ -1081,7 +1180,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:58.904856+00:00",
+      "last_success": "2026-12-29T10:08:40.208553+00:00",
       "error": ""
     },
     {
@@ -1090,7 +1189,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:58.672976+00:00",
+      "last_success": "2026-12-29T10:08:40.046204+00:00",
       "error": ""
     },
     {
@@ -1099,7 +1198,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:58.090493+00:00",
+      "last_success": "2026-12-29T10:08:39.684310+00:00",
       "error": ""
     },
     {
@@ -1108,7 +1207,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:57.891373+00:00",
+      "last_success": "2026-12-29T10:08:39.476253+00:00",
       "error": ""
     },
     {
@@ -1117,7 +1216,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:01.734817+00:00",
+      "last_success": "2026-12-29T10:08:42.920264+00:00",
       "error": ""
     },
     {
@@ -1126,7 +1225,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:56.632184+00:00",
+      "last_success": "2026-12-29T10:08:38.432023+00:00",
       "error": ""
     },
     {
@@ -1135,7 +1234,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:01.451108+00:00",
+      "last_success": "2026-12-29T10:08:42.607198+00:00",
       "error": ""
     },
     {
@@ -1144,7 +1243,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:01.008178+00:00",
+      "last_success": "2026-12-29T10:08:42.244256+00:00",
       "error": ""
     },
     {
@@ -1153,7 +1252,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:02.634615+00:00",
+      "last_success": "2026-12-29T10:08:43.980193+00:00",
       "error": ""
     },
     {
@@ -1162,7 +1261,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:02.532689+00:00",
+      "last_success": "2026-12-29T10:08:43.894600+00:00",
       "error": ""
     },
     {
@@ -1171,7 +1270,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:58.461261+00:00",
+      "last_success": "2026-12-29T10:08:39.919361+00:00",
       "error": ""
     },
     {
@@ -1180,7 +1279,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:06.473400+00:00",
+      "last_success": "2026-12-29T10:08:47.704715+00:00",
       "error": ""
     },
     {
@@ -1189,7 +1288,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:56.863967+00:00",
+      "last_success": "2026-12-29T10:08:38.597216+00:00",
       "error": ""
     },
     {
@@ -1198,7 +1297,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:03.085906+00:00",
+      "last_success": "2026-12-29T10:08:44.293793+00:00",
       "error": ""
     },
     {
@@ -1207,7 +1306,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:01.734792+00:00",
+      "last_success": "2026-12-29T10:08:42.920245+00:00",
       "error": ""
     },
     {
@@ -1216,7 +1315,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:00.557288+00:00",
+      "last_success": "2026-12-29T10:08:41.740159+00:00",
       "error": ""
     },
     {
@@ -1225,7 +1324,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:57.281070+00:00",
+      "last_success": "2026-12-29T10:08:38.876727+00:00",
       "error": ""
     },
     {
@@ -1234,7 +1333,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:09.968470+00:00",
+      "last_success": "2026-12-29T10:08:50.992975+00:00",
       "error": ""
     },
     {
@@ -1243,7 +1342,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:00.044111+00:00",
+      "last_success": "2026-12-29T10:08:41.202558+00:00",
       "error": ""
     },
     {
@@ -1252,7 +1351,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:57.561129+00:00",
+      "last_success": "2026-12-29T10:08:39.113646+00:00",
       "error": ""
     },
     {
@@ -1261,7 +1360,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:02.281383+00:00",
+      "last_success": "2026-12-29T10:08:43.544125+00:00",
       "error": ""
     },
     {
@@ -1270,7 +1369,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:56.711608+00:00",
+      "last_success": "2026-12-29T10:08:38.479704+00:00",
       "error": ""
     },
     {
@@ -1279,7 +1378,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:57.424840+00:00",
+      "last_success": "2026-12-29T10:08:39.003184+00:00",
       "error": ""
     },
     {
@@ -1288,7 +1387,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:00.310680+00:00",
+      "last_success": "2026-12-29T10:08:41.487939+00:00",
       "error": ""
     },
     {
@@ -1297,7 +1396,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:02.192476+00:00",
+      "last_success": "2026-12-29T10:08:43.436457+00:00",
       "error": ""
     },
     {
@@ -1306,7 +1405,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:01.733719+00:00",
+      "last_success": "2026-12-29T10:08:42.919388+00:00",
       "error": ""
     },
     {
@@ -1315,7 +1414,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-29T02:43:57.116524+00:00",
+      "last_success": "2026-12-29T10:08:38.806534+00:00",
       "error": ""
     },
     {
@@ -1324,7 +1423,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-29T02:44:00.769152+00:00",
+      "last_success": "2026-12-29T10:08:41.964404+00:00",
       "error": ""
     },
     {
@@ -1332,7 +1431,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 29,
+      "failures": 30,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -1341,7 +1440,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 24,
+      "failures": 25,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1350,7 +1449,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 24,
+      "failures": 25,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1391,7 +1490,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (6), Renewable Energy (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (6), Renewable Energy (3), Energy Storage (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-29",
     "stories": [
