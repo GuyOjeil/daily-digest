@@ -1,18 +1,50 @@
 {
-  "generated": "2026-12-28T15:29:37.104098+00:00",
+  "generated": "2026-12-29T00:02:21.935461+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-27T15:29:37.104098+00:00",
+  "window_start": "2026-12-28T00:02:21.935461+00:00",
   "stats": {
-    "events": 30,
+    "events": 38,
     "high": 0,
-    "sources_reporting": 9,
-    "categories": 5,
-    "records_inserted": 19,
-    "fetched": 360,
-    "sources_failed": 7,
+    "sources_reporting": 10,
+    "categories": 6,
+    "records_inserted": 21,
+    "fetched": 344,
+    "sources_failed": 9,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "The UK’s largest offshore wind turbines just came online",
+      "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+      "source": "Electrek",
+      "category": "Energy Storage",
+      "published": "2026-12-28T19:33:41+00:00",
+      "summary": "The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power around half of Scotland’s homes. more…",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy"
+      ],
+      "event_id": "45005c124fda",
+      "coverage": []
+    },
+    {
+      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+      "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-28T22:41:38+00:00",
+      "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled... » read more The post AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.) appeared first on Semiconductor Engineering .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Semiconductors",
+        "Research"
+      ],
+      "event_id": "8a2d97ba82ca",
+      "coverage": []
+    },
     {
       "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
       "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities",
@@ -30,6 +62,98 @@
       "coverage": []
     },
     {
+      "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+      "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-28T22:32:18+00:00",
+      "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical... » read more The post Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "278351c619a0",
+      "coverage": []
+    },
+    {
+      "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+      "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-28T22:16:42+00:00",
+      "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer systems. Identifying these information leaks involves examining how software interacts with the underlying cache hierarchy. To this... » read more The post Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "493b2767dd8b",
+      "coverage": []
+    },
+    {
+      "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+      "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-28T22:08:54+00:00",
+      "summary": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this setting, the operators of a... » read more The post Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "d13a575358e3",
+      "coverage": []
+    },
+    {
+      "title": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
+      "url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-28T21:56:34+00:00",
+      "summary": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern California (USC). Abstract Excerpt: “Coverage closure, i.e., writing and refining stimulus until the coverage of a design under test reaches its target, remains one of the most labor-intensive steps of hardware verification. Language models... » read more The post Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "cf5a334e04ac",
+      "coverage": []
+    },
+    {
+      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+      "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu",
+      "source": "Semiconductor Engineering",
+      "category": "Semiconductors",
+      "published": "2026-12-28T21:46:35+00:00",
+      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention mechanisms. This hybrid... » read more The post Variable-Granularity HBM For More Efficient LLM Decoding (SNU) appeared first on Semiconductor Engineering .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Research"
+      ],
+      "event_id": "10fdc59d416d",
+      "coverage": []
+    },
+    {
+      "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+      "url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
+      "source": "EE Times",
+      "category": "Electronics",
+      "published": "2026-12-28T16:00:00+00:00",
+      "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Power Electronics",
+        "Semiconductors"
+      ],
+      "event_id": "4a47c30ed3e3",
+      "coverage": []
+    },
+    {
       "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
       "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242",
       "source": "pv magazine",
@@ -44,140 +168,12 @@
       ],
       "event_id": "cd00b2330d3c",
       "coverage": []
-    },
-    {
-      "title": "US developer completes 1.3 GW Mammoth Solar complex",
-      "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T12:00:00+00:00",
-      "summary": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University. The post US developer completes 1.3 GW Mammoth Solar complex appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Research"
-      ],
-      "event_id": "7893a9f17a6b",
-      "coverage": []
-    },
-    {
-      "title": "South Korea deploys 11 MW of solar along highways",
-      "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T08:35:57+00:00",
-      "summary": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the projects through bond investments. The post South Korea deploys 11 MW of solar along highways appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Power Electronics"
-      ],
-      "event_id": "3e579e1b7326",
-      "coverage": []
-    },
-    {
-      "title": "Stacking incentives could cut industrial flywheel payback to three years",
-      "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T08:00:00+00:00",
-      "summary": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-site solar generation. The post Stacking incentives could cut industrial flywheel payback to three years appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage",
-        "Research"
-      ],
-      "event_id": "934ba3e15e9f",
-      "coverage": []
-    },
-    {
-      "title": "POWER Digest [January 2027]",
-      "url": "https://www.powermag.com/power-digest-january-2027/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-28T14:09:38+00:00",
-      "summary": "Econergy Acquires BESS Projects in UK; Subsidiary Bids for France Onshore Wind. Econergy Ltd., a leading European renewable energy independent power producer, in late October announced it has acquired a The post POWER Digest [January 2027] appeared first on POWER Magazine .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "fbd35fbf0055",
-      "coverage": []
-    },
-    {
-      "title": "Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter",
-      "url": "https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter",
-      "source": "Power Electronics News",
-      "category": "Power Electronics",
-      "published": "2026-12-28T13:00:00+00:00",
-      "summary": "Flying capacitor multilevel converters gain power density through low-voltage GaN switches, active balancing, and sandwich layouts. The post Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter appeared first on Power Electronics News .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Power Electronics",
-        "Electronics"
-      ],
-      "event_id": "c8be8b07a967",
-      "coverage": []
-    },
-    {
-      "title": "Safety lapses cited in fatal collapse at 1.05 GW CAES project in China",
-      "url": "https://www.pv-magazine.com/2026/12/28/safety-lapses-cited-in-fatal-collapse-at-1-05-gw-caes-project-in-china",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T13:00:00+00:00",
-      "summary": "Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China. The post Safety lapses cited in fatal collapse at 1.05 GW CAES project in China appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage"
-      ],
-      "event_id": "28f9b66851d7",
-      "coverage": []
-    },
-    {
-      "title": "What happens when agrivoltaics doesn’t work as planned?",
-      "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T10:00:00+00:00",
-      "summary": "A 76 MW agrivoltaic plant in northeastern Germany is generating electricity as planned, but technical limitations affecting its solar trackers and delays in introducing poultry farming have complicated agricultural operations. The project highlights the challenges of combining utility-scale solar generation with commercial farming. The post What happens when agrivoltaics doesn’t work as planned? appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "cb09005ef1d3",
-      "coverage": []
-    },
-    {
-      "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage",
-      "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-28T07:19:55+00:00",
-      "summary": "The project will supply renewable electricity directly to a chemical complex, covering more than one-third of its annual power demand. Construction is scheduled to begin in 2027, with annual electricity supply expected to reach nearly 1.2 TWh. The post Chinese city approves 720 MW offshore solar project with 800 MWh of storage appeared first on pv magazine Global .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy"
-      ],
-      "event_id": "4b369ad3d5b2",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Power Systems",
-      "count": 5,
+      "count": 6,
       "high": 0,
       "top": [
         {
@@ -197,18 +193,18 @@
           "coverage": []
         },
         {
-          "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
-          "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+          "title": "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
+          "url": "https://www.powermag.com/alphagen-executive-questions-return-to-regulated-generation-as-pjm-seeks-new-capacity/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-27T22:32:08+00:00",
-          "summary": "If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intelligence, cloud computing and industrial electrification are running smack […] The post Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers appeared first on POWER Magazine .",
-          "score": 6,
+          "published": "2026-12-28T20:56:31+00:00",
+          "summary": "AlphaGen Executive Vice President Michael Bruneau discusses the company’s plans to expand generating capacity, the implications of a return to regulated generation ownership, and how competitive electricity markets could accommodate large-load growth. Alpha Generation (AlphaGen) is pursuing a substantial expansion of generating capacity at its existing power plant sites. The company, which infrastructure investment firm […] The post AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity appeared first on POWER Magazine .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Power Systems"
           ],
-          "event_id": "a02ff7c214a1",
+          "event_id": "30368ee48394",
           "coverage": []
         },
         {
@@ -243,18 +239,18 @@
           "coverage": []
         },
         {
-          "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
-          "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+          "title": "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
+          "url": "https://www.powermag.com/alphagen-executive-questions-return-to-regulated-generation-as-pjm-seeks-new-capacity/",
           "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-27T22:32:08+00:00",
-          "summary": "If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intelligence, cloud computing and industrial electrification are running smack […] The post Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers appeared first on POWER Magazine .",
-          "score": 6,
+          "published": "2026-12-28T20:56:31+00:00",
+          "summary": "AlphaGen Executive Vice President Michael Bruneau discusses the company’s plans to expand generating capacity, the implications of a return to regulated generation ownership, and how competitive electricity markets could accommodate large-load growth. Alpha Generation (AlphaGen) is pursuing a substantial expansion of generating capacity at its existing power plant sites. The company, which infrastructure investment firm […] The post AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity appeared first on POWER Magazine .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [
             "Power Systems"
           ],
-          "event_id": "a02ff7c214a1",
+          "event_id": "30368ee48394",
           "coverage": []
         },
         {
@@ -268,6 +264,19 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "ceb8a51a874c",
+          "coverage": []
+        },
+        {
+          "title": "Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online",
+          "url": "https://www.powermag.com/russian-group-begins-bringing-turkiyes-first-nuclear-power-plant-online/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-28T17:17:57+00:00",
+          "summary": "The chief executive for Russia’s state-owned nuclear power company said the group has begun the physical startup of the first reactor of the Akkuyu power station in Türkiye. Alexei Likhachev, who leads Rosatom, at a Dec. 28 news conference said the Akkuyu plant is expected to supply its first power in late March or early […] The post Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "92d1333528db",
           "coverage": []
         },
         {
@@ -297,7 +306,7 @@
           "coverage": []
         }
       ],
-      "narrative": "5 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Digest [January 2027]; Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers; Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Digest [January 2027]; AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity; Your best engineers are retiring. UptimeAI brings AI agents to POWERGEN to keep their know-how. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
@@ -597,9 +606,25 @@
     },
     {
       "name": "Energy Storage",
-      "count": 3,
+      "count": 2,
       "high": 0,
       "top": [
+        {
+          "title": "The UK’s largest offshore wind turbines just came online",
+          "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-28T19:33:41+00:00",
+          "summary": "The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power around half of Scotland’s homes. more…",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "45005c124fda",
+          "coverage": []
+        },
         {
           "title": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
           "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery",
@@ -613,41 +638,27 @@
             "Energy Storage"
           ],
           "event_id": "5f7a73e462ad",
-          "coverage": []
-        },
-        {
-          "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
-          "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T18:47:10+00:00",
-          "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bb2b99bfc564",
-          "coverage": []
-        },
-        {
-          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T16:36:40+00:00",
-          "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "6aebd0b9d9a3",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "The UK’s largest offshore wind turbines just came online",
+          "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+          "source": "Electrek",
+          "category": "Energy Storage",
+          "published": "2026-12-28T19:33:41+00:00",
+          "summary": "The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power around half of Scotland’s homes. more…",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy"
+          ],
+          "event_id": "45005c124fda",
+          "coverage": []
+        },
+        {
           "title": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
           "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery",
           "source": "Electrek",
@@ -661,39 +672,9 @@
           ],
           "event_id": "5f7a73e462ad",
           "coverage": []
-        },
-        {
-          "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
-          "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T18:47:10+00:00",
-          "summary": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his solar panels can earn. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "bb2b99bfc564",
-          "coverage": []
-        },
-        {
-          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-27T16:36:40+00:00",
-          "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "6aebd0b9d9a3",
-          "coverage": []
         }
       ],
-      "narrative": "3 distinct energy storage developments appeared in this time window. Highest-ranked topics: Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery; The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in; BYD is bringing 1,500 kW flash charging to China’s coldest highways. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "2 distinct energy storage developments appeared in this time window. Highest-ranked topics: The UK’s largest offshore wind turbines just came online; Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -769,9 +750,26 @@
     },
     {
       "name": "Electronics",
-      "count": 5,
+      "count": 6,
       "high": 0,
       "top": [
+        {
+          "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+          "url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-28T16:00:00+00:00",
+          "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Power Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "4a47c30ed3e3",
+          "coverage": []
+        },
         {
           "title": "Seeing sound: Demystifying the design of acoustic cameras",
           "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras",
@@ -801,22 +799,26 @@
           ],
           "event_id": "333415bfe8dc",
           "coverage": []
-        },
-        {
-          "title": "VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope",
-          "url": "https://www.eenewseurope.com/en/voyah-takes-electric-suv-technology-to-a-45-degree-snow-slope/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-28T09:00:53+00:00",
-          "summary": "A snow-covered slope with a 100% gradient is an unusual setting for an automotive technology demonstration. Yet Chinese automaker VOYAH reports that its Taishan X8 successfully completed such a climb in Jilin, China, putting its electric SUV technology to the test. The 45-degree ascent highlights an important area of automotive engineering: managing power delivery when […] The post VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope appeared first on eeNews Europe .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "d5d04b3270c1",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+          "url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-28T16:00:00+00:00",
+          "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Power Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "4a47c30ed3e3",
+          "coverage": []
+        },
         {
           "title": "Seeing sound: Demystifying the design of acoustic cameras",
           "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras",
@@ -889,7 +891,169 @@
           "coverage": []
         }
       ],
-      "narrative": "5 distinct electronics developments appeared in this time window. Highest-ranked topics: Seeing sound: Demystifying the design of acoustic cameras; From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement; VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "6 distinct electronics developments appeared in this time window. Highest-ranked topics: MacDermid Alpha Brings SiC, GaN Packaging Materials to India; Seeing sound: Demystifying the design of acoustic cameras; From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Semiconductors",
+      "count": 7,
+      "high": 0,
+      "top": [
+        {
+          "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+          "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-28T22:41:38+00:00",
+          "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled... » read more The post AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "8a2d97ba82ca",
+          "coverage": []
+        },
+        {
+          "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+          "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-28T22:32:18+00:00",
+          "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical... » read more The post Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "278351c619a0",
+          "coverage": []
+        },
+        {
+          "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+          "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-28T22:16:42+00:00",
+          "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer systems. Identifying these information leaks involves examining how software interacts with the underlying cache hierarchy. To this... » read more The post Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "493b2767dd8b",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+          "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-28T22:41:38+00:00",
+          "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled... » read more The post AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.) appeared first on Semiconductor Engineering .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Semiconductors",
+            "Research"
+          ],
+          "event_id": "8a2d97ba82ca",
+          "coverage": []
+        },
+        {
+          "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+          "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-28T22:32:18+00:00",
+          "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical... » read more The post Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "278351c619a0",
+          "coverage": []
+        },
+        {
+          "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+          "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-28T22:16:42+00:00",
+          "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer systems. Identifying these information leaks involves examining how software interacts with the underlying cache hierarchy. To this... » read more The post Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "493b2767dd8b",
+          "coverage": []
+        },
+        {
+          "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+          "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-28T22:08:54+00:00",
+          "summary": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this setting, the operators of a... » read more The post Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "d13a575358e3",
+          "coverage": []
+        },
+        {
+          "title": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
+          "url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-28T21:56:34+00:00",
+          "summary": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern California (USC). Abstract Excerpt: “Coverage closure, i.e., writing and refining stimulus until the coverage of a design under test reaches its target, remains one of the most labor-intensive steps of hardware verification. Language models... » read more The post Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "cf5a334e04ac",
+          "coverage": []
+        },
+        {
+          "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+          "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-28T21:46:35+00:00",
+          "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention mechanisms. This hybrid... » read more The post Variable-Granularity HBM For More Efficient LLM Decoding (SNU) appeared first on Semiconductor Engineering .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "10fdc59d416d",
+          "coverage": []
+        },
+        {
+          "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+          "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research",
+          "source": "Semiconductor Engineering",
+          "category": "Semiconductors",
+          "published": "2026-12-28T22:22:59+00:00",
+          "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacial evolution is still predominantly assessed qualitatively, precluding objective comparison across copper microstructures and process conditions.... » read more The post Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research) appeared first on Semiconductor Engineering .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Research"
+          ],
+          "event_id": "d92881474f8f",
+          "coverage": []
+        }
+      ],
+      "narrative": "7 distinct semiconductors developments appeared in this time window. Highest-ranked topics: AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.); Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis); Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -899,16 +1063,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:44.502462+00:00",
-      "error": ""
-    },
-    {
-      "source": "Control",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2026-12-28T15:29:57.273634+00:00",
+      "last_success": "2026-12-29T00:02:28.632931+00:00",
       "error": ""
     },
     {
@@ -917,7 +1072,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:41.530370+00:00",
+      "last_success": "2026-12-29T00:02:25.217318+00:00",
       "error": ""
     },
     {
@@ -926,7 +1081,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:41.062193+00:00",
+      "last_success": "2026-12-29T00:02:24.940466+00:00",
       "error": ""
     },
     {
@@ -935,7 +1090,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:38.531760+00:00",
+      "last_success": "2026-12-29T00:02:24.209826+00:00",
       "error": ""
     },
     {
@@ -944,7 +1099,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:38.403756+00:00",
+      "last_success": "2026-12-29T00:02:23.934458+00:00",
       "error": ""
     },
     {
@@ -953,7 +1108,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:44.356070+00:00",
+      "last_success": "2026-12-29T00:02:28.329663+00:00",
       "error": ""
     },
     {
@@ -962,7 +1117,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:37.379391+00:00",
+      "last_success": "2026-12-29T00:02:22.480985+00:00",
       "error": ""
     },
     {
@@ -971,7 +1126,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:44.017315+00:00",
+      "last_success": "2026-12-29T00:02:28.025951+00:00",
       "error": ""
     },
     {
@@ -980,7 +1135,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:43.657064+00:00",
+      "last_success": "2026-12-29T00:02:27.410218+00:00",
       "error": ""
     },
     {
@@ -989,7 +1144,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:45.525858+00:00",
+      "last_success": "2026-12-29T00:02:29.903912+00:00",
       "error": ""
     },
     {
@@ -998,7 +1153,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:45.435882+00:00",
+      "last_success": "2026-12-29T00:02:29.773661+00:00",
       "error": ""
     },
     {
@@ -1007,16 +1162,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:38.867529+00:00",
-      "error": ""
-    },
-    {
-      "source": "Power Electronics and Drives",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2026-12-28T15:29:50.569897+00:00",
+      "last_success": "2026-12-29T00:02:24.580910+00:00",
       "error": ""
     },
     {
@@ -1025,7 +1171,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:37.583808+00:00",
+      "last_success": "2026-12-29T00:02:22.801751+00:00",
       "error": ""
     },
     {
@@ -1034,7 +1180,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:47.205249+00:00",
+      "last_success": "2026-12-29T00:02:43.274738+00:00",
       "error": ""
     },
     {
@@ -1043,7 +1189,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:44.356055+00:00",
+      "last_success": "2026-12-29T00:02:28.329642+00:00",
       "error": ""
     },
     {
@@ -1052,7 +1198,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:43.099113+00:00",
+      "last_success": "2026-12-29T00:02:26.851589+00:00",
       "error": ""
     },
     {
@@ -1061,7 +1207,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:37.894502+00:00",
+      "last_success": "2026-12-29T00:02:23.238812+00:00",
       "error": ""
     },
     {
@@ -1070,7 +1216,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:53.888855+00:00",
+      "last_success": "2026-12-29T00:03:20.049451+00:00",
       "error": ""
     },
     {
@@ -1079,7 +1225,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:42.545215+00:00",
+      "last_success": "2026-12-29T00:02:26.237427+00:00",
       "error": ""
     },
     {
@@ -1088,7 +1234,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:38.178180+00:00",
+      "last_success": "2026-12-29T00:02:23.539933+00:00",
       "error": ""
     },
     {
@@ -1097,7 +1243,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:45.185256+00:00",
+      "last_success": "2026-12-29T00:02:29.460775+00:00",
       "error": ""
     },
     {
@@ -1106,7 +1252,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:37.470677+00:00",
+      "last_success": "2026-12-29T00:02:22.600273+00:00",
       "error": ""
     },
     {
@@ -1115,7 +1261,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:38.024301+00:00",
+      "last_success": "2026-12-29T00:02:23.373273+00:00",
       "error": ""
     },
     {
@@ -1124,7 +1270,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:42.813608+00:00",
+      "last_success": "2026-12-29T00:02:26.617692+00:00",
       "error": ""
     },
     {
@@ -1133,7 +1279,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:45.116054+00:00",
+      "last_success": "2026-12-29T00:02:29.317662+00:00",
       "error": ""
     },
     {
@@ -1142,7 +1288,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:44.355178+00:00",
+      "last_success": "2026-12-29T00:02:28.328715+00:00",
       "error": ""
     },
     {
@@ -1151,7 +1297,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:37.808720+00:00",
+      "last_success": "2026-12-29T00:02:23.088026+00:00",
       "error": ""
     },
     {
@@ -1160,7 +1306,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-28T15:29:43.359787+00:00",
+      "last_success": "2026-12-29T00:02:27.074874+00:00",
       "error": ""
     },
     {
@@ -1168,7 +1314,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 27,
+      "failures": 28,
       "last_success": "2026-12-21T22:21:34.231382+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.controleng.com/feed/"
     },
@@ -1177,7 +1323,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 22,
+      "failures": 23,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1186,7 +1332,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 22,
+      "failures": 23,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1198,6 +1344,15 @@
       "failures": 1,
       "last_success": null,
       "error": "405 Client Error: Not Allowed for url: https://agbi.com/feed/"
+    },
+    {
+      "source": "Control",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-28T15:29:57.273634+00:00",
+      "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=25)"
     },
     {
       "source": "L'Orient Today",
@@ -1218,6 +1373,15 @@
       "error": "404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed"
     },
     {
+      "source": "Power Electronics and Drives",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-28T15:29:50.569897+00:00",
+      "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+electronics%22+OR+all%3A%22motor+drive%22+OR+all%3A%22inverter+control%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
+    },
+    {
       "source": "T&D World",
       "kind": "feed",
       "status": "error",
@@ -1227,44 +1391,44 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (1), Power Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Semiconductors (6), Renewable Energy (2), Energy Storage (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "stories": [
       {
-        "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
-        "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-28T09:00:00+00:00"
+        "title": "The UK’s largest offshore wind turbines just came online",
+        "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+        "source": "Electrek",
+        "category": "Energy Storage",
+        "published": "2026-12-28T19:33:41+00:00"
       },
       {
-        "title": "South Korea deploys 11 MW of solar along highways",
-        "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-28T08:35:57+00:00"
+        "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+        "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-12-28T22:41:38+00:00"
       },
       {
-        "title": "Stacking incentives could cut industrial flywheel payback to three years",
-        "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-28T08:00:00+00:00"
+        "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+        "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-12-28T22:32:18+00:00"
       },
       {
-        "title": "What happens when agrivoltaics doesn’t work as planned?",
-        "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-28T10:00:00+00:00"
+        "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+        "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-12-28T22:16:42+00:00"
       },
       {
-        "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage",
-        "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-28T07:19:55+00:00"
+        "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+        "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta",
+        "source": "Semiconductor Engineering",
+        "category": "Semiconductors",
+        "published": "2026-12-28T22:08:54+00:00"
       }
     ]
   }
