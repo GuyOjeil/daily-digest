@@ -1,26 +1,26 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-30T01:06:49.940426+00:00  
+**Generated:** 2026-12-30T10:00:12.893564+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 36 · **High-signal candidates:** 0 · **Sources reporting:** 12
+**Distinct events:** 31 · **High-signal candidates:** 0 · **Sources reporting:** 12
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Electronics (3), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Lebanon and Middle East (2), Electronics (2), Semiconductors (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
-### [Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market](https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market)
-
-**Renewable Energy · Worth watching · Score 12 · pv magazine**
-
-UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened new opportunities for households, while large solar-plus-storage projects and growing battery adopt
-
-### [Bangladesh launches EPC tender for 442 MW solar-plus-storage project](https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project)
+### [AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic](https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
-The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027. The post Bangladesh launches EPC tender for 442 MW solar-plus-sto
+AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh. The post AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic
+
+### [Solar cooking beyond daylight with batteries, thermal storage](https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken after the hotplate was switched off. The post Solar cooking beyon
 
 ### [1414 Degrees advances silicon anode material toward battery cell production](https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production)
 
@@ -34,11 +34,29 @@ Australian energy storage company 1414 Degrees is working with the Rochester Ins
 
 Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under construction and scheduled to start operating in 2027. The post Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile appeared fir
 
-### [Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings](https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings)
+### [Solar Yearbook 2026: Southeast Asia accelerates PV expansion](https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Renewable Energy · Other developments · Score 9 · pv magazine**
 
-Researchers have compared renewable energy community models in Italy and Spain, finding that maximizing shared electricity does not necessarily deliver the highest savings for individual participants. Simulations involving residential consumers show that Italy's approach can achieve high energy-shar
+Southeast Asia's solar market gained momentum in 2026 as Indonesia launched a 100 GW initiative, the Philippines commissioned the first phase of a massive solar-storage project, and Malaysia expanded its renewable energy auction pipeline. Vietnam and Thailand advanced rooftop solar policies, Singapo
+
+### [Demand cools in the Middle East](https://www.pv-magazine.com/2026/12/30/demand-cools-in-the-middle-east)
+
+**Lebanon and Middle East · Other developments · Score 9 · pv magazine**
+
+The Middle East solar market retains room for medium- to long-term growth, driven by the energy transition and the development of utility-scale power plants. InfoLink analyst Jenny Lin takes a closer look at the region’s two leading markets. The post Demand cools in the Middle East appeared first on
+
+### [What This Year’s Special Reports Say About Where Chips Are Headed](https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed)
+
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
+
+Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027. The post What This Year’s Special Reports Say About Where Chips Are Headed appeared first on Semiconductor Engineering .
+
+### [United Solar says audit traces Oman polysilicon back to quartz mines](https://www.pv-magazine.com/2026/12/30/united-solar-says-audit-traces-oman-polysilicon-back-to-quartz-mines)
+
+**Lebanon and Middle East · Other developments · Score 8 · pv magazine**
+
+Oman-based polysilicon producer United Solar is marketing documented origin to manufacturers serving the United States, where new import rules have changed how buyers weigh sourcing. The post United Solar says audit traces Oman polysilicon back to quartz mines appeared first on pv magazine Global .
 
 ### [Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee](https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee)
 
@@ -52,43 +70,31 @@ Available Now On Demand This on-demand webinar discusses how designs must conten
 
 This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced
 
-### [Need a second transformer supplier? Rymel brings new capacity to POWERGEN](https://www.power-eng.com/events/need-a-second-transformer-supplier-rymel-brings-new-capacity-to-powergen)
-
-**Power Systems · Other developments · Score 8 · Power Engineering**
-
-Rymel designs transformers around the application, not the catalog, for faster energization. Visit the team at Booth #2413 in Salt Lake City.
-
-### [The PV Review, 2026: Global inverter industry redrawn by policy upheaval and regional reshoring](https://www.pv-tech.org/pv-review-2026-global-inverter-industry-policy-upheaval-regional-reshoring/)
-
-**Renewable Energy · Other developments · Score 8 · PV Tech**
-
-This year inverters became an instrument of industrial policy and a matter of national security.
-
-### [Munters lands record SEK 4.7bn data center cooling orders](https://www.eenewseurope.com/en/munters-lands-record-sek-4-7bn-data-center-cooling-orders/)
-
-**Electronics · Other developments · Score 8 · eeNews Europe**
-
-Swedish climate control technology company Munters has secured record orders worth approximately SEK 4.7 billion for data center cooling equipment. The orders come from a US colocation data center operator, with deliveries scheduled between the first quarter of 2028 and the second quarter of 2029. F
-
 ## Lebanon and Middle East — 2 distinct findings, 0 high-signal
 
-2 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Flat Glass plans solar glass factory in Oman; The Middle East’s energy sovereignty play. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Demand cools in the Middle East; United Solar says audit traces Oman polysilicon back to quartz mines. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Flat Glass plans solar glass factory in Oman](https://www.pv-magazine.com/2026/12/29/flat-glass-plans-solar-glass-factory-in-oman)
+### [Demand cools in the Middle East](https://www.pv-magazine.com/2026/12/30/demand-cools-in-the-middle-east)
+
+**Lebanon and Middle East · Other developments · Score 9 · pv magazine**
+
+The Middle East solar market retains room for medium- to long-term growth, driven by the energy transition and the development of utility-scale power plants. InfoLink analyst Jenny Lin takes a closer look at the region’s two leading markets. The post Demand cools in the Middle East appeared first on
+
+### [United Solar says audit traces Oman polysilicon back to quartz mines](https://www.pv-magazine.com/2026/12/30/united-solar-says-audit-traces-oman-polysilicon-back-to-quartz-mines)
 
 **Lebanon and Middle East · Other developments · Score 8 · pv magazine**
 
-Chinese solar glass manufacturer Flat Glass has announced plans to build a solar glass manufacturing facility in Oman’s Duqm Special Economic Zone. The company expects construction to take approximately 24 months. The post Flat Glass plans solar glass factory in Oman appeared first on pv magazine Gl
+Oman-based polysilicon producer United Solar is marketing documented origin to manufacturers serving the United States, where new import rules have changed how buyers weigh sourcing. The post United Solar says audit traces Oman polysilicon back to quartz mines appeared first on pv magazine Global .
 
-### [The Middle East’s energy sovereignty play](https://www.pv-magazine.com/2026/12/29/the-middle-easts-energy-sovereignty-play)
+## Power Systems — 5 distinct findings, 0 high-signal
 
-**Lebanon and Middle East · Other developments · Score 8 · pv magazine**
+5 distinct power systems developments appeared in this time window. Highest-ranked topics: uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting; Need a second transformer supplier? Rymel brings new capacity to POWERGEN; DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-As the renewable energy industry prepares to kick off 2027 at WFES in Abu Dhabi, Solarabic CEO Waleed AlHallaj examines the key issues for energy in a region hit by multiple conflicts in 2026. The post The Middle East’s energy sovereignty play appeared first on pv magazine Global .
+### [uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting](https://arxiv.org/abs/2612.47137v1)
 
-## Power Systems — 4 distinct findings, 0 high-signal
+**Power Systems · Other developments · Score 8 · arXiv Search: Power Systems**
 
-4 distinct power systems developments appeared in this time window. Highest-ranked topics: Need a second transformer supplier? Rymel brings new capacity to POWERGEN; DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say; Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, a
 
 ### [Need a second transformer supplier? Rymel brings new capacity to POWERGEN](https://www.power-eng.com/events/need-a-second-transformer-supplier-rymel-brings-new-capacity-to-powergen)
 
@@ -102,27 +108,21 @@ Rymel designs transformers around the application, not the catalog, for faster e
 
 Legal and energy finance experts examine how the DOE’s proposed bulk-power system security rules could affect equipment procurement, project financing, and supplier due diligence in an industry already contending with an expanding array of federal trade and supply-chain restrictions. The U.S. Depart
 
-### [Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe](https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe/)
+## Renewable Energy — 12 distinct findings, 0 high-signal
 
-**Power Systems · Other developments · Score 7 · POWER Magazine**
+12 distinct renewable energy developments appeared in this time window. Highest-ranked topics: AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic; Solar cooking beyond daylight with batteries, thermal storage; 1414 Degrees advances silicon anode material toward battery cell production. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-Like most of the world, battery storage capacity in Europe is dominated by lithium-ion chemistries, which are energy dense but more vulnerable to thermal runaway fires and lack in cold-weather capabilities. The world’s biggest EV battery and utility-scale energy storage company is looking to break t
-
-## Renewable Energy — 16 distinct findings, 0 high-signal
-
-16 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market; Bangladesh launches EPC tender for 442 MW solar-plus-storage project; 1414 Degrees advances silicon anode material toward battery cell production. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market](https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market)
-
-**Renewable Energy · Worth watching · Score 12 · pv magazine**
-
-UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened new opportunities for households, while large solar-plus-storage projects and growing battery adopt
-
-### [Bangladesh launches EPC tender for 442 MW solar-plus-storage project](https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project)
+### [AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic](https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
-The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027. The post Bangladesh launches EPC tender for 442 MW solar-plus-sto
+AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh. The post AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic
+
+### [Solar cooking beyond daylight with batteries, thermal storage](https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken after the hotplate was switched off. The post Solar cooking beyon
 
 ### [1414 Degrees advances silicon anode material toward battery cell production](https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production)
 
@@ -156,9 +156,9 @@ Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting
 
 Shrinking inverters doesn’t reduce phase current, so humanoid joint drives must manage concentrated losses and heat. The post High-Current Motor Drives in Compact Humanoid Joints appeared first on Power Electronics News .
 
-## Electronics — 10 distinct findings, 0 high-signal
+## Electronics — 8 distinct findings, 0 high-signal
 
-10 distinct electronics developments appeared in this time window. Highest-ranked topics: Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee; Enabling Next-Generation Industrial Robotics; Munters lands record SEK 4.7bn data center cooling orders. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+8 distinct electronics developments appeared in this time window. Highest-ranked topics: Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee; Enabling Next-Generation Industrial Robotics; Munters lands record SEK 4.7bn data center cooling orders. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee](https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee)
 
@@ -180,13 +180,13 @@ Swedish climate control technology company Munters has secured record orders wor
 
 ## Semiconductors — 1 distinct findings, 0 high-signal
 
-1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Semiconductor Engineering’s Top Tech Videos. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: What This Year’s Special Reports Say About Where Chips Are Headed. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [Semiconductor Engineering’s Top Tech Videos](https://semiengineering.com/top-chip-industry-tech-videos-in-2026)
+### [What This Year’s Special Reports Say About Where Chips Are Headed](https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed)
 
 **Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test. The post Semiconductor Engineering’s Top Tech Videos appeared first on Semiconductor Engineering .
+Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027. The post What This Year’s Special Reports Say About Where Chips Are Headed appeared first on Semiconductor Engineering .
 
 ---
 
