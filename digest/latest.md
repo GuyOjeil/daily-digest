@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-29T21:42:08.789728+00:00  
+**Generated:** 2026-12-30T01:06:49.940426+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 41 · **High-signal candidates:** 0 · **Sources reporting:** 12
+**Distinct events:** 36 · **High-signal candidates:** 0 · **Sources reporting:** 12
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (5), Semiconductors (5). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Electronics (3), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -40,35 +40,35 @@ Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery ene
 
 Researchers have compared renewable energy community models in Italy and Spain, finding that maximizing shared electricity does not necessarily deliver the highest savings for individual participants. Simulations involving residential consumers show that Italy's approach can achieve high energy-shar
 
-### [AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)](https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al)
+### [Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee](https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee)
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+**Electronics · Other developments · Score 8 · EE Times**
 
-A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-ba
+Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions. Environmental factors, system layout, speed of switching, power levels, parasitics, and unpredicted surge sources all affect protection effectiveness
 
-### [Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)](https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis)
+### [Enabling Next-Generation Industrial Robotics](https://www.eetimes.com/enabling-next-generation-industrial-robotics)
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+**Electronics · Other developments · Score 8 · EE Times**
 
-A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent co
+This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced
 
-### [Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)](https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla)
+### [Need a second transformer supplier? Rymel brings new capacity to POWERGEN](https://www.power-eng.com/events/need-a-second-transformer-supplier-rymel-brings-new-capacity-to-powergen)
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+**Power Systems · Other developments · Score 8 · Power Engineering**
 
-A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer syst
+Rymel designs transformers around the application, not the catalog, for faster energization. Visit the team at Booth #2413 in Salt Lake City.
 
-### [Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)](https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta)
+### [The PV Review, 2026: Global inverter industry redrawn by policy upheaval and regional reshoring](https://www.pv-tech.org/pv-review-2026-global-inverter-industry-policy-upheaval-regional-reshoring/)
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+**Renewable Energy · Other developments · Score 8 · PV Tech**
 
-A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under con
+This year inverters became an instrument of industrial policy and a matter of national security.
 
-### [Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)](https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc)
+### [Munters lands record SEK 4.7bn data center cooling orders](https://www.eenewseurope.com/en/munters-lands-record-sek-4-7bn-data-center-cooling-orders/)
 
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
+**Electronics · Other developments · Score 8 · eeNews Europe**
 
-A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern California (USC). Abstract Excerpt: “Coverage closure, i.e., writing and refining stimulus until the coverage of a design under 
+Swedish climate control technology company Munters has secured record orders worth approximately SEK 4.7 billion for data center cooling equipment. The orders come from a US colocation data center operator, with deliveries scheduled between the first quarter of 2028 and the second quarter of 2029. F
 
 ## Lebanon and Middle East — 2 distinct findings, 0 high-signal
 
@@ -86,9 +86,9 @@ Chinese solar glass manufacturer Flat Glass has announced plans to build a solar
 
 As the renewable energy industry prepares to kick off 2027 at WFES in Abu Dhabi, Solarabic CEO Waleed AlHallaj examines the key issues for energy in a region hit by multiple conflicts in 2026. The post The Middle East’s energy sovereignty play appeared first on pv magazine Global .
 
-## Power Systems — 3 distinct findings, 0 high-signal
+## Power Systems — 4 distinct findings, 0 high-signal
 
-3 distinct power systems developments appeared in this time window. Highest-ranked topics: Need a second transformer supplier? Rymel brings new capacity to POWERGEN; Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe; Power for Christmas: U.S. Electric Cooperatives Electrify a Guatemalan Mountain Village. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+4 distinct power systems developments appeared in this time window. Highest-ranked topics: Need a second transformer supplier? Rymel brings new capacity to POWERGEN; DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say; Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Need a second transformer supplier? Rymel brings new capacity to POWERGEN](https://www.power-eng.com/events/need-a-second-transformer-supplier-rymel-brings-new-capacity-to-powergen)
 
@@ -96,17 +96,17 @@ As the renewable energy industry prepares to kick off 2027 at WFES in Abu Dhabi,
 
 Rymel designs transformers around the application, not the catalog, for faster energization. Visit the team at Booth #2413 in Salt Lake City.
 
+### [DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say](https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/)
+
+**Power Systems · Other developments · Score 7 · POWER Magazine**
+
+Legal and energy finance experts examine how the DOE’s proposed bulk-power system security rules could affect equipment procurement, project financing, and supplier due diligence in an industry already contending with an expanding array of federal trade and supply-chain restrictions. The U.S. Depart
+
 ### [Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe](https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe/)
 
 **Power Systems · Other developments · Score 7 · POWER Magazine**
 
 Like most of the world, battery storage capacity in Europe is dominated by lithium-ion chemistries, which are energy dense but more vulnerable to thermal runaway fires and lack in cold-weather capabilities. The world’s biggest EV battery and utility-scale energy storage company is looking to break t
-
-### [Power for Christmas: U.S. Electric Cooperatives Electrify a Guatemalan Mountain Village](https://www.powermag.com/guatemala-rural-electrification-operation-razorback/)
-
-**Power Systems · Other developments · Score 5 · POWER Magazine**
-
-In a heartwarming display of Christmas cheer, an international volunteer effort comprising Arkansas electric cooperative lineworkers, a distribution transformer manufacturer, and local residents has extended electricity service to a remote farming community in Guatemala’s mountainous highlands. At a
 
 ## Renewable Energy — 16 distinct findings, 0 high-signal
 
@@ -130,9 +130,15 @@ The Bangladesh Power Development Board (BPDB) has launched a tender for the cons
 
 Australian energy storage company 1414 Degrees is working with the Rochester Institute of Technology to produce prototype lithium-ion cells using its silicon nanoparticle anode material, with testing planned for space and drone applications. The post 1414 Degrees advances silicon anode material towa
 
-## Energy Storage — 1 distinct findings, 0 high-signal
+## Energy Storage — 2 distinct findings, 0 high-signal
 
-1 distinct energy storage developments appeared in this time window. Highest-ranked topics: EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+2 distinct energy storage developments appeared in this time window. Highest-ranked topics: China is using 7,300 tons of molten salt to make room for wind and solar; EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [China is using 7,300 tons of molten salt to make room for wind and solar](https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar)
+
+**Energy Storage · Other developments · Score 6 · Electrek**
+
+A coal-fired power plant in China can now go for more than six hours without sending a single kilowatt-hour of electricity to the grid, freeing up space for wind and solar – all while continuing to heat people’s homes. more…
 
 ### [EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more](https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower)
 
@@ -172,27 +178,15 @@ This webinar delves into system-level design strategies for modern industrial ro
 
 Swedish climate control technology company Munters has secured record orders worth approximately SEK 4.7 billion for data center cooling equipment. The orders come from a US colocation data center operator, with deliveries scheduled between the first quarter of 2028 and the second quarter of 2029. F
 
-## Semiconductors — 8 distinct findings, 0 high-signal
+## Semiconductors — 1 distinct findings, 0 high-signal
 
-8 distinct semiconductors developments appeared in this time window. Highest-ranked topics: AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.); Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis); Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA). These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Semiconductor Engineering’s Top Tech Videos. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)](https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al)
+### [Semiconductor Engineering’s Top Tech Videos](https://semiengineering.com/top-chip-industry-tech-videos-in-2026)
 
-**Semiconductors · Worth watching · Score 10 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
 
-A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-ba
-
-### [Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)](https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent co
-
-### [Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)](https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla)
-
-**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
-
-A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstract Excerpt: “Cache-based side channels continue to pose a major security risk in contemporary computer syst
+Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test. The post Semiconductor Engineering’s Top Tech Videos appeared first on Semiconductor Engineering .
 
 ---
 
