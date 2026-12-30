@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-30T13:37:20.835360+00:00",
+  "generated": "2026-12-30T21:00:45.686830+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-29T13:37:20.835360+00:00",
+  "window_start": "2026-12-29T21:00:45.686830+00:00",
   "stats": {
-    "events": 37,
+    "events": 42,
     "high": 0,
     "sources_reporting": 12,
     "categories": 7,
-    "records_inserted": 17,
+    "records_inserted": 30,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -28,6 +28,19 @@
         "Energy Storage"
       ],
       "event_id": "a6d5dee59e19",
+      "coverage": []
+    },
+    {
+      "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
+      "url": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/",
+      "source": "POWER Magazine",
+      "category": "Power Systems",
+      "published": "2026-12-30T16:45:50+00:00",
+      "summary": "Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of […] The post POWER Tracker: DOE Section 202(c) Emergency Power Orders appeared first on POWER Magazine .",
+      "score": 12,
+      "priority": "Worth watching",
+      "interests": [],
+      "event_id": "910a796aad5d",
       "coverage": []
     },
     {
@@ -130,20 +143,16 @@
       "coverage": []
     },
     {
-      "title": "1414 Degrees advances silicon anode material toward battery cell production",
-      "url": "https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-29T14:45:00+00:00",
-      "summary": "Australian energy storage company 1414 Degrees is working with the Rochester Institute of Technology to produce prototype lithium-ion cells using its silicon nanoparticle anode material, with testing planned for space and drone applications. The post 1414 Degrees advances silicon anode material toward battery cell production appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage",
-        "Research"
-      ],
-      "event_id": "64fbed5f6025",
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "source": "IEEE Spectrum Energy",
+      "category": "Power Systems",
+      "published": "2026-12-30T15:00:03+00:00",
+      "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of doughnut-shaped reactors that confine plasma with powerful magnets to mimic the nuclear-fusion reactions within the sun. The Leap-Second Era Ends In 1972, the leap second was introduced to contend with the subtle difference between timekeeping based on Earth’s rotation and that based on atomic clocks.",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [],
+      "event_id": "d02c76042aee",
       "coverage": []
     },
     {
@@ -160,22 +169,6 @@
         "Renewable Energy"
       ],
       "event_id": "1cf2b0d99905",
-      "coverage": []
-    },
-    {
-      "title": "Demand cools in the Middle East",
-      "url": "https://www.pv-magazine.com/2026/12/30/demand-cools-in-the-middle-east",
-      "source": "pv magazine",
-      "category": "Lebanon and Middle East",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "The Middle East solar market retains room for medium- to long-term growth, driven by the energy transition and the development of utility-scale power plants. InfoLink analyst Jenny Lin takes a closer look at the region’s two leading markets. The post Demand cools in the Middle East appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "3ab81fa26e12",
       "coverage": []
     }
   ],
@@ -288,86 +281,95 @@
     },
     {
       "name": "Power Systems",
-      "count": 6,
+      "count": 11,
       "high": 0,
       "top": [
         {
-          "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
-          "url": "https://arxiv.org/abs/2612.47137v1",
-          "source": "arXiv Search: Power Systems",
+          "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
+          "url": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-29T18:35:46+00:00",
-          "summary": "Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, aggregating sensitive data for centralized model training raises privacy concerns. Federated learning (FL) addresses this challenge by enabling model training across distributed clients without sharing raw data. Nevertheless, heterogeneity in client data distributions often leads to slow convergence and degraded generalization. Recent federated prototype learning methods have demonstrated strong predictive performance and improved communication efficiency under non-IID data distributions by exchanging class-level prototypes rather than full model updates. However, these approaches rely on discrete class labels, preventing their application to energy load forecasting, a regression problem with",
+          "published": "2026-12-30T16:45:50+00:00",
+          "summary": "Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of […] The post POWER Tracker: DOE Section 202(c) Emergency Power Orders appeared first on POWER Magazine .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [],
+          "event_id": "910a796aad5d",
+          "coverage": []
+        },
+        {
+          "title": "11 Engineering Milestones to Expect in 2027",
+          "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+          "source": "IEEE Spectrum Energy",
+          "category": "Power Systems",
+          "published": "2026-12-30T15:00:03+00:00",
+          "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of doughnut-shaped reactors that confine plasma with powerful magnets to mimic the nuclear-fusion reactions within the sun. The Leap-Second Era Ends In 1972, the leap second was introduced to contend with the subtle difference between timekeeping based on Earth’s rotation and that based on atomic clocks.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "d02c76042aee",
+          "coverage": []
+        },
+        {
+          "title": "DERs Shaping Future of Critical Grid Infrastructure",
+          "url": "https://www.powermag.com/ders-shaping-future-of-critical-grid-infrastructure/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-30T14:12:38+00:00",
+          "summary": "Distributed energy resources (DERs) are more than just a backup plan in today’s energy landscape, as solar, energy storage, and more become essential for a reliable and resilient power grid. The The post DERs Shaping Future of Critical Grid Infrastructure appeared first on POWER Magazine .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
             "Power Systems",
-            "Research"
+            "Renewable Energy",
+            "Energy Storage"
           ],
-          "event_id": "20f7e02d3c64",
-          "coverage": []
-        },
-        {
-          "title": "Need a second transformer supplier? Rymel brings new capacity to POWERGEN",
-          "url": "https://www.power-eng.com/events/need-a-second-transformer-supplier-rymel-brings-new-capacity-to-powergen",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-29T16:06:45+00:00",
-          "summary": "Rymel designs transformers around the application, not the catalog, for faster energization. Visit the team at Booth #2413 in Salt Lake City.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "dfc4ef6b2e7e",
-          "coverage": []
-        },
-        {
-          "title": "DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
-          "url": "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-29T22:31:39+00:00",
-          "summary": "Legal and energy finance experts examine how the DOE’s proposed bulk-power system security rules could affect equipment procurement, project financing, and supplier due diligence in an industry already contending with an expanding array of federal trade and supply-chain restrictions. The U.S. Department of Energy’s (DOE’s) proposed restrictions on foreign-produced bulk-power system equipment could complicate equipment […] The post DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say appeared first on POWER Magazine .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "606500363e84",
+          "event_id": "e8cc5027a691",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
-          "url": "https://arxiv.org/abs/2612.47137v1",
-          "source": "arXiv Search: Power Systems",
+          "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
+          "url": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/",
+          "source": "POWER Magazine",
           "category": "Power Systems",
-          "published": "2026-12-29T18:35:46+00:00",
-          "summary": "Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, aggregating sensitive data for centralized model training raises privacy concerns. Federated learning (FL) addresses this challenge by enabling model training across distributed clients without sharing raw data. Nevertheless, heterogeneity in client data distributions often leads to slow convergence and degraded generalization. Recent federated prototype learning methods have demonstrated strong predictive performance and improved communication efficiency under non-IID data distributions by exchanging class-level prototypes rather than full model updates. However, these approaches rely on discrete class labels, preventing their application to energy load forecasting, a regression problem with",
+          "published": "2026-12-30T16:45:50+00:00",
+          "summary": "Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of […] The post POWER Tracker: DOE Section 202(c) Emergency Power Orders appeared first on POWER Magazine .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [],
+          "event_id": "910a796aad5d",
+          "coverage": []
+        },
+        {
+          "title": "11 Engineering Milestones to Expect in 2027",
+          "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+          "source": "IEEE Spectrum Energy",
+          "category": "Power Systems",
+          "published": "2026-12-30T15:00:03+00:00",
+          "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of doughnut-shaped reactors that confine plasma with powerful magnets to mimic the nuclear-fusion reactions within the sun. The Leap-Second Era Ends In 1972, the leap second was introduced to contend with the subtle difference between timekeeping based on Earth’s rotation and that based on atomic clocks.",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "d02c76042aee",
+          "coverage": []
+        },
+        {
+          "title": "DERs Shaping Future of Critical Grid Infrastructure",
+          "url": "https://www.powermag.com/ders-shaping-future-of-critical-grid-infrastructure/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-30T14:12:38+00:00",
+          "summary": "Distributed energy resources (DERs) are more than just a backup plan in today’s energy landscape, as solar, energy storage, and more become essential for a reliable and resilient power grid. The The post DERs Shaping Future of Critical Grid Infrastructure appeared first on POWER Magazine .",
           "score": 8,
           "priority": "Other developments",
           "interests": [
             "Power Systems",
-            "Research"
+            "Renewable Energy",
+            "Energy Storage"
           ],
-          "event_id": "20f7e02d3c64",
-          "coverage": []
-        },
-        {
-          "title": "Need a second transformer supplier? Rymel brings new capacity to POWERGEN",
-          "url": "https://www.power-eng.com/events/need-a-second-transformer-supplier-rymel-brings-new-capacity-to-powergen",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-29T16:06:45+00:00",
-          "summary": "Rymel designs transformers around the application, not the catalog, for faster energization. Visit the team at Booth #2413 in Salt Lake City.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "dfc4ef6b2e7e",
+          "event_id": "e8cc5027a691",
           "coverage": []
         },
         {
@@ -386,34 +388,83 @@
           "coverage": []
         },
         {
-          "title": "Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe",
-          "url": "https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe/",
-          "source": "POWER Magazine",
+          "title": "Top Tech 2027",
+          "url": "https://spectrum.ieee.org/special-reports/top-tech-2027",
+          "source": "IEEE Spectrum Energy",
           "category": "Power Systems",
-          "published": "2026-12-29T17:48:00+00:00",
-          "summary": "Like most of the world, battery storage capacity in Europe is dominated by lithium-ion chemistries, which are energy dense but more vulnerable to thermal runaway fires and lack in cold-weather capabilities. The world’s biggest EV battery and utility-scale energy storage company is looking to break that hold through sodium-ion alternatives. CATL announced on its official […] The post Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe appeared first on POWER Magazine .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Energy Storage"
-          ],
-          "event_id": "a6e4cc75da7f",
-          "coverage": []
-        },
-        {
-          "title": "Power for Christmas: U.S. Electric Cooperatives Electrify a Guatemalan Mountain Village",
-          "url": "https://www.powermag.com/guatemala-rural-electrification-operation-razorback/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-29T15:23:22+00:00",
-          "summary": "In a heartwarming display of Christmas cheer, an international volunteer effort comprising Arkansas electric cooperative lineworkers, a distribution transformer manufacturer, and local residents has extended electricity service to a remote farming community in Guatemala’s mountainous highlands. At an elevation of roughly 5,000 feet in the mountains of Guatemala, volunteer lineworkers from Arkansas spent much of […] The post Power for Christmas: U.S. Electric Cooperatives Electrify a Guatemalan Mountain Village appeared first on POWER Magazine .",
-          "score": 5,
+          "published": "2026-12-30T13:51:35+00:00",
+          "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse, such as California’s rules to thwart deepfakes. Expect market forces to shape tech, like the rise of the Chinese memory-chip industry and the proliferation of humanoid robots with wheels instead of legs. And look for tech that sounds straight out of sci-fi but is actually approaching commercialization—like an ultra-efficient flying wing jet and a power plant that feeds off an underwater volcano. In this issue, you’ll find stories on all these developments and more. May you innovate in interesting times. See the full report: https://spectrum.ieee.",
+          "score": 6,
           "priority": "Other developments",
           "interests": [
             "Power Systems"
           ],
-          "event_id": "a1f1faef5870",
+          "event_id": "2895f0abf92e",
+          "coverage": []
+        },
+        {
+          "title": "CIC Group brings NEXT Cooling and an oil and gas workforce to POWERGEN",
+          "url": "https://www.power-eng.com/events/cic-group-brings-next-cooling-and-an-oil-and-gas-workforce-to-powergen",
+          "source": "Power Engineering",
+          "category": "Power Systems",
+          "published": "2026-12-30T15:59:20+00:00",
+          "summary": "CIC Group can supply and erect air-cooled condensers and cooling towers from one source. Visit the team at Booth #2612 in Salt Lake City.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "0a60e62d3e6e",
+          "coverage": []
+        },
+        {
+          "title": "NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas",
+          "url": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-30T19:01:31+00:00",
+          "summary": "Wholesale power generator NRG Energy will build and operate a 1.2-GW natural gas power plant mostly dedicated to directly providing electricity for an artificial intelligence and cloud data center hyperscaler in east-central Texas. Houston-based NRG Energy reported Wednesday that the unnamed “leading” AI computing firm has signed a long-term power purchase agreement (PPA) which assures […] The post NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "594f81a89fad",
+          "coverage": []
+        },
+        {
+          "title": "An Extraordinary Year in POWER: The Stories We’re Most Proud of in 2026",
+          "url": "https://www.powermag.com/extraordinary-year-in-power-2026/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-30T18:28:42+00:00",
+          "summary": "From the engineering intricacies of individual power plants to the transformation of the world’s electricity systems, POWER’s editors revisit some of the journalism that defined our coverage in an extraordinary year for the power industry. One of the great privileges of covering the power industry is the opportunity to learn from the people who have […] The post An Extraordinary Year in POWER: The Stories We’re Most Proud of in 2026 appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "a05f587ccb4b",
+          "coverage": []
+        },
+        {
+          "title": "In 2027, Power Sector’s Constraint Shifts from Demand to Delivery",
+          "url": "https://www.powermag.com/in-2027-power-sectors-constraint-shifts-from-demand-to-delivery/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-30T15:05:30+00:00",
+          "summary": "Load growth is no longer in question. What remains uncertain is who will pay for it, who can build it, and whether the capacity will be there on the coldest morning of the year. For much of the past two years The post In 2027, Power Sector’s Constraint Shifts from Demand to Delivery appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "55a6bc8a6c34",
+          "coverage": []
+        },
+        {
+          "title": "AI Changing O&M for Operators of Generation Assets",
+          "url": "https://www.powermag.com/ai-changing-om-for-operators-of-generation-assets/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-30T14:11:43+00:00",
+          "summary": "The use of artificial intelligence (AI) is supporting new ways for power generators to identify problems and take a proactive approach to operations and maintenance (O&M). Technology upgrades in the power The post AI Changing O&M for Operators of Generation Assets appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "9a9c1443fe19",
           "coverage": []
         },
         {
@@ -430,11 +481,11 @@
           "coverage": []
         }
       ],
-      "narrative": "6 distinct power systems developments appeared in this time window. Highest-ranked topics: uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting; Need a second transformer supplier? Rymel brings new capacity to POWERGEN; DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Tracker: DOE Section 202(c) Emergency Power Orders; 11 Engineering Milestones to Expect in 2027; DERs Shaping Future of Critical Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 15,
+      "count": 14,
       "high": 0,
       "top": [
         {
@@ -589,23 +640,6 @@
           "coverage": []
         },
         {
-          "title": "1414 Degrees advances silicon anode material toward battery cell production",
-          "url": "https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-29T14:45:00+00:00",
-          "summary": "Australian energy storage company 1414 Degrees is working with the Rochester Institute of Technology to produce prototype lithium-ion cells using its silicon nanoparticle anode material, with testing planned for space and drone applications. The post 1414 Degrees advances silicon anode material toward battery cell production appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage",
-            "Research"
-          ],
-          "event_id": "64fbed5f6025",
-          "coverage": []
-        },
-        {
           "title": "Solar Yearbook 2026: Southeast Asia accelerates PV expansion",
           "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion",
           "source": "pv magazine",
@@ -622,6 +656,21 @@
           "coverage": []
         },
         {
+          "title": "Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage",
+          "url": "https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-30T16:50:00+00:00",
+          "summary": "Developer Zelestra will supply Swiss energy company Axpo with solar power and energy for peak demand from three hybrid projects in Spain. The post Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage appeared first on pv magazine Global .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "13868d72e5c8",
+          "coverage": []
+        },
+        {
           "title": "The PV Review, 2026: Solar PV lifts off to space propelled by satellite boom",
           "url": "https://www.pv-tech.org/pv-review-2026-solar-pv-space-satellite-boom/",
           "source": "PV Tech",
@@ -634,38 +683,6 @@
             "Renewable Energy"
           ],
           "event_id": "644b563b3082",
-          "coverage": []
-        },
-        {
-          "title": "The PV Review, 2026: Global inverter industry redrawn by policy upheaval and regional reshoring",
-          "url": "https://www.pv-tech.org/pv-review-2026-global-inverter-industry-policy-upheaval-regional-reshoring/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-29T14:00:00+00:00",
-          "summary": "This year inverters became an instrument of industrial policy and a matter of national security.",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Power Electronics"
-          ],
-          "event_id": "19276b48efd4",
-          "coverage": []
-        },
-        {
-          "title": "US residential solar market faces another year of consolidation",
-          "url": "https://www.pv-magazine.com/2026/12/29/us-residential-solar-market-faces-another-year-of-consolidation",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-29T14:00:00+00:00",
-          "summary": "Industry experts expect battery-led sales, service revenue, virtual power plants and artificial intelligence to reshape the US residential solar market in 2027, while weak demand, installer failures and financing constraints continue to weigh on the sector. The post US residential solar market faces another year of consolidation appeared first on pv magazine Global .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "02873b3e626a",
           "coverage": []
         },
         {
@@ -715,6 +732,21 @@
           "coverage": []
         },
         {
+          "title": "How US solar showed its resilience in 2026",
+          "url": "https://www.pv-tech.org/how-us-solar-showed-its-resilience-in-2026/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-30T15:00:00+00:00",
+          "summary": "After the policy turbulence of 2025, US solar showed its fundamental value in 2026 as an answer to the country’s affordability crisis, says Vote Solar executive director Sean Garren DeKrey.",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "ff174262f139",
+          "coverage": []
+        },
+        {
           "title": "The Energy Community Bonus Credit: Are we defining brownfields too narrowly?",
           "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/the-energy-community-bonus-credit-are-we-defining-brownfields-too-narrowly",
           "source": "Renewable Energy World",
@@ -728,11 +760,11 @@
           "coverage": []
         }
       ],
-      "narrative": "15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s commissioned grid-scale battery storage reaches 21 GWh; Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets; AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "14 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s commissioned grid-scale battery storage reaches 21 GWh; Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets; AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
-      "count": 2,
+      "count": 1,
       "high": 0,
       "top": [
         {
@@ -749,21 +781,6 @@
             "Renewable Energy"
           ],
           "event_id": "5d83e28679ae",
-          "coverage": []
-        },
-        {
-          "title": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
-          "url": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-29T19:00:00+00:00",
-          "summary": "Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing solutions with up to $200 savings at lows, like the heavy-duty 24-inch Two-Stage Cordless Snow Blower with 2x 6.0Ah batteries at $1,499 , and others from $299. From that brand we also spotted the 21-inch Cordless Touch Drive Mower with a 7.5Ah battery at its $599 2026 low , while the Greenworks 48V (24V x 2) 14-inch Cordless Chainsaw kit is down at $179 , and the handy Worx Aerocart Firewood Carrier Attachment is down at $33 – plus, plenty more ongoing sales waiting down below, including all our favorite collected EV deals. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories . more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "9fe585376dd9",
           "coverage": []
         }
       ],
@@ -783,24 +800,9 @@
           ],
           "event_id": "5d83e28679ae",
           "coverage": []
-        },
-        {
-          "title": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
-          "url": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-29T19:00:00+00:00",
-          "summary": "Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing solutions with up to $200 savings at lows, like the heavy-duty 24-inch Two-Stage Cordless Snow Blower with 2x 6.0Ah batteries at $1,499 , and others from $299. From that brand we also spotted the 21-inch Cordless Touch Drive Mower with a 7.5Ah battery at its $599 2026 low , while the Greenworks 48V (24V x 2) 14-inch Cordless Chainsaw kit is down at $179 , and the handy Worx Aerocart Firewood Carrier Attachment is down at $33 – plus, plenty more ongoing sales waiting down below, including all our favorite collected EV deals. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories . more…",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "9fe585376dd9",
-          "coverage": []
         }
       ],
-      "narrative": "2 distinct energy storage developments appeared in this time window. Highest-ranked topics: China is using 7,300 tons of molten salt to make room for wind and solar; EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: China is using 7,300 tons of molten salt to make room for wind and solar. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -844,7 +846,7 @@
     },
     {
       "name": "Electronics",
-      "count": 9,
+      "count": 11,
       "high": 0,
       "top": [
         {
@@ -863,33 +865,31 @@
           "coverage": []
         },
         {
-          "title": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee",
-          "url": "https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee",
-          "source": "EE Times",
+          "title": "2027 is a crunch year for AI data centers",
+          "url": "https://www.eenewseurope.com/en/2027-is-a-crunch-year-for-ai-data-centers/",
+          "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-29T20:37:53+00:00",
-          "summary": "Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions. Environmental factors, system layout, speed of switching, power levels, parasitics, and unpredicted surge sources all affect protection effectiveness. If you’re an engineer (hardware, systems, power electronics, reliability, telecom, industrial design etc.), here’s why this […] The post Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee appeared first on EE Times .",
-          "score": 8,
+          "published": "2026-12-30T13:37:34+00:00",
+          "summary": "2027 is a crunch year for AI data center development. Hundreds of billions of dollars of planned investments hang in the balance while developers face challenges with power and cooling. Opposition from local communities, coupled with long waits for grid connection and funding issues, is delaying project timelines. Alternative technologies to address the challenges, from […] The post 2027 is a crunch year for AI data centers appeared first on eeNews Europe .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
-            "Power Electronics"
+            "Power Systems"
           ],
-          "event_id": "7ea30be2feb7",
+          "event_id": "5e7a32729ed3",
           "coverage": []
         },
         {
-          "title": "Enabling Next-Generation Industrial Robotics",
-          "url": "https://www.eetimes.com/enabling-next-generation-industrial-robotics",
-          "source": "EE Times",
+          "title": "MCUs use layered defenses to protect software",
+          "url": "https://www.edn.com/mcus-use-layered-defenses-to-protect-software",
+          "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-29T20:15:18+00:00",
-          "summary": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced precision, safety, and performance. Additionally, the session addresses critical design challenges such as form factor, energy efficiency, […] The post Enabling Next-Generation Industrial Robotics appeared first on EE Times .",
-          "score": 8,
+          "published": "2026-12-30T17:51:06+00:00",
+          "summary": "Now entering mass production, Toshiba’s TXZ+ Series M4V Group of standard MCUs enables secure IoT and industrial system design. The post MCUs use layered defenses to protect software appeared first on EDN .",
+          "score": 6,
           "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "db09ac4a6eee",
+          "interests": [],
+          "event_id": "3fbe97fb7477",
           "coverage": []
         }
       ],
@@ -910,59 +910,31 @@
           "coverage": []
         },
         {
-          "title": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee",
-          "url": "https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-29T20:37:53+00:00",
-          "summary": "Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions. Environmental factors, system layout, speed of switching, power levels, parasitics, and unpredicted surge sources all affect protection effectiveness. If you’re an engineer (hardware, systems, power electronics, reliability, telecom, industrial design etc.), here’s why this […] The post Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Electronics"
-          ],
-          "event_id": "7ea30be2feb7",
-          "coverage": []
-        },
-        {
-          "title": "Enabling Next-Generation Industrial Robotics",
-          "url": "https://www.eetimes.com/enabling-next-generation-industrial-robotics",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-29T20:15:18+00:00",
-          "summary": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced precision, safety, and performance. Additionally, the session addresses critical design challenges such as form factor, energy efficiency, […] The post Enabling Next-Generation Industrial Robotics appeared first on EE Times .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "db09ac4a6eee",
-          "coverage": []
-        },
-        {
-          "title": "Munters lands record SEK 4.7bn data center cooling orders",
-          "url": "https://www.eenewseurope.com/en/munters-lands-record-sek-4-7bn-data-center-cooling-orders/",
+          "title": "2027 is a crunch year for AI data centers",
+          "url": "https://www.eenewseurope.com/en/2027-is-a-crunch-year-for-ai-data-centers/",
           "source": "eeNews Europe",
           "category": "Electronics",
-          "published": "2026-12-29T13:51:59+00:00",
-          "summary": "Swedish climate control technology company Munters has secured record orders worth approximately SEK 4.7 billion for data center cooling equipment. The orders come from a US colocation data center operator, with deliveries scheduled between the first quarter of 2028 and the second quarter of 2029. For eeNews Europe readers, the deal highlights growing business opportunities […] The post Munters lands record SEK 4.7bn data center cooling orders appeared first on eeNews Europe .",
-          "score": 8,
+          "published": "2026-12-30T13:37:34+00:00",
+          "summary": "2027 is a crunch year for AI data center development. Hundreds of billions of dollars of planned investments hang in the balance while developers face challenges with power and cooling. Opposition from local communities, coupled with long waits for grid connection and funding issues, is delaying project timelines. Alternative technologies to address the challenges, from […] The post 2027 is a crunch year for AI data centers appeared first on eeNews Europe .",
+          "score": 7,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "4d9acd2290b6",
+          "interests": [
+            "Power Systems"
+          ],
+          "event_id": "5e7a32729ed3",
           "coverage": []
         },
         {
-          "title": "Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate?",
-          "url": "https://www.eetimes.com/post-quantum-deadlines-are-moving-up-how-fast-can-systems-migrate",
-          "source": "EE Times",
+          "title": "MCUs use layered defenses to protect software",
+          "url": "https://www.edn.com/mcus-use-layered-defenses-to-protect-software",
+          "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-29T16:00:00+00:00",
-          "summary": "A Wells Fargo test showed how a certificate change can expose dependencies engineers hadn’t counted on. The post Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate? appeared first on EE Times .",
-          "score": 7,
+          "published": "2026-12-30T17:51:06+00:00",
+          "summary": "Now entering mass production, Toshiba’s TXZ+ Series M4V Group of standard MCUs enables secure IoT and industrial system design. The post MCUs use layered defenses to protect software appeared first on EDN .",
+          "score": 6,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "bf8571375639",
+          "event_id": "3fbe97fb7477",
           "coverage": []
         },
         {
@@ -982,18 +954,16 @@
           "coverage": []
         },
         {
-          "title": "Amper wins €4.8 million battery storage contract in Germany",
-          "url": "https://www.eenewseurope.com/en/amper-wins-e4-8-million-battery-storage-contract-in-germany/",
-          "source": "eeNews Europe",
+          "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
+          "url": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-29T14:34:12+00:00",
-          "summary": "Spanish technology group Amper is expanding its presence in the German energy storage market with a €4.8 million contract awarded to its German subsidiary, Freqcon. The agreement with MVA Ingolstadt covers the supply, installation and commissioning of an 11 MW battery energy storage system (BESS) with a capacity of approximately 13 MWh at a waste-to-energy […] The post Amper wins €4.8 million battery storage contract in Germany appeared first on eeNews Europe .",
-          "score": 6,
+          "published": "2026-12-30T18:00:00+00:00",
+          "summary": "FDX Fusion could find its first North American markets outside physical AI, while raising new questions about European value capture. The post Can GlobalFoundries Take European-Developed FDX to North America? appeared first on EE Times .",
+          "score": 5,
           "priority": "Other developments",
-          "interests": [
-            "Energy Storage"
-          ],
-          "event_id": "8f0d888d21b3",
+          "interests": [],
+          "event_id": "ef7801c4e7e6",
           "coverage": []
         },
         {
@@ -1012,6 +982,58 @@
           "coverage": []
         },
         {
+          "title": "SK hynix ramps up 32-GB HBM4E production",
+          "url": "https://www.edn.com/sk-hynix-ramps-up-32-gb-hbm4e-production",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-30T17:52:27+00:00",
+          "summary": "SK hynix has begun early mass production of a 32-GB 8-high HBM4E stack for AI accelerators and data center GPUs. The post SK hynix ramps up 32-GB HBM4E production appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "d250d8ad4ab6",
+          "coverage": []
+        },
+        {
+          "title": "Memory module makes LPDDR RAM pluggable",
+          "url": "https://www.edn.com/memory-module-makes-lpddr-ram-pluggable",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-30T17:50:25+00:00",
+          "summary": "Longsys’ LPDIMM is a pluggable LPDDR5/5X memory module in a SODIMM-like form factor for laptops, mini PCs, and edge AI inference devices. The post Memory module makes LPDDR RAM pluggable appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "2352e5a6780f",
+          "coverage": []
+        },
+        {
+          "title": "Supermicro packs 20 PB of storage into 4U",
+          "url": "https://www.edn.com/supermicro-packs-20-pb-of-storage-into-4u",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-30T17:49:27+00:00",
+          "summary": "Supermicro’s all-flash storage server supports up to 160 U.2 NVMe SSDs and 20 PB of raw storage capacity in a compact 4U form factor. The post Supermicro packs 20 PB of storage into 4U appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "7a365c638e62",
+          "coverage": []
+        },
+        {
+          "title": "AI agent automates ZSP DSP code optimization",
+          "url": "https://www.edn.com/ai-agent-automates-zsp-dsp-code-optimization",
+          "source": "EDN",
+          "category": "Electronics",
+          "published": "2026-12-30T17:48:31+00:00",
+          "summary": "ZSPAgent, an AI agent from VeriSilicon, automatically generates optimized code for the company’s fifth-generation ZSP DSP IP. The post AI agent automates ZSP DSP code optimization appeared first on EDN .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "3aaa1a09deee",
+          "coverage": []
+        },
+        {
           "title": "Eight Electrodes and 50 Metrics: Inside Wyze’s New Smart Scale",
           "url": "https://www.eenewseurope.com/en/wyze-smart-scale-eight-electrodes/",
           "source": "eeNews Europe",
@@ -1025,7 +1047,7 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: Barcelona Researchers Press for Sovereign RISC-V Supercomputers; Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee; Enabling Next-Generation Industrial Robotics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Barcelona Researchers Press for Sovereign RISC-V Supercomputers; 2027 is a crunch year for AI data centers; MCUs use layered defenses to protect software. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1077,7 +1099,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:26.115130+00:00",
+      "last_success": "2026-12-30T21:00:52.965723+00:00",
       "error": ""
     },
     {
@@ -1086,7 +1108,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:36.916214+00:00",
+      "last_success": "2026-12-30T21:01:06.056000+00:00",
       "error": ""
     },
     {
@@ -1095,7 +1117,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:22.563564+00:00",
+      "last_success": "2026-12-30T21:00:48.633200+00:00",
       "error": ""
     },
     {
@@ -1104,7 +1126,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:23.169459+00:00",
+      "last_success": "2026-12-30T21:00:49.525993+00:00",
       "error": ""
     },
     {
@@ -1113,7 +1135,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:22.960110+00:00",
+      "last_success": "2026-12-30T21:00:49.206110+00:00",
       "error": ""
     },
     {
@@ -1122,7 +1144,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:22.359529+00:00",
+      "last_success": "2026-12-30T21:00:48.214465+00:00",
       "error": ""
     },
     {
@@ -1131,7 +1153,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:22.223854+00:00",
+      "last_success": "2026-12-30T21:00:47.864337+00:00",
       "error": ""
     },
     {
@@ -1140,7 +1162,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:25.938789+00:00",
+      "last_success": "2026-12-30T21:00:52.726747+00:00",
       "error": ""
     },
     {
@@ -1149,7 +1171,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:21.147077+00:00",
+      "last_success": "2026-12-30T21:00:46.180787+00:00",
       "error": ""
     },
     {
@@ -1158,7 +1180,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:25.651565+00:00",
+      "last_success": "2026-12-30T21:00:52.479892+00:00",
       "error": ""
     },
     {
@@ -1167,7 +1189,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:25.282238+00:00",
+      "last_success": "2026-12-30T21:00:52.010265+00:00",
       "error": ""
     },
     {
@@ -1176,7 +1198,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:26.787771+00:00",
+      "last_success": "2026-12-30T21:00:54.411511+00:00",
       "error": ""
     },
     {
@@ -1185,7 +1207,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:26.714744+00:00",
+      "last_success": "2026-12-30T21:00:54.284348+00:00",
       "error": ""
     },
     {
@@ -1194,7 +1216,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:22.807735+00:00",
+      "last_success": "2026-12-30T21:00:48.919040+00:00",
       "error": ""
     },
     {
@@ -1203,7 +1225,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:30.349114+00:00",
+      "last_success": "2026-12-30T21:00:58.961624+00:00",
       "error": ""
     },
     {
@@ -1212,7 +1234,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:21.286890+00:00",
+      "last_success": "2026-12-30T21:00:46.476780+00:00",
       "error": ""
     },
     {
@@ -1221,7 +1243,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:27.050209+00:00",
+      "last_success": "2026-12-30T21:00:55.561393+00:00",
       "error": ""
     },
     {
@@ -1230,7 +1252,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:25.938773+00:00",
+      "last_success": "2026-12-30T21:00:52.726726+00:00",
       "error": ""
     },
     {
@@ -1239,7 +1261,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:24.697885+00:00",
+      "last_success": "2026-12-30T21:00:51.441214+00:00",
       "error": ""
     },
     {
@@ -1248,7 +1270,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:21.699873+00:00",
+      "last_success": "2026-12-30T21:00:46.941081+00:00",
       "error": ""
     },
     {
@@ -1257,7 +1279,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:33.610601+00:00",
+      "last_success": "2026-12-30T21:01:02.527025+00:00",
       "error": ""
     },
     {
@@ -1266,7 +1288,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:24.198522+00:00",
+      "last_success": "2026-12-30T21:00:50.890132+00:00",
       "error": ""
     },
     {
@@ -1275,7 +1297,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:22.014710+00:00",
+      "last_success": "2026-12-30T21:00:47.430202+00:00",
       "error": ""
     },
     {
@@ -1284,7 +1306,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:26.460648+00:00",
+      "last_success": "2026-12-30T21:00:53.975653+00:00",
       "error": ""
     },
     {
@@ -1293,7 +1315,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:21.204255+00:00",
+      "last_success": "2026-12-30T21:00:46.280830+00:00",
       "error": ""
     },
     {
@@ -1302,7 +1324,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:21.870663+00:00",
+      "last_success": "2026-12-30T21:00:47.199526+00:00",
       "error": ""
     },
     {
@@ -1311,7 +1333,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:24.471264+00:00",
+      "last_success": "2026-12-30T21:00:51.219499+00:00",
       "error": ""
     },
     {
@@ -1320,7 +1342,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:26.392427+00:00",
+      "last_success": "2026-12-30T21:00:53.805888+00:00",
       "error": ""
     },
     {
@@ -1329,7 +1351,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:25.937816+00:00",
+      "last_success": "2026-12-30T21:00:52.725812+00:00",
       "error": ""
     },
     {
@@ -1338,7 +1360,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:21.534159+00:00",
+      "last_success": "2026-12-30T21:00:46.813508+00:00",
       "error": ""
     },
     {
@@ -1347,7 +1369,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T13:37:24.990514+00:00",
+      "last_success": "2026-12-30T21:00:51.745084+00:00",
       "error": ""
     },
     {
@@ -1355,7 +1377,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 30,
+      "failures": 31,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1364,7 +1386,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 30,
+      "failures": 31,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1405,7 +1427,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Lebanon and Middle East (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-30",
     "stories": [

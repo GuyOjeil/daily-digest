@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-30T13:37:20.835360+00:00  
+**Generated:** 2026-12-30T21:00:45.686830+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 37 · **High-signal candidates:** 0 · **Sources reporting:** 12
+**Distinct events:** 42 · **High-signal candidates:** 0 · **Sources reporting:** 12
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Lebanon and Middle East (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -15,6 +15,12 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 **Lebanon and Middle East · Worth watching · Score 13 · pv magazine**
 
 MENA's solar market advanced in 2026 as Saudi Arabia and the UAE expanded gigawatt-scale projects, Egypt pioneered bankable solar-plus-storage financing, and North African countries accelerated utility-scale development. Battery storage emerged as the defining trend, with major procurement programs 
+
+### [POWER Tracker: DOE Section 202(c) Emergency Power Orders](https://www.powermag.com/doe-section-202c-emergency-orders-tracker/)
+
+**Power Systems · Worth watching · Score 12 · POWER Magazine**
+
+Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of [
 
 ### [India’s commissioned grid-scale battery storage reaches 21 GWh](https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh)
 
@@ -52,23 +58,17 @@ Researchers in Italy have assessed the economic and environmental performance of
 
 Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken after the hotplate was switched off. The post Solar cooking beyon
 
-### [1414 Degrees advances silicon anode material toward battery cell production](https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production)
+### [11 Engineering Milestones to Expect in 2027](https://spectrum.ieee.org/engineering-milestones-in-2027)
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
+**Power Systems · Other developments · Score 9 · IEEE Spectrum Energy**
 
-Australian energy storage company 1414 Degrees is working with the Rochester Institute of Technology to produce prototype lithium-ion cells using its silicon nanoparticle anode material, with testing planned for space and drone applications. The post 1414 Degrees advances silicon anode material towa
+Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion
 
 ### [Solar Yearbook 2026: Southeast Asia accelerates PV expansion](https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
 
 Southeast Asia's solar market gained momentum in 2026 as Indonesia launched a 100 GW initiative, the Philippines commissioned the first phase of a massive solar-storage project, and Malaysia expanded its renewable energy auction pipeline. Vietnam and Thailand advanced rooftop solar policies, Singapo
-
-### [Demand cools in the Middle East](https://www.pv-magazine.com/2026/12/30/demand-cools-in-the-middle-east)
-
-**Lebanon and Middle East · Other developments · Score 9 · pv magazine**
-
-The Middle East solar market retains room for medium- to long-term growth, driven by the energy transition and the development of utility-scale power plants. InfoLink analyst Jenny Lin takes a closer look at the region’s two leading markets. The post Demand cools in the Middle East appeared first on
 
 ## Lebanon and Middle East — 3 distinct findings, 0 high-signal
 
@@ -92,31 +92,31 @@ The Middle East solar market retains room for medium- to long-term growth, drive
 
 Oman-based polysilicon producer United Solar is marketing documented origin to manufacturers serving the United States, where new import rules have changed how buyers weigh sourcing. The post United Solar says audit traces Oman polysilicon back to quartz mines appeared first on pv magazine Global .
 
-## Power Systems — 6 distinct findings, 0 high-signal
+## Power Systems — 11 distinct findings, 0 high-signal
 
-6 distinct power systems developments appeared in this time window. Highest-ranked topics: uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting; Need a second transformer supplier? Rymel brings new capacity to POWERGEN; DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Tracker: DOE Section 202(c) Emergency Power Orders; 11 Engineering Milestones to Expect in 2027; DERs Shaping Future of Critical Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting](https://arxiv.org/abs/2612.47137v1)
+### [POWER Tracker: DOE Section 202(c) Emergency Power Orders](https://www.powermag.com/doe-section-202c-emergency-orders-tracker/)
 
-**Power Systems · Other developments · Score 8 · arXiv Search: Power Systems**
+**Power Systems · Worth watching · Score 12 · POWER Magazine**
 
-Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, a
+Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of [
 
-### [Need a second transformer supplier? Rymel brings new capacity to POWERGEN](https://www.power-eng.com/events/need-a-second-transformer-supplier-rymel-brings-new-capacity-to-powergen)
+### [11 Engineering Milestones to Expect in 2027](https://spectrum.ieee.org/engineering-milestones-in-2027)
 
-**Power Systems · Other developments · Score 8 · Power Engineering**
+**Power Systems · Other developments · Score 9 · IEEE Spectrum Energy**
 
-Rymel designs transformers around the application, not the catalog, for faster energization. Visit the team at Booth #2413 in Salt Lake City.
+Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion
 
-### [DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say](https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/)
+### [DERs Shaping Future of Critical Grid Infrastructure](https://www.powermag.com/ders-shaping-future-of-critical-grid-infrastructure/)
 
-**Power Systems · Other developments · Score 7 · POWER Magazine**
+**Power Systems · Other developments · Score 8 · POWER Magazine**
 
-Legal and energy finance experts examine how the DOE’s proposed bulk-power system security rules could affect equipment procurement, project financing, and supplier due diligence in an industry already contending with an expanding array of federal trade and supply-chain restrictions. The U.S. Depart
+Distributed energy resources (DERs) are more than just a backup plan in today’s energy landscape, as solar, energy storage, and more become essential for a reliable and resilient power grid. The The post DERs Shaping Future of Critical Grid Infrastructure appeared first on POWER Magazine .
 
-## Renewable Energy — 15 distinct findings, 0 high-signal
+## Renewable Energy — 14 distinct findings, 0 high-signal
 
-15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s commissioned grid-scale battery storage reaches 21 GWh; Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets; AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+14 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s commissioned grid-scale battery storage reaches 21 GWh; Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets; AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [India’s commissioned grid-scale battery storage reaches 21 GWh](https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh)
 
@@ -136,21 +136,15 @@ Sub-Saharan Africa's solar market accelerated in 2026, driven by Zambia's rapid 
 
 AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh. The post AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic
 
-## Energy Storage — 2 distinct findings, 0 high-signal
+## Energy Storage — 1 distinct findings, 0 high-signal
 
-2 distinct energy storage developments appeared in this time window. Highest-ranked topics: China is using 7,300 tons of molten salt to make room for wind and solar; EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct energy storage developments appeared in this time window. Highest-ranked topics: China is using 7,300 tons of molten salt to make room for wind and solar. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [China is using 7,300 tons of molten salt to make room for wind and solar](https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar)
 
 **Energy Storage · Other developments · Score 6 · Electrek**
 
 A coal-fired power plant in China can now go for more than six hours without sending a single kilowatt-hour of electricity to the grid, freeing up space for wind and solar – all while continuing to heat people’s homes. more…
-
-### [EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more](https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower)
-
-**Energy Storage · Other developments · Score 6 · Electrek**
-
-Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing solutions with up to $200 savings at lows, like the heavy-duty 24-inch Two-Stage Cordless Snow Blower with 2x 6.0Ah batteries at $1,499 , and others from $299. From that brand we al
 
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
@@ -162,9 +156,9 @@ Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting
 
 QSPICE simulations show TRIACs triggering with either gate polarity and a DIAC-RC dimmer setting load power. The post Power Electronics Course with QSPICE (Episode 23): TRIACs appeared first on Power Electronics News .
 
-## Electronics — 9 distinct findings, 0 high-signal
+## Electronics — 11 distinct findings, 0 high-signal
 
-9 distinct electronics developments appeared in this time window. Highest-ranked topics: Barcelona Researchers Press for Sovereign RISC-V Supercomputers; Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee; Enabling Next-Generation Industrial Robotics. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct electronics developments appeared in this time window. Highest-ranked topics: Barcelona Researchers Press for Sovereign RISC-V Supercomputers; 2027 is a crunch year for AI data centers; MCUs use layered defenses to protect software. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Barcelona Researchers Press for Sovereign RISC-V Supercomputers](https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers)
 
@@ -172,17 +166,17 @@ QSPICE simulations show TRIACs triggering with either gate polarity and a DIAC-R
 
 BSC researchers push for sovereign European RISC-V supercomputers, unveiling the Sargantana 4.0 processor and a silicon development pipeline. The post Barcelona Researchers Press for Sovereign RISC-V Supercomputers appeared first on EE Times .
 
-### [Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee](https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee)
+### [2027 is a crunch year for AI data centers](https://www.eenewseurope.com/en/2027-is-a-crunch-year-for-ai-data-centers/)
 
-**Electronics · Other developments · Score 8 · EE Times**
+**Electronics · Other developments · Score 7 · eeNews Europe**
 
-Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions. Environmental factors, system layout, speed of switching, power levels, parasitics, and unpredicted surge sources all affect protection effectiveness
+2027 is a crunch year for AI data center development. Hundreds of billions of dollars of planned investments hang in the balance while developers face challenges with power and cooling. Opposition from local communities, coupled with long waits for grid connection and funding issues, is delaying pro
 
-### [Enabling Next-Generation Industrial Robotics](https://www.eetimes.com/enabling-next-generation-industrial-robotics)
+### [MCUs use layered defenses to protect software](https://www.edn.com/mcus-use-layered-defenses-to-protect-software)
 
-**Electronics · Other developments · Score 8 · EE Times**
+**Electronics · Other developments · Score 6 · EDN**
 
-This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced
+Now entering mass production, Toshiba’s TXZ+ Series M4V Group of standard MCUs enables secure IoT and industrial system design. The post MCUs use layered defenses to protect software appeared first on EDN .
 
 ## Semiconductors — 1 distinct findings, 0 high-signal
 
