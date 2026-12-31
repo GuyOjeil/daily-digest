@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-31T00:50:11.349650+00:00  
+**Generated:** 2026-12-31T09:55:31.555848+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 42 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 45 · **High-signal candidates:** 0 · **Sources reporting:** 14
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Lebanon and Middle East (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -15,6 +15,12 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 **Lebanon and Middle East · Worth watching · Score 13 · pv magazine**
 
 MENA's solar market advanced in 2026 as Saudi Arabia and the UAE expanded gigawatt-scale projects, Egypt pioneered bankable solar-plus-storage financing, and North African countries accelerated utility-scale development. Battery storage emerged as the defining trend, with major procurement programs 
+
+### [India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout](https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/)
+
+**Renewable Energy · Worth watching · Score 12 · CleanTechnica**
+
+AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India’s largest pure-play renewable power producer, reached 20.76 GW of   ... [continu
 
 ### [POWER Tracker: DOE Section 202(c) Emergency Power Orders](https://www.powermag.com/doe-section-202c-emergency-orders-tracker/)
 
@@ -28,17 +34,35 @@ Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orde
 
 India commissioned 20.2 GWh of battery energy storage system (BESS) capacity in 2026, including 17.7 GWh from merchant-led projects, taking cumulative commissioned capacity to 21 GWh, according to the India Energy Storage Alliance (IESA). The post India’s commissioned grid-scale battery storage reac
 
+### [Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map](https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map)
+
+**Renewable Energy · Worth watching · Score 11 · pv magazine**
+
+Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate. The post Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map appeared first on pv magazine Global .
+
 ### [Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets](https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
 Sub-Saharan Africa's solar market accelerated in 2026, driven by Zambia's rapid utility-scale expansion, South Africa's private power market and growing off-grid installations across Nigeria, Angola and other emerging markets. Battery storage, mini-grids and industrial electricity demand became cent
 
-### [AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic](https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic)
+### [Qatari researchers slash solar yield prediction errors in desert climates](https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh. The post AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic
+Researchers at Hamad Bin Khalifa University have developed a PV simulation methodology that accounts for seasonal soiling losses and module degradation. Tested against operational data from a system in Doha, the approach reduced annual energy yield overestimation from 7.6%–14.6% to 1.8%–5.1%. The po
+
+### [Solar Yearbook 2026: Spain’s solar market hits a turning point](https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery storage emerged as a priority, supported by €818 million in funding and a new capacity market framework, al
+
+### [Lower-cost home solar and batteries could cut US bills by $6.5 billion a year](https://www.pv-magazine.com/2026/12/31/lower-cost-home-solar-and-batteries-could-cut-us-bills-by-6-5-billion-a-year)
+
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
+
+A study commissioned by Permit Power estimates that reducing residential solar costs to $1/W could drive 42 GW of additional rooftop solar and 21 GW of home battery installations across seven US states by 2040, lowering electricity costs for all ratepayers. The post Lower-cost home solar and batteri
 
 ### [Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency](https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-perovskite-silicon-tandems-hit-35-5-efficiency)
 
@@ -46,51 +70,15 @@ AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 milli
 
 Cell makers pushed perovskite-silicon tandems past 35% efficiency this year, while the gap between record cells and commercial modules stayed wide. The post Energy Shifts 2026: Perovskite-silicon tandems hit 35.5% efficiency appeared first on pv magazine Global .
 
-### [Solar carports could boost EV charging profitability through energy communities](https://www.pv-magazine.com/2026/12/30/solar-carports-could-boost-ev-charging-profitability-through-energy-communities)
+## Lebanon and Middle East — 1 distinct findings, 0 high-signal
 
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Researchers in Italy have assessed the economic and environmental performance of solar-powered electric vehicle charging hubs operating within a renewable energy community. Simulations involving 11 parking facilities in Milan suggest that combining photovoltaic carports with energy sharing could inc
-
-### [Solar cooking beyond daylight with batteries, thermal storage](https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage)
-
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken after the hotplate was switched off. The post Solar cooking beyon
-
-### [Update: The Latest on China’s 4,000-Meter Flying Generators](https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators/)
-
-**Renewable Energy · Other developments · Score 9 · CleanTechnica**
-
-Cleantechnica has been covering the development of China’s flying turbines because it seems to have the most potential in airborne power generations. Unlike kites and sails these wind power experiments are pushing renewable energy into an entirely new operating environment. Instead of building incre
-
-### [11 Engineering Milestones to Expect in 2027](https://spectrum.ieee.org/engineering-milestones-in-2027)
-
-**Power Systems · Other developments · Score 9 · IEEE Spectrum Energy**
-
-Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion
-
-## Lebanon and Middle East — 3 distinct findings, 0 high-signal
-
-3 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage; Demand cools in the Middle East; United Solar says audit traces Oman polysilicon back to quartz mines. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage](https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage)
 
 **Lebanon and Middle East · Worth watching · Score 13 · pv magazine**
 
 MENA's solar market advanced in 2026 as Saudi Arabia and the UAE expanded gigawatt-scale projects, Egypt pioneered bankable solar-plus-storage financing, and North African countries accelerated utility-scale development. Battery storage emerged as the defining trend, with major procurement programs 
-
-### [Demand cools in the Middle East](https://www.pv-magazine.com/2026/12/30/demand-cools-in-the-middle-east)
-
-**Lebanon and Middle East · Other developments · Score 9 · pv magazine**
-
-The Middle East solar market retains room for medium- to long-term growth, driven by the energy transition and the development of utility-scale power plants. InfoLink analyst Jenny Lin takes a closer look at the region’s two leading markets. The post Demand cools in the Middle East appeared first on
-
-### [United Solar says audit traces Oman polysilicon back to quartz mines](https://www.pv-magazine.com/2026/12/30/united-solar-says-audit-traces-oman-polysilicon-back-to-quartz-mines)
-
-**Lebanon and Middle East · Other developments · Score 8 · pv magazine**
-
-Oman-based polysilicon producer United Solar is marketing documented origin to manufacturers serving the United States, where new import rules have changed how buyers weigh sourcing. The post United Solar says audit traces Oman polysilicon back to quartz mines appeared first on pv magazine Global .
 
 ## Power Systems — 10 distinct findings, 0 high-signal
 
@@ -114,9 +102,15 @@ Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for 
 
 Distributed energy resources (DERs) are more than just a backup plan in today’s energy landscape, as solar, energy storage, and more become essential for a reliable and resilient power grid. The The post DERs Shaping Future of Critical Grid Infrastructure appeared first on POWER Magazine .
 
-## Renewable Energy — 15 distinct findings, 0 high-signal
+## Renewable Energy — 17 distinct findings, 0 high-signal
 
-15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s commissioned grid-scale battery storage reaches 21 GWh; Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets; AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+17 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout; India’s commissioned grid-scale battery storage reaches 21 GWh; Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout](https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/)
+
+**Renewable Energy · Worth watching · Score 12 · CleanTechnica**
+
+AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India’s largest pure-play renewable power producer, reached 20.76 GW of   ... [continu
 
 ### [India’s commissioned grid-scale battery storage reaches 21 GWh](https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh)
 
@@ -124,17 +118,11 @@ Distributed energy resources (DERs) are more than just a backup plan in today’
 
 India commissioned 20.2 GWh of battery energy storage system (BESS) capacity in 2026, including 17.7 GWh from merchant-led projects, taking cumulative commissioned capacity to 21 GWh, according to the India Energy Storage Alliance (IESA). The post India’s commissioned grid-scale battery storage reac
 
-### [Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets](https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom)
+### [Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map](https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map)
 
 **Renewable Energy · Worth watching · Score 11 · pv magazine**
 
-Sub-Saharan Africa's solar market accelerated in 2026, driven by Zambia's rapid utility-scale expansion, South Africa's private power market and growing off-grid installations across Nigeria, Angola and other emerging markets. Battery storage, mini-grids and industrial electricity demand became cent
-
-### [AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic](https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic)
-
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
-
-AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh. The post AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic
+Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate. The post Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map appeared first on pv magazine Global .
 
 ## Energy Storage — 1 distinct findings, 0 high-signal
 
@@ -146,6 +134,16 @@ AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 milli
 
 China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. more…
 
+## Control and Automation — 1 distinct findings, 0 high-signal
+
+1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control](https://arxiv.org/abs/2612.48647v1)
+
+**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
+
+Background A controller may reach every requested pose while the planner fails to finish the task. Even when the task succeeds, the cost of correcting an inaccurate motion can change which plan is prefer- able. Objectives We ask when receding-horizon logical planning coupled to model predictive cont
+
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
 1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Power Electronics Course with QSPICE (Episode 23): TRIACs. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
@@ -156,9 +154,15 @@ China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore 
 
 QSPICE simulations show TRIACs triggering with either gate polarity and a DIAC-RC dimmer setting load power. The post Power Electronics Course with QSPICE (Episode 23): TRIACs appeared first on Power Electronics News .
 
-## Electronics — 11 distinct findings, 0 high-signal
+## Electronics — 12 distinct findings, 0 high-signal
 
-11 distinct electronics developments appeared in this time window. Highest-ranked topics: Barcelona Researchers Press for Sovereign RISC-V Supercomputers; 2027 is a crunch year for AI data centers; MCUs use layered defenses to protect software. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+12 distinct electronics developments appeared in this time window. Highest-ranked topics: Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth; Barcelona Researchers Press for Sovereign RISC-V Supercomputers; 2027 is a crunch year for AI data centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth](https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth)
+
+**Electronics · Other developments · Score 9 · EE Times**
+
+Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth. The post Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth appeared first on EE Times .
 
 ### [Barcelona Researchers Press for Sovereign RISC-V Supercomputers](https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers)
 
@@ -172,21 +176,25 @@ BSC researchers push for sovereign European RISC-V supercomputers, unveiling the
 
 2027 is a crunch year for AI data center development. Hundreds of billions of dollars of planned investments hang in the balance while developers face challenges with power and cooling. Opposition from local communities, coupled with long waits for grid connection and funding issues, is delaying pro
 
-### [MCUs use layered defenses to protect software](https://www.edn.com/mcus-use-layered-defenses-to-protect-software)
-
-**Electronics · Other developments · Score 6 · EDN**
-
-Now entering mass production, Toshiba’s TXZ+ Series M4V Group of standard MCUs enables secure IoT and industrial system design. The post MCUs use layered defenses to protect software appeared first on EDN .
-
 ## Semiconductors — 1 distinct findings, 0 high-signal
 
-1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: What This Year’s Special Reports Say About Where Chips Are Headed. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Two Weeks In Review. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [What This Year’s Special Reports Say About Where Chips Are Headed](https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed)
+### [Chip Industry Two Weeks In Review](https://semiengineering.com/chip-industry-two-weeks-in-review)
 
-**Semiconductors · Other developments · Score 8 · Semiconductor Engineering**
+**Semiconductors · Other developments · Score 9 · Semiconductor Engineering**
 
-Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027. The post What This Year’s Special Reports Say About Where Chips Are Headed appeared first on Semiconductor Engineering .
+Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering .
+
+## Research — 1 distinct findings, 0 high-signal
+
+1 distinct research developments appeared in this time window. Highest-ranked topics: An Eco-Driving Approach for Connected and Automated Vehicles at Signalized Intersections Under Queue Uncertainty. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [An Eco-Driving Approach for Connected and Automated Vehicles at Signalized Intersections Under Queue Uncertainty](https://arxiv.org/abs/2612.48419v1)
+
+**Research · Other developments · Score 3 · arXiv Search: Control**
+
+Residual vehicle queues at signalized intersections introduce uncertain discharge delays, limiting the effectiveness of eco-driving strategies relying solely on signal phase and timing (SPaT) information. To address this challenge, this paper proposes an eco-driving approach, termed Eco-SQD, which i
 
 ---
 

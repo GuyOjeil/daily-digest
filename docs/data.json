@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-31T00:50:11.349650+00:00",
+  "generated": "2026-12-31T09:55:31.555848+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-30T00:50:11.349650+00:00",
+  "window_start": "2026-12-30T09:55:31.555848+00:00",
   "stats": {
-    "events": 42,
+    "events": 45,
     "high": 0,
-    "sources_reporting": 13,
-    "categories": 7,
-    "records_inserted": 6,
+    "sources_reporting": 14,
+    "categories": 9,
+    "records_inserted": 19,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -28,6 +28,23 @@
         "Energy Storage"
       ],
       "event_id": "a6d5dee59e19",
+      "coverage": []
+    },
+    {
+      "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+      "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+      "source": "CleanTechnica",
+      "category": "Renewable Energy",
+      "published": "2026-12-31T02:55:40+00:00",
+      "summary": "AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India’s largest pure-play renewable power producer, reached 20.76 GW of   ... [continued] The post India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout appeared first on CleanTechnica .",
+      "score": 12,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "c4421e8d1606",
       "coverage": []
     },
     {
@@ -61,6 +78,23 @@
       "coverage": []
     },
     {
+      "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+      "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-31T09:00:00+00:00",
+      "summary": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate. The post Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map appeared first on pv magazine Global .",
+      "score": 11,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "c98059ded4b2",
+      "coverage": []
+    },
+    {
       "title": "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
       "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom",
       "source": "pv magazine",
@@ -78,19 +112,52 @@
       "coverage": []
     },
     {
-      "title": "AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic",
-      "url": "https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic",
+      "title": "Qatari researchers slash solar yield prediction errors in desert climates",
+      "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates",
       "source": "pv magazine",
       "category": "Renewable Energy",
-      "published": "2026-12-30T06:00:00+00:00",
-      "summary": "AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh. The post AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic appeared first on pv magazine Global .",
-      "score": 11,
+      "published": "2026-12-31T09:45:00+00:00",
+      "summary": "Researchers at Hamad Bin Khalifa University have developed a PV simulation methodology that accounts for seasonal soiling losses and module degradation. Tested against operational data from a system in Doha, the approach reduced annual energy yield overestimation from 7.6%–14.6% to 1.8%–5.1%. The post Qatari researchers slash solar yield prediction errors in desert climates appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Renewable Energy",
+        "Research"
+      ],
+      "event_id": "15c2c344b814",
+      "coverage": []
+    },
+    {
+      "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+      "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-31T08:00:00+00:00",
+      "summary": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery storage emerged as a priority, supported by €818 million in funding and a new capacity market framework, although financing and grid constraints remained major obstacles. The post Solar Yearbook 2026: Spain’s solar market hits a turning point appeared first on pv magazine Global .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "1da0614be015",
+      "coverage": []
+    },
+    {
+      "title": "Lower-cost home solar and batteries could cut US bills by $6.5 billion a year",
+      "url": "https://www.pv-magazine.com/2026/12/31/lower-cost-home-solar-and-batteries-could-cut-us-bills-by-6-5-billion-a-year",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2026-12-31T06:45:00+00:00",
+      "summary": "A study commissioned by Permit Power estimates that reducing residential solar costs to $1/W could drive 42 GW of additional rooftop solar and 21 GW of home battery installations across seven US states by 2040, lowering electricity costs for all ratepayers. The post Lower-cost home solar and batteries could cut US bills by $6.5 billion a year appeared first on pv magazine Global .",
+      "score": 10,
       "priority": "Worth watching",
       "interests": [
         "Renewable Energy",
         "Energy Storage"
       ],
-      "event_id": "d4a0e8532586",
+      "event_id": "a2c7090e8040",
       "coverage": []
     },
     {
@@ -107,75 +174,12 @@
       ],
       "event_id": "f856c029a2e9",
       "coverage": []
-    },
-    {
-      "title": "Solar carports could boost EV charging profitability through energy communities",
-      "url": "https://www.pv-magazine.com/2026/12/30/solar-carports-could-boost-ev-charging-profitability-through-energy-communities",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-30T12:45:00+00:00",
-      "summary": "Researchers in Italy have assessed the economic and environmental performance of solar-powered electric vehicle charging hubs operating within a renewable energy community. Simulations involving 11 parking facilities in Milan suggest that combining photovoltaic carports with energy sharing could increase project revenues, although higher upfront costs and questions over the calculation of emissions savings remain. The post Solar carports could boost EV charging profitability through energy communities appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage",
-        "Research"
-      ],
-      "event_id": "024b7ef6d89f",
-      "coverage": []
-    },
-    {
-      "title": "Solar cooking beyond daylight with batteries, thermal storage",
-      "url": "https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-30T08:00:00+00:00",
-      "summary": "Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken after the hotplate was switched off. The post Solar cooking beyond daylight with batteries, thermal storage appeared first on pv magazine Global .",
-      "score": 10,
-      "priority": "Worth watching",
-      "interests": [
-        "Renewable Energy",
-        "Energy Storage",
-        "Research"
-      ],
-      "event_id": "3cdad0830c22",
-      "coverage": []
-    },
-    {
-      "title": "Update: The Latest on China’s 4,000-Meter Flying Generators",
-      "url": "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators/",
-      "source": "CleanTechnica",
-      "category": "Renewable Energy",
-      "published": "2026-12-31T00:25:58+00:00",
-      "summary": "Cleantechnica has been covering the development of China’s flying turbines because it seems to have the most potential in airborne power generations. Unlike kites and sails these wind power experiments are pushing renewable energy into an entirely new operating environment. Instead of building increasingly taller wind turbines, Chinese engineers are developing   ... [continued] The post Update: The Latest on China’s 4,000-Meter Flying Generators appeared first on CleanTechnica .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Renewable Energy",
-        "Research"
-      ],
-      "event_id": "1d45d1590780",
-      "coverage": []
-    },
-    {
-      "title": "11 Engineering Milestones to Expect in 2027",
-      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
-      "source": "IEEE Spectrum Energy",
-      "category": "Power Systems",
-      "published": "2026-12-30T15:00:03+00:00",
-      "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of doughnut-shaped reactors that confine plasma with powerful magnets to mimic the nuclear-fusion reactions within the sun. The Leap-Second Era Ends In 1972, the leap second was introduced to contend with the subtle difference between timekeeping based on Earth’s rotation and that based on atomic clocks.",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [],
-      "event_id": "d02c76042aee",
-      "coverage": []
     }
   ],
   "categories": [
     {
       "name": "Lebanon and Middle East",
-      "count": 3,
+      "count": 1,
       "high": 0,
       "top": [
         {
@@ -193,37 +197,6 @@
             "Energy Storage"
           ],
           "event_id": "a6d5dee59e19",
-          "coverage": []
-        },
-        {
-          "title": "Demand cools in the Middle East",
-          "url": "https://www.pv-magazine.com/2026/12/30/demand-cools-in-the-middle-east",
-          "source": "pv magazine",
-          "category": "Lebanon and Middle East",
-          "published": "2026-12-30T05:00:00+00:00",
-          "summary": "The Middle East solar market retains room for medium- to long-term growth, driven by the energy transition and the development of utility-scale power plants. InfoLink analyst Jenny Lin takes a closer look at the region’s two leading markets. The post Demand cools in the Middle East appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "3ab81fa26e12",
-          "coverage": []
-        },
-        {
-          "title": "United Solar says audit traces Oman polysilicon back to quartz mines",
-          "url": "https://www.pv-magazine.com/2026/12/30/united-solar-says-audit-traces-oman-polysilicon-back-to-quartz-mines",
-          "source": "pv magazine",
-          "category": "Lebanon and Middle East",
-          "published": "2026-12-30T07:00:00+00:00",
-          "summary": "Oman-based polysilicon producer United Solar is marketing documented origin to manufacturers serving the United States, where new import rules have changed how buyers weigh sourcing. The post United Solar says audit traces Oman polysilicon back to quartz mines appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "a55f494e5b47",
           "coverage": []
         }
       ],
@@ -244,40 +217,9 @@
           ],
           "event_id": "a6d5dee59e19",
           "coverage": []
-        },
-        {
-          "title": "Demand cools in the Middle East",
-          "url": "https://www.pv-magazine.com/2026/12/30/demand-cools-in-the-middle-east",
-          "source": "pv magazine",
-          "category": "Lebanon and Middle East",
-          "published": "2026-12-30T05:00:00+00:00",
-          "summary": "The Middle East solar market retains room for medium- to long-term growth, driven by the energy transition and the development of utility-scale power plants. InfoLink analyst Jenny Lin takes a closer look at the region’s two leading markets. The post Demand cools in the Middle East appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "3ab81fa26e12",
-          "coverage": []
-        },
-        {
-          "title": "United Solar says audit traces Oman polysilicon back to quartz mines",
-          "url": "https://www.pv-magazine.com/2026/12/30/united-solar-says-audit-traces-oman-polysilicon-back-to-quartz-mines",
-          "source": "pv magazine",
-          "category": "Lebanon and Middle East",
-          "published": "2026-12-30T07:00:00+00:00",
-          "summary": "Oman-based polysilicon producer United Solar is marketing documented origin to manufacturers serving the United States, where new import rules have changed how buyers weigh sourcing. The post United Solar says audit traces Oman polysilicon back to quartz mines appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "a55f494e5b47",
-          "coverage": []
         }
       ],
-      "narrative": "3 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage; Demand cools in the Middle East; United Solar says audit traces Oman polysilicon back to quartz mines. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct lebanon and middle east developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Systems",
@@ -470,9 +412,26 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 15,
+      "count": 17,
       "high": 0,
       "top": [
+        {
+          "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+          "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-31T02:55:40+00:00",
+          "summary": "AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India’s largest pure-play renewable power producer, reached 20.76 GW of   ... [continued] The post India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout appeared first on CleanTechnica .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "c4421e8d1606",
+          "coverage": []
+        },
         {
           "title": "India’s commissioned grid-scale battery storage reaches 21 GWh",
           "url": "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh",
@@ -491,12 +450,12 @@
           "coverage": []
         },
         {
-          "title": "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
-          "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom",
+          "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+          "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-30T12:00:00+00:00",
-          "summary": "Sub-Saharan Africa's solar market accelerated in 2026, driven by Zambia's rapid utility-scale expansion, South Africa's private power market and growing off-grid installations across Nigeria, Angola and other emerging markets. Battery storage, mini-grids and industrial electricity demand became central growth drivers, while new research highlighted how much distributed solar deployment remains missing from official statistics. The post Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets appeared first on pv magazine Global .",
+          "published": "2026-12-31T09:00:00+00:00",
+          "summary": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate. The post Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map appeared first on pv magazine Global .",
           "score": 11,
           "priority": "Worth watching",
           "interests": [
@@ -504,28 +463,29 @@
             "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "23a12a101a2d",
-          "coverage": []
-        },
-        {
-          "title": "AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic",
-          "url": "https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-30T06:00:00+00:00",
-          "summary": "AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh. The post AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic appeared first on pv magazine Global .",
-          "score": 11,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "d4a0e8532586",
+          "event_id": "c98059ded4b2",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+          "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-31T02:55:40+00:00",
+          "summary": "AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India’s largest pure-play renewable power producer, reached 20.76 GW of   ... [continued] The post India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout appeared first on CleanTechnica .",
+          "score": 12,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "c4421e8d1606",
+          "coverage": []
+        },
+        {
           "title": "India’s commissioned grid-scale battery storage reaches 21 GWh",
           "url": "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh",
           "source": "pv magazine",
@@ -540,6 +500,23 @@
             "Energy Storage"
           ],
           "event_id": "6b0887fa27d5",
+          "coverage": []
+        },
+        {
+          "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+          "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-31T09:00:00+00:00",
+          "summary": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate. The post Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map appeared first on pv magazine Global .",
+          "score": 11,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "c98059ded4b2",
           "coverage": []
         },
         {
@@ -560,19 +537,52 @@
           "coverage": []
         },
         {
-          "title": "AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic",
-          "url": "https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic",
+          "title": "Qatari researchers slash solar yield prediction errors in desert climates",
+          "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-30T06:00:00+00:00",
-          "summary": "AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh. The post AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic appeared first on pv magazine Global .",
-          "score": 11,
+          "published": "2026-12-31T09:45:00+00:00",
+          "summary": "Researchers at Hamad Bin Khalifa University have developed a PV simulation methodology that accounts for seasonal soiling losses and module degradation. Tested against operational data from a system in Doha, the approach reduced annual energy yield overestimation from 7.6%–14.6% to 1.8%–5.1%. The post Qatari researchers slash solar yield prediction errors in desert climates appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "15c2c344b814",
+          "coverage": []
+        },
+        {
+          "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+          "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-31T08:00:00+00:00",
+          "summary": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery storage emerged as a priority, supported by €818 million in funding and a new capacity market framework, although financing and grid constraints remained major obstacles. The post Solar Yearbook 2026: Spain’s solar market hits a turning point appeared first on pv magazine Global .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "1da0614be015",
+          "coverage": []
+        },
+        {
+          "title": "Lower-cost home solar and batteries could cut US bills by $6.5 billion a year",
+          "url": "https://www.pv-magazine.com/2026/12/31/lower-cost-home-solar-and-batteries-could-cut-us-bills-by-6-5-billion-a-year",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-31T06:45:00+00:00",
+          "summary": "A study commissioned by Permit Power estimates that reducing residential solar costs to $1/W could drive 42 GW of additional rooftop solar and 21 GW of home battery installations across seven US states by 2040, lowering electricity costs for all ratepayers. The post Lower-cost home solar and batteries could cut US bills by $6.5 billion a year appeared first on pv magazine Global .",
+          "score": 10,
           "priority": "Worth watching",
           "interests": [
             "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "d4a0e8532586",
+          "event_id": "a2c7090e8040",
           "coverage": []
         },
         {
@@ -608,23 +618,6 @@
           "coverage": []
         },
         {
-          "title": "Solar cooking beyond daylight with batteries, thermal storage",
-          "url": "https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-30T08:00:00+00:00",
-          "summary": "Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken after the hotplate was switched off. The post Solar cooking beyond daylight with batteries, thermal storage appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy",
-            "Energy Storage",
-            "Research"
-          ],
-          "event_id": "3cdad0830c22",
-          "coverage": []
-        },
-        {
           "title": "Update: The Latest on China’s 4,000-Meter Flying Generators",
           "url": "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators/",
           "source": "CleanTechnica",
@@ -638,22 +631,6 @@
             "Research"
           ],
           "event_id": "1d45d1590780",
-          "coverage": []
-        },
-        {
-          "title": "Solar Yearbook 2026: Southeast Asia accelerates PV expansion",
-          "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-30T08:30:00+00:00",
-          "summary": "Southeast Asia's solar market gained momentum in 2026 as Indonesia launched a 100 GW initiative, the Philippines commissioned the first phase of a massive solar-storage project, and Malaysia expanded its renewable energy auction pipeline. Vietnam and Thailand advanced rooftop solar policies, Singapore raised its deployment targets, and cross-border projects gained ground, while grid constraints, financing and storage requirements remained major challenges. The post Solar Yearbook 2026: Southeast Asia accelerates PV expansion appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy"
-          ],
-          "event_id": "1cf2b0d99905",
           "coverage": []
         },
         {
@@ -687,6 +664,36 @@
           "coverage": []
         },
         {
+          "title": "More change on the horizon: Aurora Solar on opportunities and challenges in European residential solar",
+          "url": "https://www.pv-tech.org/more-change-horizon-aurora-solar-opportunities-challenges-european-residential-solar/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-31T09:00:00+00:00",
+          "summary": "PV Tech speaks to Aurora Solar's Sudeep Deshpande about residential solar and how the sector is set to be 'dynamic' in 2027.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "6e31bc88223a",
+          "coverage": []
+        },
+        {
+          "title": "Chinese machines behind US solar push could add 30 GW of ingot capacity",
+          "url": "https://www.pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2026-12-31T07:30:00+00:00",
+          "summary": "China shipped 2,266 silicon crystal pullers to the US in five months, but Beijing's proposed export licensing could limit the support the machines need to run. The post Chinese machines behind US solar push could add 30 GW of ingot capacity appeared first on pv magazine Global .",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "1fdccd2f5b14",
+          "coverage": []
+        },
+        {
           "title": "Energy Shifts 2026: Silver’s 60% slump defies solar’s copper pivot",
           "url": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-silvers-60-slump-defies-solars-copper-pivot",
           "source": "pv magazine",
@@ -699,37 +706,6 @@
             "Renewable Energy"
           ],
           "event_id": "677f3e6b7d38",
-          "coverage": []
-        },
-        {
-          "title": "Europe’s solar sector faces tougher cyber rules and faster AI attacks",
-          "url": "https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-30T09:15:00+00:00",
-          "summary": "Stricter NIS2 enforcement and AI-driven intrusions put Europe's solar owners on notice for 2027, and the window to secure plants is closing. The post Europe’s solar sector faces tougher cyber rules and faster AI attacks appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "6e9b9f4696fb",
-          "coverage": []
-        },
-        {
-          "title": "Fronius confirms limited ransomware attack and extortion attempt",
-          "url": "https://www.pv-magazine.com/2026/12/30/fronius-confirms-limited-ransomware-attack-and-extortion-attempt",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-30T07:02:03+00:00",
-          "summary": "Austrian inverter maker Fronius has confirmed a ransomware attack and an extortion attempt, saying it contained the incident quickly and that no customer data is affected. The post Fronius confirms limited ransomware attack and extortion attempt appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Power Electronics"
-          ],
-          "event_id": "65a86f03514e",
           "coverage": []
         },
         {
@@ -761,7 +737,7 @@
           "coverage": []
         }
       ],
-      "narrative": "15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s commissioned grid-scale battery storage reaches 21 GWh; Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets; AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "17 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout; India’s commissioned grid-scale battery storage reaches 21 GWh; Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -808,6 +784,46 @@
       "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: China just rolled out a massive 25 MW offshore wind turbine. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
+      "name": "Control and Automation",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control",
+          "url": "https://arxiv.org/abs/2612.48647v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-30T15:29:36+00:00",
+          "summary": "Background A controller may reach every requested pose while the planner fails to finish the task. Even when the task succeeds, the cost of correcting an inaccurate motion can change which plan is prefer- able. Objectives We ask when receding-horizon logical planning coupled to model predictive control (MPC) reaches a verified goal and how much more execution can cost than the best certified plan under the same action budget and execution rules. Methods We use a fuzzy representation of the measured state and an estimate of the closed-loop sensitivity to correct the MPC parameters for a selected action. We bound the number of attempts while allowing each attempt to start where the preceding one ended. At each decision, the planner preserves a feasible continuation within a decreasing budget. Results Under explicit conditions on correction, verification and planning time, the task finishes in finite time. We bound the excess cost in terms of action-cost errors, errors in the value of a c",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "4136792b2f66",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control",
+          "url": "https://arxiv.org/abs/2612.48647v1",
+          "source": "arXiv Search: Control",
+          "category": "Control and Automation",
+          "published": "2026-12-30T15:29:36+00:00",
+          "summary": "Background A controller may reach every requested pose while the planner fails to finish the task. Even when the task succeeds, the cost of correcting an inaccurate motion can change which plan is prefer- able. Objectives We ask when receding-horizon logical planning coupled to model predictive control (MPC) reaches a verified goal and how much more execution can cost than the best certified plan under the same action budget and execution rules. Methods We use a fuzzy representation of the measured state and an estimate of the closed-loop sensitivity to correct the MPC parameters for a selected action. We bound the number of attempts while allowing each attempt to start where the preceding one ended. At each decision, the planner preserves a feasible continuation within a decreasing budget. Results Under explicit conditions on correction, verification and planning time, the task finishes in finite time. We bound the excess cost in terms of action-cost errors, errors in the value of a c",
+          "score": 5,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "4136792b2f66",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
       "name": "Power Electronics",
       "count": 1,
       "high": 0,
@@ -849,9 +865,24 @@
     },
     {
       "name": "Electronics",
-      "count": 11,
+      "count": 12,
       "high": 0,
       "top": [
+        {
+          "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
+          "url": "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-31T09:30:00+00:00",
+          "summary": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth. The post Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth appeared first on EE Times .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "f94b2842e5aa",
+          "coverage": []
+        },
         {
           "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
           "url": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers",
@@ -881,22 +912,24 @@
           ],
           "event_id": "5e7a32729ed3",
           "coverage": []
-        },
-        {
-          "title": "MCUs use layered defenses to protect software",
-          "url": "https://www.edn.com/mcus-use-layered-defenses-to-protect-software",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-30T17:51:06+00:00",
-          "summary": "Now entering mass production, Toshiba’s TXZ+ Series M4V Group of standard MCUs enables secure IoT and industrial system design. The post MCUs use layered defenses to protect software appeared first on EDN .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "3fbe97fb7477",
-          "coverage": []
         }
       ],
       "items": [
+        {
+          "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
+          "url": "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-31T09:30:00+00:00",
+          "summary": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth. The post Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth appeared first on EE Times .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "f94b2842e5aa",
+          "coverage": []
+        },
         {
           "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
           "url": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers",
@@ -985,6 +1018,19 @@
           "coverage": []
         },
         {
+          "title": "When AI Gets It Wrong: The Growing Role of AI Liability Insurance",
+          "url": "https://www.eenewseurope.com/en/when-ai-gets-it-wrong-the-growing-role-of-ai-liability-insurance/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-31T09:00:13+00:00",
+          "summary": "Who pays when an AI system makes a costly mistake? As companies increasingly rely on automated decision-making, AI liability insurance is emerging as a way to address the associated financial and legal risks. US insurance specialist Mayflower Specialty has secured funding from Clocktower Ventures and Antler. The company has also expanded its reinsurance capacity for […] The post When AI Gets It Wrong: The Growing Role of AI Liability Insurance appeared first on eeNews Europe .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "f4b447d845e9",
+          "coverage": []
+        },
+        {
           "title": "SK hynix ramps up 32-GB HBM4E production",
           "url": "https://www.edn.com/sk-hynix-ramps-up-32-gb-hbm4e-production",
           "source": "EDN",
@@ -1035,22 +1081,9 @@
           "interests": [],
           "event_id": "3aaa1a09deee",
           "coverage": []
-        },
-        {
-          "title": "Eight Electrodes and 50 Metrics: Inside Wyze’s New Smart Scale",
-          "url": "https://www.eenewseurope.com/en/wyze-smart-scale-eight-electrodes/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-30T09:00:44+00:00",
-          "summary": "Wyze has introduced a smart scale that combines eight electrodes, a retractable handle, and a customizable 4.3-inch TFT color display. The Wyze Muscle Scale focuses on monitoring changes in muscle mass and body fat over time. Unlike conventional foot-only scales, the device estimates body composition across five individual segments: both arms, both legs, and the […] The post Eight Electrodes and 50 Metrics: Inside Wyze’s New Smart Scale appeared first on eeNews Europe .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "1a9ff0602cfa",
-          "coverage": []
         }
       ],
-      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: Barcelona Researchers Press for Sovereign RISC-V Supercomputers; 2027 is a crunch year for AI data centers; MCUs use layered defenses to protect software. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "12 distinct electronics developments appeared in this time window. Highest-ranked topics: Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth; Barcelona Researchers Press for Sovereign RISC-V Supercomputers; 2027 is a crunch year for AI data centers. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1058,41 +1091,79 @@
       "high": 0,
       "top": [
         {
-          "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
-          "url": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed",
+          "title": "Chip Industry Two Weeks In Review",
+          "url": "https://semiengineering.com/chip-industry-two-weeks-in-review",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-30T08:01:20+00:00",
-          "summary": "Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027. The post What This Year’s Special Reports Say About Where Chips Are Headed appeared first on Semiconductor Engineering .",
-          "score": 8,
+          "published": "2026-12-31T08:01:40+00:00",
+          "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering .",
+          "score": 9,
           "priority": "Other developments",
           "interests": [
-            "Semiconductors",
-            "Research"
+            "Semiconductors"
           ],
-          "event_id": "507ea88527a7",
+          "event_id": "218db59609da",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
-          "url": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed",
+          "title": "Chip Industry Two Weeks In Review",
+          "url": "https://semiengineering.com/chip-industry-two-weeks-in-review",
           "source": "Semiconductor Engineering",
           "category": "Semiconductors",
-          "published": "2026-12-30T08:01:20+00:00",
-          "summary": "Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027. The post What This Year’s Special Reports Say About Where Chips Are Headed appeared first on Semiconductor Engineering .",
-          "score": 8,
+          "published": "2026-12-31T08:01:40+00:00",
+          "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering .",
+          "score": 9,
           "priority": "Other developments",
           "interests": [
-            "Semiconductors",
-            "Research"
+            "Semiconductors"
           ],
-          "event_id": "507ea88527a7",
+          "event_id": "218db59609da",
           "coverage": []
         }
       ],
-      "narrative": "1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: What This Year’s Special Reports Say About Where Chips Are Headed. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct semiconductors developments appeared in this time window. Highest-ranked topics: Chip Industry Two Weeks In Review. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
+      "name": "Research",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "An Eco-Driving Approach for Connected and Automated Vehicles at Signalized Intersections Under Queue Uncertainty",
+          "url": "https://arxiv.org/abs/2612.48419v1",
+          "source": "arXiv Search: Control",
+          "category": "Research",
+          "published": "2026-12-30T13:15:02+00:00",
+          "summary": "Residual vehicle queues at signalized intersections introduce uncertain discharge delays, limiting the effectiveness of eco-driving strategies relying solely on signal phase and timing (SPaT) information. To address this challenge, this paper proposes an eco-driving approach, termed Eco-SQD, which incorporates stochastic queue discharge predictions into a risk-aware model predictive control (MPC) framework for connected and automated vehicles (CAVs) operating in mixed traffic with human-driven vehicles (HVs). Specifically, a data-driven stochastic queue discharge (SQD) model is developed to capture heterogeneous vehicle startup delays and stochastic acceleration behavior. A rolling probabilistic prediction method is then introduced to update the distribution of remaining queue discharge time using real-time vehicle observations. The predicted distribution defines a passage constraint at a prescribed risk level, which is incorporated into variable-horizon MPC to balance energy consumpti",
+          "score": 3,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "50ed337d93c7",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "An Eco-Driving Approach for Connected and Automated Vehicles at Signalized Intersections Under Queue Uncertainty",
+          "url": "https://arxiv.org/abs/2612.48419v1",
+          "source": "arXiv Search: Control",
+          "category": "Research",
+          "published": "2026-12-30T13:15:02+00:00",
+          "summary": "Residual vehicle queues at signalized intersections introduce uncertain discharge delays, limiting the effectiveness of eco-driving strategies relying solely on signal phase and timing (SPaT) information. To address this challenge, this paper proposes an eco-driving approach, termed Eco-SQD, which incorporates stochastic queue discharge predictions into a risk-aware model predictive control (MPC) framework for connected and automated vehicles (CAVs) operating in mixed traffic with human-driven vehicles (HVs). Specifically, a data-driven stochastic queue discharge (SQD) model is developed to capture heterogeneous vehicle startup delays and stochastic acceleration behavior. A rolling probabilistic prediction method is then introduced to update the distribution of remaining queue discharge time using real-time vehicle observations. The predicted distribution defines a passage constraint at a prescribed risk level, which is incorporated into variable-horizon MPC to balance energy consumpti",
+          "score": 3,
+          "priority": "Other developments",
+          "interests": [
+            "Control and Automation"
+          ],
+          "event_id": "50ed337d93c7",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct research developments appeared in this time window. Highest-ranked topics: An Eco-Driving Approach for Connected and Automated Vehicles at Signalized Intersections Under Queue Uncertainty. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -1102,7 +1173,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:16.999469+00:00",
+      "last_success": "2026-12-31T09:55:37.222992+00:00",
       "error": ""
     },
     {
@@ -1111,7 +1182,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:29.936360+00:00",
+      "last_success": "2026-12-31T09:55:48.483844+00:00",
       "error": ""
     },
     {
@@ -1120,7 +1191,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:13.581563+00:00",
+      "last_success": "2026-12-31T09:55:33.379989+00:00",
       "error": ""
     },
     {
@@ -1129,7 +1200,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:14.102978+00:00",
+      "last_success": "2026-12-31T09:55:33.965903+00:00",
       "error": ""
     },
     {
@@ -1138,7 +1209,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:13.952824+00:00",
+      "last_success": "2026-12-31T09:55:33.745725+00:00",
       "error": ""
     },
     {
@@ -1147,7 +1218,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:13.326280+00:00",
+      "last_success": "2026-12-31T09:55:33.184154+00:00",
       "error": ""
     },
     {
@@ -1156,7 +1227,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:13.153270+00:00",
+      "last_success": "2026-12-31T09:55:33.028650+00:00",
       "error": ""
     },
     {
@@ -1165,7 +1236,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:16.723026+00:00",
+      "last_success": "2026-12-31T09:55:37.057777+00:00",
       "error": ""
     },
     {
@@ -1174,7 +1245,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:11.719498+00:00",
+      "last_success": "2026-12-31T09:55:31.850453+00:00",
       "error": ""
     },
     {
@@ -1183,7 +1254,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:16.450904+00:00",
+      "last_success": "2026-12-31T09:55:36.775835+00:00",
       "error": ""
     },
     {
@@ -1192,7 +1263,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:16.084840+00:00",
+      "last_success": "2026-12-31T09:55:36.356382+00:00",
       "error": ""
     },
     {
@@ -1201,7 +1272,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:19.536000+00:00",
+      "last_success": "2026-12-31T09:55:38.115805+00:00",
       "error": ""
     },
     {
@@ -1210,7 +1281,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:19.464504+00:00",
+      "last_success": "2026-12-31T09:55:38.028511+00:00",
       "error": ""
     },
     {
@@ -1219,7 +1290,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:13.765489+00:00",
+      "last_success": "2026-12-31T09:55:33.648990+00:00",
       "error": ""
     },
     {
@@ -1228,7 +1299,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:23.221857+00:00",
+      "last_success": "2026-12-31T09:55:41.877021+00:00",
       "error": ""
     },
     {
@@ -1237,7 +1308,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:11.921592+00:00",
+      "last_success": "2026-12-31T09:55:32.083111+00:00",
       "error": ""
     },
     {
@@ -1246,7 +1317,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:19.901896+00:00",
+      "last_success": "2026-12-31T09:55:38.503310+00:00",
       "error": ""
     },
     {
@@ -1255,7 +1326,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:16.723000+00:00",
+      "last_success": "2026-12-31T09:55:37.057752+00:00",
       "error": ""
     },
     {
@@ -1264,7 +1335,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:15.637135+00:00",
+      "last_success": "2026-12-31T09:55:35.851419+00:00",
       "error": ""
     },
     {
@@ -1273,7 +1344,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:12.284122+00:00",
+      "last_success": "2026-12-31T09:55:32.467753+00:00",
       "error": ""
     },
     {
@@ -1282,7 +1353,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:26.541292+00:00",
+      "last_success": "2026-12-31T09:55:45.182266+00:00",
       "error": ""
     },
     {
@@ -1291,7 +1362,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:15.067778+00:00",
+      "last_success": "2026-12-31T09:55:35.305926+00:00",
       "error": ""
     },
     {
@@ -1300,7 +1371,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:12.594977+00:00",
+      "last_success": "2026-12-31T09:55:32.736229+00:00",
       "error": ""
     },
     {
@@ -1309,7 +1380,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:19.160933+00:00",
+      "last_success": "2026-12-31T09:55:37.794767+00:00",
       "error": ""
     },
     {
@@ -1318,7 +1389,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:11.796017+00:00",
+      "last_success": "2026-12-31T09:55:31.925369+00:00",
       "error": ""
     },
     {
@@ -1327,7 +1398,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:12.414855+00:00",
+      "last_success": "2026-12-31T09:55:32.566784+00:00",
       "error": ""
     },
     {
@@ -1336,7 +1407,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:15.364444+00:00",
+      "last_success": "2026-12-31T09:55:35.627301+00:00",
       "error": ""
     },
     {
@@ -1345,7 +1416,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:17.305764+00:00",
+      "last_success": "2026-12-31T09:55:37.708272+00:00",
       "error": ""
     },
     {
@@ -1354,7 +1425,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:16.722012+00:00",
+      "last_success": "2026-12-31T09:55:37.056788+00:00",
       "error": ""
     },
     {
@@ -1363,7 +1434,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:12.199841+00:00",
+      "last_success": "2026-12-31T09:55:32.371501+00:00",
       "error": ""
     },
     {
@@ -1372,7 +1443,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T00:50:15.847355+00:00",
+      "last_success": "2026-12-31T09:55:36.120240+00:00",
       "error": ""
     },
     {
@@ -1380,7 +1451,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 32,
+      "failures": 33,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1389,7 +1460,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 32,
+      "failures": 33,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1430,7 +1501,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Lebanon and Middle East (1), Power Systems (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-31",
     "stories": [
