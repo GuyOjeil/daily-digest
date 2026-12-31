@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-31T13:51:10.196027+00:00",
+  "generated": "2026-12-31T21:10:31.055184+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-30T13:51:10.196027+00:00",
+  "window_start": "2026-12-30T21:10:31.055184+00:00",
   "stats": {
-    "events": 44,
+    "events": 30,
     "high": 0,
-    "sources_reporting": 13,
-    "categories": 7,
-    "records_inserted": 15,
+    "sources_reporting": 9,
+    "categories": 5,
+    "records_inserted": 12,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -28,19 +28,6 @@
         "Energy Storage"
       ],
       "event_id": "c4421e8d1606",
-      "coverage": []
-    },
-    {
-      "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
-      "url": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/",
-      "source": "POWER Magazine",
-      "category": "Power Systems",
-      "published": "2026-12-30T16:45:50+00:00",
-      "summary": "Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of […] The post POWER Tracker: DOE Section 202(c) Emergency Power Orders appeared first on POWER Magazine .",
-      "score": 12,
-      "priority": "Worth watching",
-      "interests": [],
-      "event_id": "910a796aad5d",
       "coverage": []
     },
     {
@@ -127,6 +114,21 @@
       "coverage": []
     },
     {
+      "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+      "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions",
+      "source": "EE Times",
+      "category": "Electronics",
+      "published": "2026-12-31T20:00:00+00:00",
+      "summary": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on EE Times .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Semiconductors"
+      ],
+      "event_id": "dfe33102487a",
+      "coverage": []
+    },
+    {
       "title": "Swiss energy communities could unlock 650 MW of additional solar",
       "url": "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar",
       "source": "pv magazine",
@@ -177,184 +179,8 @@
   ],
   "categories": [
     {
-      "name": "Power Systems",
-      "count": 9,
-      "high": 0,
-      "top": [
-        {
-          "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
-          "url": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-30T16:45:50+00:00",
-          "summary": "Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of […] The post POWER Tracker: DOE Section 202(c) Emergency Power Orders appeared first on POWER Magazine .",
-          "score": 12,
-          "priority": "Worth watching",
-          "interests": [],
-          "event_id": "910a796aad5d",
-          "coverage": []
-        },
-        {
-          "title": "11 Engineering Milestones to Expect in 2027",
-          "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-30T15:00:03+00:00",
-          "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of doughnut-shaped reactors that confine plasma with powerful magnets to mimic the nuclear-fusion reactions within the sun. The Leap-Second Era Ends In 1972, the leap second was introduced to contend with the subtle difference between timekeeping based on Earth’s rotation and that based on atomic clocks.",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "d02c76042aee",
-          "coverage": []
-        },
-        {
-          "title": "DERs Shaping Future of Critical Grid Infrastructure",
-          "url": "https://www.powermag.com/ders-shaping-future-of-critical-grid-infrastructure/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-30T14:12:38+00:00",
-          "summary": "Distributed energy resources (DERs) are more than just a backup plan in today’s energy landscape, as solar, energy storage, and more become essential for a reliable and resilient power grid. The The post DERs Shaping Future of Critical Grid Infrastructure appeared first on POWER Magazine .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "e8cc5027a691",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
-          "url": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-30T16:45:50+00:00",
-          "summary": "Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of […] The post POWER Tracker: DOE Section 202(c) Emergency Power Orders appeared first on POWER Magazine .",
-          "score": 12,
-          "priority": "Worth watching",
-          "interests": [],
-          "event_id": "910a796aad5d",
-          "coverage": []
-        },
-        {
-          "title": "11 Engineering Milestones to Expect in 2027",
-          "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-30T15:00:03+00:00",
-          "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of doughnut-shaped reactors that confine plasma with powerful magnets to mimic the nuclear-fusion reactions within the sun. The Leap-Second Era Ends In 1972, the leap second was introduced to contend with the subtle difference between timekeeping based on Earth’s rotation and that based on atomic clocks.",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "d02c76042aee",
-          "coverage": []
-        },
-        {
-          "title": "DERs Shaping Future of Critical Grid Infrastructure",
-          "url": "https://www.powermag.com/ders-shaping-future-of-critical-grid-infrastructure/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-30T14:12:38+00:00",
-          "summary": "Distributed energy resources (DERs) are more than just a backup plan in today’s energy landscape, as solar, energy storage, and more become essential for a reliable and resilient power grid. The The post DERs Shaping Future of Critical Grid Infrastructure appeared first on POWER Magazine .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "e8cc5027a691",
-          "coverage": []
-        },
-        {
-          "title": "Top Tech 2027",
-          "url": "https://spectrum.ieee.org/special-reports/top-tech-2027",
-          "source": "IEEE Spectrum Energy",
-          "category": "Power Systems",
-          "published": "2026-12-30T13:51:35+00:00",
-          "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse, such as California’s rules to thwart deepfakes. Expect market forces to shape tech, like the rise of the Chinese memory-chip industry and the proliferation of humanoid robots with wheels instead of legs. And look for tech that sounds straight out of sci-fi but is actually approaching commercialization—like an ultra-efficient flying wing jet and a power plant that feeds off an underwater volcano. In this issue, you’ll find stories on all these developments and more. May you innovate in interesting times. See the full report: https://spectrum.ieee.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "2895f0abf92e",
-          "coverage": []
-        },
-        {
-          "title": "CIC Group brings NEXT Cooling and an oil and gas workforce to POWERGEN",
-          "url": "https://www.power-eng.com/events/cic-group-brings-next-cooling-and-an-oil-and-gas-workforce-to-powergen",
-          "source": "Power Engineering",
-          "category": "Power Systems",
-          "published": "2026-12-30T15:59:20+00:00",
-          "summary": "CIC Group can supply and erect air-cooled condensers and cooling towers from one source. Visit the team at Booth #2612 in Salt Lake City.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "0a60e62d3e6e",
-          "coverage": []
-        },
-        {
-          "title": "NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas",
-          "url": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-30T19:01:31+00:00",
-          "summary": "Wholesale power generator NRG Energy will build and operate a 1.2-GW natural gas power plant mostly dedicated to directly providing electricity for an artificial intelligence and cloud data center hyperscaler in east-central Texas. Houston-based NRG Energy reported Wednesday that the unnamed “leading” AI computing firm has signed a long-term power purchase agreement (PPA) which assures […] The post NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "594f81a89fad",
-          "coverage": []
-        },
-        {
-          "title": "An Extraordinary Year in POWER: The Stories We’re Most Proud of in 2026",
-          "url": "https://www.powermag.com/extraordinary-year-in-power-2026/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-30T18:28:42+00:00",
-          "summary": "From the engineering intricacies of individual power plants to the transformation of the world’s electricity systems, POWER’s editors revisit some of the journalism that defined our coverage in an extraordinary year for the power industry. One of the great privileges of covering the power industry is the opportunity to learn from the people who have […] The post An Extraordinary Year in POWER: The Stories We’re Most Proud of in 2026 appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "a05f587ccb4b",
-          "coverage": []
-        },
-        {
-          "title": "In 2027, Power Sector’s Constraint Shifts from Demand to Delivery",
-          "url": "https://www.powermag.com/in-2027-power-sectors-constraint-shifts-from-demand-to-delivery/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-30T15:05:30+00:00",
-          "summary": "Load growth is no longer in question. What remains uncertain is who will pay for it, who can build it, and whether the capacity will be there on the coldest morning of the year. For much of the past two years The post In 2027, Power Sector’s Constraint Shifts from Demand to Delivery appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "55a6bc8a6c34",
-          "coverage": []
-        },
-        {
-          "title": "AI Changing O&M for Operators of Generation Assets",
-          "url": "https://www.powermag.com/ai-changing-om-for-operators-of-generation-assets/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-30T14:11:43+00:00",
-          "summary": "The use of artificial intelligence (AI) is supporting new ways for power generators to identify problems and take a proactive approach to operations and maintenance (O&M). Technology upgrades in the power The post AI Changing O&M for Operators of Generation Assets appeared first on POWER Magazine .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "9a9c1443fe19",
-          "coverage": []
-        }
-      ],
-      "narrative": "9 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Tracker: DOE Section 202(c) Emergency Power Orders; 11 Engineering Milestones to Expect in 2027; DERs Shaping Future of Critical Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
       "name": "Renewable Energy",
-      "count": 17,
+      "count": 16,
       "high": 0,
       "top": [
         {
@@ -575,21 +401,6 @@
           "coverage": []
         },
         {
-          "title": "Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage",
-          "url": "https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-30T16:50:00+00:00",
-          "summary": "Developer Zelestra will supply Swiss energy company Axpo with solar power and energy for peak demand from three hybrid projects in Spain. The post Zelestra and Axpo sign three Spanish hybrid deals with 1 GWh of storage appeared first on pv magazine Global .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "13868d72e5c8",
-          "coverage": []
-        },
-        {
           "title": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
           "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal",
           "source": "pv magazine",
@@ -604,6 +415,21 @@
             "Energy Storage"
           ],
           "event_id": "76e15455215b",
+          "coverage": []
+        },
+        {
+          "title": "US manufacturing leads PV Tech’s top five Premium stories of 2026",
+          "url": "https://www.pv-tech.org/us-manufacturing-pv-tech-top-five-premium-stories-2026/",
+          "source": "PV Tech",
+          "category": "Renewable Energy",
+          "published": "2026-12-31T14:00:00+00:00",
+          "summary": "US manufacturing led our coverage this year, as we spoke to the CEOs of SEG Solar, the SEMA Coalition and T1 Energy.",
+          "score": 6,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy"
+          ],
+          "event_id": "f957719e8fc5",
           "coverage": []
         },
         {
@@ -666,24 +492,9 @@
           ],
           "event_id": "1fdccd2f5b14",
           "coverage": []
-        },
-        {
-          "title": "How US solar showed its resilience in 2026",
-          "url": "https://www.pv-tech.org/how-us-solar-showed-its-resilience-in-2026/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-30T15:00:00+00:00",
-          "summary": "After the policy turbulence of 2025, US solar showed its fundamental value in 2026 as an answer to the country’s affordability crisis, says Vote Solar executive director Sean Garren DeKrey.",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "ff174262f139",
-          "coverage": []
         }
       ],
-      "narrative": "17 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout; Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map; South Korea designates 14 microgrid zones, four with flow batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "16 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout; Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map; South Korea designates 14 microgrid zones, four with flow batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -730,46 +541,6 @@
       "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: China just rolled out a massive 25 MW offshore wind turbine. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
-      "name": "Control and Automation",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control",
-          "url": "https://arxiv.org/abs/2612.48647v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-30T15:29:36+00:00",
-          "summary": "Background A controller may reach every requested pose while the planner fails to finish the task. Even when the task succeeds, the cost of correcting an inaccurate motion can change which plan is prefer- able. Objectives We ask when receding-horizon logical planning coupled to model predictive control (MPC) reaches a verified goal and how much more execution can cost than the best certified plan under the same action budget and execution rules. Methods We use a fuzzy representation of the measured state and an estimate of the closed-loop sensitivity to correct the MPC parameters for a selected action. We bound the number of attempts while allowing each attempt to start where the preceding one ended. At each decision, the planner preserves a feasible continuation within a decreasing budget. Results Under explicit conditions on correction, verification and planning time, the task finishes in finite time. We bound the excess cost in terms of action-cost errors, errors in the value of a c",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "4136792b2f66",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control",
-          "url": "https://arxiv.org/abs/2612.48647v1",
-          "source": "arXiv Search: Control",
-          "category": "Control and Automation",
-          "published": "2026-12-30T15:29:36+00:00",
-          "summary": "Background A controller may reach every requested pose while the planner fails to finish the task. Even when the task succeeds, the cost of correcting an inaccurate motion can change which plan is prefer- able. Objectives We ask when receding-horizon logical planning coupled to model predictive control (MPC) reaches a verified goal and how much more execution can cost than the best certified plan under the same action budget and execution rules. Methods We use a fuzzy representation of the measured state and an estimate of the closed-loop sensitivity to correct the MPC parameters for a selected action. We bound the number of attempts while allowing each attempt to start where the preceding one ended. At each decision, the planner preserves a feasible continuation within a decreasing budget. Results Under explicit conditions on correction, verification and planning time, the task finishes in finite time. We bound the excess cost in terms of action-cost errors, errors in the value of a c",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Control and Automation"
-          ],
-          "event_id": "4136792b2f66",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
       "name": "Power Electronics",
       "count": 1,
       "high": 0,
@@ -811,9 +582,24 @@
     },
     {
       "name": "Electronics",
-      "count": 14,
+      "count": 11,
       "high": 0,
       "top": [
+        {
+          "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+          "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-31T20:00:00+00:00",
+          "summary": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on EE Times .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "dfe33102487a",
+          "coverage": []
+        },
         {
           "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
           "url": "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth",
@@ -830,34 +616,38 @@
           "coverage": []
         },
         {
-          "title": "2027: Will AI’s deception endgame be a “meatbag” Armageddon?",
-          "url": "https://www.edn.com/2027-will-ais-deception-endgame-be-a-meatbag-armageddon",
-          "source": "EDN",
+          "title": "2026 in Review: Readers’ Top 10 Articles",
+          "url": "https://www.eetimes.com/2026-in-review-readers-top-10-articles",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-31T13:00:53+00:00",
-          "summary": "Read on for this intrepid engineer’s latest set of predictions for the year(s) to come, many (but not all) of which involve AI. The post 2027: Will AI’s deception endgame be a “meatbag” Armageddon? appeared first on EDN .",
-          "score": 6,
+          "published": "2026-12-31T15:39:42+00:00",
+          "summary": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition. The post 2026 in Review: Readers’ Top 10 Articles appeared first on EE Times .",
+          "score": 8,
           "priority": "Other developments",
-          "interests": [],
-          "event_id": "bfa1c62958b1",
-          "coverage": []
-        },
-        {
-          "title": "IBM joins California’s quantum computing push",
-          "url": "https://www.eenewseurope.com/en/ibm-joins-californias-quantum-computing-push/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-31T12:50:41+00:00",
-          "summary": "IBM is expanding its involvement in California’s quantum computing ecosystem through a state-backed initiative aimed at accelerating innovation, workforce development, and economic growth. The company will participate in a project supported by California’s Quantum FAST (Funding for Accelerated Scale and Transformation) Challenge. For the European electronics industry, the initiative highlights the growing importance of public-private […] The post IBM joins California’s quantum computing push appeared first on eeNews Europe .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "60295d598c59",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "4866a3614a20",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+          "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-31T20:00:00+00:00",
+          "summary": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on EE Times .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "dfe33102487a",
+          "coverage": []
+        },
+        {
           "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
           "url": "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth",
           "source": "EE Times",
@@ -870,6 +660,34 @@
             "Semiconductors"
           ],
           "event_id": "f94b2842e5aa",
+          "coverage": []
+        },
+        {
+          "title": "2026 in Review: Readers’ Top 10 Articles",
+          "url": "https://www.eetimes.com/2026-in-review-readers-top-10-articles",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2026-12-31T15:39:42+00:00",
+          "summary": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition. The post 2026 in Review: Readers’ Top 10 Articles appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "4866a3614a20",
+          "coverage": []
+        },
+        {
+          "title": "Rigetti deploys India’s largest quantum computer",
+          "url": "https://www.eenewseurope.com/en/rigetti-deploys-indias-largest-quantum-computer/",
+          "source": "eeNews Europe",
+          "category": "Electronics",
+          "published": "2026-12-31T14:03:59+00:00",
+          "summary": "Rigetti Computing has completed the installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at the Centre for Development of Advanced Computing (C-DAC) in Bengaluru, India. According to the company, the deployment represents India’s largest operational quantum computer to date. For the European electronics and quantum computing industries, the deployment highlights the growing […] The post Rigetti deploys India’s largest quantum computer appeared first on eeNews Europe .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "dab61c09d551",
           "coverage": []
         },
         {
@@ -896,19 +714,6 @@
           "priority": "Other developments",
           "interests": [],
           "event_id": "60295d598c59",
-          "coverage": []
-        },
-        {
-          "title": "MCUs use layered defenses to protect software",
-          "url": "https://www.edn.com/mcus-use-layered-defenses-to-protect-software",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-30T17:51:06+00:00",
-          "summary": "Now entering mass production, Toshiba’s TXZ+ Series M4V Group of standard MCUs enables secure IoT and industrial system design. The post MCUs use layered defenses to protect software appeared first on EDN .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "3fbe97fb7477",
           "coverage": []
         },
         {
@@ -957,19 +762,6 @@
           "coverage": []
         },
         {
-          "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
-          "url": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america",
-          "source": "EE Times",
-          "category": "Electronics",
-          "published": "2026-12-30T18:00:00+00:00",
-          "summary": "FDX Fusion could find its first North American markets outside physical AI, while raising new questions about European value capture. The post Can GlobalFoundries Take European-Developed FDX to North America? appeared first on EE Times .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "ef7801c4e7e6",
-          "coverage": []
-        },
-        {
           "title": "Quanome targets US data centers for AI expansion",
           "url": "https://www.eenewseurope.com/en/quanome-targets-us-data-centers-for-ai-expansion/",
           "source": "eeNews Europe",
@@ -994,61 +786,9 @@
           "interests": [],
           "event_id": "f4b447d845e9",
           "coverage": []
-        },
-        {
-          "title": "SK hynix ramps up 32-GB HBM4E production",
-          "url": "https://www.edn.com/sk-hynix-ramps-up-32-gb-hbm4e-production",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-30T17:52:27+00:00",
-          "summary": "SK hynix has begun early mass production of a 32-GB 8-high HBM4E stack for AI accelerators and data center GPUs. The post SK hynix ramps up 32-GB HBM4E production appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "d250d8ad4ab6",
-          "coverage": []
-        },
-        {
-          "title": "Memory module makes LPDDR RAM pluggable",
-          "url": "https://www.edn.com/memory-module-makes-lpddr-ram-pluggable",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-30T17:50:25+00:00",
-          "summary": "Longsys’ LPDIMM is a pluggable LPDDR5/5X memory module in a SODIMM-like form factor for laptops, mini PCs, and edge AI inference devices. The post Memory module makes LPDDR RAM pluggable appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "2352e5a6780f",
-          "coverage": []
-        },
-        {
-          "title": "Supermicro packs 20 PB of storage into 4U",
-          "url": "https://www.edn.com/supermicro-packs-20-pb-of-storage-into-4u",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-30T17:49:27+00:00",
-          "summary": "Supermicro’s all-flash storage server supports up to 160 U.2 NVMe SSDs and 20 PB of raw storage capacity in a compact 4U form factor. The post Supermicro packs 20 PB of storage into 4U appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "7a365c638e62",
-          "coverage": []
-        },
-        {
-          "title": "AI agent automates ZSP DSP code optimization",
-          "url": "https://www.edn.com/ai-agent-automates-zsp-dsp-code-optimization",
-          "source": "EDN",
-          "category": "Electronics",
-          "published": "2026-12-30T17:48:31+00:00",
-          "summary": "ZSPAgent, an AI agent from VeriSilicon, automatically generates optimized code for the company’s fifth-generation ZSP DSP IP. The post AI agent automates ZSP DSP code optimization appeared first on EDN .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "3aaa1a09deee",
-          "coverage": []
         }
       ],
-      "narrative": "14 distinct electronics developments appeared in this time window. Highest-ranked topics: Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth; 2027: Will AI’s deception endgame be a “meatbag” Armageddon?; IBM joins California’s quantum computing push. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "11 distinct electronics developments appeared in this time window. Highest-ranked topics: 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions; Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth; 2026 in Review: Readers’ Top 10 Articles. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Semiconductors",
@@ -1098,7 +838,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:15.903888+00:00",
+      "last_success": "2026-12-31T21:10:36.387805+00:00",
       "error": ""
     },
     {
@@ -1107,7 +847,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:27.483610+00:00",
+      "last_success": "2026-12-31T21:10:47.339385+00:00",
       "error": ""
     },
     {
@@ -1116,7 +856,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:12.079292+00:00",
+      "last_success": "2026-12-31T21:10:32.864884+00:00",
       "error": ""
     },
     {
@@ -1125,7 +865,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:12.623199+00:00",
+      "last_success": "2026-12-31T21:10:33.556746+00:00",
       "error": ""
     },
     {
@@ -1134,7 +874,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:12.419929+00:00",
+      "last_success": "2026-12-31T21:10:33.290336+00:00",
       "error": ""
     },
     {
@@ -1143,7 +883,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:11.843438+00:00",
+      "last_success": "2026-12-31T21:10:32.628589+00:00",
       "error": ""
     },
     {
@@ -1152,7 +892,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:11.693423+00:00",
+      "last_success": "2026-12-31T21:10:32.511985+00:00",
       "error": ""
     },
     {
@@ -1161,7 +901,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:15.704801+00:00",
+      "last_success": "2026-12-31T21:10:36.219523+00:00",
       "error": ""
     },
     {
@@ -1170,7 +910,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:10.557094+00:00",
+      "last_success": "2026-12-31T21:10:31.333820+00:00",
       "error": ""
     },
     {
@@ -1179,7 +919,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:15.349778+00:00",
+      "last_success": "2026-12-31T21:10:35.942962+00:00",
       "error": ""
     },
     {
@@ -1188,7 +928,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:14.977757+00:00",
+      "last_success": "2026-12-31T21:10:35.606814+00:00",
       "error": ""
     },
     {
@@ -1197,7 +937,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:16.653079+00:00",
+      "last_success": "2026-12-31T21:10:36.965925+00:00",
       "error": ""
     },
     {
@@ -1206,7 +946,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:16.563621+00:00",
+      "last_success": "2026-12-31T21:10:36.885350+00:00",
       "error": ""
     },
     {
@@ -1215,7 +955,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:12.256010+00:00",
+      "last_success": "2026-12-31T21:10:33.179080+00:00",
       "error": ""
     },
     {
@@ -1224,7 +964,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:20.491211+00:00",
+      "last_success": "2026-12-31T21:10:40.692156+00:00",
       "error": ""
     },
     {
@@ -1233,7 +973,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:10.764379+00:00",
+      "last_success": "2026-12-31T21:10:31.559033+00:00",
       "error": ""
     },
     {
@@ -1242,7 +982,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:17.152997+00:00",
+      "last_success": "2026-12-31T21:10:37.361148+00:00",
       "error": ""
     },
     {
@@ -1251,7 +991,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:15.704786+00:00",
+      "last_success": "2026-12-31T21:10:36.219510+00:00",
       "error": ""
     },
     {
@@ -1260,7 +1000,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:14.394459+00:00",
+      "last_success": "2026-12-31T21:10:35.157882+00:00",
       "error": ""
     },
     {
@@ -1269,7 +1009,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:11.116315+00:00",
+      "last_success": "2026-12-31T21:10:31.840125+00:00",
       "error": ""
     },
     {
@@ -1278,7 +1018,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:23.818678+00:00",
+      "last_success": "2026-12-31T21:10:44.007553+00:00",
       "error": ""
     },
     {
@@ -1287,7 +1027,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:13.887407+00:00",
+      "last_success": "2026-12-31T21:10:34.626809+00:00",
       "error": ""
     },
     {
@@ -1296,7 +1036,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:11.401502+00:00",
+      "last_success": "2026-12-31T21:10:32.081049+00:00",
       "error": ""
     },
     {
@@ -1305,7 +1045,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:16.303733+00:00",
+      "last_success": "2026-12-31T21:10:36.718064+00:00",
       "error": ""
     },
     {
@@ -1314,7 +1054,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:10.657359+00:00",
+      "last_success": "2026-12-31T21:10:31.411905+00:00",
       "error": ""
     },
     {
@@ -1323,7 +1063,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:11.259418+00:00",
+      "last_success": "2026-12-31T21:10:31.958812+00:00",
       "error": ""
     },
     {
@@ -1332,7 +1072,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:14.159371+00:00",
+      "last_success": "2026-12-31T21:10:34.884477+00:00",
       "error": ""
     },
     {
@@ -1341,7 +1081,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:16.206654+00:00",
+      "last_success": "2026-12-31T21:10:36.681225+00:00",
       "error": ""
     },
     {
@@ -1350,7 +1090,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:15.703894+00:00",
+      "last_success": "2026-12-31T21:10:36.218987+00:00",
       "error": ""
     },
     {
@@ -1359,7 +1099,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:11.005745+00:00",
+      "last_success": "2026-12-31T21:10:31.771721+00:00",
       "error": ""
     },
     {
@@ -1368,7 +1108,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T13:51:14.700034+00:00",
+      "last_success": "2026-12-31T21:10:35.346049+00:00",
       "error": ""
     },
     {
@@ -1376,7 +1116,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 34,
+      "failures": 35,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1385,7 +1125,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 34,
+      "failures": 35,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1426,7 +1166,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2026-12-31",
     "stories": [

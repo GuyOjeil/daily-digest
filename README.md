@@ -1,12 +1,12 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-31T13:51:10.196027+00:00  
+**Generated:** 2026-12-31T21:10:31.055184+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 44 · **High-signal candidates:** 0 · **Sources reporting:** 13
+**Distinct events:** 30 · **High-signal candidates:** 0 · **Sources reporting:** 9
 
 ## Executive brief
 
-The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Power Systems (1), Electronics (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
+The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.
 
 ## Top stories
 
@@ -15,12 +15,6 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 **Renewable Energy · Worth watching · Score 12 · CleanTechnica**
 
 AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India’s largest pure-play renewable power producer, reached 20.76 GW of   ... [continu
-
-### [POWER Tracker: DOE Section 202(c) Emergency Power Orders](https://www.powermag.com/doe-section-202c-emergency-orders-tracker/)
-
-**Power Systems · Worth watching · Score 12 · POWER Magazine**
-
-Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of [
 
 ### [Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map](https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map)
 
@@ -52,6 +46,12 @@ Spain’s solar market slowed sharply in 2026 as negative electricity prices, cu
 
 A study commissioned by Permit Power estimates that reducing residential solar costs to $1/W could drive 42 GW of additional rooftop solar and 21 GW of home battery installations across seven US states by 2040, lowering electricity costs for all ratepayers. The post Lower-cost home solar and batteri
 
+### [2026 in Review: 10 Major Semiconductor and Electronics Acquisitions](https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions)
+
+**Electronics · Other developments · Score 9 · EE Times**
+
+See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on EE Times .
+
 ### [Swiss energy communities could unlock 650 MW of additional solar](https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar)
 
 **Renewable Energy · Other developments · Score 9 · pv magazine**
@@ -70,31 +70,9 @@ Italy could install around 7 GW of solar capacity in 2026, surpassing last year'
 
 Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth. The post Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth appeared first on EE Times .
 
-## Power Systems — 9 distinct findings, 0 high-signal
+## Renewable Energy — 16 distinct findings, 0 high-signal
 
-9 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Tracker: DOE Section 202(c) Emergency Power Orders; 11 Engineering Milestones to Expect in 2027; DERs Shaping Future of Critical Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [POWER Tracker: DOE Section 202(c) Emergency Power Orders](https://www.powermag.com/doe-section-202c-emergency-orders-tracker/)
-
-**Power Systems · Worth watching · Score 12 · POWER Magazine**
-
-Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of [
-
-### [11 Engineering Milestones to Expect in 2027](https://spectrum.ieee.org/engineering-milestones-in-2027)
-
-**Power Systems · Other developments · Score 9 · IEEE Spectrum Energy**
-
-Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion
-
-### [DERs Shaping Future of Critical Grid Infrastructure](https://www.powermag.com/ders-shaping-future-of-critical-grid-infrastructure/)
-
-**Power Systems · Other developments · Score 8 · POWER Magazine**
-
-Distributed energy resources (DERs) are more than just a backup plan in today’s energy landscape, as solar, energy storage, and more become essential for a reliable and resilient power grid. The The post DERs Shaping Future of Critical Grid Infrastructure appeared first on POWER Magazine .
-
-## Renewable Energy — 17 distinct findings, 0 high-signal
-
-17 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout; Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map; South Korea designates 14 microgrid zones, four with flow batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+16 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout; Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map; South Korea designates 14 microgrid zones, four with flow batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout](https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/)
 
@@ -124,16 +102,6 @@ The South Korean government has approved local zones where solar and batteries s
 
 China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. more…
 
-## Control and Automation — 1 distinct findings, 0 high-signal
-
-1 distinct control and automation developments appeared in this time window. Highest-ranked topics: Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control](https://arxiv.org/abs/2612.48647v1)
-
-**Control and Automation · Other developments · Score 5 · arXiv Search: Control**
-
-Background A controller may reach every requested pose while the planner fails to finish the task. Even when the task succeeds, the cost of correcting an inaccurate motion can change which plan is prefer- able. Objectives We ask when receding-horizon logical planning coupled to model predictive cont
-
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
 1 distinct power electronics developments appeared in this time window. Highest-ranked topics: Wide Bandgap Monthly Insights – December 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
@@ -144,9 +112,15 @@ Background A controller may reach every requested pose while the planner fails t
 
 Here’s a RoundUp of this month’s must-read news about silicon carbide (SiC), gallium nitride (GaN), and Wide Bandgap Materials! The post Wide Bandgap Monthly Insights – December 2026 appeared first on Power Electronics News .
 
-## Electronics — 14 distinct findings, 0 high-signal
+## Electronics — 11 distinct findings, 0 high-signal
 
-14 distinct electronics developments appeared in this time window. Highest-ranked topics: Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth; 2027: Will AI’s deception endgame be a “meatbag” Armageddon?; IBM joins California’s quantum computing push. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+11 distinct electronics developments appeared in this time window. Highest-ranked topics: 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions; Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth; 2026 in Review: Readers’ Top 10 Articles. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [2026 in Review: 10 Major Semiconductor and Electronics Acquisitions](https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions)
+
+**Electronics · Other developments · Score 9 · EE Times**
+
+See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on EE Times .
 
 ### [Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth](https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth)
 
@@ -154,17 +128,11 @@ Here’s a RoundUp of this month’s must-read news about silicon carbide (SiC),
 
 Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth. The post Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth appeared first on EE Times .
 
-### [2027: Will AI’s deception endgame be a “meatbag” Armageddon?](https://www.edn.com/2027-will-ais-deception-endgame-be-a-meatbag-armageddon)
+### [2026 in Review: Readers’ Top 10 Articles](https://www.eetimes.com/2026-in-review-readers-top-10-articles)
 
-**Electronics · Other developments · Score 6 · EDN**
+**Electronics · Other developments · Score 8 · EE Times**
 
-Read on for this intrepid engineer’s latest set of predictions for the year(s) to come, many (but not all) of which involve AI. The post 2027: Will AI’s deception endgame be a “meatbag” Armageddon? appeared first on EDN .
-
-### [IBM joins California’s quantum computing push](https://www.eenewseurope.com/en/ibm-joins-californias-quantum-computing-push/)
-
-**Electronics · Other developments · Score 6 · eeNews Europe**
-
-IBM is expanding its involvement in California’s quantum computing ecosystem through a state-backed initiative aimed at accelerating innovation, workforce development, and economic growth. The company will participate in a project supported by California’s Quantum FAST (Funding for Accelerated Scale
+Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition. The post 2026 in Review: Readers’ Top 10 Articles appeared first on EE Times .
 
 ## Semiconductors — 1 distinct findings, 0 high-signal
 
