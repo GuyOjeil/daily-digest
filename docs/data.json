@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-30T21:00:45.686830+00:00",
+  "generated": "2026-12-31T00:50:11.349650+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-29T21:00:45.686830+00:00",
+  "window_start": "2026-12-30T00:50:11.349650+00:00",
   "stats": {
     "events": 42,
     "high": 0,
-    "sources_reporting": 12,
+    "sources_reporting": 13,
     "categories": 7,
-    "records_inserted": 30,
+    "records_inserted": 6,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
@@ -143,6 +143,22 @@
       "coverage": []
     },
     {
+      "title": "Update: The Latest on China’s 4,000-Meter Flying Generators",
+      "url": "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators/",
+      "source": "CleanTechnica",
+      "category": "Renewable Energy",
+      "published": "2026-12-31T00:25:58+00:00",
+      "summary": "Cleantechnica has been covering the development of China’s flying turbines because it seems to have the most potential in airborne power generations. Unlike kites and sails these wind power experiments are pushing renewable energy into an entirely new operating environment. Instead of building increasingly taller wind turbines, Chinese engineers are developing   ... [continued] The post Update: The Latest on China’s 4,000-Meter Flying Generators appeared first on CleanTechnica .",
+      "score": 9,
+      "priority": "Other developments",
+      "interests": [
+        "Renewable Energy",
+        "Research"
+      ],
+      "event_id": "1d45d1590780",
+      "coverage": []
+    },
+    {
       "title": "11 Engineering Milestones to Expect in 2027",
       "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
       "source": "IEEE Spectrum Energy",
@@ -153,22 +169,6 @@
       "priority": "Other developments",
       "interests": [],
       "event_id": "d02c76042aee",
-      "coverage": []
-    },
-    {
-      "title": "Solar Yearbook 2026: Southeast Asia accelerates PV expansion",
-      "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-30T08:30:00+00:00",
-      "summary": "Southeast Asia's solar market gained momentum in 2026 as Indonesia launched a 100 GW initiative, the Philippines commissioned the first phase of a massive solar-storage project, and Malaysia expanded its renewable energy auction pipeline. Vietnam and Thailand advanced rooftop solar policies, Singapore raised its deployment targets, and cross-border projects gained ground, while grid constraints, financing and storage requirements remained major challenges. The post Solar Yearbook 2026: Southeast Asia accelerates PV expansion appeared first on pv magazine Global .",
-      "score": 9,
-      "priority": "Other developments",
-      "interests": [
-        "Power Systems",
-        "Renewable Energy"
-      ],
-      "event_id": "1cf2b0d99905",
       "coverage": []
     }
   ],
@@ -281,7 +281,7 @@
     },
     {
       "name": "Power Systems",
-      "count": 11,
+      "count": 10,
       "high": 0,
       "top": [
         {
@@ -370,21 +370,6 @@
             "Energy Storage"
           ],
           "event_id": "e8cc5027a691",
-          "coverage": []
-        },
-        {
-          "title": "DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
-          "url": "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/",
-          "source": "POWER Magazine",
-          "category": "Power Systems",
-          "published": "2026-12-29T22:31:39+00:00",
-          "summary": "Legal and energy finance experts examine how the DOE’s proposed bulk-power system security rules could affect equipment procurement, project financing, and supplier due diligence in an industry already contending with an expanding array of federal trade and supply-chain restrictions. The U.S. Department of Energy’s (DOE’s) proposed restrictions on foreign-produced bulk-power system equipment could complicate equipment […] The post DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say appeared first on POWER Magazine .",
-          "score": 7,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems"
-          ],
-          "event_id": "606500363e84",
           "coverage": []
         },
         {
@@ -481,11 +466,11 @@
           "coverage": []
         }
       ],
-      "narrative": "11 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Tracker: DOE Section 202(c) Emergency Power Orders; 11 Engineering Milestones to Expect in 2027; DERs Shaping Future of Critical Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Tracker: DOE Section 202(c) Emergency Power Orders; 11 Engineering Milestones to Expect in 2027; DERs Shaping Future of Critical Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Renewable Energy",
-      "count": 14,
+      "count": 15,
       "high": 0,
       "top": [
         {
@@ -640,6 +625,22 @@
           "coverage": []
         },
         {
+          "title": "Update: The Latest on China’s 4,000-Meter Flying Generators",
+          "url": "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2026-12-31T00:25:58+00:00",
+          "summary": "Cleantechnica has been covering the development of China’s flying turbines because it seems to have the most potential in airborne power generations. Unlike kites and sails these wind power experiments are pushing renewable energy into an entirely new operating environment. Instead of building increasingly taller wind turbines, Chinese engineers are developing   ... [continued] The post Update: The Latest on China’s 4,000-Meter Flying Generators appeared first on CleanTechnica .",
+          "score": 9,
+          "priority": "Other developments",
+          "interests": [
+            "Renewable Energy",
+            "Research"
+          ],
+          "event_id": "1d45d1590780",
+          "coverage": []
+        },
+        {
           "title": "Solar Yearbook 2026: Southeast Asia accelerates PV expansion",
           "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion",
           "source": "pv magazine",
@@ -760,7 +761,7 @@
           "coverage": []
         }
       ],
-      "narrative": "14 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s commissioned grid-scale battery storage reaches 21 GWh; Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets; AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s commissioned grid-scale battery storage reaches 21 GWh; Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets; AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Energy Storage",
@@ -768,41 +769,43 @@
       "high": 0,
       "top": [
         {
-          "title": "China is using 7,300 tons of molten salt to make room for wind and solar",
-          "url": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar",
+          "title": "China just rolled out a massive 25 MW offshore wind turbine",
+          "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine",
           "source": "Electrek",
           "category": "Energy Storage",
-          "published": "2026-12-29T23:03:57+00:00",
-          "summary": "A coal-fired power plant in China can now go for more than six hours without sending a single kilowatt-hour of electricity to the grid, freeing up space for wind and solar – all while continuing to heat people’s homes. more…",
-          "score": 6,
+          "published": "2026-12-30T23:13:41+00:00",
+          "summary": "China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. more…",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Power Systems",
-            "Renewable Energy"
+            "Renewable Energy",
+            "Energy Storage"
           ],
-          "event_id": "5d83e28679ae",
+          "event_id": "64777643bd1e",
           "coverage": []
         }
       ],
       "items": [
         {
-          "title": "China is using 7,300 tons of molten salt to make room for wind and solar",
-          "url": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar",
+          "title": "China just rolled out a massive 25 MW offshore wind turbine",
+          "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine",
           "source": "Electrek",
           "category": "Energy Storage",
-          "published": "2026-12-29T23:03:57+00:00",
-          "summary": "A coal-fired power plant in China can now go for more than six hours without sending a single kilowatt-hour of electricity to the grid, freeing up space for wind and solar – all while continuing to heat people’s homes. more…",
-          "score": 6,
+          "published": "2026-12-30T23:13:41+00:00",
+          "summary": "China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. more…",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
             "Power Systems",
-            "Renewable Energy"
+            "Renewable Energy",
+            "Energy Storage"
           ],
-          "event_id": "5d83e28679ae",
+          "event_id": "64777643bd1e",
           "coverage": []
         }
       ],
-      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: China is using 7,300 tons of molten salt to make room for wind and solar. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: China just rolled out a massive 25 MW offshore wind turbine. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -1099,7 +1102,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:52.965723+00:00",
+      "last_success": "2026-12-31T00:50:16.999469+00:00",
       "error": ""
     },
     {
@@ -1108,7 +1111,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-30T21:01:06.056000+00:00",
+      "last_success": "2026-12-31T00:50:29.936360+00:00",
       "error": ""
     },
     {
@@ -1117,7 +1120,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:48.633200+00:00",
+      "last_success": "2026-12-31T00:50:13.581563+00:00",
       "error": ""
     },
     {
@@ -1126,7 +1129,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:49.525993+00:00",
+      "last_success": "2026-12-31T00:50:14.102978+00:00",
       "error": ""
     },
     {
@@ -1135,7 +1138,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:49.206110+00:00",
+      "last_success": "2026-12-31T00:50:13.952824+00:00",
       "error": ""
     },
     {
@@ -1144,7 +1147,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:48.214465+00:00",
+      "last_success": "2026-12-31T00:50:13.326280+00:00",
       "error": ""
     },
     {
@@ -1153,7 +1156,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:47.864337+00:00",
+      "last_success": "2026-12-31T00:50:13.153270+00:00",
       "error": ""
     },
     {
@@ -1162,7 +1165,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:52.726747+00:00",
+      "last_success": "2026-12-31T00:50:16.723026+00:00",
       "error": ""
     },
     {
@@ -1171,7 +1174,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:46.180787+00:00",
+      "last_success": "2026-12-31T00:50:11.719498+00:00",
       "error": ""
     },
     {
@@ -1180,7 +1183,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:52.479892+00:00",
+      "last_success": "2026-12-31T00:50:16.450904+00:00",
       "error": ""
     },
     {
@@ -1189,7 +1192,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:52.010265+00:00",
+      "last_success": "2026-12-31T00:50:16.084840+00:00",
       "error": ""
     },
     {
@@ -1198,7 +1201,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:54.411511+00:00",
+      "last_success": "2026-12-31T00:50:19.536000+00:00",
       "error": ""
     },
     {
@@ -1207,7 +1210,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:54.284348+00:00",
+      "last_success": "2026-12-31T00:50:19.464504+00:00",
       "error": ""
     },
     {
@@ -1216,7 +1219,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:48.919040+00:00",
+      "last_success": "2026-12-31T00:50:13.765489+00:00",
       "error": ""
     },
     {
@@ -1225,7 +1228,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:58.961624+00:00",
+      "last_success": "2026-12-31T00:50:23.221857+00:00",
       "error": ""
     },
     {
@@ -1234,7 +1237,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:46.476780+00:00",
+      "last_success": "2026-12-31T00:50:11.921592+00:00",
       "error": ""
     },
     {
@@ -1243,7 +1246,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:55.561393+00:00",
+      "last_success": "2026-12-31T00:50:19.901896+00:00",
       "error": ""
     },
     {
@@ -1252,7 +1255,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:52.726726+00:00",
+      "last_success": "2026-12-31T00:50:16.723000+00:00",
       "error": ""
     },
     {
@@ -1261,7 +1264,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:51.441214+00:00",
+      "last_success": "2026-12-31T00:50:15.637135+00:00",
       "error": ""
     },
     {
@@ -1270,7 +1273,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:46.941081+00:00",
+      "last_success": "2026-12-31T00:50:12.284122+00:00",
       "error": ""
     },
     {
@@ -1279,7 +1282,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-30T21:01:02.527025+00:00",
+      "last_success": "2026-12-31T00:50:26.541292+00:00",
       "error": ""
     },
     {
@@ -1288,7 +1291,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:50.890132+00:00",
+      "last_success": "2026-12-31T00:50:15.067778+00:00",
       "error": ""
     },
     {
@@ -1297,7 +1300,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:47.430202+00:00",
+      "last_success": "2026-12-31T00:50:12.594977+00:00",
       "error": ""
     },
     {
@@ -1306,7 +1309,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:53.975653+00:00",
+      "last_success": "2026-12-31T00:50:19.160933+00:00",
       "error": ""
     },
     {
@@ -1315,7 +1318,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:46.280830+00:00",
+      "last_success": "2026-12-31T00:50:11.796017+00:00",
       "error": ""
     },
     {
@@ -1324,7 +1327,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:47.199526+00:00",
+      "last_success": "2026-12-31T00:50:12.414855+00:00",
       "error": ""
     },
     {
@@ -1333,7 +1336,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:51.219499+00:00",
+      "last_success": "2026-12-31T00:50:15.364444+00:00",
       "error": ""
     },
     {
@@ -1342,7 +1345,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:53.805888+00:00",
+      "last_success": "2026-12-31T00:50:17.305764+00:00",
       "error": ""
     },
     {
@@ -1351,7 +1354,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:52.725812+00:00",
+      "last_success": "2026-12-31T00:50:16.722012+00:00",
       "error": ""
     },
     {
@@ -1360,7 +1363,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:46.813508+00:00",
+      "last_success": "2026-12-31T00:50:12.199841+00:00",
       "error": ""
     },
     {
@@ -1369,7 +1372,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-30T21:00:51.745084+00:00",
+      "last_success": "2026-12-31T00:50:15.847355+00:00",
       "error": ""
     },
     {
@@ -1377,7 +1380,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 31,
+      "failures": 32,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1386,7 +1389,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 31,
+      "failures": 32,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1429,42 +1432,42 @@
   ],
   "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Power Systems (2), Lebanon and Middle East (1). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "stories": [
       {
-        "title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
-        "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market",
+        "title": "Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage",
+        "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage",
         "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-29T10:00:00+00:00"
+        "category": "Lebanon and Middle East",
+        "published": "2026-12-30T10:15:00+00:00"
       },
       {
-        "title": "Bangladesh launches EPC tender for 442 MW solar-plus-storage project",
-        "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-29T08:29:35+00:00"
+        "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
+        "url": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/",
+        "source": "POWER Magazine",
+        "category": "Power Systems",
+        "published": "2026-12-30T16:45:50+00:00"
       },
       {
-        "title": "1414 Degrees advances silicon anode material toward battery cell production",
-        "url": "https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production",
+        "title": "India’s commissioned grid-scale battery storage reaches 21 GWh",
+        "url": "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-29T14:45:00+00:00"
+        "published": "2026-12-30T11:01:00+00:00"
       },
       {
-        "title": "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
-        "url": "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile",
+        "title": "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
+        "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-29T12:00:00+00:00"
+        "published": "2026-12-30T12:00:00+00:00"
       },
       {
-        "title": "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
-        "url": "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings",
+        "title": "AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic",
+        "url": "https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-29T08:45:00+00:00"
+        "published": "2026-12-30T06:00:00+00:00"
       }
     ]
   }

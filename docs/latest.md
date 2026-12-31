@@ -1,8 +1,8 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-30T21:00:45.686830+00:00  
+**Generated:** 2026-12-31T00:50:11.349650+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 42 · **High-signal candidates:** 0 · **Sources reporting:** 12
+**Distinct events:** 42 · **High-signal candidates:** 0 · **Sources reporting:** 13
 
 ## Executive brief
 
@@ -58,17 +58,17 @@ Researchers in Italy have assessed the economic and environmental performance of
 
 Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken after the hotplate was switched off. The post Solar cooking beyon
 
+### [Update: The Latest on China’s 4,000-Meter Flying Generators](https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators/)
+
+**Renewable Energy · Other developments · Score 9 · CleanTechnica**
+
+Cleantechnica has been covering the development of China’s flying turbines because it seems to have the most potential in airborne power generations. Unlike kites and sails these wind power experiments are pushing renewable energy into an entirely new operating environment. Instead of building incre
+
 ### [11 Engineering Milestones to Expect in 2027](https://spectrum.ieee.org/engineering-milestones-in-2027)
 
 **Power Systems · Other developments · Score 9 · IEEE Spectrum Energy**
 
 Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion
-
-### [Solar Yearbook 2026: Southeast Asia accelerates PV expansion](https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion)
-
-**Renewable Energy · Other developments · Score 9 · pv magazine**
-
-Southeast Asia's solar market gained momentum in 2026 as Indonesia launched a 100 GW initiative, the Philippines commissioned the first phase of a massive solar-storage project, and Malaysia expanded its renewable energy auction pipeline. Vietnam and Thailand advanced rooftop solar policies, Singapo
 
 ## Lebanon and Middle East — 3 distinct findings, 0 high-signal
 
@@ -92,9 +92,9 @@ The Middle East solar market retains room for medium- to long-term growth, drive
 
 Oman-based polysilicon producer United Solar is marketing documented origin to manufacturers serving the United States, where new import rules have changed how buyers weigh sourcing. The post United Solar says audit traces Oman polysilicon back to quartz mines appeared first on pv magazine Global .
 
-## Power Systems — 11 distinct findings, 0 high-signal
+## Power Systems — 10 distinct findings, 0 high-signal
 
-11 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Tracker: DOE Section 202(c) Emergency Power Orders; 11 Engineering Milestones to Expect in 2027; DERs Shaping Future of Critical Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct power systems developments appeared in this time window. Highest-ranked topics: POWER Tracker: DOE Section 202(c) Emergency Power Orders; 11 Engineering Milestones to Expect in 2027; DERs Shaping Future of Critical Grid Infrastructure. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [POWER Tracker: DOE Section 202(c) Emergency Power Orders](https://www.powermag.com/doe-section-202c-emergency-orders-tracker/)
 
@@ -114,9 +114,9 @@ Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for 
 
 Distributed energy resources (DERs) are more than just a backup plan in today’s energy landscape, as solar, energy storage, and more become essential for a reliable and resilient power grid. The The post DERs Shaping Future of Critical Grid Infrastructure appeared first on POWER Magazine .
 
-## Renewable Energy — 14 distinct findings, 0 high-signal
+## Renewable Energy — 15 distinct findings, 0 high-signal
 
-14 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s commissioned grid-scale battery storage reaches 21 GWh; Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets; AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s commissioned grid-scale battery storage reaches 21 GWh; Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets; AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [India’s commissioned grid-scale battery storage reaches 21 GWh](https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh)
 
@@ -138,13 +138,13 @@ AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 milli
 
 ## Energy Storage — 1 distinct findings, 0 high-signal
 
-1 distinct energy storage developments appeared in this time window. Highest-ranked topics: China is using 7,300 tons of molten salt to make room for wind and solar. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct energy storage developments appeared in this time window. Highest-ranked topics: China just rolled out a massive 25 MW offshore wind turbine. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
-### [China is using 7,300 tons of molten salt to make room for wind and solar](https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar)
+### [China just rolled out a massive 25 MW offshore wind turbine](https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine)
 
-**Energy Storage · Other developments · Score 6 · Electrek**
+**Energy Storage · Other developments · Score 8 · Electrek**
 
-A coal-fired power plant in China can now go for more than six hours without sending a single kilowatt-hour of electricity to the grid, freeing up space for wind and solar – all while continuing to heat people’s homes. more…
+China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. more…
 
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
