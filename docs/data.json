@@ -1,18 +1,35 @@
 {
-  "generated": "2027-01-01T10:23:04.251617+00:00",
+  "generated": "2027-01-01T14:27:35.397011+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-31T10:23:04.251617+00:00",
+  "window_start": "2026-12-31T14:27:35.397011+00:00",
   "stats": {
-    "events": 27,
+    "events": 22,
     "high": 0,
-    "sources_reporting": 9,
+    "sources_reporting": 8,
     "categories": 5,
-    "records_inserted": 19,
+    "records_inserted": 10,
     "fetched": 360,
     "sources_failed": 6,
     "source_checks": 37
   },
   "top": [
+    {
+      "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+      "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands",
+      "source": "pv magazine",
+      "category": "Renewable Energy",
+      "published": "2027-01-01T11:45:00+00:00",
+      "summary": "India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gained momentum. The post Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands appeared first on pv magazine Global .",
+      "score": 13,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Systems",
+        "Renewable Energy",
+        "Energy Storage"
+      ],
+      "event_id": "cf2c2f75d0e0",
+      "coverage": []
+    },
     {
       "title": "Chile grid restrictions could increase renewable curtailment by 20%",
       "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20",
@@ -28,6 +45,23 @@
         "Energy Storage"
       ],
       "event_id": "dd357dcdf00e",
+      "coverage": []
+    },
+    {
+      "title": "Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights",
+      "url": "https://www.powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight",
+      "source": "Power Electronics News",
+      "category": "Power Electronics",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters! The post Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights appeared first on Power Electronics News .",
+      "score": 10,
+      "priority": "Worth watching",
+      "interests": [
+        "Power Electronics",
+        "Electronics",
+        "Semiconductors"
+      ],
+      "event_id": "7c2e38fb6eaa",
       "coverage": []
     },
     {
@@ -77,36 +111,34 @@
       "coverage": []
     },
     {
-      "title": "Swiss energy communities could unlock 650 MW of additional solar",
-      "url": "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-31T12:30:00+00:00",
-      "summary": "Researchers in Switzerland have found that energy communities could significantly accelerate rooftop solar deployment, particularly in multifamily buildings. A nationwide simulation estimates that electricity sharing could support approximately 26,000 additional photovoltaic installations and 650 MW of capacity in this segment by 2050, while also improving access to solar electricity for tenants. The post Swiss energy communities could unlock 650 MW of additional solar appeared first on pv magazine Global .",
-      "score": 9,
+      "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
+      "url": "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap",
+      "source": "EE Times",
+      "category": "Electronics",
+      "published": "2027-01-01T14:00:00+00:00",
+      "summary": "Connected systems now outlast the chips inside them. Why obsolescence planning starts at design. The post Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap appeared first on EE Times .",
+      "score": 8,
       "priority": "Other developments",
       "interests": [
-        "Renewable Energy",
-        "Research"
+        "Semiconductors"
       ],
-      "event_id": "b85145354fb4",
+      "event_id": "c076a7291814",
       "coverage": []
     },
     {
-      "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
-      "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations",
-      "source": "pv magazine",
-      "category": "Renewable Energy",
-      "published": "2026-12-31T12:00:00+00:00",
-      "summary": "Italy could install around 7 GW of solar capacity in 2026, surpassing last year's deployment as utility-scale and commercial projects drive growth and cumulative capacity approaches 50 GW. New incentives and expanding battery storage support the outlook, although weaker residential demand, permitting challenges and declining solar capture prices remain concerns. The post Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations appeared first on pv magazine Global .",
-      "score": 9,
+      "title": "How Photonics is Used in Wide Bandgap Semiconductor Processing",
+      "url": "https://www.powerelectronicsnews.com/how-photonics-is-used-in-wide-bandgap-semiconductor-processing",
+      "source": "Power Electronics News",
+      "category": "Power Electronics",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer slicing and defect detection. The post How Photonics is Used in Wide Bandgap Semiconductor Processing appeared first on Power Electronics News .",
+      "score": 8,
       "priority": "Other developments",
       "interests": [
-        "Power Systems",
-        "Renewable Energy",
-        "Energy Storage"
+        "Power Electronics",
+        "Semiconductors"
       ],
-      "event_id": "39f89e12ece7",
+      "event_id": "19d2ef63f59c",
       "coverage": []
     },
     {
@@ -138,34 +170,6 @@
         "Energy Storage"
       ],
       "event_id": "1a907b76f73c",
-      "coverage": []
-    },
-    {
-      "title": "2026 in Review: Readers’ Top 10 Articles",
-      "url": "https://www.eetimes.com/2026-in-review-readers-top-10-articles",
-      "source": "EE Times",
-      "category": "Electronics",
-      "published": "2026-12-31T15:39:42+00:00",
-      "summary": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition. The post 2026 in Review: Readers’ Top 10 Articles appeared first on EE Times .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [
-        "Semiconductors"
-      ],
-      "event_id": "4866a3614a20",
-      "coverage": []
-    },
-    {
-      "title": "Rigetti deploys India’s largest quantum computer",
-      "url": "https://www.eenewseurope.com/en/rigetti-deploys-indias-largest-quantum-computer/",
-      "source": "eeNews Europe",
-      "category": "Electronics",
-      "published": "2026-12-31T14:03:59+00:00",
-      "summary": "Rigetti Computing has completed the installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at the Centre for Development of Advanced Computing (C-DAC) in Bengaluru, India. According to the company, the deployment represents India’s largest operational quantum computer to date. For the European electronics and quantum computing industries, the deployment highlights the growing […] The post Rigetti deploys India’s largest quantum computer appeared first on eeNews Europe .",
-      "score": 8,
-      "priority": "Other developments",
-      "interests": [],
-      "event_id": "dab61c09d551",
       "coverage": []
     }
   ],
@@ -208,9 +212,26 @@
     },
     {
       "name": "Renewable Energy",
-      "count": 11,
+      "count": 8,
       "high": 0,
       "top": [
+        {
+          "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+          "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2027-01-01T11:45:00+00:00",
+          "summary": "India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gained momentum. The post Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands appeared first on pv magazine Global .",
+          "score": 13,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "cf2c2f75d0e0",
+          "coverage": []
+        },
         {
           "title": "Chile grid restrictions could increase renewable curtailment by 20%",
           "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20",
@@ -242,26 +263,28 @@
             "Renewable Energy"
           ],
           "event_id": "1b3c6506f42f",
-          "coverage": []
-        },
-        {
-          "title": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
-          "url": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2027-01-01T08:30:00+00:00",
-          "summary": "Greece has installed more solar in 10 months than in any previous full year, while curtailment has cut income by 30% for projects on feed-in premiums. The post Greece installs record 2.9 GW of solar in first 10 months of 2026 appeared first on pv magazine Global .",
-          "score": 10,
-          "priority": "Worth watching",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "83bffa055dcf",
           "coverage": []
         }
       ],
       "items": [
         {
+          "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+          "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands",
+          "source": "pv magazine",
+          "category": "Renewable Energy",
+          "published": "2027-01-01T11:45:00+00:00",
+          "summary": "India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gained momentum. The post Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands appeared first on pv magazine Global .",
+          "score": 13,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Systems",
+            "Renewable Energy",
+            "Energy Storage"
+          ],
+          "event_id": "cf2c2f75d0e0",
+          "coverage": []
+        },
+        {
           "title": "Chile grid restrictions could increase renewable curtailment by 20%",
           "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20",
           "source": "pv magazine",
@@ -307,39 +330,6 @@
             "Renewable Energy"
           ],
           "event_id": "83bffa055dcf",
-          "coverage": []
-        },
-        {
-          "title": "Swiss energy communities could unlock 650 MW of additional solar",
-          "url": "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-31T12:30:00+00:00",
-          "summary": "Researchers in Switzerland have found that energy communities could significantly accelerate rooftop solar deployment, particularly in multifamily buildings. A nationwide simulation estimates that electricity sharing could support approximately 26,000 additional photovoltaic installations and 650 MW of capacity in this segment by 2050, while also improving access to solar electricity for tenants. The post Swiss energy communities could unlock 650 MW of additional solar appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "b85145354fb4",
-          "coverage": []
-        },
-        {
-          "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
-          "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-31T12:00:00+00:00",
-          "summary": "Italy could install around 7 GW of solar capacity in 2026, surpassing last year's deployment as utility-scale and commercial projects drive growth and cumulative capacity approaches 50 GW. New incentives and expanding battery storage support the outlook, although weaker residential demand, permitting challenges and declining solar capture prices remain concerns. The post Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations appeared first on pv magazine Global .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "39f89e12ece7",
           "coverage": []
         },
         {
@@ -374,12 +364,12 @@
           "coverage": []
         },
         {
-          "title": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
-          "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal",
+          "title": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
+          "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-31T11:15:00+00:00",
-          "summary": "Iron-air batteries attracted commercial agreements covering tens of gigawatt-hours this year, but the multi-day technology still has little public operating data to show. The post Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal appeared first on pv magazine Global .",
+          "published": "2027-01-01T13:00:00+00:00",
+          "summary": "Storage cells rated 500Ah and above passed 10% of utility-scale shipments in the first half of 2026, but the system-level savings the larger format promises remain a forecast. The post Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing appeared first on pv magazine Global .",
           "score": 7,
           "priority": "Other developments",
           "interests": [
@@ -387,57 +377,28 @@
             "Renewable Energy",
             "Energy Storage"
           ],
-          "event_id": "76e15455215b",
+          "event_id": "d39206d82996",
           "coverage": []
         },
         {
-          "title": "US manufacturing leads PV Tech’s top five Premium stories of 2026",
-          "url": "https://www.pv-tech.org/us-manufacturing-pv-tech-top-five-premium-stories-2026/",
-          "source": "PV Tech",
-          "category": "Renewable Energy",
-          "published": "2026-12-31T14:00:00+00:00",
-          "summary": "US manufacturing led our coverage this year, as we spoke to the CEOs of SEG Solar, the SEMA Coalition and T1 Energy.",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "f957719e8fc5",
-          "coverage": []
-        },
-        {
-          "title": "Italian capacity market winners detail awards ahead of Terna report",
-          "url": "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report",
+          "title": "Energy Shifts 2026: Grid fees give German batteries a hard deadline",
+          "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline",
           "source": "pv magazine",
           "category": "Renewable Energy",
-          "published": "2026-12-31T13:00:00+00:00",
-          "summary": "Energy companies Zelestra, Edison, A2A and GreenGo have announced their awards in Italy’s 2028 capacity market auction, although grid operator Terna has not named any winners. The post Italian capacity market winners detail awards ahead of Terna report appeared first on pv magazine Global .",
-          "score": 6,
+          "published": "2027-01-01T10:45:00+00:00",
+          "summary": "Germany's final grid fee rules set a capacity charge for batteries from 2029 and a Dec. 31 investment cutoff for keeping their exemption, but dynamic fees are still to come. The post Energy Shifts 2026: Grid fees give German batteries a hard deadline appeared first on pv magazine Global .",
+          "score": 7,
           "priority": "Other developments",
           "interests": [
             "Power Systems",
-            "Renewable Energy"
+            "Renewable Energy",
+            "Energy Storage"
           ],
-          "event_id": "10c325faed42",
-          "coverage": []
-        },
-        {
-          "title": "Waaree expands solar glass supply with new manufacturing venture in India",
-          "url": "https://www.pv-magazine.com/2026/12/31/waaree-expands-solar-glass-supply-with-new-manufacturing-venture-in-india",
-          "source": "pv magazine",
-          "category": "Renewable Energy",
-          "published": "2026-12-31T10:45:00+00:00",
-          "summary": "Waaree Energies will take a 26% stake in a joint venture with Vishakha Renewables to build a 900 tpd solar glass plant, securing supply for up to 8 GW of annual module production. The post Waaree expands solar glass supply with new manufacturing venture in India appeared first on pv magazine Global .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy"
-          ],
-          "event_id": "f45fab72b36a",
+          "event_id": "97c13c804d21",
           "coverage": []
         }
       ],
-      "narrative": "11 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Chile grid restrictions could increase renewable curtailment by 20%; Solar Yearbook 2026: Mexico revives utility-scale PV development; Greece installs record 2.9 GW of solar in first 10 months of 2026. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "8 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands; Chile grid restrictions could increase renewable curtailment by 20%; Solar Yearbook 2026: Mexico revives utility-scale PV development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Control and Automation",
@@ -481,22 +442,40 @@
     },
     {
       "name": "Power Electronics",
-      "count": 2,
+      "count": 3,
       "high": 0,
       "top": [
         {
-          "title": "Wide Bandgap Monthly Insights – December 2026",
-          "url": "https://www.powerelectronicsnews.com/wide-bandgap-monthly-insights-december-2026",
+          "title": "Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights",
+          "url": "https://www.powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-31T13:00:00+00:00",
-          "summary": "Here’s a RoundUp of this month’s must-read news about silicon carbide (SiC), gallium nitride (GaN), and Wide Bandgap Materials! The post Wide Bandgap Monthly Insights – December 2026 appeared first on Power Electronics News .",
-          "score": 6,
+          "published": "2027-01-01T13:00:00+00:00",
+          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters! The post Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Electronics",
+            "Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "7c2e38fb6eaa",
+          "coverage": []
+        },
+        {
+          "title": "How Photonics is Used in Wide Bandgap Semiconductor Processing",
+          "url": "https://www.powerelectronicsnews.com/how-photonics-is-used-in-wide-bandgap-semiconductor-processing",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2027-01-01T13:00:00+00:00",
+          "summary": "How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer slicing and defect detection. The post How Photonics is Used in Wide Bandgap Semiconductor Processing appeared first on Power Electronics News .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Power Electronics"
+            "Power Electronics",
+            "Semiconductors"
           ],
-          "event_id": "4511dbb05109",
+          "event_id": "19d2ef63f59c",
           "coverage": []
         },
         {
@@ -517,18 +496,36 @@
       ],
       "items": [
         {
-          "title": "Wide Bandgap Monthly Insights – December 2026",
-          "url": "https://www.powerelectronicsnews.com/wide-bandgap-monthly-insights-december-2026",
+          "title": "Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights",
+          "url": "https://www.powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight",
           "source": "Power Electronics News",
           "category": "Power Electronics",
-          "published": "2026-12-31T13:00:00+00:00",
-          "summary": "Here’s a RoundUp of this month’s must-read news about silicon carbide (SiC), gallium nitride (GaN), and Wide Bandgap Materials! The post Wide Bandgap Monthly Insights – December 2026 appeared first on Power Electronics News .",
-          "score": 6,
+          "published": "2027-01-01T13:00:00+00:00",
+          "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters! The post Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights appeared first on Power Electronics News .",
+          "score": 10,
+          "priority": "Worth watching",
+          "interests": [
+            "Power Electronics",
+            "Electronics",
+            "Semiconductors"
+          ],
+          "event_id": "7c2e38fb6eaa",
+          "coverage": []
+        },
+        {
+          "title": "How Photonics is Used in Wide Bandgap Semiconductor Processing",
+          "url": "https://www.powerelectronicsnews.com/how-photonics-is-used-in-wide-bandgap-semiconductor-processing",
+          "source": "Power Electronics News",
+          "category": "Power Electronics",
+          "published": "2027-01-01T13:00:00+00:00",
+          "summary": "How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer slicing and defect detection. The post How Photonics is Used in Wide Bandgap Semiconductor Processing appeared first on Power Electronics News .",
+          "score": 8,
           "priority": "Other developments",
           "interests": [
-            "Power Electronics"
+            "Power Electronics",
+            "Semiconductors"
           ],
-          "event_id": "4511dbb05109",
+          "event_id": "19d2ef63f59c",
           "coverage": []
         },
         {
@@ -547,11 +544,11 @@
           "coverage": []
         }
       ],
-      "narrative": "2 distinct power electronics developments appeared in this time window. Highest-ranked topics: Wide Bandgap Monthly Insights – December 2026; Phonon mean free path spectra of thermal conductivity of GaN and AlN measured by broad-band frequency-domain thermoreflectance. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "3 distinct power electronics developments appeared in this time window. Highest-ranked topics: Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights; How Photonics is Used in Wide Bandgap Semiconductor Processing; Phonon mean free path spectra of thermal conductivity of GaN and AlN measured by broad-band frequency-domain thermoreflectance. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Electronics",
-      "count": 12,
+      "count": 9,
       "high": 0,
       "top": [
         {
@@ -570,6 +567,21 @@
           "coverage": []
         },
         {
+          "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
+          "url": "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2027-01-01T14:00:00+00:00",
+          "summary": "Connected systems now outlast the chips inside them. Why obsolescence planning starts at design. The post Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "c076a7291814",
+          "coverage": []
+        },
+        {
           "title": "2026 in Review: Readers’ Top 10 Articles",
           "url": "https://www.eetimes.com/2026-in-review-readers-top-10-articles",
           "source": "EE Times",
@@ -582,19 +594,6 @@
             "Semiconductors"
           ],
           "event_id": "4866a3614a20",
-          "coverage": []
-        },
-        {
-          "title": "Rigetti deploys India’s largest quantum computer",
-          "url": "https://www.eenewseurope.com/en/rigetti-deploys-indias-largest-quantum-computer/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-31T14:03:59+00:00",
-          "summary": "Rigetti Computing has completed the installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at the Centre for Development of Advanced Computing (C-DAC) in Bengaluru, India. According to the company, the deployment represents India’s largest operational quantum computer to date. For the European electronics and quantum computing industries, the deployment highlights the growing […] The post Rigetti deploys India’s largest quantum computer appeared first on eeNews Europe .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "dab61c09d551",
           "coverage": []
         }
       ],
@@ -615,6 +614,21 @@
           "coverage": []
         },
         {
+          "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
+          "url": "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap",
+          "source": "EE Times",
+          "category": "Electronics",
+          "published": "2027-01-01T14:00:00+00:00",
+          "summary": "Connected systems now outlast the chips inside them. Why obsolescence planning starts at design. The post Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap appeared first on EE Times .",
+          "score": 8,
+          "priority": "Other developments",
+          "interests": [
+            "Semiconductors"
+          ],
+          "event_id": "c076a7291814",
+          "coverage": []
+        },
+        {
           "title": "2026 in Review: Readers’ Top 10 Articles",
           "url": "https://www.eetimes.com/2026-in-review-readers-top-10-articles",
           "source": "EE Times",
@@ -627,19 +641,6 @@
             "Semiconductors"
           ],
           "event_id": "4866a3614a20",
-          "coverage": []
-        },
-        {
-          "title": "Rigetti deploys India’s largest quantum computer",
-          "url": "https://www.eenewseurope.com/en/rigetti-deploys-indias-largest-quantum-computer/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-31T14:03:59+00:00",
-          "summary": "Rigetti Computing has completed the installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at the Centre for Development of Advanced Computing (C-DAC) in Bengaluru, India. According to the company, the deployment represents India’s largest operational quantum computer to date. For the European electronics and quantum computing industries, the deployment highlights the growing […] The post Rigetti deploys India’s largest quantum computer appeared first on eeNews Europe .",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "dab61c09d551",
           "coverage": []
         },
         {
@@ -656,29 +657,16 @@
           "coverage": []
         },
         {
-          "title": "2027: Will AI’s deception endgame be a “meatbag” Armageddon?",
-          "url": "https://www.edn.com/2027-will-ais-deception-endgame-be-a-meatbag-armageddon",
-          "source": "EDN",
+          "title": "Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control",
+          "url": "https://www.eetimes.com/lab-device-manufacturer-replaces-outdated-erp-gains-better-control",
+          "source": "EE Times",
           "category": "Electronics",
-          "published": "2026-12-31T13:00:53+00:00",
-          "summary": "Read on for this intrepid engineer’s latest set of predictions for the year(s) to come, many (but not all) of which involve AI. The post 2027: Will AI’s deception endgame be a “meatbag” Armageddon? appeared first on EDN .",
-          "score": 6,
+          "published": "2027-01-01T13:00:00+00:00",
+          "summary": "When Oxford Optronix hit a wall with its legacy ERP, the team found a user-friendly, flexible, and affordable alternative The post Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control appeared first on EE Times .",
+          "score": 5,
           "priority": "Other developments",
           "interests": [],
-          "event_id": "bfa1c62958b1",
-          "coverage": []
-        },
-        {
-          "title": "IBM joins California’s quantum computing push",
-          "url": "https://www.eenewseurope.com/en/ibm-joins-californias-quantum-computing-push/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-31T12:50:41+00:00",
-          "summary": "IBM is expanding its involvement in California’s quantum computing ecosystem through a state-backed initiative aimed at accelerating innovation, workforce development, and economic growth. The company will participate in a project supported by California’s Quantum FAST (Funding for Accelerated Scale and Transformation) Challenge. For the European electronics industry, the initiative highlights the growing importance of public-private […] The post IBM joins California’s quantum computing push appeared first on eeNews Europe .",
-          "score": 6,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "60295d598c59",
+          "event_id": "3c5bbb79a555",
           "coverage": []
         },
         {
@@ -697,48 +685,29 @@
           "coverage": []
         },
         {
-          "title": "High-stakes electronics behind commercial aircraft squib firing circuits",
-          "url": "https://www.edn.com/high-stakes-electronics-behind-commercial-aircraft-squib-firing-circuits",
+          "title": "2026: A look back at AI’s mix of treats and tricks",
+          "url": "https://www.edn.com/2026-a-look-back-at-ais-mix-of-treats-and-tricks",
           "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-31T13:36:54+00:00",
-          "summary": "Aircraft squib reliability depends on controlled firing circuits, application-specific qualification, and traceable components. The post High-stakes electronics behind commercial aircraft squib firing circuits appeared first on EDN .",
-          "score": 5,
+          "published": "2027-01-01T13:00:33+00:00",
+          "summary": "A year ago, this engineer focused his 2026 forecast piece on “AI’s ever-evolving bag of tricks.” Pretty much nailed that one, didn’t he, eh? The post 2026: A look back at AI’s mix of treats and tricks appeared first on EDN .",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Electronics"
-          ],
-          "event_id": "e6a0e6df677e",
+          "interests": [],
+          "event_id": "0cfbc79cddc8",
           "coverage": []
         },
         {
-          "title": "GCT targets post-quantum security for 5G chipsets",
-          "url": "https://www.eenewseurope.com/en/gct-targets-post-quantum-security-for-5g-chipsets/",
-          "source": "eeNews Europe",
+          "title": "When should AI compute with light?",
+          "url": "https://www.edn.com/when-should-ai-compute-with-light",
+          "source": "EDN",
           "category": "Electronics",
-          "published": "2026-12-31T13:08:08+00:00",
-          "summary": "GCT Semiconductor has signed a letter of intent (LOI) with hardware security specialist Munitus Edge to explore the integration of advanced security and post-quantum cryptography into its semiconductor platforms. The collaboration targets next-generation 5G, Internet of Things (IoT), fixed wireless access (FWA) and AI-edge devices. For eeNews Europe readers, the collaboration highlights the growing importance […] The post GCT targets post-quantum security for 5G chipsets appeared first on eeNews Europe .",
-          "score": 5,
+          "published": "2027-01-01T12:09:44+00:00",
+          "summary": "Here is a sneak peek at the technological journey from optical communication to optical computation. The post When should AI compute with light? appeared first on EDN .",
+          "score": 4,
           "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "50d45ea4b61a",
-          "coverage": []
-        },
-        {
-          "title": "SK hynix ASML order adds €6.5bn of DUV lithography scanners",
-          "url": "https://www.eenewseurope.com/en/sk-hynix-asml-duv-order/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-31T10:59:57+00:00",
-          "summary": "SK hynix has committed €6.53 billion to deep ultraviolet (DUV) lithography scanners from ASML. It disclosed the purchase in Seoul on 30 December, nine months after a contract of similar size for extreme ultraviolet (EUV) tools. The SK hynix ASML order is with ASML Netherlands B.V., and the last machines are due to be delivered by […] The post SK hynix ASML order adds €6.5bn of DUV lithography scanners appeared first on eeNews Europe .",
-          "score": 5,
-          "priority": "Other developments",
-          "interests": [
-            "Semiconductors"
-          ],
-          "event_id": "db67526bae64",
+          "interests": [],
+          "event_id": "eb8eeb5f6786",
           "coverage": []
         },
         {
@@ -753,22 +722,9 @@
           "interests": [],
           "event_id": "8cac3c2e4bde",
           "coverage": []
-        },
-        {
-          "title": "Quanome targets US data centers for AI expansion",
-          "url": "https://www.eenewseurope.com/en/quanome-targets-us-data-centers-for-ai-expansion/",
-          "source": "eeNews Europe",
-          "category": "Electronics",
-          "published": "2026-12-31T12:43:25+00:00",
-          "summary": "Quanome Technologies is advancing plans to secure access to two US data centers to support more than $300 million in contracted and proposed AI computing demand. The company is engaging two multi-site data center operators, with initial GPU server deployments expected to begin in late January 2027. The development highlights the growing demand for scalable […] The post Quanome targets US data centers for AI expansion appeared first on eeNews Europe .",
-          "score": 4,
-          "priority": "Other developments",
-          "interests": [],
-          "event_id": "2c52c35a3e65",
-          "coverage": []
         }
       ],
-      "narrative": "12 distinct electronics developments appeared in this time window. Highest-ranked topics: 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions; 2026 in Review: Readers’ Top 10 Articles; Rigetti deploys India’s largest quantum computer. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "9 distinct electronics developments appeared in this time window. Highest-ranked topics: 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions; Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap; 2026 in Review: Readers’ Top 10 Articles. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     }
   ],
   "health": [
@@ -778,7 +734,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:10.130010+00:00",
+      "last_success": "2027-01-01T14:27:41.814629+00:00",
       "error": ""
     },
     {
@@ -787,7 +743,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:22.327734+00:00",
+      "last_success": "2027-01-01T14:27:53.410638+00:00",
       "error": ""
     },
     {
@@ -796,7 +752,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:06.353498+00:00",
+      "last_success": "2027-01-01T14:27:38.113599+00:00",
       "error": ""
     },
     {
@@ -805,7 +761,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:06.852175+00:00",
+      "last_success": "2027-01-01T14:27:38.701544+00:00",
       "error": ""
     },
     {
@@ -814,7 +770,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:06.678165+00:00",
+      "last_success": "2027-01-01T14:27:38.517732+00:00",
       "error": ""
     },
     {
@@ -823,7 +779,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:05.986229+00:00",
+      "last_success": "2027-01-01T14:27:37.771142+00:00",
       "error": ""
     },
     {
@@ -832,7 +788,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:05.790940+00:00",
+      "last_success": "2027-01-01T14:27:37.487809+00:00",
       "error": ""
     },
     {
@@ -841,7 +797,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:09.973871+00:00",
+      "last_success": "2027-01-01T14:27:41.577779+00:00",
       "error": ""
     },
     {
@@ -850,7 +806,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:04.539372+00:00",
+      "last_success": "2027-01-01T14:27:36.037434+00:00",
       "error": ""
     },
     {
@@ -859,7 +815,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:09.724349+00:00",
+      "last_success": "2027-01-01T14:27:41.328764+00:00",
       "error": ""
     },
     {
@@ -868,7 +824,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:09.330539+00:00",
+      "last_success": "2027-01-01T14:27:40.892214+00:00",
       "error": ""
     },
     {
@@ -877,7 +833,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:11.330418+00:00",
+      "last_success": "2027-01-01T14:27:42.829708+00:00",
       "error": ""
     },
     {
@@ -886,7 +842,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:11.203184+00:00",
+      "last_success": "2027-01-01T14:27:42.685320+00:00",
       "error": ""
     },
     {
@@ -895,7 +851,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:06.561099+00:00",
+      "last_success": "2027-01-01T14:27:38.322003+00:00",
       "error": ""
     },
     {
@@ -904,7 +860,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:15.197665+00:00",
+      "last_success": "2027-01-01T14:27:46.714089+00:00",
       "error": ""
     },
     {
@@ -913,7 +869,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:04.709986+00:00",
+      "last_success": "2027-01-01T14:27:36.295388+00:00",
       "error": ""
     },
     {
@@ -922,7 +878,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:11.849379+00:00",
+      "last_success": "2027-01-01T14:27:43.306941+00:00",
       "error": ""
     },
     {
@@ -931,7 +887,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:09.973849+00:00",
+      "last_success": "2027-01-01T14:27:41.577759+00:00",
       "error": ""
     },
     {
@@ -940,7 +896,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:08.845497+00:00",
+      "last_success": "2027-01-01T14:27:40.364683+00:00",
       "error": ""
     },
     {
@@ -949,7 +905,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:05.071961+00:00",
+      "last_success": "2027-01-01T14:27:36.700678+00:00",
       "error": ""
     },
     {
@@ -958,7 +914,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:18.605680+00:00",
+      "last_success": "2027-01-01T14:27:50.063702+00:00",
       "error": ""
     },
     {
@@ -967,7 +923,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:08.296986+00:00",
+      "last_success": "2027-01-01T14:27:39.827241+00:00",
       "error": ""
     },
     {
@@ -976,7 +932,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:05.567630+00:00",
+      "last_success": "2027-01-01T14:27:37.145470+00:00",
       "error": ""
     },
     {
@@ -985,7 +941,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:11.001168+00:00",
+      "last_success": "2027-01-01T14:27:42.371524+00:00",
       "error": ""
     },
     {
@@ -994,7 +950,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:04.601438+00:00",
+      "last_success": "2027-01-01T14:27:36.147748+00:00",
       "error": ""
     },
     {
@@ -1003,7 +959,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:05.333516+00:00",
+      "last_success": "2027-01-01T14:27:36.949437+00:00",
       "error": ""
     },
     {
@@ -1012,7 +968,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:08.585055+00:00",
+      "last_success": "2027-01-01T14:27:40.147301+00:00",
       "error": ""
     },
     {
@@ -1021,7 +977,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:10.910575+00:00",
+      "last_success": "2027-01-01T14:27:42.237239+00:00",
       "error": ""
     },
     {
@@ -1030,7 +986,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:09.972917+00:00",
+      "last_success": "2027-01-01T14:27:41.576846+00:00",
       "error": ""
     },
     {
@@ -1039,7 +995,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:04.978563+00:00",
+      "last_success": "2027-01-01T14:27:36.541902+00:00",
       "error": ""
     },
     {
@@ -1048,7 +1004,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T10:23:09.083154+00:00",
+      "last_success": "2027-01-01T14:27:40.596988+00:00",
       "error": ""
     },
     {
@@ -1056,7 +1012,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 37,
+      "failures": 38,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1065,7 +1021,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 37,
+      "failures": 38,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1106,7 +1062,7 @@
       "error": "404 Client Error: Not Found for url: https://www.tdworld.com/rss"
     }
   ],
-  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (7), Electronics (3). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
+  "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Electronics (2), Electronics (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
     "date": "2027-01-01",
     "stories": [
