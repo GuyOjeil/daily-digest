@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-31T21:10:31.055184+00:00",
+  "generated": "2027-01-01T01:07:40.152599+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-30T21:10:31.055184+00:00",
+  "window_start": "2026-12-31T01:07:40.152599+00:00",
   "stats": {
-    "events": 30,
+    "events": 29,
     "high": 0,
     "sources_reporting": 9,
     "categories": 5,
-    "records_inserted": 12,
-    "fetched": 360,
-    "sources_failed": 6,
+    "records_inserted": 2,
+    "fetched": 352,
+    "sources_failed": 7,
     "source_checks": 37
   },
   "top": [
@@ -179,8 +179,44 @@
   ],
   "categories": [
     {
+      "name": "Power Systems",
+      "count": 1,
+      "high": 0,
+      "top": [
+        {
+          "title": "The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027",
+          "url": "https://www.powermag.com/the-intensifying-pursuit-of-power-six-forces-shaping-the-electricity-era-in-2027/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-31T21:00:00+00:00",
+          "summary": "If one geopolitical event defined global energy markets in 2026, it was the disruption of energy flows through the Strait of Hormuz. Coming just four years after Russia’s full-scale invasion of Ukraine The post The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027 appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "6a89ffce67c1",
+          "coverage": []
+        }
+      ],
+      "items": [
+        {
+          "title": "The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027",
+          "url": "https://www.powermag.com/the-intensifying-pursuit-of-power-six-forces-shaping-the-electricity-era-in-2027/",
+          "source": "POWER Magazine",
+          "category": "Power Systems",
+          "published": "2026-12-31T21:00:00+00:00",
+          "summary": "If one geopolitical event defined global energy markets in 2026, it was the disruption of energy flows through the Strait of Hormuz. Coming just four years after Russia’s full-scale invasion of Ukraine The post The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027 appeared first on POWER Magazine .",
+          "score": 4,
+          "priority": "Other developments",
+          "interests": [],
+          "event_id": "6a89ffce67c1",
+          "coverage": []
+        }
+      ],
+      "narrative": "1 distinct power systems developments appeared in this time window. Highest-ranked topics: The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+    },
+    {
       "name": "Renewable Energy",
-      "count": 16,
+      "count": 15,
       "high": 0,
       "top": [
         {
@@ -370,22 +406,6 @@
           "coverage": []
         },
         {
-          "title": "Update: The Latest on China’s 4,000-Meter Flying Generators",
-          "url": "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators/",
-          "source": "CleanTechnica",
-          "category": "Renewable Energy",
-          "published": "2026-12-31T00:25:58+00:00",
-          "summary": "Cleantechnica has been covering the development of China’s flying turbines because it seems to have the most potential in airborne power generations. Unlike kites and sails these wind power experiments are pushing renewable energy into an entirely new operating environment. Instead of building increasingly taller wind turbines, Chinese engineers are developing   ... [continued] The post Update: The Latest on China’s 4,000-Meter Flying Generators appeared first on CleanTechnica .",
-          "score": 9,
-          "priority": "Other developments",
-          "interests": [
-            "Renewable Energy",
-            "Research"
-          ],
-          "event_id": "1d45d1590780",
-          "coverage": []
-        },
-        {
           "title": "The PV Review, 2026: Insolvency, inflexibility and IPPs define the year for Europe’s solar developers",
           "url": "https://www.pv-tech.org/europe-solar-developer-challenges-2026-insolcenvies-belectric-enerparc/",
           "source": "PV Tech",
@@ -494,51 +514,7 @@
           "coverage": []
         }
       ],
-      "narrative": "16 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout; Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map; South Korea designates 14 microgrid zones, four with flow batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
-    },
-    {
-      "name": "Energy Storage",
-      "count": 1,
-      "high": 0,
-      "top": [
-        {
-          "title": "China just rolled out a massive 25 MW offshore wind turbine",
-          "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-30T23:13:41+00:00",
-          "summary": "China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. more…",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "64777643bd1e",
-          "coverage": []
-        }
-      ],
-      "items": [
-        {
-          "title": "China just rolled out a massive 25 MW offshore wind turbine",
-          "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine",
-          "source": "Electrek",
-          "category": "Energy Storage",
-          "published": "2026-12-30T23:13:41+00:00",
-          "summary": "China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. more…",
-          "score": 8,
-          "priority": "Other developments",
-          "interests": [
-            "Power Systems",
-            "Renewable Energy",
-            "Energy Storage"
-          ],
-          "event_id": "64777643bd1e",
-          "coverage": []
-        }
-      ],
-      "narrative": "1 distinct energy storage developments appeared in this time window. Highest-ranked topics: China just rolled out a massive 25 MW offshore wind turbine. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout; Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map; South Korea designates 14 microgrid zones, four with flow batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -838,16 +814,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:36.387805+00:00",
-      "error": ""
-    },
-    {
-      "source": "Control",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2026-12-31T21:10:47.339385+00:00",
+      "last_success": "2027-01-01T01:07:45.895625+00:00",
       "error": ""
     },
     {
@@ -856,7 +823,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:32.864884+00:00",
+      "last_success": "2027-01-01T01:07:42.122458+00:00",
       "error": ""
     },
     {
@@ -865,7 +832,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:33.556746+00:00",
+      "last_success": "2027-01-01T01:07:42.765425+00:00",
       "error": ""
     },
     {
@@ -874,7 +841,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:33.290336+00:00",
+      "last_success": "2027-01-01T01:07:42.578647+00:00",
       "error": ""
     },
     {
@@ -883,7 +850,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:32.628589+00:00",
+      "last_success": "2027-01-01T01:07:41.771474+00:00",
       "error": ""
     },
     {
@@ -892,7 +859,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:32.511985+00:00",
+      "last_success": "2027-01-01T01:07:41.620766+00:00",
       "error": ""
     },
     {
@@ -901,7 +868,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:36.219523+00:00",
+      "last_success": "2027-01-01T01:07:45.676915+00:00",
       "error": ""
     },
     {
@@ -910,7 +877,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:31.333820+00:00",
+      "last_success": "2027-01-01T01:07:40.461090+00:00",
       "error": ""
     },
     {
@@ -919,7 +886,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:35.942962+00:00",
+      "last_success": "2027-01-01T01:07:45.434898+00:00",
       "error": ""
     },
     {
@@ -928,7 +895,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:35.606814+00:00",
+      "last_success": "2027-01-01T01:07:44.957123+00:00",
       "error": ""
     },
     {
@@ -937,7 +904,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:36.965925+00:00",
+      "last_success": "2027-01-01T01:07:46.702723+00:00",
       "error": ""
     },
     {
@@ -946,7 +913,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:36.885350+00:00",
+      "last_success": "2027-01-01T01:07:46.613398+00:00",
       "error": ""
     },
     {
@@ -955,7 +922,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:33.179080+00:00",
+      "last_success": "2027-01-01T01:07:42.354706+00:00",
       "error": ""
     },
     {
@@ -964,7 +931,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:40.692156+00:00",
+      "last_success": "2027-01-01T01:08:07.846322+00:00",
       "error": ""
     },
     {
@@ -973,7 +940,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:31.559033+00:00",
+      "last_success": "2027-01-01T01:07:40.625643+00:00",
       "error": ""
     },
     {
@@ -982,7 +949,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:37.361148+00:00",
+      "last_success": "2027-01-01T01:07:58.881713+00:00",
       "error": ""
     },
     {
@@ -991,7 +958,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:36.219510+00:00",
+      "last_success": "2027-01-01T01:07:45.676893+00:00",
       "error": ""
     },
     {
@@ -1000,7 +967,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:35.157882+00:00",
+      "last_success": "2027-01-01T01:07:44.478983+00:00",
       "error": ""
     },
     {
@@ -1009,7 +976,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:31.840125+00:00",
+      "last_success": "2027-01-01T01:07:40.968434+00:00",
       "error": ""
     },
     {
@@ -1018,7 +985,7 @@
       "status": "ok",
       "count": 8,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:44.007553+00:00",
+      "last_success": "2027-01-01T01:08:18.004244+00:00",
       "error": ""
     },
     {
@@ -1027,7 +994,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:34.626809+00:00",
+      "last_success": "2027-01-01T01:07:43.989053+00:00",
       "error": ""
     },
     {
@@ -1036,7 +1003,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:32.081049+00:00",
+      "last_success": "2027-01-01T01:07:41.406555+00:00",
       "error": ""
     },
     {
@@ -1045,7 +1012,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:36.718064+00:00",
+      "last_success": "2027-01-01T01:07:46.423646+00:00",
       "error": ""
     },
     {
@@ -1054,7 +1021,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:31.411905+00:00",
+      "last_success": "2027-01-01T01:07:40.524497+00:00",
       "error": ""
     },
     {
@@ -1063,7 +1030,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:31.958812+00:00",
+      "last_success": "2027-01-01T01:07:41.222217+00:00",
       "error": ""
     },
     {
@@ -1072,7 +1039,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:34.884477+00:00",
+      "last_success": "2027-01-01T01:07:44.288491+00:00",
       "error": ""
     },
     {
@@ -1081,7 +1048,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:36.681225+00:00",
+      "last_success": "2027-01-01T01:07:46.343728+00:00",
       "error": ""
     },
     {
@@ -1090,7 +1057,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:36.218987+00:00",
+      "last_success": "2027-01-01T01:07:45.675954+00:00",
       "error": ""
     },
     {
@@ -1099,7 +1066,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:31.771721+00:00",
+      "last_success": "2027-01-01T01:07:40.889807+00:00",
       "error": ""
     },
     {
@@ -1108,7 +1075,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2026-12-31T21:10:35.346049+00:00",
+      "last_success": "2027-01-01T01:07:44.700538+00:00",
       "error": ""
     },
     {
@@ -1116,7 +1083,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 35,
+      "failures": 36,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1125,7 +1092,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 35,
+      "failures": 36,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -1137,6 +1104,15 @@
       "failures": 1,
       "last_success": null,
       "error": "405 Client Error: Not Allowed for url: https://agbi.com/feed/"
+    },
+    {
+      "source": "Control",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2026-12-31T21:10:47.339385+00:00",
+      "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=25)"
     },
     {
       "source": "L'Orient Today",
@@ -1168,42 +1144,42 @@
   ],
   "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (8), Electronics (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "stories": [
       {
-        "title": "Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage",
-        "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage",
-        "source": "pv magazine",
-        "category": "Lebanon and Middle East",
-        "published": "2026-12-30T10:15:00+00:00"
+        "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+        "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+        "source": "CleanTechnica",
+        "category": "Renewable Energy",
+        "published": "2026-12-31T02:55:40+00:00"
       },
       {
-        "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
-        "url": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/",
-        "source": "POWER Magazine",
-        "category": "Power Systems",
-        "published": "2026-12-30T16:45:50+00:00"
-      },
-      {
-        "title": "India’s commissioned grid-scale battery storage reaches 21 GWh",
-        "url": "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh",
+        "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+        "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-30T11:01:00+00:00"
+        "published": "2026-12-31T09:00:00+00:00"
       },
       {
-        "title": "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
-        "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom",
+        "title": "South Korea designates 14 microgrid zones, four with flow batteries",
+        "url": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-30T12:00:00+00:00"
+        "published": "2026-12-31T10:00:00+00:00"
       },
       {
-        "title": "AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic",
-        "url": "https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic",
+        "title": "Qatari researchers slash solar yield prediction errors in desert climates",
+        "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-30T06:00:00+00:00"
+        "published": "2026-12-31T09:45:00+00:00"
+      },
+      {
+        "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+        "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2026-12-31T08:00:00+00:00"
       }
     ]
   }

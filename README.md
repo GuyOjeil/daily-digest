@@ -1,8 +1,8 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2026-12-31T21:10:31.055184+00:00  
+**Generated:** 2027-01-01T01:07:40.152599+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 30 · **High-signal candidates:** 0 · **Sources reporting:** 9
+**Distinct events:** 29 · **High-signal candidates:** 0 · **Sources reporting:** 9
 
 ## Executive brief
 
@@ -70,9 +70,19 @@ Italy could install around 7 GW of solar capacity in 2026, surpassing last year'
 
 Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth. The post Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth appeared first on EE Times .
 
-## Renewable Energy — 16 distinct findings, 0 high-signal
+## Power Systems — 1 distinct findings, 0 high-signal
 
-16 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout; Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map; South Korea designates 14 microgrid zones, four with flow batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+1 distinct power systems developments appeared in this time window. Highest-ranked topics: The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027](https://www.powermag.com/the-intensifying-pursuit-of-power-six-forces-shaping-the-electricity-era-in-2027/)
+
+**Power Systems · Other developments · Score 4 · POWER Magazine**
+
+If one geopolitical event defined global energy markets in 2026, it was the disruption of energy flows through the Strait of Hormuz. Coming just four years after Russia’s full-scale invasion of Ukraine The post The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027 appeare
+
+## Renewable Energy — 15 distinct findings, 0 high-signal
+
+15 distinct renewable energy developments appeared in this time window. Highest-ranked topics: India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout; Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map; South Korea designates 14 microgrid zones, four with flow batteries. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout](https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/)
 
@@ -91,16 +101,6 @@ Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements a
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
 
 The South Korean government has approved local zones where solar and batteries supply apartments, villages and industrial parks directly under regulatory exemptions that allow direct power trading. The post South Korea designates 14 microgrid zones, four with flow batteries appeared first on pv maga
-
-## Energy Storage — 1 distinct findings, 0 high-signal
-
-1 distinct energy storage developments appeared in this time window. Highest-ranked topics: China just rolled out a massive 25 MW offshore wind turbine. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
-
-### [China just rolled out a massive 25 MW offshore wind turbine](https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine)
-
-**Energy Storage · Other developments · Score 8 · Electrek**
-
-China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. more…
 
 ## Power Electronics — 1 distinct findings, 0 high-signal
 
