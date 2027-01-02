@@ -1,8 +1,8 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2027-01-02T01:01:43.883215+00:00  
+**Generated:** 2027-01-02T09:41:20.723165+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 20 · **High-signal candidates:** 0 · **Sources reporting:** 6
+**Distinct events:** 15 · **High-signal candidates:** 0 · **Sources reporting:** 6
 
 ## Executive brief
 
@@ -16,29 +16,23 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gai
 
-### [Chile grid restrictions could increase renewable curtailment by 20%](https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20)
+### [Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum](https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum)
 
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
+**Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-New operating measures due to take effect on Jan. 5 could have added 400 GWh to renewable energy curtailment in October and November 2026, while also restricting battery energy storage system (BESS) operations, according to Aurora Energy Research. The post Chile grid restrictions could increase rene
+Brazil’s utility-scale solar market slowed in 2026 as widespread curtailment, grid constraints and high financing costs discouraged new investment. Meanwhile, energy storage gained momentum, with the country’s first battery auctions securing 3 GW of capacity and opening new opportunities for renewab
+
+### [Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars](https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/)
+
+**Renewable Energy · Worth watching · Score 10 · CleanTechnica**
+
+t's not an EV, but that doesn't mean it will never be an EV: Toyota will launch the new KEI-01 tiny utility truck in the US in 2027 under its new "Scion by Toyota" innovation-centered brand. The post Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars appeared first on CleanTech
 
 ### [Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights](https://www.powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight)
 
 **Power Electronics · Worth watching · Score 10 · Power Electronics News**
 
 Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters! The post Photonics in WBG Semicon
-
-### [Solar Yearbook 2026: Mexico revives utility-scale PV development](https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development)
-
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Mexico’s utility-scale solar market regained momentum in 2026 as new public-private investment schemes unlocked gigawatts of renewable energy projects. Major financing deals, regulatory approvals and solar-plus-storage developments signaled renewed investor confidence after years of uncertainty. The
-
-### [Greece installs record 2.9 GW of solar in first 10 months of 2026](https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026)
-
-**Renewable Energy · Worth watching · Score 10 · pv magazine**
-
-Greece has installed more solar in 10 months than in any previous full year, while curtailment has cut income by 30% for projects on feed-in premiums. The post Greece installs record 2.9 GW of solar in first 10 months of 2026 appeared first on pv magazine Global .
 
 ### [Solar energy metering and battery storage: Elektor Lab Talk](https://www.eenewseurope.com/en/solar-energy-metering-battery-storage-elektor-lab-talk/)
 
@@ -70,9 +64,15 @@ How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer
 
 The second round of Mexico's mixed-development program selected 11 solar projects and one wind project totaling 2,701 MW, with planned investment of $3.516 billion. A third round is scheduled for Jan. 15, 2027. The post Mexico selects 11 solar projects in second renewable energy tender appeared firs
 
-## Renewable Energy — 10 distinct findings, 0 high-signal
+### [Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage](https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/)
 
-10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands; Chile grid restrictions could increase renewable curtailment by 20%; Solar Yearbook 2026: Mexico revives utility-scale PV development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Other developments · Score 7 · CleanTechnica**
+
+XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&P Global Energy, Kehua Tech ranks No. 1 in global PCS (&gt;750 kW) shipments among Chinese brands and No. 2 globally. This recognition highlights its strong position in utility-scale energy storage, backed by deca
+
+## Renewable Energy — 8 distinct findings, 0 high-signal
+
+8 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands; Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum; Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands](https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands)
 
@@ -80,17 +80,17 @@ The second round of Mexico's mixed-development program selected 11 solar project
 
 India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gai
 
-### [Chile grid restrictions could increase renewable curtailment by 20%](https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20)
-
-**Renewable Energy · Worth watching · Score 11 · pv magazine**
-
-New operating measures due to take effect on Jan. 5 could have added 400 GWh to renewable energy curtailment in October and November 2026, while also restricting battery energy storage system (BESS) operations, according to Aurora Energy Research. The post Chile grid restrictions could increase rene
-
-### [Solar Yearbook 2026: Mexico revives utility-scale PV development](https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development)
+### [Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum](https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum)
 
 **Renewable Energy · Worth watching · Score 10 · pv magazine**
 
-Mexico’s utility-scale solar market regained momentum in 2026 as new public-private investment schemes unlocked gigawatts of renewable energy projects. Major financing deals, regulatory approvals and solar-plus-storage developments signaled renewed investor confidence after years of uncertainty. The
+Brazil’s utility-scale solar market slowed in 2026 as widespread curtailment, grid constraints and high financing costs discouraged new investment. Meanwhile, energy storage gained momentum, with the country’s first battery auctions securing 3 GW of capacity and opening new opportunities for renewab
+
+### [Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars](https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/)
+
+**Renewable Energy · Worth watching · Score 10 · CleanTechnica**
+
+t's not an EV, but that doesn't mean it will never be an EV: Toyota will launch the new KEI-01 tiny utility truck in the US in 2027 under its new "Scion by Toyota" innovation-centered brand. The post Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars appeared first on CleanTech
 
 ## Power Electronics — 2 distinct findings, 0 high-signal
 
@@ -108,9 +108,9 @@ Here’s a RoundUp of this week’s must-read articles – we’ll delve into th
 
 How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer slicing and defect detection. The post How Photonics is Used in Wide Bandgap Semiconductor Processing appeared first on Power Electronics News .
 
-## Electronics — 8 distinct findings, 0 high-signal
+## Electronics — 5 distinct findings, 0 high-signal
 
-8 distinct electronics developments appeared in this time window. Highest-ranked topics: Solar energy metering and battery storage: Elektor Lab Talk; Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap; Can a Robotic Puppy Offer Companionship? Tombot Prepares First Shipments. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+5 distinct electronics developments appeared in this time window. Highest-ranked topics: Solar energy metering and battery storage: Elektor Lab Talk; Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap; Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Solar energy metering and battery storage: Elektor Lab Talk](https://www.eenewseurope.com/en/solar-energy-metering-battery-storage-elektor-lab-talk/)
 
@@ -124,11 +124,11 @@ Solar energy metering provides a way to establish how much of the electricity ge
 
 Connected systems now outlast the chips inside them. Why obsolescence planning starts at design. The post Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap appeared first on EE Times .
 
-### [Can a Robotic Puppy Offer Companionship? Tombot Prepares First Shipments](https://www.eenewseurope.com/en/tombot-jennie-robotic-puppy/)
+### [Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control](https://www.eetimes.com/lab-device-manufacturer-replaces-outdated-erp-gains-better-control)
 
-**Electronics · Other developments · Score 6 · eeNews Europe**
+**Electronics · Other developments · Score 5 · EE Times**
 
-When Alzheimer’s disease made it unsafe for his mother to keep her dog, Tom Stevens began searching for an alternative. His search eventually led to the founding of Tombot in 2017 and the development of Jennie, a fully autonomous robotic puppy designed to provide companionship. The California-based 
+When Oxford Optronix hit a wall with its legacy ERP, the team found a user-friendly, flexible, and affordable alternative The post Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control appeared first on EE Times .
 
 ---
 
