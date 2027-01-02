@@ -1,8 +1,8 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2027-01-01T21:33:16.569368+00:00  
+**Generated:** 2027-01-02T01:01:43.883215+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 19 · **High-signal candidates:** 0 · **Sources reporting:** 5
+**Distinct events:** 20 · **High-signal candidates:** 0 · **Sources reporting:** 6
 
 ## Executive brief
 
@@ -70,9 +70,9 @@ How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer
 
 The second round of Mexico's mixed-development program selected 11 solar projects and one wind project totaling 2,701 MW, with planned investment of $3.516 billion. A third round is scheduled for Jan. 15, 2027. The post Mexico selects 11 solar projects in second renewable energy tender appeared firs
 
-## Renewable Energy — 9 distinct findings, 0 high-signal
+## Renewable Energy — 10 distinct findings, 0 high-signal
 
-9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands; Chile grid restrictions could increase renewable curtailment by 20%; Solar Yearbook 2026: Mexico revives utility-scale PV development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands; Chile grid restrictions could increase renewable curtailment by 20%; Solar Yearbook 2026: Mexico revives utility-scale PV development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands](https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands)
 

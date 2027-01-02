@@ -1,15 +1,15 @@
 {
-  "generated": "2027-01-01T21:33:16.569368+00:00",
+  "generated": "2027-01-02T01:01:43.883215+00:00",
   "window_hours": 24,
-  "window_start": "2026-12-31T21:33:16.569368+00:00",
+  "window_start": "2027-01-01T01:01:43.883215+00:00",
   "stats": {
-    "events": 19,
+    "events": 20,
     "high": 0,
-    "sources_reporting": 5,
+    "sources_reporting": 6,
     "categories": 3,
-    "records_inserted": 3,
-    "fetched": 360,
-    "sources_failed": 6,
+    "records_inserted": 1,
+    "fetched": 328,
+    "sources_failed": 10,
     "source_checks": 37
   },
   "top": [
@@ -177,7 +177,7 @@
   "categories": [
     {
       "name": "Renewable Energy",
-      "count": 9,
+      "count": 10,
       "high": 0,
       "top": [
         {
@@ -344,6 +344,23 @@
           "coverage": []
         },
         {
+          "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
+          "url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
+          "source": "CleanTechnica",
+          "category": "Renewable Energy",
+          "published": "2027-01-01T21:30:18+00:00",
+          "summary": "XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&P Global Energy, Kehua Tech ranks No. 1 in global PCS (>750 kW) shipments among Chinese brands and No. 2 globally. This recognition highlights its strong position in utility-scale energy storage, backed by decades of power   ... [continued] The post Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage appeared first on CleanTechnica .",
+          "score": 7,
+          "priority": "Other developments",
+          "interests": [
+            "Power Systems",
+            "Energy Storage",
+            "Power Electronics"
+          ],
+          "event_id": "48b8e9bce1e3",
+          "coverage": []
+        },
+        {
           "title": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
           "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing",
           "source": "pv magazine",
@@ -378,7 +395,7 @@
           "coverage": []
         }
       ],
-      "narrative": "9 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands; Chile grid restrictions could increase renewable curtailment by 20%; Solar Yearbook 2026: Mexico revives utility-scale PV development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
+      "narrative": "10 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands; Chile grid restrictions could increase renewable curtailment by 20%; Solar Yearbook 2026: Mexico revives utility-scale PV development. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance."
     },
     {
       "name": "Power Electronics",
@@ -631,16 +648,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:22.196128+00:00",
-      "error": ""
-    },
-    {
-      "source": "Control",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2027-01-01T21:33:34.654724+00:00",
+      "last_success": "2027-01-02T01:01:49.861994+00:00",
       "error": ""
     },
     {
@@ -649,7 +657,7 @@
       "status": "ok",
       "count": 0,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:18.516448+00:00",
+      "last_success": "2027-01-02T01:01:46.264349+00:00",
       "error": ""
     },
     {
@@ -658,7 +666,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:19.173405+00:00",
+      "last_success": "2027-01-02T01:01:46.985632+00:00",
       "error": ""
     },
     {
@@ -667,7 +675,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:18.985305+00:00",
+      "last_success": "2027-01-02T01:01:46.670541+00:00",
       "error": ""
     },
     {
@@ -676,7 +684,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:18.290953+00:00",
+      "last_success": "2027-01-02T01:01:45.909646+00:00",
       "error": ""
     },
     {
@@ -685,7 +693,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:18.168128+00:00",
+      "last_success": "2027-01-02T01:01:45.702766+00:00",
       "error": ""
     },
     {
@@ -694,7 +702,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:21.939790+00:00",
+      "last_success": "2027-01-02T01:01:49.581781+00:00",
       "error": ""
     },
     {
@@ -703,7 +711,7 @@
       "status": "ok",
       "count": 30,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:17.042685+00:00",
+      "last_success": "2027-01-02T01:01:44.327902+00:00",
       "error": ""
     },
     {
@@ -712,7 +720,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:21.716427+00:00",
+      "last_success": "2027-01-02T01:01:49.340464+00:00",
       "error": ""
     },
     {
@@ -721,7 +729,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:21.349774+00:00",
+      "last_success": "2027-01-02T01:01:49.011266+00:00",
       "error": ""
     },
     {
@@ -730,7 +738,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:22.791654+00:00",
+      "last_success": "2027-01-02T01:01:51.011671+00:00",
       "error": ""
     },
     {
@@ -739,7 +747,7 @@
       "status": "ok",
       "count": 35,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:22.720954+00:00",
+      "last_success": "2027-01-02T01:01:50.892342+00:00",
       "error": ""
     },
     {
@@ -748,16 +756,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:18.762817+00:00",
-      "error": ""
-    },
-    {
-      "source": "Power Electronics and Drives",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2027-01-01T21:33:26.907874+00:00",
+      "last_success": "2027-01-02T01:01:46.483584+00:00",
       "error": ""
     },
     {
@@ -766,16 +765,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:17.216359+00:00",
-      "error": ""
-    },
-    {
-      "source": "Power Systems",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2027-01-01T21:33:23.595055+00:00",
+      "last_success": "2027-01-02T01:01:44.533407+00:00",
       "error": ""
     },
     {
@@ -784,7 +774,7 @@
       "status": "ok",
       "count": 198,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:21.939769+00:00",
+      "last_success": "2027-01-02T01:01:49.581764+00:00",
       "error": ""
     },
     {
@@ -793,7 +783,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:20.845766+00:00",
+      "last_success": "2027-01-02T01:01:48.581111+00:00",
       "error": ""
     },
     {
@@ -802,16 +792,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:17.543885+00:00",
-      "error": ""
-    },
-    {
-      "source": "Renewables and Storage",
-      "kind": "arxiv",
-      "status": "ok",
-      "count": 8,
-      "failures": 0,
-      "last_success": "2027-01-01T21:33:30.678112+00:00",
+      "last_success": "2027-01-02T01:01:44.920441+00:00",
       "error": ""
     },
     {
@@ -820,7 +801,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:20.342046+00:00",
+      "last_success": "2027-01-02T01:01:48.110004+00:00",
       "error": ""
     },
     {
@@ -829,7 +810,7 @@
       "status": "ok",
       "count": 15,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:17.915179+00:00",
+      "last_success": "2027-01-02T01:01:45.383675+00:00",
       "error": ""
     },
     {
@@ -838,7 +819,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:22.466153+00:00",
+      "last_success": "2027-01-02T01:01:50.591966+00:00",
       "error": ""
     },
     {
@@ -847,7 +828,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:17.103426+00:00",
+      "last_success": "2027-01-02T01:01:44.403602+00:00",
       "error": ""
     },
     {
@@ -856,7 +837,7 @@
       "status": "ok",
       "count": 3,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:17.756737+00:00",
+      "last_success": "2027-01-02T01:01:45.138889+00:00",
       "error": ""
     },
     {
@@ -865,7 +846,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:20.600660+00:00",
+      "last_success": "2027-01-02T01:01:48.369646+00:00",
       "error": ""
     },
     {
@@ -874,7 +855,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:22.399253+00:00",
+      "last_success": "2027-01-02T01:01:50.473470+00:00",
       "error": ""
     },
     {
@@ -883,7 +864,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:21.938727+00:00",
+      "last_success": "2027-01-02T01:01:49.580736+00:00",
       "error": ""
     },
     {
@@ -892,7 +873,7 @@
       "status": "ok",
       "count": 10,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:17.457428+00:00",
+      "last_success": "2027-01-02T01:01:44.814135+00:00",
       "error": ""
     },
     {
@@ -901,7 +882,7 @@
       "status": "ok",
       "count": 5,
       "failures": 0,
-      "last_success": "2027-01-01T21:33:21.106852+00:00",
+      "last_success": "2027-01-02T01:01:48.844150+00:00",
       "error": ""
     },
     {
@@ -909,7 +890,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 39,
+      "failures": 40,
       "last_success": "2026-12-23T00:07:28.441435+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -918,7 +899,7 @@
       "kind": "feed",
       "status": "error",
       "count": 0,
-      "failures": 39,
+      "failures": 40,
       "last_success": "2026-12-23T00:07:28.398807+00:00",
       "error": "No RSS/Atom entries found (check source endpoint)"
     },
@@ -930,6 +911,15 @@
       "failures": 1,
       "last_success": null,
       "error": "405 Client Error: Not Allowed for url: https://agbi.com/feed/"
+    },
+    {
+      "source": "Control",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2027-01-01T21:33:34.654724+00:00",
+      "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22model+predictive+control%22+OR+all%3A%22power+system+stability%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
     },
     {
       "source": "L'Orient Today",
@@ -950,6 +940,33 @@
       "error": "404 Client Error: Not Found for url: https://www.mercomindia.com/tag/mena/feed"
     },
     {
+      "source": "Power Electronics and Drives",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2027-01-01T21:33:26.907874+00:00",
+      "error": "429 Client Error: Too Many Requests for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+electronics%22+OR+all%3A%22motor+drive%22+OR+all%3A%22inverter+control%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
+    },
+    {
+      "source": "Power Systems",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2027-01-01T21:33:23.595055+00:00",
+      "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22power+system%22+OR+all%3A%22smart+grid%22+OR+all%3A%22microgrid%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
+    },
+    {
+      "source": "Renewables and Storage",
+      "kind": "arxiv",
+      "status": "error",
+      "count": 0,
+      "failures": 1,
+      "last_success": "2027-01-01T21:33:30.678112+00:00",
+      "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22photovoltaic%22+OR+all%3A%22wind+power%22+OR+all%3A%22battery+energy+storage%22&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending"
+    },
+    {
       "source": "T&D World",
       "kind": "feed",
       "status": "error",
@@ -961,42 +978,42 @@
   ],
   "executive": "The highest-ranked developments in the last 24 hours concentrate on Renewable Energy (6), Power Electronics (2), Electronics (2). Scores reflect relevance, source type and headline signals, not independently established impact. Read the linked evidence before making decisions.",
   "today": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "stories": [
       {
-        "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
-        "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
-        "source": "CleanTechnica",
-        "category": "Renewable Energy",
-        "published": "2026-12-31T02:55:40+00:00"
-      },
-      {
-        "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
-        "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map",
+        "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+        "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-31T09:00:00+00:00"
+        "published": "2027-01-01T11:45:00+00:00"
       },
       {
-        "title": "South Korea designates 14 microgrid zones, four with flow batteries",
-        "url": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries",
+        "title": "Chile grid restrictions could increase renewable curtailment by 20%",
+        "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-31T10:00:00+00:00"
+        "published": "2027-01-01T07:15:00+00:00"
       },
       {
-        "title": "Qatari researchers slash solar yield prediction errors in desert climates",
-        "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates",
-        "source": "pv magazine",
-        "category": "Renewable Energy",
-        "published": "2026-12-31T09:45:00+00:00"
+        "title": "Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights",
+        "url": "https://www.powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight",
+        "source": "Power Electronics News",
+        "category": "Power Electronics",
+        "published": "2027-01-01T13:00:00+00:00"
       },
       {
-        "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
-        "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point",
+        "title": "Solar Yearbook 2026: Mexico revives utility-scale PV development",
+        "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development",
         "source": "pv magazine",
         "category": "Renewable Energy",
-        "published": "2026-12-31T08:00:00+00:00"
+        "published": "2027-01-01T09:15:00+00:00"
+      },
+      {
+        "title": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
+        "url": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026",
+        "source": "pv magazine",
+        "category": "Renewable Energy",
+        "published": "2027-01-01T08:30:00+00:00"
       }
     ]
   }
