@@ -1,8 +1,8 @@
 # Daily Electrical Engineering News Digest
 
-**Generated:** 2027-01-02T09:41:20.723165+00:00  
+**Generated:** 2027-01-02T12:58:06.900389+00:00  
 **Window: last 24 hours (UTC, rolling)**  
-**Distinct events:** 15 · **High-signal candidates:** 0 · **Sources reporting:** 6
+**Distinct events:** 12 · **High-signal candidates:** 0 · **Sources reporting:** 6
 
 ## Executive brief
 
@@ -10,11 +10,11 @@ The highest-ranked developments in the last 24 hours concentrate on Renewable En
 
 ## Top stories
 
-### [Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands](https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands)
+### [Solar Yearbook 2026: Australia’s solar investment hits record highs](https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-australias-solar-investment-hits-record-highs-as-battery-storage-accelerates)
 
 **Renewable Energy · Worth watching · Score 13 · pv magazine**
 
-India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gai
+Australia’s solar market gained momentum in 2026, with record utility-scale investment decisions and 3.47 GW of rooftop PV installed through November, supported by government-backed renewable energy tenders. Battery storage and hybrid solar projects expanded rapidly, although transmission constraint
 
 ### [Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum](https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum)
 
@@ -58,27 +58,27 @@ Connected systems now outlast the chips inside them. Why obsolescence planning s
 
 How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer slicing and defect detection. The post How Photonics is Used in Wide Bandgap Semiconductor Processing appeared first on Power Electronics News .
 
-### [Mexico selects 11 solar projects in second renewable energy tender](https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender)
-
-**Renewable Energy · Other developments · Score 8 · pv magazine**
-
-The second round of Mexico's mixed-development program selected 11 solar projects and one wind project totaling 2,701 MW, with planned investment of $3.516 billion. A third round is scheduled for Jan. 15, 2027. The post Mexico selects 11 solar projects in second renewable energy tender appeared firs
-
 ### [Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage](https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/)
 
 **Renewable Energy · Other developments · Score 7 · CleanTechnica**
 
 XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&P Global Energy, Kehua Tech ranks No. 1 in global PCS (&gt;750 kW) shipments among Chinese brands and No. 2 globally. This recognition highlights its strong position in utility-scale energy storage, backed by deca
 
-## Renewable Energy — 8 distinct findings, 0 high-signal
+### [Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing](https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing)
 
-8 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands; Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum; Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+**Renewable Energy · Other developments · Score 7 · pv magazine**
 
-### [Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands](https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands)
+Storage cells rated 500Ah and above passed 10% of utility-scale shipments in the first half of 2026, but the system-level savings the larger format promises remain a forecast. The post Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing appeared first on pv magaz
+
+## Renewable Energy — 6 distinct findings, 0 high-signal
+
+6 distinct renewable energy developments appeared in this time window. Highest-ranked topics: Solar Yearbook 2026: Australia’s solar investment hits record highs; Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum; Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+
+### [Solar Yearbook 2026: Australia’s solar investment hits record highs](https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-australias-solar-investment-hits-record-highs-as-battery-storage-accelerates)
 
 **Renewable Energy · Worth watching · Score 13 · pv magazine**
 
-India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gai
+Australia’s solar market gained momentum in 2026, with record utility-scale investment decisions and 3.47 GW of rooftop PV installed through November, supported by government-backed renewable energy tenders. Battery storage and hybrid solar projects expanded rapidly, although transmission constraint
 
 ### [Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum](https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum)
 
@@ -108,9 +108,9 @@ Here’s a RoundUp of this week’s must-read articles – we’ll delve into th
 
 How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer slicing and defect detection. The post How Photonics is Used in Wide Bandgap Semiconductor Processing appeared first on Power Electronics News .
 
-## Electronics — 5 distinct findings, 0 high-signal
+## Electronics — 4 distinct findings, 0 high-signal
 
-5 distinct electronics developments appeared in this time window. Highest-ranked topics: Solar energy metering and battery storage: Elektor Lab Talk; Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap; Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
+4 distinct electronics developments appeared in this time window. Highest-ranked topics: Solar energy metering and battery storage: Elektor Lab Talk; Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap; Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control. These are relevance signals, not independently verified breakthroughs; consult the linked sources for evidence and actual performance.
 
 ### [Solar energy metering and battery storage: Elektor Lab Talk](https://www.eenewseurope.com/en/solar-energy-metering-battery-storage-elektor-lab-talk/)
 
